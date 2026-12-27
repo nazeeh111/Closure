@@ -295,7 +295,7 @@ def next_observation(plan, d, worlds):
     ]
 
 
-def solve(plan, rows):
+def solve(plan, rows, *, decision_band=None):
     d = prepare(plan, rows)
     out = {
         "campaign": plan.obj["id"],
@@ -327,6 +327,10 @@ def solve(plan, rows):
     moving = [r for r in grid if r["speed_m_s"] is not None]
     common = [r for r in grid if r["speed_m_s"] is None]
     best = moving[0]
+    if decision_band is not None:
+        # A display rival is selected for a visibly different geometry. Issuing a
+        # forecast requires the complete set, including close angles and other periods.
+        out["near_fits"] = [w for w in grid if w["misfit"] - best["misfit"] <= decision_band]
     still = common[0]
     early = min(moving, key=lambda r: (r["train_cost"], r["order"]))
     early_null = min(common, key=lambda r: (r["train_cost"], r["order"]))

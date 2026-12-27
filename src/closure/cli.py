@@ -17,6 +17,7 @@ from .inputs import drf_frames, sigmf_frames, stream_frames, utc
 from .link import parse, server, submit
 from .network import Plan, collect, decode, encode, read
 from .radio import measure, polarized
+from .recordings import separate
 from .waves import solve
 
 
@@ -61,11 +62,12 @@ def packets(a, plan):
                 p[field] == path[field] for field in ("clock", "station", "carrier_hz", "beacon")
             )
         ]
-        if len(keys) != 1 or a.sigmf.resolve() == a.other.resolve():
+        if len(keys) != 1:
             raise ValueError("need one matching minus path and two distinct input streams")
         response = decode(a.jones.read_text())
         if response.get("carrier_hz", carrier) != carrier:
             raise ValueError("polarization calibration is for a different frequency")
+        separate(a.sigmf, a.other)
         J = np.asarray(response["jones"], dtype=complex)
         for x, y in zip(
             sigmf_frames(a.sigmf, plan.seconds), sigmf_frames(a.other, plan.seconds), strict=True
@@ -134,6 +136,18 @@ def parser():
     pair.add_argument("other", type=Path)
     pair.add_argument("--out", type=Path)
 
+    split = cmds.add_parser("split", help="bound the signed frequency difference of coherent ports")
+    split.add_argument("x", type=Path)
+    split.add_argument("y", type=Path)
+    split.add_argument("--jones", type=Path, required=True, help="response from closure calibrate")
+    split.add_argument(
+        "--relative-bound",
+        type=float,
+        required=True,
+        help="per-sample fractional voltage error bound",
+    )
+    split.add_argument("--width", type=float, default=1.0, help="signed search half-width in Hz")
+    split.add_argument("--out", type=Path, help="new NDJSON file, defaults to stdout")
     polar = cmds.add_parser(
         "calibrate", help="fit a paired receiver and check held polarization states"
     )
@@ -192,6 +206,12 @@ def parser():
     f = task("predict", "freeze a future four-link contrast with one station withheld", True)
     f.add_argument(
         "--cycle", required=True, nargs=4, metavar=("TARGET_A", "TARGET_B", "ANCHOR_A", "ANCHOR_B")
+    )
+    f.add_argument(
+        "--alias",
+        action="append",
+        default=[],
+        help="another station label sharing the target equipment or site, repeat as needed",
     )
     f.add_argument("--cutoff", required=True, help="UTC issue boundary, excludes this epoch")
     f.add_argument("--guard", type=int, default=5, help="skip this many epochs after issue")
@@ -252,6 +272,16 @@ def run(args):
             save(args.out, dump(report))
         else:
             print(dump(report), end="")
+        return
+    if args.cmd == "split":
+        from .polarimetry import scan
+
+        rows = scan(
+            args.x, args.y, args.jones, relative_bound=args.relative_bound, width=args.width
+        )
+        with args.out.open("x") if args.out else nullcontext(sys.stdout) as out:
+            for row in rows:
+                print(encode(row), file=out, flush=True)
         return
     if args.cmd == "calibrate":
         from .diagnostics import fit_response
@@ -314,7 +344,13 @@ def run(args):
         from .prospective import commit, issue
 
         prediction = issue(
-            plan, args.database, args.cycle, utc(args.cutoff), args.guard, args.length
+            plan,
+            args.database,
+            args.cycle,
+            utc(args.cutoff),
+            args.guard,
+            args.length,
+            aliases=args.alias,
         )
         print(commit(args.out, prediction))
     elif args.cmd == "score":

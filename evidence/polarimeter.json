@@ -1,0 +1,7332 @@
+{
+  "2024-04-08": {
+    "leakage": {
+      "scheduled": 96,
+      "status": {
+        "weak port": 88
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "weak port"
+        },
+        {
+          "minute": 15,
+          "status": "weak port"
+        },
+        {
+          "minute": 30,
+          "status": "weak port"
+        },
+        {
+          "minute": 45,
+          "status": "weak port"
+        },
+        {
+          "minute": 60,
+          "status": "weak port"
+        },
+        {
+          "minute": 90,
+          "status": "weak port"
+        },
+        {
+          "minute": 105,
+          "status": "weak port"
+        },
+        {
+          "minute": 135,
+          "status": "weak port"
+        },
+        {
+          "minute": 150,
+          "status": "weak port"
+        },
+        {
+          "minute": 165,
+          "status": "weak port"
+        },
+        {
+          "minute": 180,
+          "status": "weak port"
+        },
+        {
+          "minute": 195,
+          "status": "weak port"
+        },
+        {
+          "minute": 255,
+          "status": "weak port"
+        },
+        {
+          "minute": 270,
+          "status": "weak port"
+        },
+        {
+          "minute": 285,
+          "status": "weak port"
+        },
+        {
+          "minute": 300,
+          "status": "weak port"
+        },
+        {
+          "minute": 315,
+          "status": "weak port"
+        },
+        {
+          "minute": 330,
+          "status": "weak port"
+        },
+        {
+          "minute": 345,
+          "status": "weak port"
+        },
+        {
+          "minute": 360,
+          "status": "weak port"
+        },
+        {
+          "minute": 375,
+          "status": "weak port"
+        },
+        {
+          "minute": 390,
+          "status": "weak port"
+        },
+        {
+          "minute": 405,
+          "status": "weak port"
+        },
+        {
+          "minute": 420,
+          "status": "weak port"
+        },
+        {
+          "minute": 435,
+          "status": "weak port"
+        },
+        {
+          "minute": 450,
+          "status": "weak port"
+        },
+        {
+          "minute": 465,
+          "status": "weak port"
+        },
+        {
+          "minute": 495,
+          "status": "weak port"
+        },
+        {
+          "minute": 510,
+          "status": "weak port"
+        },
+        {
+          "minute": 525,
+          "status": "weak port"
+        },
+        {
+          "minute": 540,
+          "status": "weak port"
+        },
+        {
+          "minute": 555,
+          "status": "weak port"
+        },
+        {
+          "minute": 570,
+          "status": "weak port"
+        },
+        {
+          "minute": 585,
+          "status": "weak port"
+        },
+        {
+          "minute": 600,
+          "status": "weak port"
+        },
+        {
+          "minute": 615,
+          "status": "weak port"
+        },
+        {
+          "minute": 630,
+          "status": "weak port"
+        },
+        {
+          "minute": 645,
+          "status": "weak port"
+        },
+        {
+          "minute": 660,
+          "status": "weak port"
+        },
+        {
+          "minute": 675,
+          "status": "weak port"
+        },
+        {
+          "minute": 720,
+          "status": "weak port"
+        },
+        {
+          "minute": 735,
+          "status": "weak port"
+        },
+        {
+          "minute": 750,
+          "status": "weak port"
+        },
+        {
+          "minute": 765,
+          "status": "weak port"
+        },
+        {
+          "minute": 780,
+          "status": "weak port"
+        },
+        {
+          "minute": 795,
+          "status": "weak port"
+        },
+        {
+          "minute": 810,
+          "status": "weak port"
+        },
+        {
+          "minute": 825,
+          "status": "weak port"
+        },
+        {
+          "minute": 840,
+          "status": "weak port"
+        },
+        {
+          "minute": 855,
+          "status": "weak port"
+        },
+        {
+          "minute": 870,
+          "status": "weak port"
+        },
+        {
+          "minute": 885,
+          "status": "weak port"
+        },
+        {
+          "minute": 900,
+          "status": "weak port"
+        },
+        {
+          "minute": 915,
+          "status": "weak port"
+        },
+        {
+          "minute": 930,
+          "status": "weak port"
+        },
+        {
+          "minute": 945,
+          "status": "weak port"
+        },
+        {
+          "minute": 960,
+          "status": "weak port"
+        },
+        {
+          "minute": 975,
+          "status": "weak port"
+        },
+        {
+          "minute": 990,
+          "status": "weak port"
+        },
+        {
+          "minute": 1005,
+          "status": "weak port"
+        },
+        {
+          "minute": 1020,
+          "status": "weak port"
+        },
+        {
+          "minute": 1035,
+          "status": "weak port"
+        },
+        {
+          "minute": 1050,
+          "status": "weak port"
+        },
+        {
+          "minute": 1065,
+          "status": "weak port"
+        },
+        {
+          "minute": 1080,
+          "status": "weak port"
+        },
+        {
+          "minute": 1095,
+          "status": "weak port"
+        },
+        {
+          "minute": 1110,
+          "status": "weak port"
+        },
+        {
+          "minute": 1125,
+          "status": "weak port"
+        },
+        {
+          "minute": 1140,
+          "status": "weak port"
+        },
+        {
+          "minute": 1155,
+          "status": "weak port"
+        },
+        {
+          "minute": 1170,
+          "status": "weak port"
+        },
+        {
+          "minute": 1185,
+          "status": "weak port"
+        },
+        {
+          "minute": 1200,
+          "status": "weak port"
+        },
+        {
+          "minute": 1215,
+          "status": "weak port"
+        },
+        {
+          "minute": 1230,
+          "status": "weak port"
+        },
+        {
+          "minute": 1245,
+          "status": "weak port"
+        },
+        {
+          "minute": 1260,
+          "status": "weak port"
+        },
+        {
+          "minute": 1275,
+          "status": "weak port"
+        },
+        {
+          "minute": 1290,
+          "status": "weak port"
+        },
+        {
+          "minute": 1305,
+          "status": "weak port"
+        },
+        {
+          "minute": 1320,
+          "status": "weak port"
+        },
+        {
+          "minute": 1335,
+          "status": "weak port"
+        },
+        {
+          "minute": 1350,
+          "status": "weak port"
+        },
+        {
+          "minute": 1365,
+          "status": "weak port"
+        },
+        {
+          "minute": 1380,
+          "status": "weak port"
+        },
+        {
+          "minute": 1395,
+          "status": "weak port"
+        },
+        {
+          "minute": 1410,
+          "status": "weak port"
+        },
+        {
+          "minute": 1425,
+          "status": "weak port"
+        }
+      ],
+      "used": 88
+    },
+    "recorded": {
+      "median_span_hz": 0.0305176,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 18,
+        "signed candidate": 70
+      },
+      "trials": [
+        {
+          "line_ae_hz": 0.0002377,
+          "minute": 0,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0119827,
+          "minute": 15,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 5.7e-05,
+          "minute": 45,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0007906,
+          "minute": 60,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003348,
+          "minute": 90,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001462,
+          "minute": 105,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.002381,
+          "minute": 135,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002704,
+          "minute": 165,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005606,
+          "minute": 180,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001154,
+          "minute": 255,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004945,
+          "minute": 270,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0052776,
+          "minute": 285,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002384,
+          "minute": 300,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 4.33e-05,
+          "minute": 315,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0386109,
+          "minute": 330,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004011,
+          "minute": 345,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001485,
+          "minute": 360,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001084,
+          "minute": 375,
+          "span_hz": 0.0244141,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003378,
+          "minute": 390,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 3.21e-05,
+          "minute": 405,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0031616,
+          "minute": 420,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005266,
+          "minute": 435,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0123542,
+          "minute": 450,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0012344,
+          "minute": 465,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0018533,
+          "minute": 495,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.5e-06,
+          "minute": 510,
+          "span_hz": 0.0244141,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0006814,
+          "minute": 525,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.000384,
+          "minute": 555,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.000338,
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0033002,
+          "minute": 585,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 600,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002719,
+          "minute": 615,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002263,
+          "minute": 630,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.57e-05,
+          "minute": 645,
+          "span_hz": 0.0366211,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.07e-05,
+          "minute": 660,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001241,
+          "minute": 720,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002846,
+          "minute": 735,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004135,
+          "minute": 750,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002521,
+          "minute": 765,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.65e-05,
+          "minute": 780,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003048,
+          "minute": 795,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001977,
+          "minute": 810,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002899,
+          "minute": 855,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 9.63e-05,
+          "minute": 885,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001319,
+          "minute": 900,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.000461,
+          "minute": 915,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0583723,
+          "minute": 930,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002249,
+          "minute": 945,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 2.28e-05,
+          "minute": 960,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0006563,
+          "minute": 1005,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002511,
+          "minute": 1035,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001773,
+          "minute": 1050,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0873048,
+          "minute": 1065,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.3091121,
+          "minute": 1080,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002104,
+          "minute": 1095,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 2.19e-05,
+          "minute": 1125,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005148,
+          "minute": 1185,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.39e-05,
+          "minute": 1200,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0037438,
+          "minute": 1215,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002018,
+          "minute": 1230,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002384,
+          "minute": 1245,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0376601,
+          "minute": 1275,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 5.83e-05,
+          "minute": 1290,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0132879,
+          "minute": 1320,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002335,
+          "minute": 1335,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003226,
+          "minute": 1380,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003369,
+          "minute": 1395,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0126725,
+          "minute": 1410,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0013874,
+          "minute": 1425,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 88,
+      "two_line_estimates": 68,
+      "two_line_within_0.015_hz": 63,
+      "used": 88
+    },
+    "reversal": {
+      "scheduled": 96,
+      "status": {
+        "incompatible peaks": 88
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 15,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 30,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 45,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 60,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 90,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 105,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 135,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 150,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 165,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 180,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 195,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 255,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 270,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 285,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 300,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 315,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 330,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 345,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 360,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 375,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 390,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 405,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 420,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 435,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 450,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 465,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 495,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 510,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 525,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 540,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 555,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 570,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 585,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 600,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 615,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 630,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 645,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 660,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 675,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 720,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 735,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 750,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 765,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 780,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 795,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 810,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 825,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 840,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 855,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 870,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 885,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 900,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 915,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 930,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 945,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 960,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 975,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 990,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1005,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1020,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1035,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1050,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1065,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1080,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1095,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1110,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1125,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1140,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1155,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1170,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1185,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1200,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1215,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1230,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1245,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1260,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1275,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1290,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1305,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1320,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1335,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1350,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1365,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1380,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1395,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1410,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1425,
+          "status": "incompatible peaks"
+        }
+      ],
+      "used": 88
+    },
+    "scrambled": {
+      "median_span_hz": 0.0305176,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 18,
+        "signed candidate": 70
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 270,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 360,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0244141,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 390,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 405,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 450,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 510,
+          "span_hz": 0.0244141,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 585,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 600,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0366211,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 88,
+      "two_line_estimates": 0,
+      "two_line_within_0.015_hz": 0,
+      "used": 88
+    },
+    "zero": {
+      "median_span_hz": 0.0299072,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 22,
+        "zero allowed": 66
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 270,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 360,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0238037,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 390,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 405,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 450,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 510,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 585,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 600,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0396729,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 88,
+      "used": 88
+    }
+  },
+  "2024-05-10": {
+    "leakage": {
+      "scheduled": 96,
+      "status": {
+        "weak port": 85
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "weak port"
+        },
+        {
+          "minute": 15,
+          "status": "weak port"
+        },
+        {
+          "minute": 30,
+          "status": "weak port"
+        },
+        {
+          "minute": 45,
+          "status": "weak port"
+        },
+        {
+          "minute": 60,
+          "status": "weak port"
+        },
+        {
+          "minute": 75,
+          "status": "weak port"
+        },
+        {
+          "minute": 90,
+          "status": "weak port"
+        },
+        {
+          "minute": 105,
+          "status": "weak port"
+        },
+        {
+          "minute": 120,
+          "status": "weak port"
+        },
+        {
+          "minute": 135,
+          "status": "weak port"
+        },
+        {
+          "minute": 165,
+          "status": "weak port"
+        },
+        {
+          "minute": 180,
+          "status": "weak port"
+        },
+        {
+          "minute": 195,
+          "status": "weak port"
+        },
+        {
+          "minute": 210,
+          "status": "weak port"
+        },
+        {
+          "minute": 240,
+          "status": "weak port"
+        },
+        {
+          "minute": 255,
+          "status": "weak port"
+        },
+        {
+          "minute": 285,
+          "status": "weak port"
+        },
+        {
+          "minute": 300,
+          "status": "weak port"
+        },
+        {
+          "minute": 315,
+          "status": "weak port"
+        },
+        {
+          "minute": 330,
+          "status": "weak port"
+        },
+        {
+          "minute": 345,
+          "status": "weak port"
+        },
+        {
+          "minute": 375,
+          "status": "weak port"
+        },
+        {
+          "minute": 420,
+          "status": "weak port"
+        },
+        {
+          "minute": 435,
+          "status": "weak port"
+        },
+        {
+          "minute": 465,
+          "status": "weak port"
+        },
+        {
+          "minute": 495,
+          "status": "weak port"
+        },
+        {
+          "minute": 525,
+          "status": "weak port"
+        },
+        {
+          "minute": 540,
+          "status": "weak port"
+        },
+        {
+          "minute": 555,
+          "status": "weak port"
+        },
+        {
+          "minute": 570,
+          "status": "weak port"
+        },
+        {
+          "minute": 615,
+          "status": "weak port"
+        },
+        {
+          "minute": 630,
+          "status": "weak port"
+        },
+        {
+          "minute": 645,
+          "status": "weak port"
+        },
+        {
+          "minute": 660,
+          "status": "weak port"
+        },
+        {
+          "minute": 675,
+          "status": "weak port"
+        },
+        {
+          "minute": 690,
+          "status": "weak port"
+        },
+        {
+          "minute": 705,
+          "status": "weak port"
+        },
+        {
+          "minute": 720,
+          "status": "weak port"
+        },
+        {
+          "minute": 735,
+          "status": "weak port"
+        },
+        {
+          "minute": 750,
+          "status": "weak port"
+        },
+        {
+          "minute": 765,
+          "status": "weak port"
+        },
+        {
+          "minute": 780,
+          "status": "weak port"
+        },
+        {
+          "minute": 795,
+          "status": "weak port"
+        },
+        {
+          "minute": 810,
+          "status": "weak port"
+        },
+        {
+          "minute": 825,
+          "status": "weak port"
+        },
+        {
+          "minute": 840,
+          "status": "weak port"
+        },
+        {
+          "minute": 855,
+          "status": "weak port"
+        },
+        {
+          "minute": 870,
+          "status": "weak port"
+        },
+        {
+          "minute": 885,
+          "status": "weak port"
+        },
+        {
+          "minute": 900,
+          "status": "weak port"
+        },
+        {
+          "minute": 915,
+          "status": "weak port"
+        },
+        {
+          "minute": 930,
+          "status": "weak port"
+        },
+        {
+          "minute": 945,
+          "status": "weak port"
+        },
+        {
+          "minute": 960,
+          "status": "weak port"
+        },
+        {
+          "minute": 975,
+          "status": "weak port"
+        },
+        {
+          "minute": 990,
+          "status": "weak port"
+        },
+        {
+          "minute": 1005,
+          "status": "weak port"
+        },
+        {
+          "minute": 1020,
+          "status": "weak port"
+        },
+        {
+          "minute": 1035,
+          "status": "weak port"
+        },
+        {
+          "minute": 1050,
+          "status": "weak port"
+        },
+        {
+          "minute": 1065,
+          "status": "weak port"
+        },
+        {
+          "minute": 1080,
+          "status": "weak port"
+        },
+        {
+          "minute": 1095,
+          "status": "weak port"
+        },
+        {
+          "minute": 1110,
+          "status": "weak port"
+        },
+        {
+          "minute": 1125,
+          "status": "weak port"
+        },
+        {
+          "minute": 1140,
+          "status": "weak port"
+        },
+        {
+          "minute": 1155,
+          "status": "weak port"
+        },
+        {
+          "minute": 1170,
+          "status": "weak port"
+        },
+        {
+          "minute": 1185,
+          "status": "weak port"
+        },
+        {
+          "minute": 1200,
+          "status": "weak port"
+        },
+        {
+          "minute": 1215,
+          "status": "weak port"
+        },
+        {
+          "minute": 1230,
+          "status": "weak port"
+        },
+        {
+          "minute": 1245,
+          "status": "weak port"
+        },
+        {
+          "minute": 1260,
+          "status": "weak port"
+        },
+        {
+          "minute": 1275,
+          "status": "weak port"
+        },
+        {
+          "minute": 1290,
+          "status": "weak port"
+        },
+        {
+          "minute": 1305,
+          "status": "weak port"
+        },
+        {
+          "minute": 1320,
+          "status": "weak port"
+        },
+        {
+          "minute": 1335,
+          "status": "weak port"
+        },
+        {
+          "minute": 1350,
+          "status": "weak port"
+        },
+        {
+          "minute": 1365,
+          "status": "weak port"
+        },
+        {
+          "minute": 1380,
+          "status": "weak port"
+        },
+        {
+          "minute": 1395,
+          "status": "weak port"
+        },
+        {
+          "minute": 1410,
+          "status": "weak port"
+        },
+        {
+          "minute": 1425,
+          "status": "weak port"
+        }
+      ],
+      "used": 85
+    },
+    "recorded": {
+      "median_span_hz": 0.0311279,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 6,
+        "signed candidate": 79
+      },
+      "trials": [
+        {
+          "line_ae_hz": 0.043842,
+          "minute": 0,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0019893,
+          "minute": 15,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0006604,
+          "minute": 60,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004273,
+          "minute": 90,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.78e-05,
+          "minute": 120,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 7.66e-05,
+          "minute": 135,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0007604,
+          "minute": 330,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002498,
+          "minute": 345,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002377,
+          "minute": 435,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001806,
+          "minute": 495,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 6.55e-05,
+          "minute": 525,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001864,
+          "minute": 540,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0044766,
+          "minute": 555,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003043,
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.88e-05,
+          "minute": 615,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002666,
+          "minute": 630,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005651,
+          "minute": 645,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003392,
+          "minute": 660,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0308784,
+          "minute": 705,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 3.79e-05,
+          "minute": 735,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 6.26e-05,
+          "minute": 780,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001506,
+          "minute": 795,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005755,
+          "minute": 810,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005586,
+          "minute": 930,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 9.07e-05,
+          "minute": 945,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005831,
+          "minute": 975,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0006063,
+          "minute": 990,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.1080642,
+          "minute": 1005,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0112262,
+          "minute": 1050,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.009206,
+          "minute": 1080,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001716,
+          "minute": 1095,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0011813,
+          "minute": 1230,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002092,
+          "minute": 1245,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.31e-05,
+          "minute": 1290,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.000383,
+          "minute": 1305,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.22e-05,
+          "minute": 1320,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 5.87e-05,
+          "minute": 1335,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 3.41e-05,
+          "minute": 1350,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001257,
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003263,
+          "minute": 1380,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 85,
+      "two_line_estimates": 40,
+      "two_line_within_0.015_hz": 37,
+      "used": 85
+    },
+    "reversal": {
+      "scheduled": 96,
+      "status": {
+        "incompatible peaks": 85
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 15,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 30,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 45,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 60,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 75,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 90,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 105,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 120,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 135,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 165,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 180,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 195,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 210,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 240,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 255,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 285,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 300,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 315,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 330,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 345,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 375,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 420,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 435,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 465,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 495,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 525,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 540,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 555,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 570,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 615,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 630,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 645,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 660,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 675,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 690,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 705,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 720,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 735,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 750,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 765,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 780,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 795,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 810,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 825,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 840,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 855,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 870,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 885,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 900,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 915,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 930,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 945,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 960,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 975,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 990,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1005,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1020,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1035,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1050,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1065,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1080,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1095,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1110,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1125,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1140,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1155,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1170,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1185,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1200,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1215,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1230,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1245,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1260,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1275,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1290,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1305,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1320,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1335,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1350,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1365,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1380,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1395,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1410,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1425,
+          "status": "incompatible peaks"
+        }
+      ],
+      "used": 85
+    },
+    "scrambled": {
+      "median_span_hz": 0.0311279,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 6,
+        "signed candidate": 79
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 120,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 705,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0274658,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0286865,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 85,
+      "two_line_estimates": 0,
+      "two_line_within_0.015_hz": 0,
+      "used": 85
+    },
+    "zero": {
+      "median_span_hz": 0.0311279,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 14,
+        "zero allowed": 71
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 120,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 705,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 85,
+      "used": 85
+    }
+  },
+  "2024-05-11": {
+    "leakage": {
+      "scheduled": 96,
+      "status": {
+        "weak port": 96
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "weak port"
+        },
+        {
+          "minute": 15,
+          "status": "weak port"
+        },
+        {
+          "minute": 30,
+          "status": "weak port"
+        },
+        {
+          "minute": 45,
+          "status": "weak port"
+        },
+        {
+          "minute": 60,
+          "status": "weak port"
+        },
+        {
+          "minute": 75,
+          "status": "weak port"
+        },
+        {
+          "minute": 90,
+          "status": "weak port"
+        },
+        {
+          "minute": 105,
+          "status": "weak port"
+        },
+        {
+          "minute": 120,
+          "status": "weak port"
+        },
+        {
+          "minute": 135,
+          "status": "weak port"
+        },
+        {
+          "minute": 150,
+          "status": "weak port"
+        },
+        {
+          "minute": 165,
+          "status": "weak port"
+        },
+        {
+          "minute": 180,
+          "status": "weak port"
+        },
+        {
+          "minute": 195,
+          "status": "weak port"
+        },
+        {
+          "minute": 210,
+          "status": "weak port"
+        },
+        {
+          "minute": 225,
+          "status": "weak port"
+        },
+        {
+          "minute": 240,
+          "status": "weak port"
+        },
+        {
+          "minute": 255,
+          "status": "weak port"
+        },
+        {
+          "minute": 270,
+          "status": "weak port"
+        },
+        {
+          "minute": 285,
+          "status": "weak port"
+        },
+        {
+          "minute": 300,
+          "status": "weak port"
+        },
+        {
+          "minute": 315,
+          "status": "weak port"
+        },
+        {
+          "minute": 330,
+          "status": "weak port"
+        },
+        {
+          "minute": 345,
+          "status": "weak port"
+        },
+        {
+          "minute": 360,
+          "status": "weak port"
+        },
+        {
+          "minute": 375,
+          "status": "weak port"
+        },
+        {
+          "minute": 390,
+          "status": "weak port"
+        },
+        {
+          "minute": 405,
+          "status": "weak port"
+        },
+        {
+          "minute": 420,
+          "status": "weak port"
+        },
+        {
+          "minute": 435,
+          "status": "weak port"
+        },
+        {
+          "minute": 450,
+          "status": "weak port"
+        },
+        {
+          "minute": 465,
+          "status": "weak port"
+        },
+        {
+          "minute": 480,
+          "status": "weak port"
+        },
+        {
+          "minute": 495,
+          "status": "weak port"
+        },
+        {
+          "minute": 510,
+          "status": "weak port"
+        },
+        {
+          "minute": 525,
+          "status": "weak port"
+        },
+        {
+          "minute": 540,
+          "status": "weak port"
+        },
+        {
+          "minute": 555,
+          "status": "weak port"
+        },
+        {
+          "minute": 570,
+          "status": "weak port"
+        },
+        {
+          "minute": 585,
+          "status": "weak port"
+        },
+        {
+          "minute": 600,
+          "status": "weak port"
+        },
+        {
+          "minute": 615,
+          "status": "weak port"
+        },
+        {
+          "minute": 630,
+          "status": "weak port"
+        },
+        {
+          "minute": 645,
+          "status": "weak port"
+        },
+        {
+          "minute": 660,
+          "status": "weak port"
+        },
+        {
+          "minute": 675,
+          "status": "weak port"
+        },
+        {
+          "minute": 690,
+          "status": "weak port"
+        },
+        {
+          "minute": 705,
+          "status": "weak port"
+        },
+        {
+          "minute": 720,
+          "status": "weak port"
+        },
+        {
+          "minute": 735,
+          "status": "weak port"
+        },
+        {
+          "minute": 750,
+          "status": "weak port"
+        },
+        {
+          "minute": 765,
+          "status": "weak port"
+        },
+        {
+          "minute": 780,
+          "status": "weak port"
+        },
+        {
+          "minute": 795,
+          "status": "weak port"
+        },
+        {
+          "minute": 810,
+          "status": "weak port"
+        },
+        {
+          "minute": 825,
+          "status": "weak port"
+        },
+        {
+          "minute": 840,
+          "status": "weak port"
+        },
+        {
+          "minute": 855,
+          "status": "weak port"
+        },
+        {
+          "minute": 870,
+          "status": "weak port"
+        },
+        {
+          "minute": 885,
+          "status": "weak port"
+        },
+        {
+          "minute": 900,
+          "status": "weak port"
+        },
+        {
+          "minute": 915,
+          "status": "weak port"
+        },
+        {
+          "minute": 930,
+          "status": "weak port"
+        },
+        {
+          "minute": 945,
+          "status": "weak port"
+        },
+        {
+          "minute": 960,
+          "status": "weak port"
+        },
+        {
+          "minute": 975,
+          "status": "weak port"
+        },
+        {
+          "minute": 990,
+          "status": "weak port"
+        },
+        {
+          "minute": 1005,
+          "status": "weak port"
+        },
+        {
+          "minute": 1020,
+          "status": "weak port"
+        },
+        {
+          "minute": 1035,
+          "status": "weak port"
+        },
+        {
+          "minute": 1050,
+          "status": "weak port"
+        },
+        {
+          "minute": 1065,
+          "status": "weak port"
+        },
+        {
+          "minute": 1080,
+          "status": "weak port"
+        },
+        {
+          "minute": 1095,
+          "status": "weak port"
+        },
+        {
+          "minute": 1110,
+          "status": "weak port"
+        },
+        {
+          "minute": 1125,
+          "status": "weak port"
+        },
+        {
+          "minute": 1140,
+          "status": "weak port"
+        },
+        {
+          "minute": 1155,
+          "status": "weak port"
+        },
+        {
+          "minute": 1170,
+          "status": "weak port"
+        },
+        {
+          "minute": 1185,
+          "status": "weak port"
+        },
+        {
+          "minute": 1200,
+          "status": "weak port"
+        },
+        {
+          "minute": 1215,
+          "status": "weak port"
+        },
+        {
+          "minute": 1230,
+          "status": "weak port"
+        },
+        {
+          "minute": 1245,
+          "status": "weak port"
+        },
+        {
+          "minute": 1260,
+          "status": "weak port"
+        },
+        {
+          "minute": 1275,
+          "status": "weak port"
+        },
+        {
+          "minute": 1290,
+          "status": "weak port"
+        },
+        {
+          "minute": 1305,
+          "status": "weak port"
+        },
+        {
+          "minute": 1320,
+          "status": "weak port"
+        },
+        {
+          "minute": 1335,
+          "status": "weak port"
+        },
+        {
+          "minute": 1350,
+          "status": "weak port"
+        },
+        {
+          "minute": 1365,
+          "status": "weak port"
+        },
+        {
+          "minute": 1380,
+          "status": "weak port"
+        },
+        {
+          "minute": 1395,
+          "status": "weak port"
+        },
+        {
+          "minute": 1410,
+          "status": "weak port"
+        },
+        {
+          "minute": 1425,
+          "status": "weak port"
+        }
+      ],
+      "used": 96
+    },
+    "recorded": {
+      "median_span_hz": 0.0317383,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 17,
+        "signed candidate": 79
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.000694,
+          "minute": 15,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 120,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001436,
+          "minute": 135,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 225,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 270,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 360,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002663,
+          "minute": 375,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 7e-07,
+          "minute": 390,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001017,
+          "minute": 405,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.92e-05,
+          "minute": 420,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 9.05e-05,
+          "minute": 435,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.24e-05,
+          "minute": 450,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001647,
+          "minute": 465,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003516,
+          "minute": 480,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 4.99e-05,
+          "minute": 510,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004239,
+          "minute": 525,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.96e-05,
+          "minute": 585,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002061,
+          "minute": 600,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0008174,
+          "minute": 615,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002114,
+          "minute": 645,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 705,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001137,
+          "minute": 795,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004396,
+          "minute": 870,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 2.67e-05,
+          "minute": 915,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.6e-05,
+          "minute": 930,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 6.44e-05,
+          "minute": 945,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001272,
+          "minute": 960,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 8.75e-05,
+          "minute": 975,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002699,
+          "minute": 990,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 2.49e-05,
+          "minute": 1005,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.08e-05,
+          "minute": 1020,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001544,
+          "minute": 1035,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0465843,
+          "minute": 1050,
+          "span_hz": 0.0372314,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001229,
+          "minute": 1065,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 3.68e-05,
+          "minute": 1095,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002934,
+          "minute": 1110,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0006423,
+          "minute": 1125,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005463,
+          "minute": 1140,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005513,
+          "minute": 1155,
+          "span_hz": 0.0390625,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.73e-05,
+          "minute": 1185,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001772,
+          "minute": 1200,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0001074,
+          "minute": 1215,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0258077,
+          "minute": 1230,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0004523,
+          "minute": 1245,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0005847,
+          "minute": 1275,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0220639,
+          "minute": 1290,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0002248,
+          "minute": 1305,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003222,
+          "minute": 1320,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0445005,
+          "minute": 1335,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 6.3e-05,
+          "minute": 1350,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0003891,
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 0.0075668,
+          "minute": 1380,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "line_ae_hz": 1.91e-05,
+          "minute": 1395,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 96,
+      "two_line_estimates": 48,
+      "two_line_within_0.015_hz": 44,
+      "used": 96
+    },
+    "reversal": {
+      "scheduled": 96,
+      "status": {
+        "incompatible peaks": 96
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 15,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 30,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 45,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 60,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 75,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 90,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 105,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 120,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 135,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 150,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 165,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 180,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 195,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 210,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 225,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 240,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 255,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 270,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 285,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 300,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 315,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 330,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 345,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 360,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 375,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 390,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 405,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 420,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 435,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 450,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 465,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 480,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 495,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 510,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 525,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 540,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 555,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 570,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 585,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 600,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 615,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 630,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 645,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 660,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 675,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 690,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 705,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 720,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 735,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 750,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 765,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 780,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 795,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 810,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 825,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 840,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 855,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 870,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 885,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 900,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 915,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 930,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 945,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 960,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 975,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 990,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1005,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1020,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1035,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1050,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1065,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1080,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1095,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1110,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1125,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1140,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1155,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1170,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1185,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1200,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1215,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1230,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1245,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1260,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1275,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1290,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1305,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1320,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1335,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1350,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1365,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1380,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1395,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1410,
+          "status": "incompatible peaks"
+        },
+        {
+          "minute": 1425,
+          "status": "incompatible peaks"
+        }
+      ],
+      "used": 96
+    },
+    "scrambled": {
+      "median_span_hz": 0.0317383,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 17,
+        "signed candidate": 79
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 120,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 225,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 270,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 360,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 390,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 405,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 450,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 480,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 510,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 585,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 600,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0250244,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 705,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0323486,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0372314,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0292969,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0390625,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0317383,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.0341797,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.032959,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0299072,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.0256348,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0354004,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0268555,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.0262451,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0305176,
+          "status": "signed candidate",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0280762,
+          "status": "signed candidate",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 96,
+      "two_line_estimates": 0,
+      "two_line_within_0.015_hz": 0,
+      "used": 96
+    },
+    "zero": {
+      "median_span_hz": 0.0311279,
+      "scheduled": 96,
+      "status": {
+        "ambiguous": 24,
+        "zero allowed": 72
+      },
+      "trials": [
+        {
+          "minute": 0,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 15,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 30,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 45,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 60,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 75,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 90,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 105,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 120,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 135,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 150,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 165,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 180,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 195,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 210,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 225,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 240,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 255,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 270,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 285,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 300,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 315,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 330,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 345,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 360,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 375,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 390,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 405,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 420,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 435,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 450,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 465,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 480,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 495,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 510,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 525,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 540,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 555,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 570,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 585,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 600,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 615,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 630,
+          "span_hz": 0.0250244,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 645,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 660,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 675,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 690,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 705,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 720,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 735,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 750,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 765,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 780,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 795,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 810,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 825,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 840,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 855,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 870,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 885,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 900,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 915,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 930,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 945,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 960,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 975,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 990,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1005,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1020,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1035,
+          "span_hz": 0.0323486,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1050,
+          "span_hz": 0.0372314,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1065,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1080,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1095,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1110,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1125,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1140,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1155,
+          "span_hz": 0.0384521,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1170,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1185,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1200,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1215,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1230,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1245,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1260,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1275,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1290,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1305,
+          "span_hz": 0.03479,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1320,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1335,
+          "span_hz": 0.0335693,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1350,
+          "span_hz": 0.0360107,
+          "status": "ambiguous",
+          "truth_inside": true
+        },
+        {
+          "minute": 1365,
+          "span_hz": 0.0311279,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1380,
+          "span_hz": 0.0274658,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1395,
+          "span_hz": 0.0262451,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1410,
+          "span_hz": 0.0299072,
+          "status": "zero allowed",
+          "truth_inside": true
+        },
+        {
+          "minute": 1425,
+          "span_hz": 0.0286865,
+          "status": "zero allowed",
+          "truth_inside": true
+        }
+      ],
+      "truth_inside": 96,
+      "used": 96
+    }
+  }
+}

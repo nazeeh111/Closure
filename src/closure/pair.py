@@ -6,6 +6,7 @@ import numpy as np
 
 from .fading import fluctuation
 from .inputs import sigmf_frames, stamp
+from .recordings import separate
 from .transfer import affine_clock, beat, envelope_delays, track_delays
 
 
@@ -108,8 +109,7 @@ def compare(a, b, *, block=10):
 
 
 def read_pair(path_a, path_b):
-    if path_a.resolve() == path_b.resolve():
-        raise ValueError("use distinct paired recordings")
+    separate(path_a, path_b)
     frames = {}
     center = None
     for j, path in enumerate((path_a, path_b)):

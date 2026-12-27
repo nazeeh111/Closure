@@ -25,6 +25,8 @@ Bold counts meet the registered rule. Both G4HZX 3.33 MHz tests lack support. Ve
 
 The receiver files were already on the analysis machine for [the missing-band study](../experiments/BANDS.md). The issue code accessed other columns of those files, reducing only the first 20 seconds to power for each prediction. This is a retrospective, code-level separation. Independent custody would require a second team to hold the phase-resolved and later samples.
 
+**Resolution check.** The requirement of three Fourier bins between the peaks applies to the discrete maxima before their sub-bin refinement. The fit moved 64 of the 1,170 matched spacings below 0.15 Hz. A [second calculation](../evidence/quality.json) requiring the refined estimate to reach 0.15 Hz retained 1,106 same-window comparisons and all six favorable combinations. The later Ohio 3.33 MHz test then had 82 hits in 238 comparisons versus 57 for a constant and 28 for the shifted control. Its advantage over the constant was 10.5 percentage points, close to the threshold.
+
 ## Does the result survive a different receiver?
 
 At W2NAF we used power from the multiband stream to predict a spacing in the single-band stream at 10 MHz. At each minute we took the middle 20 seconds of the first receiver and applied the [transferred clock prediction](results.md) to find the matching samples in the second, rounding to the nearest 0.1 second. The first two hours fixed the lag intercept. The last seven minutes were reserved for the displacement control. These days informed development of the estimator and are **exploratory**.

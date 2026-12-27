@@ -64,7 +64,7 @@ The examples above verify the published bytes. To test a new study use the recei
 
 The [third study](../experiments/BANDS.md) holds out one column of multichannel recordings. It uses a code-level split instead of separate files. Anyone with access to the original HDF5 files can read all the columns. To run it in isolation use `python -m experiments.reproduce --part bands`.
 
-The [fourth study](../experiments/POWER.md) uses the same multichannel files. The power analysis takes the first 20 seconds of each minute, predicts the spacing and verifies both the current and a later spectrum. The exploratory cross-receiver spacing comparison is part of `--part hardware` because it uses the W2NAF day archives. The [additional controls](../experiments/sensitivity.py) use the fourth register after reveal.
+The [fourth study](../experiments/POWER.md) uses the same multichannel files. The power analysis takes the first 20 seconds of each minute, predicts the spacing and verifies both the current and a later spectrum. The repeated-time and spacing cutoff sensitivity checks are part of `--part stations`. The [injected polarization bench](polarization.md) and the exploratory cross-receiver spacing comparison are part of `--part hardware` because both use the W2NAF day archives. The [additional controls](../experiments/sensitivity.py) use the fourth register after reveal.
 
 ## Rebuild displays without the archives
 

@@ -1,0 +1,408 @@
+{
+  "repeated_second": {
+    "choices": {
+      "discard_both": {
+        "array_00_02": {
+          "amplitude_hz": [
+            0.04159428020278738,
+            0.06920241503115714
+          ],
+          "explained": 0.18890683210157627,
+          "models": [],
+          "period_min": 56,
+          "phase_delay_min_mod_period": [
+            16.09838021171002,
+            16.859421846272557
+          ],
+          "rms_band_hz": 0.04037034304948533,
+          "status": "no 2-D aperture",
+          "support": [
+            120,
+            120
+          ],
+          "synchronous_coherence": 0.9991296960602052
+        },
+        "five_minute_issue_25_hz": -0.271,
+        "issue_90": {
+          "radial": {
+            "height_hz": 0.009027,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "simultaneous": {
+            "height_hz": 0.039174,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "solar": {
+            "height_hz": 0.018223,
+            "offset_min": 6.5,
+            "period_min": 60
+          }
+        },
+        "minute_22_hz": -0.28299999982118607
+      },
+      "first": {
+        "array_00_02": {
+          "amplitude_hz": [
+            0.041600618016118314,
+            0.06920241503115714
+          ],
+          "explained": 0.18892065108625977,
+          "models": [],
+          "period_min": 56,
+          "phase_delay_min_mod_period": [
+            16.09939304061875,
+            16.859421846272557
+          ],
+          "rms_band_hz": 0.04037197563120831,
+          "status": "no 2-D aperture",
+          "support": [
+            120,
+            120
+          ],
+          "synchronous_coherence": 0.9991319879499806
+        },
+        "five_minute_issue_25_hz": -0.271,
+        "issue_90": {
+          "radial": {
+            "height_hz": 0.009028,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "simultaneous": {
+            "height_hz": 0.039178,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "solar": {
+            "height_hz": 0.018225,
+            "offset_min": 6.5,
+            "period_min": 60
+          }
+        },
+        "minute_22_hz": -0.2824999997392297
+      },
+      "last": {
+        "array_00_02": {
+          "amplitude_hz": [
+            0.04158794285297246,
+            0.06920241503115714
+          ],
+          "explained": 0.18889298112237995,
+          "models": [],
+          "period_min": 56,
+          "phase_delay_min_mod_period": [
+            16.097367084156847,
+            16.859421846272557
+          ],
+          "rms_band_hz": 0.04036871076987295,
+          "status": "no 2-D aperture",
+          "support": [
+            120,
+            120
+          ],
+          "synchronous_coherence": 0.999127400591421
+        },
+        "five_minute_issue_25_hz": -0.271,
+        "issue_90": {
+          "radial": {
+            "height_hz": 0.009027,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "simultaneous": {
+            "height_hz": 0.039171,
+            "offset_min": 33.5,
+            "period_min": 60
+          },
+          "solar": {
+            "height_hz": 0.01822,
+            "offset_min": 6.5,
+            "period_min": 60
+          }
+        },
+        "minute_22_hz": -0.28349999990314245
+      }
+    },
+    "duplicate_utc": [
+      "2021-04-07T00:22:59Z"
+    ]
+  },
+  "spacing_at_least_015_hz": {
+    "G4HZX": {
+      "14.67": {
+        "later": {
+          "best_constant_hits": 102,
+          "censored_issued": 1234,
+          "favorable": false,
+          "fraction": 0.32524271844660196,
+          "hits": 67,
+          "hours_with_10_matches": 11,
+          "issued": 1440,
+          "labels": 206,
+          "mean_ae_hz": 0.09562901247572816,
+          "median_ae_hz": 0.05504569000000002,
+          "median_shifted_hits": 53.0,
+          "paired": 206,
+          "power_ratios": 29,
+          "ratio_median_ae": 0.27657048,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 128,
+          "censored_issued": 1201,
+          "favorable": true,
+          "fraction": 0.7405857740585774,
+          "hits": 177,
+          "hours_with_10_matches": 12,
+          "issued": 1440,
+          "labels": 239,
+          "mean_ae_hz": 0.03912342230125523,
+          "median_ae_hz": 0.01329153999999999,
+          "median_shifted_hits": 64.0,
+          "paired": 239,
+          "power_ratios": 44,
+          "ratio_median_ae": 0.332755945,
+          "scheduled": 1440
+        }
+      },
+      "2.5": {
+        "later": {
+          "censored_issued": 1440,
+          "favorable": null,
+          "issued": 1440,
+          "labels": 0,
+          "paired": 0,
+          "scheduled": 1440
+        },
+        "same": {
+          "censored_issued": 1440,
+          "favorable": null,
+          "issued": 1440,
+          "labels": 0,
+          "paired": 0,
+          "scheduled": 1440
+        }
+      },
+      "3.33": {
+        "later": {
+          "best_constant_hits": 18,
+          "censored_issued": 1416,
+          "favorable": null,
+          "fraction": 0.375,
+          "hits": 9,
+          "hours_with_10_matches": 1,
+          "issued": 1440,
+          "labels": 24,
+          "mean_ae_hz": 0.13323540958333335,
+          "median_ae_hz": 0.055612305,
+          "median_shifted_hits": 8.0,
+          "paired": 24,
+          "power_ratios": 3,
+          "ratio_median_ae": 0.6068898699999999,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 20,
+          "censored_issued": 1407,
+          "favorable": null,
+          "fraction": 0.45454545454545453,
+          "hits": 15,
+          "hours_with_10_matches": 2,
+          "issued": 1440,
+          "labels": 33,
+          "mean_ae_hz": 0.07129420454545454,
+          "median_ae_hz": 0.054414710000000005,
+          "median_shifted_hits": 12.0,
+          "paired": 33,
+          "power_ratios": 2,
+          "ratio_median_ae": 0.24738721,
+          "scheduled": 1440
+        }
+      },
+      "7.85": {
+        "later": {
+          "best_constant_hits": 98,
+          "censored_issued": 1233,
+          "favorable": false,
+          "fraction": 0.2560386473429952,
+          "hits": 53,
+          "hours_with_10_matches": 9,
+          "issued": 1440,
+          "labels": 207,
+          "mean_ae_hz": 0.13375562294685991,
+          "median_ae_hz": 0.08209737,
+          "median_shifted_hits": 53.0,
+          "paired": 207,
+          "power_ratios": 25,
+          "ratio_median_ae": 0.27111476999999995,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 88,
+          "censored_issued": 1245,
+          "favorable": true,
+          "fraction": 0.6102564102564103,
+          "hits": 119,
+          "hours_with_10_matches": 11,
+          "issued": 1440,
+          "labels": 195,
+          "mean_ae_hz": 0.07488426323076924,
+          "median_ae_hz": 0.024123740000000005,
+          "median_shifted_hits": 46.0,
+          "paired": 195,
+          "power_ratios": 21,
+          "ratio_median_ae": 0.25530835,
+          "scheduled": 1440
+        }
+      }
+    },
+    "N8GA": {
+      "14.67": {
+        "later": {
+          "best_constant_hits": 51,
+          "censored_issued": 1331,
+          "favorable": false,
+          "fraction": 0.26605504587155965,
+          "hits": 29,
+          "hours_with_10_matches": 5,
+          "issued": 1440,
+          "labels": 109,
+          "mean_ae_hz": 0.1453904174311927,
+          "median_ae_hz": 0.07567352,
+          "median_shifted_hits": 22.0,
+          "paired": 109,
+          "power_ratios": 9,
+          "ratio_median_ae": 0.14540293999999998,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 54,
+          "censored_issued": 1312,
+          "favorable": true,
+          "fraction": 0.640625,
+          "hits": 82,
+          "hours_with_10_matches": 6,
+          "issued": 1440,
+          "labels": 128,
+          "mean_ae_hz": 0.05062750070312501,
+          "median_ae_hz": 0.020275515000000008,
+          "median_shifted_hits": 25.0,
+          "paired": 128,
+          "power_ratios": 27,
+          "ratio_median_ae": 0.19316616,
+          "scheduled": 1440
+        }
+      },
+      "2.5": {
+        "later": {
+          "best_constant_hits": 83,
+          "censored_issued": 1287,
+          "favorable": false,
+          "fraction": 0.3790849673202614,
+          "hits": 58,
+          "hours_with_10_matches": 8,
+          "issued": 1440,
+          "labels": 153,
+          "mean_ae_hz": 0.08237829039215687,
+          "median_ae_hz": 0.05033783,
+          "median_shifted_hits": 44.0,
+          "paired": 153,
+          "power_ratios": 37,
+          "ratio_median_ae": 0.36981697,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 84,
+          "censored_issued": 1287,
+          "favorable": true,
+          "fraction": 0.7516339869281046,
+          "hits": 115,
+          "hours_with_10_matches": 7,
+          "issued": 1440,
+          "labels": 153,
+          "mean_ae_hz": 0.04115387222222223,
+          "median_ae_hz": 0.009056740000000008,
+          "median_shifted_hits": 46.0,
+          "paired": 153,
+          "power_ratios": 50,
+          "ratio_median_ae": 0.32134826499999997,
+          "scheduled": 1440
+        }
+      },
+      "3.33": {
+        "later": {
+          "best_constant_hits": 57,
+          "censored_issued": 1202,
+          "favorable": true,
+          "fraction": 0.3445378151260504,
+          "hits": 82,
+          "hours_with_10_matches": 10,
+          "issued": 1440,
+          "labels": 238,
+          "mean_ae_hz": 0.12118986718487394,
+          "median_ae_hz": 0.062671045,
+          "median_shifted_hits": 28.0,
+          "paired": 238,
+          "power_ratios": 85,
+          "ratio_median_ae": 0.31081862,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 51,
+          "censored_issued": 1226,
+          "favorable": true,
+          "fraction": 0.8504672897196262,
+          "hits": 182,
+          "hours_with_10_matches": 9,
+          "issued": 1440,
+          "labels": 214,
+          "mean_ae_hz": 0.034790034299065416,
+          "median_ae_hz": 0.005066459999999981,
+          "median_shifted_hits": 28.0,
+          "paired": 214,
+          "power_ratios": 89,
+          "ratio_median_ae": 0.26866032000000006,
+          "scheduled": 1440
+        }
+      },
+      "7.85": {
+        "later": {
+          "best_constant_hits": 73,
+          "censored_issued": 1222,
+          "favorable": false,
+          "fraction": 0.45,
+          "hits": 63,
+          "hours_with_10_matches": 5,
+          "issued": 1362,
+          "labels": 148,
+          "mean_ae_hz": 0.06896259392857143,
+          "median_ae_hz": 0.04258492500000001,
+          "median_shifted_hits": 35.0,
+          "paired": 140,
+          "power_ratios": 53,
+          "ratio_median_ae": 0.2539869,
+          "scheduled": 1440
+        },
+        "same": {
+          "best_constant_hits": 71,
+          "censored_issued": 1218,
+          "favorable": true,
+          "fraction": 0.8611111111111112,
+          "hits": 124,
+          "hours_with_10_matches": 6,
+          "issued": 1362,
+          "labels": 144,
+          "mean_ae_hz": 0.03846966069444444,
+          "median_ae_hz": 0.003537805000000005,
+          "median_shifted_hits": 34.0,
+          "paired": 144,
+          "power_ratios": 61,
+          "ratio_median_ae": 0.15847056999999998,
+          "scheduled": 1440
+        }
+      }
+    }
+  }
+}

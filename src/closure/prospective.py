@@ -8,7 +8,7 @@ from hashlib import sha256
 import numpy as np
 
 from . import __version__
-from .geometry import C, Site
+from .geometry import C
 from .inputs import stamp, utc
 from .inverse import matrix
 from .network import Plan, decode, encode, read
@@ -16,6 +16,15 @@ from .waves import nuisance, predict, solve
 
 SIGN = np.array([1.0, -1.0, -1.0, 1.0])
 SPEC = "closure/contrast-forecast/1"
+
+
+DECISION_BAND = 6.0
+
+
+def _overlap(a, b):
+    """Four-character grid squares contain every six-character subsquare sharing the prefix."""
+    x, y = a.upper(), b.upper()
+    return x.startswith(y) or y.startswith(x)
 
 
 def _cycle(plan, keys):
@@ -28,7 +37,7 @@ def _cycle(plan, keys):
     bands = [(r["beacon"], r["carrier_hz"], r["port"]) for r in p]
     if bands[:2] != bands[2:] or bands[0] == bands[1] or any(r["beacon"] == "REF" for r in p):
         raise ValueError("use the same two distinct sky channels in the same order")
-    if Site.grid(p[0]["grid"]) == Site.grid(p[2]["grid"]):
+    if _overlap(p[0]["grid"], p[2]["grid"]):
         raise ValueError("target and anchor must be spatially distinct")
     _, n = matrix([nuisance(r) for r in p])
     if not np.allclose(SIGN @ n, 0, rtol=0, atol=1e-12):
@@ -66,16 +75,21 @@ def _peak(x):
     return i + 1
 
 
-def issue(plan, database, keys, cutoff, guard, length):
+def issue(plan, database, keys, cutoff, guard, length, *, aliases=()):
     paths = _cycle(plan, keys)
     first, stop = _window(plan, cutoff, guard, length)
     target = paths[0]["station"]
-    # Exclude all bands and aliases at the same grid centre, not only the requested pair.
-    selected = {
-        k: p
-        for k, p in plan.paths.items()
-        if p["station"] != target and Site.grid(p["grid"]) != Site.grid(paths[0]["grid"])
+    stations = {p["station"]: p["grid"] for p in plan.paths.values()}
+    blocked = {target, *aliases}
+    if not blocked <= stations.keys():
+        raise ValueError("unknown target alias")
+    # Exclude every site that could be the target at either stated precision.
+    excluded = {
+        key for key, grid in stations.items() if any(_overlap(grid, stations[k]) for k in blocked)
     }
+    if paths[2]["station"] in excluded:
+        raise ValueError("the anchor overlaps the withheld site or its aliases")
+    selected = {k: p for k, p in plan.paths.items() if p["station"] not in excluded}
     train = Plan(dict(plan.obj, paths=selected, epochs=(cutoff - plan.start) // plan.seconds))
     rows = list(read(database, plan, keys=selected, stop=cutoff))
     receipt = {
@@ -83,6 +97,7 @@ def issue(plan, database, keys, cutoff, guard, length):
         "version": __version__,
         "campaign_sha256": plan.digest,
         "target": target,
+        "excluded_stations": sorted(excluded),
         "cycle": list(keys),
         "cutoff": stamp(cutoff),
         "guard": guard,
@@ -95,7 +110,9 @@ def issue(plan, database, keys, cutoff, guard, length):
     }
     if not rows:
         return {**receipt, "decision": "abstain", "reason": "empty prefix"}
-    report = solve(train, [dict(row, plan=train.digest) for row in rows])
+    report = solve(
+        train, [dict(row, plan=train.digest) for row in rows], decision_band=DECISION_BAND
+    )
     if report["status"] != "travelling candidate":
         return {**receipt, "decision": "abstain", "reason": report["status"]}
     t = np.arange(first, stop, plan.seconds) - plan.start + plan.seconds / 2
@@ -114,10 +131,47 @@ def issue(plan, database, keys, cutoff, guard, length):
     reason = "observable moving fit"
     if peak is None:
         decision, reason = "abstain", "no positive crest in requested window"
-    elif report["rival"] and report["rival"]["misfit"] - report["moving"]["misfit"] < 6:
-        other = _peak(np.asarray(signals["rival"]))
-        if other is None or abs(peak - other) * plan.seconds > 300:
-            decision, reason = "abstain", "near-tied rival gives a different crest"
+    near = report["near_fits"]
+    receipt["near_fits"] = len(near)
+    receipt["max_misfit_increase"] = DECISION_BAND
+    receipt["zero_near"] = bool(report["energy"] - report["moving"]["misfit"] <= DECISION_BAND)
+    if decision == "issue":
+        earliest = latest = peak
+        for w in near:
+            if w["order"] == report["moving"]["order"]:
+                continue
+            other = None
+            if w["rank"] == 2:
+                try:
+                    rival_values = predict(paths, plan.origin, w, t) @ SIGN
+                    other = _peak(np.array([round(float(v), 8) for v in rival_values]))
+                except ValueError:
+                    # A near solution cannot be extrapolated to the target.
+                    pass
+            if other is not None:
+                earliest, latest = min(earliest, other), max(latest, other)
+            if other is None or (latest - earliest) * plan.seconds > 300:
+                decision, reason = "abstain", "near-tied fit does not establish a common crest"
+                receipt["conflict"] = {
+                    "best_epoch": peak,
+                    "other_epoch": other,
+                    "increase": w["misfit"] - report["moving"]["misfit"],
+                    "model": {
+                        k: w[k]
+                        for k in (
+                            "period_min",
+                            "speed_m_s",
+                            "azimuth_deg",
+                            "height_km",
+                            "hops",
+                            "rank",
+                        )
+                    },
+                }
+                break
+        receipt["examined_crest_range"] = [earliest, latest]
+    if decision == "issue" and receipt["zero_near"]:
+        decision, reason = "abstain", "zero signal fits nearly as well"
     return {
         **receipt,
         "decision": decision,

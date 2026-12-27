@@ -49,6 +49,8 @@ The January 2022 clock in the predictor only used the Ohio prefix, although the 
 
 In the [separate all-day test](../experiments/PULSES.md) the designated forecasts timed **28 of 81 alerts** within five minutes across 176 scoreable blocks. A fixed centre-of-window prediction on those alerts timed 31. The target picker labeled 160 blocks, a warning that this threshold mostly measures local fluctuation. [All scores](../evidence/pulse-scores.json). In the simpler five-minute Doppler replay, carrying the Ohio history forward lowered MAE relative to zero on all four links, with 286 scored windows each. That is a different target from peak arrival.
 
+**Repeated time check.** On April 7, 2021 the training receiver at node 7 reported different values at 00:22:59 UTC. The registered archive reducer kept the first valid sample for every second. Keeping the last or dropping both changes the affected minute by at most 0.001 Hz. The 00:25 five-minute forecast stayed at −0.271 Hz, the 01:30 solar forecast stayed below its alert threshold and the two-hour period remained 56 minutes. The sunrise comparison used a later window. [Sensitivity results](../evidence/quality.json). The field importer now rejects such conflicts.
+
 ## A phase fit with incompatible explanations
 
 On January 15 at 18–20 UTC, the strongest shared harmonic was 56 minutes, on the upper edge of the search, accounting for a mean 24.5% of the robust residual variation after removing local trends. Three sites give only two independent phase differences. In a midpoint model each of these fronts reproduces the three fitted phases exactly, to floating-point tolerance.

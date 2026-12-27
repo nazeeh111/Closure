@@ -15,9 +15,11 @@ from . import (
     forecast,
     fringes,
     hardware,
+    polarimeter,
     power,
     powerpair,
     pulses,
+    quality,
     score,
     sensitivity,
     view,
@@ -83,6 +85,7 @@ def replay(args):
         check("scores", score.score(registered))
         check("pulse-scores", pulses.evaluate(json.loads((EVIDENCE / "pulses.json").read_text())))
         check("crest-traces", view.traces())
+        check("quality", quality.checks())
     if args.part in ("all", "external"):
         if args.part != "all":
             for k in ("train", "reveal"):
@@ -125,7 +128,7 @@ def replay(args):
         fetch("storm", args)
         if args.part != "all":
             fetch("transfer", args)
-        results, pairs = {}, {}
+        results, pairs, injected = {}, {}, {}
         for d in ("2024-04-08", "2024-05-10", "2024-05-11"):
             phase = "hardware" if d == "2024-04-08" else "storm"
             x = streams(d, phase)
@@ -134,9 +137,11 @@ def replay(args):
             check(d, r)
             results[d] = fringes.day(x, r)
             pairs[d] = powerpair.on_day(x, r)
+            injected[d] = polarimeter.day(x, d)
             del x
         check("fringes", results)
         check("power-pair", pairs)
+        check("polarimeter", injected)
         check("context", context.collect())
 
 

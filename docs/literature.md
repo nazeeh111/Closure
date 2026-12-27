@@ -1,0 +1,37 @@
+# What the measurements need to rule out
+
+A research map for Closure, checked 27 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
+
+## A Doppler peak does not identify a moving layer
+
+A time-standard carrier reaches the antenna through ground, reflected and sometimes scattered paths. A moving ionized layer changes the phase of the field, but so can a change in which return dominates. The [Grape data paper](https://doi.org/10.5194/essd-15-1403-2023) describes the citizen network and the single-frequency measurements. The [HamSCI network analysis](https://hamsci.org/publications/2021/hf-doppler-observations-of-traveling-ionospheric-disturbances-in-the-wwv-signal-0) already studies disturbances in WWV Doppler. Closure contributes a test of which combinations survive an explicit error model and a record of failed holdouts. It makes no claim to the first use of amateur stations to observe these waves.
+
+[Chum and Podolská (2018)](https://doi.org/10.1029/2018GL079695) use multiple heights to study three-dimensional propagation. In [Chum et al., posted 24 December 2026](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7596/), the authors separate the ordinary and extraordinary components by polarization. Their example on 5 June 2026 reports a 1,660 s lag between systems in Czechia and Spain. Multiplying their 8.9° latitude difference by about 111.2 km per degree and dividing by the delay gives roughly 596 m/s **if the wave travels south**. One delay constrains the projection of horizontal slowness on one baseline. It cannot fix both horizontal components. A second nonparallel baseline or another direction measurement is valuable. This example is a calculation from the authors’ published numbers, not a reanalysis of their recordings.
+
+The Chum work is a preprint. Its [linked replication archive](https://doi.org/10.34810/DATA3961) is described as derived Doppler series, scaled ionograms and HF interferometry. Closure has not validated its two-voltage calibration against those measurements. A mathematical plus or minus port needs measured antenna axes, the propagation direction, local magnetic field and leakage checks before a physical mode assignment. A shift between two port signals is a more limited claim than a height difference.
+
+## What could the January 2022 crest be?
+
+The eruption is known in advance. The [US multilayer observations](https://doi.org/10.1029/2023AV000870) and [secondary-wave simulations and comparisons](https://doi.org/10.1029/2023JA031408) motivate more than one explanation. A prescribed circular front, a change in solar illumination and several secondary waves need not predict the same crest. The [HamSCI sunrise comparison](https://hamsci.org/sites/default/files/pages/hamsci_workshop_2025/posters/HamSCI_2025_P05_Griffiths_Sunrise_V1%20-%20HamSCI.pdf) also motivates mode and sidescatter alternatives. We retained the solar and simultaneous predictions and explicitly scored whether each event still lay in the future at issue. We did not use eruption time as proof of a source.
+
+## What counts as independent agreement?
+
+The [2026 global comparison of the May 2024 storm](https://doi.org/10.1029/2026GL123318) uses satellite neutral density and electron content measured along satellite paths. It reports a timing offset between large-scale disturbances sampled in these different quantities. Even on the same storm, time, height, ray geometry and the measured physical quantity matter. We compare local radio and magnetic effects as context. We score arrival only against a target defined before reveal.
+
+The [SuperDARN index methodology](https://doi.org/10.1002/2015JA022168) and [archive](https://doi.org/10.5281/zenodo.22697960) use radar observations with a specific field of view and integration window. A two-hour radar summary cannot certify the minute of an HF crest. Our comparison keeps failed coverage checks, period disagreement and bearing error. The [T-FORS forecasting work](https://esc.pithia.eu/acquisitions/Acquisition_T-FORS_LSTID_Forecasting_TFT/) supplies a different setting for testing propagation-related activity at a second station. Nearest-filled source series prevent interpreting this as a real-time latency test.
+
+## What survives a receiver change?
+
+Time stretch and mixing frequency can both appear as offset in narrowband signals. [Kenney et al. on distributed synchronization](https://doi.org/10.1049/rsn2.12687) provide a broader reference for timing and frequency errors. We use a distinct property of the archive. An offset seen in April predicted the rate of drift of the amplitude lag in May, without identifying the faulty clock. [Modilim and Stubbs, 2026 workshop](https://www.hamsci.org/publications/2026/geographic-correlation-analysis-of-wwv-ionospheric-propagation-phase-stability) describe uncorrelated fading on a roughly 32 km baseline in their measurements. This is a reason to test shared fading directly. It is not a universal distance cutoff.
+
+The [HamSCI physics software](https://github.com/HamSCI/hamsci-physics/tree/e993d3905732b7943a8689e4ec3f8c218e2fee13) includes carrier-phase products referenced to satellite navigation measurements. Where such a reference is present it can add a useful constraint. Closure tests what is left without that reference. In particular the [missing-band result](results.md#a-missing-band) warns against imposing a common dispersive path across several bands. Our [power-only study](spacing.md) asks a smaller question about the distance between peaks and gives up the absolute frequency and sign.
+
+## Which new station should observe?
+
+[Blackburn et al.](https://arxiv.org/abs/1910.02062) derive noise relationships among closure measurements in radio interferometry. Their visibility model and this time-standard network have different observables. The shared lesson is to account for reused noisy links. The rank calculation here applies to the declared receiver and transmitter columns and the retained paths of each epoch.
+
+[Goal-oriented optimal design](https://doi.org/10.1137/21M1466542) targets information about a quantity of interest. [Design under model discrepancy](https://doi.org/10.1016/j.jcp.2025.114469) asks what happens when the forward model itself needs correction. We use those ideas to frame a finite decision. Enumerate the competing whole-cycle counts and bounce choices, carry the old stations’ correlated errors into candidate predictions, and find which actual set of sites separates the hardest different counts. The [mathematical notes](theory.md) give the construction and its limits. The result remains conditional on the supplied propagation models and costs.
+
+## Data reuse
+
+Each study retains input identifiers and the exact scoring code. See [source attributions and radar acknowledgments](../NOTICE.md), [reproduction](reproduce.md) and the [four issue tags](https://github.com/nazeeh111/Closure/tags).

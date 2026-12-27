@@ -33,7 +33,7 @@ def station_grape(file, plan, key, source=None):
     if path["beacon"] == "REF":
         raise ValueError("a Grape skywave cannot certify a local reference")
     opener = {".bz2": bz2.open, ".gz": gzip.open}.get(file.suffix, open)
-    day = first = last = None
+    day = first = last = previous = None
     header = False
     with opener(file, "rt", encoding="utf-8-sig", newline="") as fp:
         for fields in csv.reader(fp):
@@ -55,6 +55,12 @@ def station_grape(file, plan, key, source=None):
             if day is not None and t // 86400 != day:
                 raise ValueError("Grape row outside the declared UTC day")
             if plan.start <= t < plan.stop:
+                if len(row) < 3:
+                    raise ValueError("incomplete Grape row")
+                reading = (t, float(row[1]), float(row[2]))
+                if previous is not None and t == previous[0] and previous != reading:
+                    raise ValueError("conflicting Grape observations at " + row[0])
+                previous = reading
                 frame = (t - plan.start) // plan.seconds
                 if first is None:
                     first = frame

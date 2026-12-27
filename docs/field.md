@@ -35,7 +35,7 @@ closure node plan.json flint-WWV --sigmf capture.sigmf-meta \
 
 For a SigMF pair, the first capture needs `core:datetime` in UTC ending Z, and captures need a tune frequency. Use a decimated complex recording, for example 10 samples/s centred on a time-standard carrier. The default ±3 Hz search must fit within the passband. Positive complex rotation means positive Hz. QuartzLab checks timestamps, indices, encoding and any recorded SHA-512. Frames cannot bridge a retune or loss. A short remainder is not integrated. If a segment restarts off the UTC grid, reslice at a known boundary and preserve the missing time.
 
-For Grape V1 fldigi use `--grape path.csv.bz2` instead of `--sigmf`. Uncompressed and gzip CSV are also accepted. The columns must start with `UTC,Freq,Vpk`. The field command checks the identifying Grape header when present. If the plan uses a pseudonym, set `--grape-node N0000007` to the actual local node ID. The header stays local. Without a header, check the original station identity and grid manually. The command rejects files with no timestamps in the schedule. Epochs before and after the overlapping span stay absent. Use a separate batch per daily file with UTC-minute cadence. For Digital RF install `python -m pip install '.[drf]'`. Read the file's receiver UUID and channel map from trusted metadata. Verify units, including MHz versus Hz. For the nine-band W2NAF April archive the 10 MHz stream is channel 4. An interleaved single-channel file is a different receiver.
+For Grape V1 fldigi use `--grape path.csv.bz2` instead of `--sigmf`. Uncompressed and gzip CSV are also accepted. The columns must start with `UTC,Freq,Vpk`. The field command checks the identifying Grape header when present. If the plan uses a pseudonym, set `--grape-node N0000007` to the actual local node ID. The header stays local. Without a header, check the original station identity and grid manually. The command rejects files with no timestamps in the schedule. Repeated observations with the same numeric frequency and voltage are harmless. Conflicting rows for one scheduled second stop import before any packet is written. Preserve the original and review the conflict before creating a corrected file. Epochs before and after the overlapping span stay absent. Use a separate batch per daily file with UTC-minute cadence. For Digital RF install `python -m pip install '.[drf]'`. Read the file's receiver UUID and channel map from trusted metadata. Verify units, including MHz versus Hz. For the nine-band W2NAF April archive the 10 MHz stream is channel 4. An interleaved single-channel file is a different receiver.
 
 ```sh
 closure node plan.json flint-WWV --drf minute1.h5 minute2.h5 \
@@ -53,7 +53,7 @@ closure node plan.json flint-WWV --stream cf32_le --rate 10 \
   --out part.ndjson < narrowband.c64
 ```
 
-**Pair calibration.** Run `closure pair reference.sigmf-meta second.sigmf-meta --out pair.json` on recordings of the same signal with minute-aligned UTC, identical tune and 10 complex samples/s for two hours to one day. A useful input has shared, time-variable fading. Avoid strong clipping. The first third estimates the lag line and beat. The remaining blocks test them with a seven-minute displacement control. The diagnostic requires support, not just a fit. Positive beat means the second receiver reads higher. The time prediction samples B at A's time plus the fitted lag. Keep the original files. Do not apply the correction to another device, carrier, reboot or unrelated path. The field algorithm and the [registered April-to-May experiment](../experiments/PROTOCOL.md) have different splits.
+**Pair calibration.** Run `closure pair reference.sigmf-meta second.sigmf-meta --out pair.json` on recordings of the same signal with minute-aligned UTC, identical tune and 10 complex samples/s for two hours to one day. A useful input has shared, time-variable fading. Avoid strong clipping. The first third estimates the lag line and beat. The remaining blocks test them with a seven-minute displacement control. The diagnostic requires support, not just a fit. Positive beat means the second receiver reads higher. The time prediction samples B at A's time plus the fitted lag. Closure checks both underlying SigMF data files, rejecting aliases, hard links and identical copies. Different bytes alone cannot establish that two receivers were used. Keep the original files. Do not apply the correction to another device, carrier, reboot or unrelated path. The field algorithm and the [registered April-to-May experiment](../experiments/PROTOCOL.md) have different splits.
 
 ### Recover spacing without retaining phase
 
@@ -81,7 +81,7 @@ closure node plan.json plus --sigmf x.sigmf-meta --other y.sigmf-meta \
   --jones calibrated.json --timing-s 0.1 --out paired.ndjson
 ```
 
-A shared timestamp does not establish phase coherence. Reversed antenna axes change the handedness. Archive the basis and propagation convention. The instrument labels mathematical circular ports only.
+A shared timestamp does not establish phase coherence. Reversed antenna axes change the handedness. Archive the basis and propagation convention. The instrument labels mathematical circular ports only. The two outputs must be distinct measurements. If common phase drift obscures the absolute lines, [bound the signed split directly](polarization.md) with `closure split`. An error bound on recovered voltage is an additional assumption.
 
 ## Deliver and combine
 
@@ -96,7 +96,9 @@ An exact retry is counted as a duplicate. A changed packet at the same UTC and p
 
 ## Predict before reveal
 
-The forecast must come from a separate issue step. Keep all channels of the target site and all verification-time data away from the issuing team. Use distinct grids and list aliases of the same antenna or physical site. The issuer excludes the target station, other stations at the same grid centre and every epoch at or after cutoff. A delayed upload can still contain information that was unavailable at issue. Freeze the received prefix at wall time and retain its packet digest.
+Start with the [two-batch rehearsal](practice.md) to check the full sequence with simulated packets.
+
+The forecast must come from a separate issue step. Keep all channels of the target site and all verification-time data away from the issuing team. Use distinct grids and list aliases of the same antenna or physical site. The issuer excludes the target station, other stations in overlapping grid squares and every epoch at or after cutoff. For example, withholding FN21 also excludes FN21mm. List additional aliases even if the recorded grid has changed, with `--alias other_name` once per station label. Do not reuse an antenna under unreported aliases. A delayed upload can still contain information that was unavailable at issue. Freeze the received prefix at wall time and retain its packet digest.
 
 ```sh
 closure predict plan.json campaign.sqlite \
@@ -104,7 +106,7 @@ closure predict plan.json campaign.sqlite \
   --cutoff 2027-02-13T17:00:00Z --guard 5 --length 60 --out prediction.json
 ```
 
-The printed digest commits a forecast or an abstention. Put the digest, window, method version, plan digest and coverage policy in a timestamped record accessible to independent scorers **before** requesting the held packets. Keep the issued file immutable. The [example field plan](../examples/field.json) is an illustrative pilot, with no operators booked. The example needs a plan that starts at 14:00 with at least 245 one-minute epochs. The synthetic demo plan has a different start and duration. Once the verification window ends, collect both sites' packets in the scoring database. Supply the digest from the independent record.
+The printed digest commits a forecast or an abstention. The issuer considers every grid fit within six weighted squared-error units of the best moving fit. It abstains if any such fit has insufficient rank, cannot predict at the target, lacks a positive peak or puts the candidate peaks more than five minutes apart. It also abstains if the zero model is this close. Six is an engineering tolerance. It has no universal statistical interpretation. Put the digest, window, method version, plan digest and coverage policy in a timestamped record accessible to independent scorers **before** requesting the held packets. Keep the issued file immutable. The [example field plan](../examples/field.json) is an illustrative pilot, with no operators booked. The example needs a plan that starts at 14:00 with at least 245 one-minute epochs. The synthetic demo plan has a different start and duration. Once the verification window ends, collect both sites' packets in the scoring database. Supply the digest from the independent record.
 
 ```sh
 closure score plan.json campaign.sqlite prediction.json \
