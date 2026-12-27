@@ -1,0 +1,4358 @@
+{
+  "2021-04-07/15": {
+    "rows": {
+      "1020": {
+        "label": {
+          "height_hz": 0.711879,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1050": {
+        "label": {
+          "height_hz": 0.050857,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1080": {
+        "label": {
+          "height_hz": 0.015224,
+          "offset_min": 25.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1110": {
+        "label": {
+          "height_hz": 0.017459,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1140": {
+        "label": {
+          "height_hz": 0.022101,
+          "offset_min": 13.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1170": {
+        "label": {
+          "height_hz": 0.079992,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "120": {
+        "label": {
+          "height_hz": 0.130773,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1200": {
+        "label": {
+          "height_hz": 0.064261,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1230": {
+        "label": {
+          "height_hz": 0.103201,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1260": {
+        "label": {
+          "height_hz": 0.04098,
+          "offset_min": 29.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1290": {
+        "label": {
+          "height_hz": 0.041017,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1320": {
+        "label": {
+          "height_hz": 0.03881,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1350": {
+        "label": {
+          "height_hz": 0.064201,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1380": {
+        "label": {
+          "height_hz": 0.130482,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 18.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "150": {
+        "label": {
+          "height_hz": 0.118752,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "180": {
+        "label": {
+          "height_hz": 0.03684,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "210": {
+        "label": {
+          "height_hz": 0.144772,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "240": {
+        "label": {
+          "height_hz": 0.102013,
+          "offset_min": 30.5
+        },
+        "radial": {
+          "ae_min": 24.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "270": {
+        "label": {
+          "height_hz": 0.132686,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 22.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "300": {
+        "label": {
+          "height_hz": 0.107922,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "330": {
+        "label": {
+          "height_hz": 0.17638,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": 18.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "360": {
+        "label": {
+          "height_hz": 0.157843,
+          "offset_min": 31.5
+        },
+        "radial": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 25.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "390": {
+        "label": {
+          "height_hz": 0.181655,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "420": {
+        "label": {
+          "height_hz": 0.163393,
+          "offset_min": 13.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 20.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "450": {
+        "label": {
+          "height_hz": 0.20612,
+          "offset_min": 30.5
+        },
+        "radial": {
+          "ae_min": 3.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "480": {
+        "label": {
+          "height_hz": 0.098804,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "510": {
+        "label": {
+          "height_hz": 0.375381,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "540": {
+        "label": {
+          "height_hz": 0.199624,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "570": {
+        "label": {
+          "height_hz": 0.170694,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "600": {
+        "label": {
+          "height_hz": 0.071442,
+          "offset_min": 26.5
+        },
+        "radial": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 20.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "630": {
+        "label": {
+          "height_hz": 0.044966,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        }
+      },
+      "660": {
+        "label": {
+          "height_hz": 0.129424,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 24.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 3.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "690": {
+        "label": {
+          "height_hz": 0.19462,
+          "offset_min": 17.5
+        },
+        "radial": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "720": {
+        "label": {
+          "height_hz": 0.151475,
+          "offset_min": 29.5
+        },
+        "radial": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 23.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "750": {
+        "label": {
+          "height_hz": 0.164519,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "780": {
+        "label": {
+          "height_hz": 0.047127,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "810": {
+        "label": {
+          "height_hz": 0.16864,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "840": {
+        "label": {
+          "height_hz": 0.188182,
+          "offset_min": 28.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 22.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "870": {
+        "label": {
+          "height_hz": 0.133571,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "90": {
+        "label": {
+          "height_hz": 0.069355,
+          "offset_min": 14.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "900": {
+        "label": {
+          "height_hz": 0.047242,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "930": {
+        "label": {
+          "height_hz": 0.087,
+          "offset_min": 25.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "960": {
+        "label": {
+          "height_hz": 0.040869,
+          "offset_min": 8.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "990": {
+        "label": {
+          "height_hz": 0.022491,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      }
+    },
+    "summary": {
+      "radial": {
+        "alerts": 17,
+        "blocks": 44,
+        "both": 16,
+        "events": 32,
+        "hits": 4,
+        "mae_min": 11.25,
+        "midpoint_hits_same_alerts": 5
+      },
+      "simultaneous": {
+        "alerts": 18,
+        "blocks": 44,
+        "both": 16,
+        "events": 32,
+        "hits": 3,
+        "mae_min": 15.0625,
+        "midpoint_hits_same_alerts": 5
+      },
+      "solar": {
+        "alerts": 18,
+        "blocks": 44,
+        "both": 17,
+        "events": 32,
+        "hits": 8,
+        "mae_min": 9.529411764705882,
+        "midpoint_hits_same_alerts": 5
+      }
+    }
+  },
+  "2022-01-15/14": {
+    "rows": {
+      "1020": {
+        "label": {
+          "height_hz": 0.174139,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1050": {
+        "label": {
+          "height_hz": 0.150519,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1080": {
+        "label": {
+          "height_hz": 0.194945,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1110": {
+        "label": {
+          "height_hz": 0.098062,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1140": {
+        "label": {
+          "height_hz": 0.201818,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1170": {
+        "label": {
+          "height_hz": 0.099952,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "120": {
+        "label": {
+          "height_hz": 0.200443,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1200": {
+        "label": {
+          "height_hz": 0.098123,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 22.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "1230": {
+        "label": {
+          "height_hz": 0.123505,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1260": {
+        "label": {
+          "height_hz": 0.133016,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "1290": {
+        "label": {
+          "height_hz": 0.114919,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1320": {
+        "label": {
+          "height_hz": 0.132821,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 24.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1350": {
+        "label": {
+          "height_hz": 0.244902,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "1380": {
+        "label": {
+          "height_hz": 0.135989,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "150": {
+        "label": {
+          "height_hz": 0.183347,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "180": {
+        "label": {
+          "height_hz": 0.194728,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "210": {
+        "label": {
+          "height_hz": 0.202688,
+          "offset_min": 17.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "240": {
+        "label": {
+          "height_hz": 0.4752,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "270": {
+        "label": {
+          "height_hz": 0.249015,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "300": {
+        "label": {
+          "height_hz": 0.210208,
+          "offset_min": 19.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "330": {
+        "label": {
+          "height_hz": 0.057623,
+          "offset_min": 26.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "360": {
+        "label": {
+          "height_hz": 0.055688,
+          "offset_min": 28.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "390": {
+        "label": {
+          "height_hz": 0.071638,
+          "offset_min": 25.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "420": {
+        "label": {
+          "height_hz": 0.077824,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "450": {
+        "label": {
+          "height_hz": 0.071224,
+          "offset_min": 14.5
+        },
+        "radial": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "480": {
+        "label": {
+          "height_hz": 0.531854,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 3.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "510": {
+        "label": {
+          "height_hz": 0.181131,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "540": {
+        "label": {
+          "height_hz": 0.100547,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "570": {
+        "label": {
+          "height_hz": 0.108114,
+          "offset_min": 12.5
+        },
+        "radial": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "600": {
+        "label": {
+          "height_hz": 0.245998,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "630": {
+        "label": {
+          "height_hz": 0.196622,
+          "offset_min": 31.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "660": {
+        "label": {
+          "height_hz": 0.442651,
+          "offset_min": 19.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "690": {
+        "label": {
+          "height_hz": 0.204875,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "720": {
+        "label": {
+          "height_hz": 0.155523,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "750": {
+        "label": {
+          "height_hz": 0.34297,
+          "offset_min": 17.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "780": {
+        "label": {
+          "height_hz": 0.074132,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "810": {
+        "label": {
+          "height_hz": 0.497972,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "840": {
+        "label": {
+          "height_hz": 0.309588,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "870": {
+        "label": {
+          "height_hz": 0.124392,
+          "offset_min": 14.5
+        },
+        "radial": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "90": {
+        "label": {
+          "height_hz": 0.328789,
+          "offset_min": 12.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "900": {
+        "label": {
+          "height_hz": 0.253864,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "930": {
+        "label": {
+          "height_hz": 0.292534,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "960": {
+        "label": {
+          "height_hz": 0.106786,
+          "offset_min": 13.5
+        },
+        "radial": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "990": {
+        "label": {
+          "height_hz": 0.125408,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      }
+    },
+    "summary": {
+      "radial": {
+        "alerts": 17,
+        "blocks": 44,
+        "both": 17,
+        "events": 44,
+        "hits": 4,
+        "mae_min": 12.352941176470589,
+        "midpoint_hits_same_alerts": 8
+      },
+      "simultaneous": {
+        "alerts": 22,
+        "blocks": 44,
+        "both": 22,
+        "events": 44,
+        "hits": 5,
+        "mae_min": 9.772727272727273,
+        "midpoint_hits_same_alerts": 10
+      },
+      "solar": {
+        "alerts": 25,
+        "blocks": 44,
+        "both": 25,
+        "events": 44,
+        "hits": 10,
+        "mae_min": 10.16,
+        "midpoint_hits_same_alerts": 11
+      }
+    }
+  },
+  "2022-01-15/22": {
+    "rows": {
+      "1020": {
+        "label": {
+          "height_hz": 0.056589,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1050": {
+        "label": {
+          "height_hz": 0.088081,
+          "offset_min": 10.5
+        },
+        "radial": {
+          "ae_min": 23.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 23.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 23.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1080": {
+        "label": {
+          "height_hz": 0.052626,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1110": {
+        "label": {
+          "height_hz": 0.23135,
+          "offset_min": 19.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1140": {
+        "label": {
+          "height_hz": 0.201523,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "1170": {
+        "label": {
+          "height_hz": 0.15039,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "120": {
+        "label": {
+          "height_hz": 0.04069,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        }
+      },
+      "1200": {
+        "label": {
+          "height_hz": 0.083568,
+          "offset_min": 14.5
+        },
+        "radial": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 19.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1230": {
+        "label": {
+          "height_hz": 0.162641,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1260": {
+        "label": {
+          "height_hz": 0.154808,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1290": {
+        "label": {
+          "height_hz": 0.09143,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1320": {
+        "label": {
+          "height_hz": 0.367365,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1350": {
+        "label": {
+          "height_hz": 0.420771,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1380": {
+        "label": {
+          "height_hz": 0.274986,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "150": {
+        "label": {
+          "height_hz": 0.046521,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": true,
+          "event": false,
+          "hit": false
+        }
+      },
+      "180": {
+        "label": {
+          "height_hz": 0.135431,
+          "offset_min": 31.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "210": {
+        "label": {
+          "height_hz": 0.143753,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "240": {
+        "label": {
+          "height_hz": 0.161176,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "270": {
+        "label": {
+          "height_hz": 0.291241,
+          "offset_min": 29.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "300": {
+        "label": {
+          "height_hz": 0.276386,
+          "offset_min": 31.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "330": {
+        "label": {
+          "height_hz": 0.164526,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "360": {
+        "label": {
+          "height_hz": 0.413115,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "390": {
+        "label": {
+          "height_hz": 0.129742,
+          "offset_min": 26.5
+        },
+        "radial": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "420": {
+        "label": {
+          "height_hz": 0.092171,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "450": {
+        "label": {
+          "height_hz": 0.127404,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "480": {
+        "label": {
+          "height_hz": 0.886402,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "510": {
+        "label": {
+          "height_hz": 0.091799,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "540": {
+        "label": {
+          "height_hz": 0.247542,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "570": {
+        "label": {
+          "height_hz": 0.258446,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "600": {
+        "label": {
+          "height_hz": 0.224509,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "630": {
+        "label": {
+          "height_hz": 0.377594,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "660": {
+        "label": {
+          "height_hz": 0.141042,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "690": {
+        "label": {
+          "height_hz": 0.22467,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "720": {
+        "label": {
+          "height_hz": 0.174606,
+          "offset_min": 9.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "750": {
+        "label": {
+          "height_hz": 0.245017,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "780": {
+        "label": {
+          "height_hz": 0.060933,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "810": {
+        "label": {
+          "height_hz": 0.087237,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "840": {
+        "label": {
+          "height_hz": 0.095383,
+          "offset_min": 29.5
+        },
+        "radial": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "870": {
+        "label": {
+          "height_hz": 0.122212,
+          "offset_min": 27.5
+        },
+        "radial": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 21.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "90": {
+        "label": {
+          "height_hz": 0.285527,
+          "offset_min": 23.5
+        },
+        "radial": {
+          "ae_min": 3.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 3.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "900": {
+        "label": {
+          "height_hz": 0.324843,
+          "offset_min": 30.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "930": {
+        "label": {
+          "height_hz": 0.212628,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "960": {
+        "label": {
+          "height_hz": 0.121253,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "990": {
+        "label": {
+          "height_hz": 0.080743,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      }
+    },
+    "summary": {
+      "radial": {
+        "alerts": 22,
+        "blocks": 44,
+        "both": 20,
+        "events": 42,
+        "hits": 7,
+        "mae_min": 9.35,
+        "midpoint_hits_same_alerts": 6
+      },
+      "simultaneous": {
+        "alerts": 22,
+        "blocks": 44,
+        "both": 20,
+        "events": 42,
+        "hits": 6,
+        "mae_min": 10.7,
+        "midpoint_hits_same_alerts": 6
+      },
+      "solar": {
+        "alerts": 23,
+        "blocks": 44,
+        "both": 21,
+        "events": 42,
+        "hits": 7,
+        "mae_min": 10.380952380952381,
+        "midpoint_hits_same_alerts": 7
+      }
+    }
+  },
+  "2022-01-15/30": {
+    "rows": {
+      "1020": {
+        "label": {
+          "height_hz": 0.290998,
+          "offset_min": 12.5
+        },
+        "radial": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1050": {
+        "label": {
+          "height_hz": 0.066704,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1080": {
+        "label": {
+          "height_hz": 0.063256,
+          "offset_min": 12.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1110": {
+        "label": {
+          "height_hz": 0.10822,
+          "offset_min": 14.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1140": {
+        "label": {
+          "height_hz": 0.217346,
+          "offset_min": 19.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1170": {
+        "label": {
+          "height_hz": 0.270859,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "120": {
+        "label": {
+          "height_hz": 0.192285,
+          "offset_min": 17.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1200": {
+        "label": {
+          "height_hz": 0.258232,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 17.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1230": {
+        "label": {
+          "height_hz": 0.183396,
+          "offset_min": 19.5
+        },
+        "radial": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1260": {
+        "label": {
+          "height_hz": 0.121775,
+          "offset_min": 10.5
+        },
+        "radial": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1290": {
+        "label": {
+          "height_hz": 0.230361,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": 27.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 12.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1320": {
+        "label": {
+          "height_hz": 0.240583,
+          "offset_min": 22.5
+        },
+        "radial": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1350": {
+        "label": {
+          "height_hz": 0.283806,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "1380": {
+        "label": {
+          "height_hz": 0.381334,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "150": {
+        "label": {
+          "height_hz": 0.212371,
+          "offset_min": 12.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "180": {
+        "label": {
+          "height_hz": 0.363577,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "210": {
+        "label": {
+          "height_hz": 0.132458,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "240": {
+        "label": {
+          "height_hz": 0.015733,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "270": {
+        "label": {
+          "height_hz": 0.037464,
+          "offset_min": 16.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": false,
+          "hit": false
+        }
+      },
+      "300": {
+        "label": {
+          "height_hz": 0.133385,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "330": {
+        "label": {
+          "height_hz": 0.292912,
+          "offset_min": 8.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "360": {
+        "label": {
+          "height_hz": 0.103491,
+          "offset_min": 6.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "390": {
+        "label": {
+          "height_hz": 0.097983,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "420": {
+        "label": {
+          "height_hz": 0.127071,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "450": {
+        "label": {
+          "height_hz": 0.054896,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 10.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "480": {
+        "label": {
+          "height_hz": 0.067556,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "510": {
+        "label": {
+          "height_hz": 0.06606,
+          "offset_min": 10.5
+        },
+        "radial": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 15.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "540": {
+        "label": {
+          "height_hz": 0.095543,
+          "offset_min": 18.5
+        },
+        "radial": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 4.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 6.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "570": {
+        "label": {
+          "height_hz": 0.315077,
+          "offset_min": 17.5
+        },
+        "radial": {
+          "ae_min": 16.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "600": {
+        "label": {
+          "height_hz": 0.121103,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 26.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "630": {
+        "label": {
+          "height_hz": 0.251395,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "660": {
+        "label": {
+          "height_hz": 0.39652,
+          "offset_min": 21.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "690": {
+        "label": {
+          "height_hz": 0.253465,
+          "offset_min": 33.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "720": {
+        "label": {
+          "height_hz": 0.186331,
+          "offset_min": 15.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "750": {
+        "label": {
+          "height_hz": 0.235594,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "780": {
+        "label": {
+          "height_hz": 0.088208,
+          "offset_min": 13.5
+        },
+        "radial": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 20.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "810": {
+        "label": {
+          "height_hz": 0.366953,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 0.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "840": {
+        "label": {
+          "height_hz": 0.203285,
+          "offset_min": 32.5
+        },
+        "radial": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 11.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "870": {
+        "label": {
+          "height_hz": 0.566575,
+          "offset_min": 11.5
+        },
+        "radial": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        }
+      },
+      "90": {
+        "label": {
+          "height_hz": 0.308061,
+          "offset_min": 7.5
+        },
+        "radial": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 13.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 14.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "900": {
+        "label": {
+          "height_hz": 0.353106,
+          "offset_min": 26.5
+        },
+        "radial": {
+          "ae_min": 8.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "930": {
+        "label": {
+          "height_hz": 0.069736,
+          "offset_min": 24.5
+        },
+        "radial": {
+          "ae_min": 18.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "simultaneous": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 9.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      },
+      "960": {
+        "label": {
+          "height_hz": 0.095718,
+          "offset_min": 20.5
+        },
+        "radial": {
+          "ae_min": 2.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": 1.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "solar": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        }
+      },
+      "990": {
+        "label": {
+          "height_hz": 0.170996,
+          "offset_min": 13.5
+        },
+        "radial": {
+          "ae_min": 5.0,
+          "alert": true,
+          "event": true,
+          "hit": true
+        },
+        "simultaneous": {
+          "ae_min": null,
+          "alert": false,
+          "event": true,
+          "hit": false
+        },
+        "solar": {
+          "ae_min": 7.0,
+          "alert": true,
+          "event": true,
+          "hit": false
+        }
+      }
+    },
+    "summary": {
+      "radial": {
+        "alerts": 24,
+        "blocks": 44,
+        "both": 24,
+        "events": 42,
+        "hits": 9,
+        "mae_min": 9.0,
+        "midpoint_hits_same_alerts": 12
+      },
+      "simultaneous": {
+        "alerts": 22,
+        "blocks": 44,
+        "both": 22,
+        "events": 42,
+        "hits": 5,
+        "mae_min": 11.454545454545455,
+        "midpoint_hits_same_alerts": 8
+      },
+      "solar": {
+        "alerts": 22,
+        "blocks": 44,
+        "both": 22,
+        "events": 42,
+        "hits": 6,
+        "mae_min": 10.363636363636363,
+        "midpoint_hits_same_alerts": 8
+      }
+    }
+  }
+}

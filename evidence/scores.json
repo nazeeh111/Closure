@@ -1,0 +1,503 @@
+{
+  "ebro": {
+    "all": {
+      "hits": 212,
+      "n": 947,
+      "rate": 0.7138047138047138,
+      "valid": 297
+    },
+    "case_days": {
+      "2023-03-16": {
+        "hits": 0,
+        "n": 0,
+        "rate": null,
+        "valid": 0
+      },
+      "2023-03-23": {
+        "hits": 0,
+        "n": 0,
+        "rate": null,
+        "valid": 0
+      },
+      "2023-03-24": {
+        "hits": 0,
+        "n": 0,
+        "rate": null,
+        "valid": 0
+      },
+      "2023-04-16": {
+        "hits": 0,
+        "n": 0,
+        "rate": null,
+        "valid": 0
+      },
+      "2023-04-23": {
+        "hits": 0,
+        "n": 3,
+        "rate": null,
+        "valid": 0
+      },
+      "2023-04-24": {
+        "hits": 0,
+        "n": 1,
+        "rate": null,
+        "valid": 0
+      }
+    },
+    "shifted_days": [
+      {
+        "hits": 82,
+        "n": 947,
+        "rate": 0.5857142857142857,
+        "valid": 140
+      },
+      {
+        "hits": 81,
+        "n": 947,
+        "rate": 0.5192307692307693,
+        "valid": 156
+      },
+      {
+        "hits": 78,
+        "n": 947,
+        "rate": 0.5777777777777777,
+        "valid": 135
+      },
+      {
+        "hits": 82,
+        "n": 947,
+        "rate": 0.5655172413793104,
+        "valid": 145
+      },
+      {
+        "hits": 78,
+        "n": 947,
+        "rate": 0.5693430656934306,
+        "valid": 137
+      },
+      {
+        "hits": 85,
+        "n": 947,
+        "rate": 0.5902777777777778,
+        "valid": 144
+      },
+      {
+        "hits": 78,
+        "n": 947,
+        "rate": 0.5342465753424658,
+        "valid": 146
+      },
+      {
+        "hits": 75,
+        "n": 947,
+        "rate": 0.5319148936170213,
+        "valid": 141
+      },
+      {
+        "hits": 72,
+        "n": 947,
+        "rate": 0.5070422535211268,
+        "valid": 142
+      },
+      {
+        "hits": 84,
+        "n": 947,
+        "rate": 0.5419354838709678,
+        "valid": 155
+      },
+      {
+        "hits": 99,
+        "n": 947,
+        "rate": 0.5789473684210527,
+        "valid": 171
+      },
+      {
+        "hits": 83,
+        "n": 947,
+        "rate": 0.5804195804195804,
+        "valid": 143
+      },
+      {
+        "hits": 91,
+        "n": 947,
+        "rate": 0.5290697674418605,
+        "valid": 172
+      },
+      {
+        "hits": 90,
+        "n": 947,
+        "rate": 0.5555555555555556,
+        "valid": 162
+      },
+      {
+        "hits": 79,
+        "n": 947,
+        "rate": 0.5524475524475524,
+        "valid": 143
+      },
+      {
+        "hits": 82,
+        "n": 947,
+        "rate": 0.5359477124183006,
+        "valid": 153
+      },
+      {
+        "hits": 85,
+        "n": 947,
+        "rate": 0.5120481927710844,
+        "valid": 166
+      },
+      {
+        "hits": 94,
+        "n": 947,
+        "rate": 0.6143790849673203,
+        "valid": 153
+      },
+      {
+        "hits": 83,
+        "n": 947,
+        "rate": 0.5460526315789473,
+        "valid": 152
+      },
+      {
+        "hits": 90,
+        "n": 947,
+        "rate": 0.5027932960893855,
+        "valid": 179
+      },
+      {
+        "hits": 105,
+        "n": 947,
+        "rate": 0.625,
+        "valid": 168
+      },
+      {
+        "hits": 100,
+        "n": 947,
+        "rate": 0.5494505494505495,
+        "valid": 182
+      },
+      {
+        "hits": 95,
+        "n": 947,
+        "rate": 0.6089743589743589,
+        "valid": 156
+      },
+      {
+        "hits": 93,
+        "n": 947,
+        "rate": 0.5849056603773585,
+        "valid": 159
+      },
+      {
+        "hits": 110,
+        "n": 947,
+        "rate": 0.625,
+        "valid": 176
+      },
+      {
+        "hits": 89,
+        "n": 947,
+        "rate": 0.5705128205128205,
+        "valid": 156
+      },
+      {
+        "hits": 114,
+        "n": 947,
+        "rate": 0.5786802030456852,
+        "valid": 197
+      },
+      {
+        "hits": 99,
+        "n": 947,
+        "rate": 0.5689655172413793,
+        "valid": 174
+      },
+      {
+        "hits": 92,
+        "n": 947,
+        "rate": 0.5443786982248521,
+        "valid": 169
+      },
+      {
+        "hits": 109,
+        "n": 947,
+        "rate": 0.6055555555555555,
+        "valid": 180
+      },
+      {
+        "hits": 99,
+        "n": 947,
+        "rate": 0.592814371257485,
+        "valid": 167
+      },
+      {
+        "hits": 107,
+        "n": 947,
+        "rate": 0.6484848484848484,
+        "valid": 165
+      },
+      {
+        "hits": 95,
+        "n": 947,
+        "rate": 0.5900621118012422,
+        "valid": 161
+      },
+      {
+        "hits": 104,
+        "n": 947,
+        "rate": 0.6153846153846154,
+        "valid": 169
+      },
+      {
+        "hits": 102,
+        "n": 947,
+        "rate": 0.6257668711656442,
+        "valid": 163
+      },
+      {
+        "hits": 89,
+        "n": 947,
+        "rate": 0.5894039735099338,
+        "valid": 151
+      },
+      {
+        "hits": 93,
+        "n": 947,
+        "rate": 0.5740740740740741,
+        "valid": 162
+      },
+      {
+        "hits": 89,
+        "n": 947,
+        "rate": 0.5297619047619048,
+        "valid": 168
+      },
+      {
+        "hits": 84,
+        "n": 947,
+        "rate": 0.5562913907284768,
+        "valid": 151
+      },
+      {
+        "hits": 102,
+        "n": 947,
+        "rate": 0.576271186440678,
+        "valid": 177
+      },
+      {
+        "hits": 85,
+        "n": 947,
+        "rate": 0.5414012738853503,
+        "valid": 157
+      },
+      {
+        "hits": 94,
+        "n": 947,
+        "rate": 0.5911949685534591,
+        "valid": 159
+      },
+      {
+        "hits": 104,
+        "n": 947,
+        "rate": 0.6303030303030303,
+        "valid": 165
+      },
+      {
+        "hits": 88,
+        "n": 947,
+        "rate": 0.5605095541401274,
+        "valid": 157
+      },
+      {
+        "hits": 83,
+        "n": 947,
+        "rate": 0.5804195804195804,
+        "valid": 143
+      },
+      {
+        "hits": 72,
+        "n": 947,
+        "rate": 0.4897959183673469,
+        "valid": 147
+      },
+      {
+        "hits": 82,
+        "n": 947,
+        "rate": 0.5061728395061729,
+        "valid": 162
+      },
+      {
+        "hits": 93,
+        "n": 947,
+        "rate": 0.6283783783783784,
+        "valid": 148
+      },
+      {
+        "hits": 97,
+        "n": 947,
+        "rate": 0.5914634146341463,
+        "valid": 164
+      },
+      {
+        "hits": 107,
+        "n": 947,
+        "rate": 0.6149425287356322,
+        "valid": 174
+      },
+      {
+        "hits": 86,
+        "n": 947,
+        "rate": 0.5443037974683544,
+        "valid": 158
+      },
+      {
+        "hits": 103,
+        "n": 947,
+        "rate": 0.64375,
+        "valid": 160
+      },
+      {
+        "hits": 92,
+        "n": 947,
+        "rate": 0.5897435897435898,
+        "valid": 156
+      },
+      {
+        "hits": 75,
+        "n": 947,
+        "rate": 0.5514705882352942,
+        "valid": 136
+      },
+      {
+        "hits": 96,
+        "n": 947,
+        "rate": 0.5962732919254659,
+        "valid": 161
+      },
+      {
+        "hits": 75,
+        "n": 947,
+        "rate": 0.5474452554744526,
+        "valid": 137
+      }
+    ]
+  },
+  "station": {
+    "2021-04-07 N0000015": {
+      "five_minute": {
+        "correlation": 0.69240568909163,
+        "mae_hz": 0.14031993010697455,
+        "n": 286,
+        "zero_mae_hz": 0.14854720283065226
+      },
+      "forecast_ae_min": 14.588961026844231,
+      "forecast_min": 722.0889610268442,
+      "issued_before_label_min": -72.5,
+      "n_issued": 286,
+      "observed": {
+        "hz": 0.5155000006780028,
+        "minute": 707,
+        "window_support": 1.0
+      },
+      "positive_lead_hit": false,
+      "simultaneous_ae_min": 28.0,
+      "solar_ae_min": 14.588961026844231,
+      "within_ten_min": false
+    },
+    "2022-01-15 N0000014": {
+      "five_minute": {
+        "correlation": 0.48745643804970207,
+        "mae_hz": 0.2400839160859481,
+        "n": 286,
+        "zero_mae_hz": 0.2615104895215351
+      },
+      "forecast_ae_min": 32.851792354189456,
+      "forecast_min": 799.3517923541895,
+      "issued_before_label_min": -23.5,
+      "n_issued": 286,
+      "observed": {
+        "hz": 1.0429999995976686,
+        "minute": 766,
+        "window_support": 1.0
+      },
+      "positive_lead_hit": false,
+      "simultaneous_ae_min": 21.0,
+      "solar_ae_min": 9.215366223634646,
+      "within_ten_min": false
+    },
+    "2022-01-15 N0000022": {
+      "five_minute": {
+        "correlation": 0.7272885054876399,
+        "mae_hz": 0.15067307688918458,
+        "n": 286,
+        "zero_mae_hz": 0.2031853147326493
+      },
+      "forecast_ae_min": 1.2056209426064015,
+      "forecast_min": 787.7056209426064,
+      "issued_before_label_min": -3.5,
+      "n_issued": 286,
+      "observed": {
+        "hz": 0.5784999998286366,
+        "minute": 786,
+        "window_support": 1.0
+      },
+      "positive_lead_hit": false,
+      "simultaneous_ae_min": 1.0,
+      "solar_ae_min": 0.5918448582399378,
+      "within_ten_min": true
+    },
+    "2022-01-15 N0000030": {
+      "five_minute": {
+        "correlation": 0.4657830371444644,
+        "mae_hz": 0.2305821678662165,
+        "n": 286,
+        "zero_mae_hz": 0.24839160843732785
+      },
+      "forecast_ae_min": 1.3545828184733182,
+      "forecast_min": 775.8545828184733,
+      "issued_before_label_min": -15.5,
+      "n_issued": 286,
+      "observed": {
+        "hz": 0.5720000006258488,
+        "minute": 774,
+        "window_support": 1.0
+      },
+      "positive_lead_hit": false,
+      "simultaneous_ae_min": 13.0,
+      "solar_ae_min": 16.575209348737644,
+      "within_ten_min": true
+    },
+    "spline_tid": {
+      "ae_s": 825.4108063769522,
+      "forecast_s": 3494.589193623048,
+      "in_conditional_range": false,
+      "observed": {
+        "peak_hz": 0.492977207142895,
+        "pick_s": 4320.0
+      },
+      "simultaneous_ae_s": 940.0,
+      "within_ten_min": false
+    },
+    "tid_zoom_clean_prophet_preview": {
+      "ae_s": 819.574116952545,
+      "forecast_s": 3614.425883047455,
+      "in_conditional_range": false,
+      "observed": {
+        "peak_hz": 1.3506187654609396,
+        "pick_s": 4434.0
+      },
+      "simultaneous_ae_s": 581.6666666666665,
+      "within_ten_min": false
+    }
+  },
+  "target_hashes": {
+    "2021-04-07T000000Z_N0000015_G1_FN20mp_FRQ_WWV10.csv.bz2": "7e7f57d86145b7f7d9c572d800c37af45b86927a764c5000324f46bb7e97b36a",
+    "2022-01-15T000000Z_N0000014_G1_FN21ei_FRQ_WWV10.csv.bz2": "0f9e7a6f081ecba2079c63f2d88e2483317d66444b0d40f2c4797b950f7d527f",
+    "2022-01-15T000000Z_N0000022_G1_EN91he_FRQ_WWV10.csv.bz2": "0f2edcd39d2739c22e6337db717b267b1225a59aa7d7e38f1f5fefcd213cec6b",
+    "2022-01-15T000000Z_N0000030_G1_EM73sj_FRQ_WWV10.csv.bz2": "edf3d11995ba3370055c3aba62bdadd9b65bd5f51deb6fe5215e58852cf6ceeb",
+    "n6rfm_spline_tid.csv": "d1652a27bf9b8201d5bbe851ce6e47a94e4a967aa2d121e22820bd3dfde39397",
+    "n6rfm_tid_zoom_clean_prophet_preview.csv": "885a3c43f6bae04d578d16cdfae392b805ea6b3509168f93e7d457514645e89f",
+    "oe_hfi_EB040_nearestfill_20220101_20230630.csv": "04661fd9ba8619e6fca4328b6d87af107dbafc2cb2ac57a8cea354ca563ddf9b"
+  }
+}
