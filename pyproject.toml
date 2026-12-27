@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "closure-ionosphere"
+version = "0.1.0"
+description = "Coordinated receive-only HF Doppler experiments with explicit observability tests"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=1.26,<3", "quartzlab==0.1.0"]
+
+[project.optional-dependencies]
+drf = ["h5py>=3.10,<4"]
+research = ["h5py>=3.10,<4", "matplotlib>=3.8,<4"]
+test = ["pytest>=8,<10", "h5py>=3.10,<4"]
+
+[project.scripts]
+closure = "closure.cli:main"
+
+[project.urls]
+Source = "https://github.com/nazeeh111/Closure"
+Issues = "https://github.com/nazeeh111/Closure/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/closure"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+[tool.ruff.lint]
+extend-select = ["I", "B"]

@@ -1,0 +1,279 @@
+"""Volunteer node and coordinator commands."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sqlite3
+import sys
+from pathlib import Path
+
+import numpy as np
+
+from . import __version__
+from .demo import example, simulate
+from .inputs import drf_frames, grape, sigmf_frames, stream_frames, utc
+from .link import parse, server, submit
+from .network import Plan, collect, decode, encode, read
+from .radio import measure, polarized
+from .waves import solve
+
+
+def dump(obj):
+    return json.dumps(obj, indent=2, allow_nan=False) + "\n"
+
+
+def save(path, text):
+    with Path(path).open("x", encoding="utf-8") as f:
+        f.write(text)
+
+
+def _inside(plan, t):
+    if not plan.start <= t < plan.stop:
+        return False
+    if (t - plan.start) % plan.seconds:
+        raise ValueError("input does not align with the campaign clock")
+    return True
+
+
+def packets(a, plan):
+    path = plan.paths[a.path]
+    carrier = path["carrier_hz"]
+    if not 0 < a.width <= 10:
+        raise ValueError("choose a search half-width up to 10 Hz")
+
+    def packet(t, r):
+        return plan.packet(a.path, t, r, a.timing_s)
+
+    if a.other:
+        if not a.sigmf or not a.jones or path["port"] != "+":
+            raise ValueError(
+                "paired mode requires --sigmf X --other Y --jones calibration.json and the + path"
+            )
+        keys = [
+            k
+            for k, p in plan.paths.items()
+            if p["port"] == "-"
+            and all(
+                p[field] == path[field] for field in ("clock", "station", "carrier_hz", "beacon")
+            )
+        ]
+        if len(keys) != 1 or a.sigmf.resolve() == a.other.resolve():
+            raise ValueError("need one matching minus path and two distinct input streams")
+        J = np.asarray(decode(a.jones.read_text())["jones"], dtype=complex)
+        for x, y in zip(
+            sigmf_frames(a.sigmf, plan.seconds), sigmf_frames(a.other, plan.seconds), strict=True
+        ):
+            if x[:3] != y[:3]:
+                raise ValueError("paired sample clocks, rates or tunes disagree")
+            t, rate, center, _ = x
+            if _inside(plan, t):
+                obs = polarized(
+                    np.stack([x[3], y[3]]), rate, J, expected=carrier - center, width=a.width
+                )
+                yield packet(t, obs["plus"])
+                yield plan.packet(keys[0], t, obs["minus"], a.timing_s)
+        return
+    if path["port"] != "I" or a.jones:
+        raise ValueError("polarization ports require a coherent, calibrated SigMF pair")
+    if a.grape:
+        if path["beacon"] == "REF":
+            raise ValueError("a Grape skywave cannot certify a local reference")
+        for t, r in grape(a.grape, carrier, start=plan.start, stop=plan.stop, seconds=plan.seconds):
+            yield packet(t, r)
+    elif a.sigmf:
+        for t, rate, center, x in sigmf_frames(a.sigmf, plan.seconds):
+            if _inside(plan, t):
+                yield packet(t, measure(x, rate, carrier - center, a.width))
+    elif a.drf:
+        if a.uuid is None or a.channel is None or a.center_hz is None:
+            raise ValueError(
+                "supply verified --uuid --channel and --center-hz from Digital RF metadata"
+            )
+        for f in a.drf:
+            for t, rate, x in drf_frames(f, a.channel, plan.seconds, a.uuid):
+                if _inside(plan, t):
+                    yield packet(t, measure(x, rate, carrier - a.center_hz, a.width))
+    else:
+        if a.rate is None or a.start is None or a.center_hz is None:
+            raise ValueError("stream needs --rate --start and --center-hz")
+        for t, x in stream_frames(sys.stdin.buffer, utc(a.start), a.rate, plan.seconds, a.stream):
+            if _inside(plan, t):
+                yield packet(t, measure(x, a.rate, carrier - a.center_hz, a.width))
+            if t + plan.seconds >= plan.stop:
+                return
+
+
+def parser():
+    p = argparse.ArgumentParser(
+        prog="closure", description="Coordinated, receive-only ionospheric measurements"
+    )
+    p.add_argument("--version", action="version", version=__version__)
+    cmds = p.add_subparsers(dest="cmd", required=True)
+    demo = cmds.add_parser(
+        "demo", help="make and solve a local synthetic campaign in a new directory"
+    )
+    demo.add_argument("out", type=Path)
+
+    d = cmds.add_parser(
+        "design", help="enumerate ambiguous directions and rank new receiver locations"
+    )
+    d.add_argument("input", type=Path)
+    d.add_argument("--sites", type=int, choices=[1, 2, 3], default=1)
+    d.add_argument("--out", type=Path)
+    pair = cmds.add_parser(
+        "pair", help="calibrate two 10 sample/s SigMF recordings of the same sky signal"
+    )
+    pair.add_argument("reference", type=Path)
+    pair.add_argument("other", type=Path)
+    pair.add_argument("--out", type=Path)
+
+    def task(key, help_text, db=False):
+        c = cmds.add_parser(key, help=help_text)
+        c.add_argument("plan", type=Path)
+        if db:
+            c.add_argument("database", type=Path)
+        return c
+
+    task("check", "validate a plan and print its digest")
+    n = task("node", "reduce a recording to NDJSON, one packet per complete frame")
+    n.add_argument("path", help="path key in the shared plan")
+    s = n.add_mutually_exclusive_group(required=True)
+    s.add_argument("--grape", type=Path, help="Grape V1 frequency CSV, optionally bz2 or gz")
+    s.add_argument("--sigmf", type=Path, help="QuartzLab SigMF pair or experiment directory")
+    s.add_argument("--drf", type=Path, nargs="+", help="one or more HDF5 Digital RF data files")
+    s.add_argument(
+        "--stream",
+        choices=["cf32_le", "ci16_le", "cu8"],
+        help="read contiguous baseband from stdin",
+    )
+    n.add_argument(
+        "--timing-s", type=float, required=True, help="upper bound on absolute UTC error in seconds"
+    )
+    n.add_argument("--width", type=float, default=3.0, help="carrier search half-width in Hz")
+    n.add_argument("--other", type=Path, help="coherent orthogonal Y SigMF channel")
+    n.add_argument("--jones", type=Path, help="2-by-2 calibrated complex response")
+    n.add_argument("--channel", type=int, help="zero-based DRF subchannel")
+    n.add_argument("--uuid", help="DRF stream ID from metadata")
+    n.add_argument("--start", help="first sample UTC for stdin, ending Z")
+    n.add_argument("--center-hz", type=float, help="assumed complex centre frequency")
+    n.add_argument("--rate", type=int, help="stdin complex samples per second")
+    n.add_argument("--out", type=Path, help="new output file, defaults to stdout")
+    c = task("collect", "merge verified packet files atomically", True)
+    c.add_argument("files", type=Path, nargs="+")
+    v = task("solve", "compare wave models on accepted observations", True)
+    v.add_argument("--out", type=Path, help="new JSON file")
+    v.add_argument("--html", type=Path, help="new standalone report")
+    u = task("submit", "send a batch through a local or forwarded port")
+    u.add_argument("file", type=Path)
+    h = task("listen", "collect NDJSON on loopback only", True)
+    for command in (u, h):
+        command.add_argument("--port", type=int, default=8201)
+    return p
+
+
+def demo(out):
+    plan = example()
+    rows = list(simulate(plan))
+    out.mkdir(parents=True, exist_ok=False)
+    save(out / "plan.json", dump(plan.obj))
+    save(out / "packets.ndjson", "".join(encode(r) + "\n" for r in rows))
+    collect(out / "network.sqlite", plan, rows)
+    report = solve(plan, list(read(out / "network.sqlite", plan)))
+    save(out / "result.json", dump(report))
+    from .report import render
+
+    save(out / "report.html", render(plan, rows, report))
+    w = report["moving"]
+    print(
+        f"SYNTHETIC  {report['status']}  {w['period_min']} min  {w['speed_m_s']} m/s  {w['azimuth_deg']}°"
+    )
+    print(out / "report.html")
+
+
+def run(args):
+    if args.cmd == "demo":
+        demo(args.out)
+        return
+    if args.cmd == "design":
+        from .aliases import design, joint_design
+
+        obj = decode(args.input.read_text())
+        result = design(obj)
+        if args.sites > 1:
+            result["bundles"] = joint_design(obj, max_sites=args.sites)
+        if args.out:
+            save(args.out, dump(result))
+        else:
+            print(dump(result), end="")
+        return
+    if args.cmd == "pair":
+        from .pair import read_pair
+
+        report = read_pair(args.reference, args.other)
+        if args.out:
+            save(args.out, dump(report))
+        else:
+            print(dump(report), end="")
+        return
+    plan = Plan.load(args.plan)
+    if args.cmd == "check":
+        print(encode({"id": plan.obj["id"], "paths": list(plan.paths), "sha256": plan.digest}))
+    elif args.cmd == "node":
+
+        def emit(f):
+            count = 0
+            for row in packets(args, plan):
+                print(encode(row), file=f, flush=True)
+                count += 1
+            if not count:
+                raise ValueError("no complete scheduled frames")
+
+        if args.out:
+            with args.out.open("x") as f:
+                emit(f)
+        else:
+            emit(sys.stdout)
+    elif args.cmd == "collect":
+        rows = (
+            r
+            for path in args.files
+            for r in parse(sys.stdin.read() if str(path) == "-" else path.read_text())
+        )
+        print(encode(collect(args.database, plan, rows)))
+    elif args.cmd == "solve":
+        rows = list(read(args.database, plan))
+        result = solve(plan, rows)
+        if args.out:
+            save(args.out, dump(result))
+        else:
+            print(dump(result), end="")
+        if args.html:
+            from .report import render
+
+            save(args.html, render(plan, rows, result))
+    elif args.cmd == "listen":
+        with server(plan, args.database, args.port) as http:
+            print(f"Listening at http://127.0.0.1:{http.server_port}/v1/packets", flush=True)
+            http.serve_forever()
+    elif args.cmd == "submit":
+        print(encode(submit(args.port, plan, args.file.read_text())))
+
+
+def main(argv=None):
+    p = parser()
+    try:
+        run(p.parse_args(argv))
+    except (
+        OSError,
+        KeyError,
+        ValueError,
+        TypeError,
+        sqlite3.Error,
+        ImportError,
+        OverflowError,
+    ) as e:
+        p.error(str(e))
+    except KeyboardInterrupt:
+        return 130
+    return 0
