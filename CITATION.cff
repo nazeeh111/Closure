@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: Closure
+message: Please cite the version used, the upstream measurements and the instruments that collected them. See NOTICE.md for data attribution.
+type: software
+authors:
+  - name: Closure contributors
+version: 0.1.0
+license: GPL-3.0-or-later
+repository-code: https://github.com/nazeeh111/Closure
+url: https://nazeeh111.github.io/Closure/
+abstract: |
+  Receive-only HF Doppler sensing across a distributed network. Closure
+  measures relative clock drift in paired observations, tests which wave
+  parameters survive nuisance projection, and ranks follow-up observations.
+keywords:
+  - ionosphere
+  - Doppler sounding
+  - space weather
+  - citizen science
+  - software-defined radio

@@ -4,7 +4,7 @@ Two clocks observing a shared signal exposed a sample-time drift of about **12 s
 
 ## What was fixed before reveal
 
-The public [first register](https://github.com/nazeeh111/Closure/tree/predictions-001) records the numerical predictions, code and labels for the US station, receiver and Ebro tests. The [second register](https://github.com/nazeeh111/Closure/tree/predictions-002) adds two-hour reconstructions and an independent comparison against two winters of SuperDARN observations and a later Sopron series. Both are retrospective. The source archives were public at issue. A Git tag establishes reproducible content and sequence, without proving exclusive access or a live prediction. The named earthquake, storm and sunrise periods were already known. The time of the Tonga eruption is a hypothesis input.
+The public [first register](https://github.com/nazeeh111/Closure/tree/predictions-001) records the numerical predictions, code and labels for the US station, receiver and Ebro tests. The [second register](https://github.com/nazeeh111/Closure/tree/predictions-002) adds two-hour reconstructions and an independent comparison against two winters of SuperDARN observations and a later Sopron series. The [third register](https://github.com/nazeeh111/Closure/tree/predictions-003) fixes full-day measurements to predict at an unseen frequency for two more stations. All three are retrospective. The source archives were public at issue. A Git tag establishes reproducible content and sequence, without proving exclusive access or a live prediction. The named earthquake, storm and sunrise periods were already known. The time of the Tonga eruption is a hypothesis input.
 
 ## The two-stream measurement
 
@@ -21,6 +21,19 @@ From April 8 we predicted **+0.139 Hz** single-band minus multiband for May. A 1
 Timing error is median absolute error over supported later half-hours on a 0.1 s lag grid. A sub-grid median residual does not establish sub-grid clock accuracy. The 10 MHz timebase competitor performed almost identically to constant delay. Both May days passed the three [specified checks](../experiments/PROTOCOL.md). May 11 provided just 12 supported test half-hours after calibration. Selection on coherence is consequential. The ordinary carrier picks on May 11 had correlation −0.18. Do not substitute a beat for an absolute frequency or use agreement on the surviving minutes to infer full-day accuracy.
 
 On the two held days **681 of 789** matched minutes with an ambiguous split in one or both streams produced a confirmed differential beat within 0.015 Hz. The same shifted control produced **one**. Across all eligible minutes the corresponding counts are 1,503 and 4 out of 2,624. Held-day median confirmed beats were 0.138703 and 0.138778 Hz. The two dates are parts of one storm. Adjacent minutes, streams at one site and successive days are not independent replications.
+
+## A missing band
+
+Would the same dispersive frequency response explain four WWV channels on a given minute? We withheld 15 MHz at two additional receivers. The [registered predictor](../experiments/BANDS.md) allows an arbitrary common shift and linear trend in frequency plus one inverse-frequency term. Straight interpolation of the 10 and 20 MHz readings is the comparator. Inputs are simultaneous and give no warning lead.
+
+| Site · day UTC | Inputs, MHz | Issued | Matched | MAE, Hz | Interpolation MAE, Hz | Median absolute error, Hz | Fraction better |
+|---|---|---:|---:|---:|---:|---:|---:|
+| N8GA · 2024-07-26 | 5, 10, 20 | 979 | 568 | 0.263 | 0.259 | 0.076 | 36.3% |
+| N8GA | 10, 20, 25 | 988 | 599 | 0.259 | 0.250 | 0.072 | 45.6% |
+| G4HZX · 2025-03-29 | 5, 10, 20 | 44 | 28 | 0.256 | 0.248 | 0.255 | 32.1% |
+| G4HZX | 10, 20, 25 | 3 | 2 | 0.319 | 0.191 | 0.319 | 0% |
+
+Neither Ohio triplet improved mean absolute error. Both G4HZX triplets fell below the minimum of 60 matches. Of 1,440 minutes per station, just 838 and 494 yielded an accepted target line. Different ray paths, interference, frequency-dependent selection and measurement error all remain viable. These [scores](../evidence/band-scores.json) caution against using the common dispersive term to fill absent channels. They do not rule out dispersion. The mixed-channel files were present before issue. A single N8GA sample was examined for format discovery, as recorded in the protocol.
 
 ## Where forecasts failed
 

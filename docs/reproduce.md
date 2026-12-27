@@ -1,0 +1,75 @@
+# Reproduce the evidence
+
+Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
+
+## Install
+
+```sh
+git clone https://github.com/nazeeh111/Closure.git
+cd Closure
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install '.[drf,test]'
+python -m pytest -q
+```
+
+Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
+
+## Check the original commitments
+
+```sh
+git show predictions-001:evidence/commitment.sha256
+git show predictions-002:evidence/external.sha256
+git show predictions-003:evidence/band.sha256
+shasum -a 256 -c evidence/commitment.sha256
+shasum -a 256 -c evidence/external.sha256
+shasum -a 256 -c evidence/band.sha256
+```
+
+The method digests in the receipts refer to the exact committed bytes, including line endings. Use a checkout that preserves LF. Check out a numbered tag to inspect the original issue-only view. Source archives downloaded without Git do not contain tag history. SHA-256 establishes byte identity with a separately observed commitment. Independently published timestamps are needed to establish order, and no file can prove that no prior knowledge existed.
+
+## Run the studies
+
+```sh
+python -m experiments.reproduce
+```
+
+The runner compares the original forecast values, all scores, model alternatives, display traces, timing tests, coverage and controls. It exits at the first difference. It reads or writes archives only within `work/data/` and never replaces the recorded JSON. When comparing reruns it requires identical structure and counts and allows floating-point differences of 1e-7 absolute or relative. This tolerance does not replace verification of the original files. Printed `PASS` means the **calculation** reproduced. Some scientific hypotheses failed.
+
+- Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
+- Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
+- Use `--part stations`, `--part external`, `--part bands` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
+
+## Rehearse an issue and reveal
+
+Keep the target files absent at first. The source and target roles are validated by the manifest and individual functions. For stronger custody, separate the computers or have a third party hold the recordings. Use the full digest from an independently obtained register.
+
+```sh
+python -m experiments.data train
+python -m experiments.data transfer
+python -m experiments.forecast work/my-forecast.json
+python -m experiments.pulses issue work/my-pulses.json
+python -m experiments.data reveal
+python -m experiments.score evidence/forecast.json \
+  8f65a40b23e5c124cdc3538b20e4c99b08c8e47f4c6ed121f2cd8c5cdf4eec0f work/my-scores.json
+python -m experiments.pulses score work/my-pulse-scores.json \
+  --receipt evidence/pulses.json \
+  --sha256 f35913c6219cfda6baa44a5a5ceded599a29740c6f8b64ab4eace94a9e7a9981
+```
+
+The examples above verify the published bytes. To test a new study use the receipt and SHA-256 you separately published, with a new study ID. Do not edit a registered forecast to accommodate the observations.
+
+The [third study](../experiments/BANDS.md) holds out one column of multichannel recordings. It uses a code-level split instead of separate files. Anyone with access to the original HDF5 files can read all the columns. To run it in isolation use `python -m experiments.reproduce --part bands`.
+
+## Rebuild displays without the archives
+
+```sh
+python -m experiments.view work/observatory.html
+closure demo work/my-array
+closure design examples/phase.json --sites 3 --out work/my-design.json
+```
+
+Open the HTML files directly. The data, scripts, style and font are embedded. There is no background upload. The replay's Hide button is a viewing aid only. The target readings are present in the document.
+
+For a complete packet replay, follow [the field instructions](field.md). With the training and reveal files in place, reduce all five registered 10 MHz paths to 120 one-minute observations each. An arbitrary independent clock per site gives zero independent contrasts. That negative result is a useful end-to-end calibration check.

@@ -1,0 +1,93 @@
+{
+  "format": "closure/1",
+  "id": "grape-20220115",
+  "start_utc": "2022-01-15T12:00:00Z",
+  "seconds": 60,
+  "epochs": 120,
+  "origin": "EN20",
+  "paths": {
+    "N0000007": {
+      "station": "N0000007",
+      "grid": "EN91fh",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "N0000008": {
+      "station": "N0000008",
+      "grid": "EN91fl",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "N0000014": {
+      "station": "N0000014",
+      "grid": "FN21ei",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "N0000022": {
+      "station": "N0000022",
+      "grid": "EN91he",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "N0000030": {
+      "station": "N0000030",
+      "grid": "EM73sj",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    }
+  },
+  "search": {
+    "period_min": [
+      30,
+      45,
+      56
+    ],
+    "speed_m_s": [
+      300,
+      450,
+      700
+    ],
+    "azimuth_deg": [
+      90,
+      180,
+      270
+    ],
+    "height_km": [
+      260
+    ],
+    "hops": [
+      1
+    ]
+  }
+}

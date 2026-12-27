@@ -164,6 +164,18 @@ def parser():
     v = task("solve", "compare wave models on accepted observations", True)
     v.add_argument("--out", type=Path, help="new JSON file")
     v.add_argument("--html", type=Path, help="new standalone report")
+    f = task("predict", "freeze a future four-link contrast with one station withheld", True)
+    f.add_argument(
+        "--cycle", required=True, nargs=4, metavar=("TARGET_A", "TARGET_B", "ANCHOR_A", "ANCHOR_B")
+    )
+    f.add_argument("--cutoff", required=True, help="UTC issue boundary, excludes this epoch")
+    f.add_argument("--guard", type=int, default=5, help="skip this many epochs after issue")
+    f.add_argument("--length", type=int, default=45, help="number of future epochs")
+    f.add_argument("--out", type=Path, required=True)
+    e = task("score", "verify the published digest before reading target epochs", True)
+    e.add_argument("forecast", type=Path)
+    e.add_argument("--sha256", required=True)
+    e.add_argument("--out", type=Path)
     u = task("submit", "send a batch through a local or forwarded port")
     u.add_argument("file", type=Path)
     h = task("listen", "collect NDJSON on loopback only", True)
@@ -252,6 +264,21 @@ def run(args):
             from .report import render
 
             save(args.html, render(plan, rows, result))
+    elif args.cmd == "predict":
+        from .prospective import commit, issue
+
+        prediction = issue(
+            plan, args.database, args.cycle, utc(args.cutoff), args.guard, args.length
+        )
+        print(commit(args.out, prediction))
+    elif args.cmd == "score":
+        from .prospective import evaluate
+
+        result = evaluate(plan, args.database, args.forecast, args.sha256)
+        if args.out:
+            save(args.out, dump(result))
+        else:
+            print(dump(result), end="")
     elif args.cmd == "listen":
         with server(plan, args.database, args.port) as http:
             print(f"Listening at http://127.0.0.1:{http.server_port}/v1/packets", flush=True)

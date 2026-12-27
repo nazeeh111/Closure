@@ -239,9 +239,20 @@ def collect(path, plan, rows):
     return {"added": n, "duplicates": len(batch) - n, "total": total, "plan": plan.digest}
 
 
-def read(path, plan):
+def read(path, plan, *, keys=None, start=None, stop=None):
+    """Restrict station and UTC ranges in SQLite, before deserializing packets."""
+    keys = tuple(plan.paths if keys is None else keys)
+    if not keys or not set(keys) <= plan.paths.keys():
+        raise ValueError("invalid selected paths")
+    lower = plan.start if start is None else start
+    upper = plan.stop if stop is None else stop
+    placeholders = ",".join("?" for _ in keys)
+    statement = (
+        "SELECT utc,path,body FROM observations WHERE utc>=? AND utc<? "
+        f"AND path IN ({placeholders}) ORDER BY utc,path"
+    )
     with database(path, plan) as db:
-        for t, k, body in db.execute("SELECT utc,path,body FROM observations ORDER BY utc,path"):
+        for t, k, body in db.execute(statement, (lower, upper, *keys)):
             row = decode(body)
             if plan.validate(row) != t or row["path"] != k:
                 raise ValueError("invalid stored packet")

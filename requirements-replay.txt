@@ -1,0 +1,4 @@
+# Reference environment for Python 3.12. Run from a source checkout.
+numpy==2.3.5
+h5py==3.16.0
+quartzlab @ https://github.com/nazeeh111/QuartzLab/releases/download/v0.1.0/quartzlab-0.1.0-py3-none-any.whl#sha256=9ea8de8f35ce3af964605e92578975985b4ecb83d422b15aa29d5fdf19e027a1

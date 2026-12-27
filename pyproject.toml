@@ -10,11 +10,11 @@ requires-python = ">=3.11"
 readme = "README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE", "NOTICE.md"]
-dependencies = ["numpy>=1.26,<3", "quartzlab==0.1.0"]
+dependencies = ["numpy>=1.26,<3", "quartzlab @ https://github.com/nazeeh111/QuartzLab/releases/download/v0.1.0/quartzlab-0.1.0-py3-none-any.whl#sha256=9ea8de8f35ce3af964605e92578975985b4ecb83d422b15aa29d5fdf19e027a1"]
 
 [project.optional-dependencies]
 drf = ["h5py>=3.10,<4"]
-research = ["h5py>=3.10,<4", "matplotlib>=3.8,<4"]
+research = ["h5py>=3.10,<4", "reportlab>=4.2,<5"]
 test = ["pytest>=8,<10", "h5py>=3.10,<4"]
 
 [project.scripts]
@@ -24,11 +24,14 @@ closure = "closure.cli:main"
 Source = "https://github.com/nazeeh111/Closure"
 Issues = "https://github.com/nazeeh111/Closure/issues"
 
+[tool.hatch.metadata]
+allow-direct-references = true
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/closure"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md"]
+include = ["src", "paper", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md", "requirements-replay.txt"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src", "."]

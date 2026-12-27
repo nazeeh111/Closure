@@ -53,7 +53,8 @@ def test_registers_unchanged():
     secondary = ROOT / "evidence/pulses.json"
     assert digest(secondary) == b
     assert json.loads(secondary.read_text())["method"] == digest(ROOT / "experiments/pulses.py")
-    x = ROOT / "evidence/external-forecast.json"
-    assert digest(x) == (ROOT / "evidence/external.sha256").read_text().split()[0]
-    for key, sha in json.loads(x.read_text())["methods"].items():
-        assert digest(ROOT / key) == sha
+    for prefix in ("external", "band"):
+        x = ROOT / f"evidence/{prefix}-forecast.json"
+        assert digest(x) == (ROOT / f"evidence/{prefix}.sha256").read_text().split()[0]
+        for key, sha in json.loads(x.read_text())["methods"].items():
+            assert digest(ROOT / key) == sha

@@ -419,7 +419,7 @@ function clockPage() {
   ]);
   $("view").innerHTML =
     `<div class="two">${first}${side("")}</div>` +
-    `<section class="panel below"><div class="panelhead"><h2>Measurement support</h2><p>Full marks show accepted minutes. Short marks show withheld readings.</p></div><div class="bars">${["Multiband", "Single-band", "Relative beat"].map((v, i) => `<div class="trace"><span>${v}</span><canvas id="r${i}" aria-label="${v} minute coverage"></canvas><b id="count${i}"></b></div>`).join("")}</div></section>` +
+    `<section class="panel below"><div class="panelhead"><h2>Measurement support</h2><p>Tall marks show accepted minutes. Short marks show withheld readings. Gaps lack a test.</p></div><div class="bars">${["Multiband", "Single-band", "Relative beat"].map((v, i) => `<div class="trace"><span>${v}</span><canvas id="r${i}" aria-label="${v} minute coverage"></canvas><b id="count${i}"></b></div>`).join("")}</div></section>` +
     table(
       "Three receiver days",
       "The control shifts one stream by seven minutes",
@@ -558,7 +558,7 @@ function forecasts() {
       lo,
       hi,
       xt: Array.from({ length: 5 }, (_, j) => Math.round(lo + (j * (hi - lo)) / 4)),
-      yt: Array.from({ length: 5 }, (_, i) => bottom + ((top - bottom) * i) / 4),
+      yt: Array.from({ length: Math.round((top - bottom) * 2) + 1 }, (_, i) => bottom + 0.5 * i),
       unit: "",
       series: wave,
       markers: [[t, gray]],
@@ -671,7 +671,7 @@ function geometry() {
         label = sites[i].grid;
       dot(ctx, x, y, 7, "white");
       dot(ctx, x, y, 5, blue);
-      const tx = Math.min(width - 60, Math.max(0, x + (x > width / 2 ? -68 : 10)));
+      const tx = Math.min(width - 60, Math.max(0, x + (x > width / 2 ? 10 : -68)));
       ctx.fillStyle = "white";
       ctx.fillRect(tx, y - 10, 58, 20);
       ctx.fillStyle = ink;
@@ -794,15 +794,23 @@ function array() {
   draw = () => {
     $("stamp").textContent = time(cursor) + " UTC";
     $("details").textContent = `${k} · ${q[cursor] === "ok" ? fmt(v[cursor], 3) + " Hz" : q[cursor]}`;
-    const range = Math.ceil(10 * Math.max(0.05, ...v.filter(finite).map(Math.abs))) / 10;
+    const accepted = v.filter(finite);
+    const lo = Math.min(0, ...accepted),
+      hi = Math.max(0, ...accepted);
+    const interval = Math.max(0.01, (hi - lo) / 4);
+    const scale = 10 ** Math.floor(Math.log10(interval));
+    const tick = scale * [1, 2, 2.5, 5, 10].find((a) => a * scale >= interval);
+    const ystart = Math.floor(lo / tick),
+      yend = Math.max(ystart + 1, Math.ceil(hi / tick));
+    const ticks = Array.from({ length: yend - ystart + 1 }, (_, i) => (ystart + i) * tick);
     const last = Math.max(1, v.length - 1);
-    const step = Math.max(1, Math.ceil(last / 4));
+    const divisions = Math.min(last, 4);
     graph({
       lo: 0,
       hi: last,
-      xt: Array.from({ length: Math.floor(last / step) + 1 }, (_, i) => i * step),
+      xt: Array.from({ length: divisions + 1 }, (_, i) => Math.round((last * i) / divisions)),
       timeLabel: time,
-      yt: [-range, -range / 2, 0, range / 2, range],
+      yt: ticks,
       cursor,
       series: [{ xy: v.map((f, i) => [i, f]), color: blue, points: v.length <= 250 }],
       handle: (t) => setTime(Math.round(t), draw),

@@ -1,0 +1,181 @@
+{
+  "format": "closure/1",
+  "id": "winter-pilot",
+  "start_utc": "2027-02-13T14:00:00Z",
+  "seconds": 60,
+  "epochs": 300,
+  "origin": "EN20",
+  "paths": {
+    "juniper-WWV": {
+      "station": "juniper",
+      "grid": "EN34",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "juniper-CHU": {
+      "station": "juniper",
+      "grid": "EN34",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 7850000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "flint-WWV": {
+      "station": "flint",
+      "grid": "EM15",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "flint-CHU": {
+      "station": "flint",
+      "grid": "EM15",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 7850000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "mill-WWV": {
+      "station": "mill",
+      "grid": "EN50",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "mill-CHU": {
+      "station": "mill",
+      "grid": "EN50",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 7850000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "pine-WWV": {
+      "station": "pine",
+      "grid": "EM73",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "pine-CHU": {
+      "station": "pine",
+      "grid": "EM73",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 7850000,
+      "port": "I",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "quarry-WWV": {
+      "station": "quarry",
+      "grid": "FN21",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "I",
+      "floor_hz": 0.018,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "quarry-CHU": {
+      "station": "quarry",
+      "grid": "FN21",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 7850000,
+      "port": "I",
+      "floor_hz": 0.018,
+      "gain": 1.0,
+      "delay_s": 0
+    }
+  },
+  "search": {
+    "period_min": [
+      30,
+      36,
+      42,
+      48,
+      54,
+      60
+    ],
+    "speed_m_s": [
+      150,
+      225,
+      300,
+      450,
+      600,
+      900
+    ],
+    "azimuth_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345
+    ],
+    "height_km": [
+      260
+    ],
+    "hops": [
+      1,
+      2
+    ]
+  }
+}

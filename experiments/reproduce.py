@@ -1,0 +1,137 @@
+"""From pinned inputs to the registered predictions and measured results, in order."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+
+from . import (
+    bands,
+    context,
+    data,
+    design,
+    external,
+    forecast,
+    fringes,
+    hardware,
+    pulses,
+    score,
+    view,
+)
+from .data import EVIDENCE, RAW, digest, source
+from .paired import streams
+
+
+def compare(a, b, path=""):
+    """Exact structure and counts. Allow small numeric differences across math libraries."""
+    if isinstance(a, dict) and isinstance(b, dict):
+        if a.keys() != b.keys():
+            raise ValueError(f"key mismatch at {path}: {set(a) ^ set(b)}")
+        for k, v in a.items():
+            compare(v, b[k], path + "/" + k)
+    elif isinstance(a, list) and isinstance(b, list):
+        for j, (x, y) in enumerate(zip(a, b, strict=True)):
+            compare(x, y, f"{path}/{j}")
+    elif type(a) is float and type(b) is float:
+        if not math.isclose(a, b, rel_tol=1e-7, abs_tol=1e-7):
+            raise ValueError(f"numeric mismatch at {path}: {a} vs {b}")
+    elif type(a) != type(b) or a != b:
+        raise ValueError(f"mismatch at {path}: {a} vs {b}")
+
+
+def check(name, result):
+    expected = json.loads((EVIDENCE / (name + ".json")).read_text())
+    compare(expected, json.loads(data.canonical(result)), name)
+    print("PASS", name, flush=True)
+
+
+def fetch(phase, args):
+    ext = phase in {"east", "north", "activity", "radar"}
+    if args.offline:
+        catalog = external.EXTRA if ext else data.CAT
+        for name, spec in catalog.items():
+            if spec["phase"] == phase:
+                data.check(RAW / name, spec)
+    elif ext:
+        external.download(phase, args.gh)
+    else:
+        data.download(phase, args.gh)
+
+
+def check_commits():
+    for file in ("commitment.sha256", "external.sha256", "band.sha256"):
+        for line in (EVIDENCE / file).read_text().splitlines():
+            expected, name = line.split()
+            if digest(EVIDENCE / name.split("/")[-1]) != expected:
+                raise ValueError(f"commitment mismatch for {name}")
+    a = (EVIDENCE / "commitment.sha256").read_text().split()[0]
+    return score.verify(EVIDENCE / "forecast.json", a)
+
+
+def replay(args):
+    registered = check_commits()
+    if args.part in ("all", "stations"):
+        fetch("train", args)
+        fetch("transfer", args)
+        check("forecast", forecast.issue())
+        check("pulses", pulses.issue())
+        fetch("reveal", args)
+        check("scores", score.score(registered))
+        check("pulse-scores", pulses.evaluate(json.loads((EVIDENCE / "pulses.json").read_text())))
+        check("crest-traces", view.traces())
+    if args.part in ("all", "external"):
+        if args.part != "all":
+            for k in ("train", "reveal"):
+                fetch(k, args)
+        fetch("north", args)
+        check("external-forecast", external.issue())
+        for phase in ("radar", "east", "activity"):
+            fetch(phase, args)
+        check(
+            "external-scores",
+            external.score(
+                EVIDENCE / "external-forecast.json",
+                (EVIDENCE / "external.sha256").read_text().split()[0],
+            ),
+        )
+        check("design", design.study())
+    if args.part in ("all", "bands"):
+        if not args.offline:
+            bands.fetch(args.gh)
+        check("band-forecast", bands.issue())
+        check(
+            "band-scores",
+            bands.reveal(
+                EVIDENCE / "band-forecast.json", (EVIDENCE / "band.sha256").read_text().split()[0]
+            ),
+        )
+    if args.part in ("all", "hardware"):
+        fetch("hardware", args)
+        fetch("storm", args)
+        if args.part != "all":
+            fetch("transfer", args)
+        results = {}
+        for d in ("2024-04-08", "2024-05-10", "2024-05-11"):
+            phase = "hardware" if d == "2024-04-08" else "storm"
+            x = streams(d, phase)
+            r = hardware.analyze(x, registered["receiver_transfer"])
+            r.update(day=d, sha256=digest(source("OBS" + d, allowed={phase})))
+            check(d, r)
+            results[d] = fringes.day(x, r)
+            del x
+        check("fringes", results)
+        check("context", context.collect())
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "--part", choices=["all", "stations", "external", "hardware", "bands"], default="all"
+    )
+    g = p.add_mutually_exclusive_group()
+    g.add_argument(
+        "--offline", action="store_true", help="only use previously verified local sources"
+    )
+    g.add_argument("--gh", action="store_true", help="fetch pinned public blobs via the GitHub CLI")
+    replay(p.parse_args())

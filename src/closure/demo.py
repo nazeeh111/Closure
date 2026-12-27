@@ -63,7 +63,7 @@ TRUTH = {
 }
 
 
-def simulate(plan, seed=71, *, world=TRUTH, drop=0.15, random_walk=6.0, outage=True):
+def simulate(plan, seed=71, *, world=TRUTH, drop=0.15, random_walk=6.0, outage=True, split=0.035):
     rng = np.random.default_rng(seed)
     receivers = sorted({p["station"] + "/" + p["clock"] for p in plan.paths.values()})
     senders = sorted({p["carrier_hz"] for p in plan.paths.values() if p["beacon"] != "REF"})
@@ -86,7 +86,7 @@ def simulate(plan, seed=71, *, world=TRUTH, drop=0.15, random_walk=6.0, outage=T
             hz = -(air[j, i] + error) * f / C + rng.normal() * p["floor_hz"]
             obs = (
                 Reading(float(hz), p["floor_hz"], "ok")
-                if rng.random() > 0.035
+                if rng.random() > split
                 else Reading(None, None, "split")
             )
             yield plan.packet(key, plan.start + j * plan.seconds, obs, 0.1)
