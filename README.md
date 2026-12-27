@@ -12,7 +12,7 @@ Open the replay, select **May 11**, and move the time slider. The model continue
 
 The most convincing result so far is a **relative clock correction**. Two overlapping 10 MHz streams exhibited a lag change of about 12 seconds per day. On May 10 and 11, 2024, 681 of 789 eligible minutes with split carrier peaks still yielded a confirmed differential beat near the predicted offset. Only one matched minute in the shifted control did.
 
-We also tested a measurement that needs only signal power. On all six site–frequency combinations with enough two-peak spectra, power oscillations recovered the frequency spacing more often than both controls. Only 1,170 of 11,442 candidates had a qualifying comparison. Just one combination passed a short persistence test. [Inspect the results, rival explanations and replication target](docs/spacing.md).
+The [peak-spacing replay](https://nazeeh111.github.io/Closure/#spacing) tests a measurement that needs only signal power. On all six site–frequency combinations with enough two-peak spectra, power oscillations recovered the frequency spacing more often than both controls. Only 1,170 of 11,442 candidates had a qualifying comparison. Just one combination passed a short persistence test. [Inspect the results, rival explanations and replication target](docs/spacing.md).
 
 The station forecasts failed an important test. Across 176 future windows, 28 of 81 alerts timed a peak within five minutes, compared with 31 for a fixed midpoint on those alerts. **Research instrument. No validated TID warning service or unique atmospheric discovery.** No newly installed receiver network is claimed.
 

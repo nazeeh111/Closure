@@ -35,6 +35,23 @@ def study():
         return json.loads((EVIDENCE / (name + ".json")).read_text())
 
     d = load("design")
+    power = load("power-forecast")["predictions"]
+    labels = load("power-scores")
+    spacing = []
+    for site, day in (("N8GA", "2024-07-26"), ("G4HZX", "2025-03-29")):
+        for f in sorted(labels[site], key=float):
+            raw = labels[site][f]
+            card = {"station": site, "day": day, "mhz": f}
+            for i, key in enumerate(("same", "later")):
+                points = [
+                    [j, pred["difference_hz"], pair[i][0]]
+                    for j, (pred, pair) in enumerate(
+                        zip(power[site][f], raw["labels"], strict=True)
+                    )
+                    if pred and "difference_hz" in pred and pair and pair[i]
+                ]
+                card[key] = {"summary": raw[key], "points": points}
+            spacing.append(card)
     tx = BEACONS[d["input"]["beacon"]]
     d["footprints"] = {}
     for f in d["input"]["fractions"]:
@@ -43,6 +60,7 @@ def study():
         d["footprints"][str(f)] = [origin.xy(p).tolist() for p in points]
     out = {
         "kind": "archive",
+        "spacing": spacing,
         "days": {day: load(day) for day in ("2024-04-08", "2024-05-10", "2024-05-11")},
         "design": d,
         "radar": [

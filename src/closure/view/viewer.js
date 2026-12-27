@@ -638,9 +638,186 @@ function array() {
   linkSlider(() => draw());
   draw();
 }
-const pages = { "Clock transfer": clockPage, "Station holdouts": forecasts, "Wave geometry": geometry };
+let mode = "same";
+function spacing() {
+  const a = data.spacing[choice],
+    s = a[mode].summary,
+    points = a[mode].points;
+  heading(
+    "Peak spacing from power",
+    dayName(a.day) + " · " + a.station + " · 20-second samples",
+    select(
+      "band",
+      "Receiver and band",
+      data.spacing.map((z, i) => [i, z.station + " · " + z.mhz + " MHz"]),
+      choice,
+    ) +
+      select(
+        "segment",
+        "Spectrum window",
+        [
+          ["same", "Same 20 s"],
+          ["later", "Final 20 s"],
+        ],
+        mode,
+      ),
+  );
+  const change = (id, fn) => {
+    $(id).onchange = (e) => {
+      fn(e.target.value);
+      cursor = 0;
+      spacing();
+      $(id).focus();
+    };
+  };
+  change("band", (v) => {
+    choice = +v;
+  });
+  change("segment", (v) => {
+    mode = v;
+  });
+  const supports = s.favorable !== null;
+  const comparison = supports ? (s.favorable ? "Passed" : "Below threshold") : "Insufficient data";
+  const explain =
+    mode === "same"
+      ? "Power and complex voltage come from the same 20 seconds. This checks reconstruction."
+      : "The prediction uses seconds 0–20. A 20-second gap separates it from the spectrum at 40–60 seconds.";
+  const first = chart(
+    "Predicted and measured spacing",
+    points.length
+      ? [
+          ["dot", "Within tolerance"],
+          ["miss", "Outside"],
+        ]
+      : [],
+    (points.length ? slider(points.length - 1, cursor, "Matched observation in time order") : "") +
+      "<figcaption>" +
+      (points.length
+        ? "Each mark represents a matched minute. The diagonal means exact agreement. Both axes use log scales. Select a mark or move the slider."
+        : "No complex spectrum met the reference rule. No error or hit rate can be measured here.") +
+      "</figcaption>",
+    metric("Candidates", count(s.issued)) +
+      metric("Matched", count(s.paired)) +
+      metric("Hits within 0.0375 Hz", s.paired ? count(s.hits) : "—"),
+  );
+  const info =
+    "<h2>Registered comparison</h2>" +
+    metric("Decision", comparison) +
+    list([
+      ["Best constant, hits", s.best_constant_hits ?? "—"],
+      ["Shifted control, hits", s.median_shifted_hits ?? "—"],
+      ["Median error", s.paired ? fmt(s.median_ae_hz, 3) + " Hz" : "—"],
+      ["Without a reference", count(s.censored_issued)],
+    ]) +
+    '<p class="explain">' +
+    explain +
+    " Only windows with two resolved peaks can be checked. A spacing alone cannot identify a wave mode.</p>";
+  const fmtHit = (q) => (q.paired ? count(q.hits) + " / " + count(q.paired) : "No labels");
+  const overview = table(
+    "All receivers and bands",
+    "Hits / matched windows · 1,440 opportunities per band",
+    ["Receiver", "MHz", "Candidates", "Same window", "Final window", "Final control*"],
+    data.spacing.map((q) => [
+      q.station,
+      q.mhz,
+      count(q.same.summary.issued),
+      fmtHit(q.same.summary),
+      fmtHit(q.later.summary),
+      q.later.summary.best_constant_hits ?? "—",
+    ]),
+  );
+  $("view").innerHTML =
+    '<div class="two">' +
+    first +
+    side(info) +
+    "</div>" +
+    overview +
+    '<p class="support">* Best single spacing chosen after reveal for the final window. A pass requires at least 60 matches, ten or more in each of three hours and a hit rate at least ten percentage points above both controls. <a href="https://github.com/nazeeh111/Closure/blob/main/docs/spacing.md">Study, controls and limitations</a></p>';
+  document.querySelectorAll("tbody tr")[choice].classList.add("active");
+  $("chart").classList.add("spacing");
+  draw = () => {
+    const { ctx, c, w, h } = context("chart");
+    if (!points.length) {
+      ctx.fillStyle = gray;
+      ctx.textAlign = "center";
+      ctx.fillText("No matched observations", w / 2, h / 2);
+      return;
+    }
+    const left = 52,
+      right = w - 14,
+      top = 13,
+      bottom = h - 44;
+    const unit = (v) => Math.log(v / 0.115) / Math.log(4.4 / 0.115);
+    const x = (v) => left + (right - left) * unit(v),
+      y = (v) => bottom - (bottom - top) * unit(v);
+    ctx.fillStyle = gray;
+    for (const value of [0.15, 0.25, 0.5, 1, 2, 4]) {
+      line(ctx, left, y(value), right, y(value), faint);
+      line(ctx, x(value), top, x(value), bottom, faint);
+      ctx.textAlign = "right";
+      ctx.fillText(value, left - 7, y(value));
+      ctx.textAlign = "center";
+      ctx.fillText(value, x(value), bottom + 14);
+    }
+    ctx.fillText("Predicted from power (Hz)", (left + right) / 2, h - 7);
+    ctx.save();
+    ctx.translate(7, (top + bottom) / 2);
+    ctx.rotate(-Math.PI / 2);
+    ctx.fillText("Measured (Hz)", 0, 0);
+    ctx.restore();
+    line(ctx, left, bottom, right, top, gray, [4, 3]);
+    for (const [, p, r] of points) {
+      if (Math.abs(p - r) <= 0.0375 + 1e-12) dot(ctx, x(p), y(r), 2.8, blue);
+      else {
+        const u = x(p),
+          v = y(r);
+        line(ctx, u - 2.6, v - 2.6, u + 2.6, v + 2.6, gray);
+        line(ctx, u - 2.6, v + 2.6, u + 2.6, v - 2.6, gray);
+      }
+    }
+    const [minute, p, r] = points[cursor];
+    ctx.lineWidth = 1.8;
+    ctx.beginPath();
+    ctx.arc(x(p), y(r), 7, 0, 2 * Math.PI);
+    ctx.strokeStyle = ink;
+    ctx.stroke();
+    ctx.lineWidth = 1.2;
+    $("stamp").textContent = utc(minute) + " UTC";
+    const note = fmt(p, 3) + " Hz predicted · " + fmt(r, 3) + " Hz measured";
+    c.setAttribute("aria-label", "Frequency spacing, " + utc(minute) + " UTC, " + note);
+    $("time").setAttribute("aria-valuetext", utc(minute) + " UTC, " + note);
+    $("sample").textContent = note;
+    c.onclick = (event) => {
+      const box = c.getBoundingClientRect();
+      let nearest = 0,
+        best = Infinity;
+      points.forEach(([, f, g], i) => {
+        const dist = Math.hypot(x(f) - event.clientX + box.left, y(g) - event.clientY + box.top);
+        if (dist < best) {
+          nearest = i;
+          best = dist;
+        }
+      });
+      setTime(nearest, draw);
+    };
+  };
+  if (points.length) {
+    $("chart").classList.add("inspect");
+    $("chart").insertAdjacentHTML("afterend", '<div class="sample" id="sample"></div>');
+    linkSlider(draw);
+  }
+  draw();
+}
+
+const pages = {
+  "Clock transfer": clockPage,
+  "Station holdouts": forecasts,
+  "Wave geometry": geometry,
+  "Peak spacing": spacing,
+};
+const sections = ["clock", "holdouts", "geometry", "spacing"];
 function activate(name) {
-  choice = name === "Wave geometry" ? 1 : 0;
+  choice = name === "Wave geometry" || name === "Peak spacing" ? 1 : 0;
   cursor = name === "Clock transfer" ? 28 : 0;
   reveal = false;
   document
@@ -670,10 +847,19 @@ if (data.kind === "array") {
   for (const name of Object.keys(pages)) {
     const button = document.createElement("button");
     button.textContent = name;
-    button.onclick = () => activate(name);
+    button.onclick = () => {
+      const key = "#" + sections[Object.keys(pages).indexOf(name)];
+      if (location.hash === key) activate(name);
+      else location.hash = key;
+    };
     $("nav").appendChild(button);
   }
-  activate("Clock transfer");
+  function navigate() {
+    const i = sections.indexOf(location.hash.slice(1));
+    activate(Object.keys(pages)[i] || "Clock transfer");
+  }
+  window.addEventListener("hashchange", navigate);
+  navigate();
 }
 window.addEventListener("resize", () => draw());
 document.fonts.ready.then(() => draw());

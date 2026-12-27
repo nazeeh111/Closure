@@ -26,6 +26,15 @@ def test_offline_study_from_real_outputs():
     assert "data:font/ttf" in txt
     assert "SIL OPEN FONT LICENSE" in txt
     assert len(archive["forecasts"]) == 4
+    assert len(archive["spacing"]) == 8
+    for path in archive["spacing"]:
+        for mode in ("same", "later"):
+            series = path[mode]
+            assert len(series["points"]) == series["summary"]["paired"]
+            assert sum(abs(x - y) <= 0.0375 + 1e-12 for _, x, y in series["points"]) == series[
+                "summary"
+            ].get("hits", 0)
+            assert all(0.115 < x < 4.4 and 0.115 < y < 4.4 for _, x, y in series["points"])
     assert len(archive["days"]) == 3
     assert len(archive["design"]["result"]["worlds"]) == 16
     for t in archive["days"].values():
