@@ -50,6 +50,7 @@ The one-beacon example should say **no independent contrasts**. Its unknown rece
 |---|---|
 | Inspect the historical forecasts before reveal | [First register](https://github.com/nazeeh111/Closure/tree/predictions-001), [independent validation](https://github.com/nazeeh111/Closure/tree/predictions-002), [missing band](https://github.com/nazeeh111/Closure/tree/predictions-003) and [power-only spacing](https://github.com/nazeeh111/Closure/tree/predictions-004) |
 | Audit all misses, controls and gaps | [Results](docs/results.md), [per-window evidence](evidence/) and [experiment protocols](experiments/) |
+| Test a prediction on fresh recordings | [Open February 2027 replication](experiments/REPLICATION.md) and [fixed predictions](evidence/future.json) |
 | Practice a forecast without a radio | [A two-batch rehearsal](docs/practice.md) |
 | Process your own recording | [Observe, collect and score](docs/field.md) |
 | Test a competing physical explanation | [Mathematical foundations](docs/theory.md) and [phase design example](examples/phase.json) |

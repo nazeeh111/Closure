@@ -34,4 +34,4 @@ The [HamSCI physics software](https://github.com/HamSCI/hamsci-physics/tree/e993
 
 ## Data reuse
 
-Each study retains input identifiers and the exact scoring code. See [source attributions and radar acknowledgments](../NOTICE.md), [reproduction](reproduce.md) and the [four issue tags](https://github.com/nazeeh111/Closure/tags).
+Each study retains input identifiers and the exact scoring code. See [source attributions and radar acknowledgments](../NOTICE.md), [reproduction](reproduce.md) and the [issue tags](https://github.com/nazeeh111/Closure/tags).

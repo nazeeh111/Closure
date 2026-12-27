@@ -1,0 +1,43 @@
+{
+  "format": "closure/spacing-replication/1",
+  "methods": {
+    "experiments/POWER.md": "b67182d96fcb177102eedaa387b4feb158520079fb9e03268ae1f68841bb7d33",
+    "experiments/REPLICATION.md": "3cab3eb4fe6796360369b0441bdfe1b73c75f2b9b67e821ecdde2e7ca0c8fc62",
+    "experiments/bands.json": "396ba72b86f77626b94c8eaa845ef31eab0d12efe31236f3c9ecfb5741bbcd80",
+    "experiments/bands.py": "2517f7c1579f4595ef9ef94fdbe5c69028d8c80edf6851d426f40c3b60900228",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/power.py": "1b0690df1b3c5c09d62bff9b21783ff053760f21b2d6edc452e6659a3afa22a6",
+    "experiments/replication.py": "95100b5f8c4bf56281b38282d62bfb334dc8618fc0abc26191d99793d10ec65e",
+    "src/closure/fringe.py": "c31d54a69eaeafcf03c46e5b78b7cfd0af0c2abc26d1bf5982db530a1000e3dd",
+    "src/closure/inputs.py": "de42c79b5ca08a1676802d524e5bf6738561c026cdb4d3880eca894b90c9fe65",
+    "src/closure/network.py": "03f9c1db2d949c66c4aa6b84fa393fe267115ae3209e6fd9526af07ff0eee0a3",
+    "src/closure/radio.py": "b98d734850340fa31b5b3d6478de50892e2ab064de300bc219cea6ea80f6e644",
+    "src/closure/recordings.py": "178c388724361b340d374d23a676eaac30c44d4867c8778ce79b91757991ad9d"
+  },
+  "predictions": {
+    "england": {
+      "center_hz": 14670000,
+      "day_utc": "2027-02-13",
+      "distinct_reference": false,
+      "later_window_meets_rule": false,
+      "same_window_meets_rule": true,
+      "square": "IO91"
+    },
+    "ohio": {
+      "center_hz": 3330000,
+      "day_utc": "2027-02-13",
+      "distinct_reference": false,
+      "later_window_meets_rule": true,
+      "same_window_meets_rule": true,
+      "square": "EN80"
+    },
+    "pair": {
+      "center_hz": 10000000,
+      "day_utc": "2027-02-13",
+      "distinct_reference": true,
+      "later_window_meets_rule": null,
+      "same_window_meets_rule": true,
+      "square": "FN21"
+    }
+  }
+}

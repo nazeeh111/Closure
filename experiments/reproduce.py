@@ -20,6 +20,7 @@ from . import (
     powerpair,
     pulses,
     quality,
+    replication,
     score,
     sensitivity,
     view,
@@ -65,7 +66,13 @@ def fetch(phase, args):
 
 
 def check_commits():
-    for file in ("commitment.sha256", "external.sha256", "band.sha256", "power.sha256"):
+    for file in (
+        "commitment.sha256",
+        "external.sha256",
+        "band.sha256",
+        "power.sha256",
+        "future.sha256",
+    ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
             if digest(EVIDENCE / name.split("/")[-1]) != expected:
@@ -76,6 +83,7 @@ def check_commits():
 
 def replay(args):
     registered = check_commits()
+    check("future", replication.register())
     if args.part in ("all", "stations"):
         fetch("train", args)
         fetch("transfer", args)

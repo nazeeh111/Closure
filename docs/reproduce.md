@@ -22,13 +22,17 @@ git show predictions-001:evidence/commitment.sha256
 git show predictions-002:evidence/external.sha256
 git show predictions-003:evidence/band.sha256
 git show predictions-004:evidence/power.sha256
+git show predictions-005:evidence/future.sha256
 shasum -a 256 -c evidence/commitment.sha256
 shasum -a 256 -c evidence/external.sha256
 shasum -a 256 -c evidence/band.sha256
 shasum -a 256 -c evidence/power.sha256
+shasum -a 256 -c evidence/future.sha256
 ```
 
 The method digests in the receipts refer to the exact committed bytes, including line endings. Use a checkout that preserves LF. Check out a numbered tag to inspect the original issue-only view. Source archives downloaded without Git do not contain tag history. SHA-256 establishes byte identity with a separately observed commitment. Independently published timestamps are needed to establish order, and no file can prove that no prior knowledge existed.
+
+The [fifth register](../experiments/REPLICATION.md) states prospective tests for 13 February 2027. The replay verifies the predeclared method and predictions only. A successful check cannot establish the result of a future observation.
 
 ## Run the studies
 

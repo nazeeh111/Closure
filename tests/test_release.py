@@ -53,6 +53,7 @@ def test_script_end_is_not_interpreted():
 
 def test_registers_unchanged():
     from experiments.data import digest
+    from experiments.replication import register
     from experiments.score import verify
 
     (a, _), (b, _) = [
@@ -67,3 +68,6 @@ def test_registers_unchanged():
         assert digest(x) == (ROOT / f"evidence/{prefix}.sha256").read_text().split()[0]
         for key, sha in json.loads(x.read_text())["methods"].items():
             assert digest(ROOT / key) == sha
+    future = ROOT / "evidence/future.json"
+    assert digest(future) == (ROOT / "evidence/future.sha256").read_text().split()[0]
+    assert json.loads(future.read_text()) == register()
