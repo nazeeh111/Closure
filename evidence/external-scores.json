@@ -1,0 +1,1290 @@
+{
+  "gnss": {
+    "2023-11-05": {
+      "max": 7.997,
+      "median": 2.9219999999999997,
+      "n": 288
+    },
+    "2023-11-06": {
+      "max": 4.987,
+      "median": 2.582,
+      "n": 288
+    },
+    "2023-12-01": {
+      "max": 7.211,
+      "median": 2.398,
+      "n": 281
+    },
+    "2023-12-02": {
+      "max": 2.997,
+      "median": 1.459,
+      "n": 275
+    },
+    "2024-03-24": {
+      "max": 4.562,
+      "median": 2.988,
+      "n": 287
+    },
+    "2024-03-25": {
+      "max": 5.054,
+      "median": 2.524,
+      "n": 287
+    },
+    "2024-05-10": {
+      "max": 3.24,
+      "median": 1.832,
+      "n": 288
+    },
+    "2024-05-11": {
+      "max": 2.729,
+      "median": 1.7530000000000001,
+      "n": 288
+    }
+  },
+  "radar": {
+    "comparisons": [
+      {
+        "category": "quiet",
+        "controls": 91,
+        "day": "2021-04-07",
+        "hf_period_min": 32,
+        "hf_rms_hz": 0.02176561920104093,
+        "hour": 14,
+        "radar": "fhe",
+        "season_percentile": 0.03296703296703297,
+        "state": "joint"
+      },
+      {
+        "category": "quiet",
+        "controls": 141,
+        "day": "2021-04-07",
+        "hf_period_min": 46,
+        "hf_rms_hz": 0.02573260090498195,
+        "hour": 16,
+        "radar": "fhe",
+        "season_percentile": 0.0070921985815602835,
+        "state": "joint"
+      },
+      {
+        "category": "quiet",
+        "controls": 141,
+        "day": "2021-04-07",
+        "hf_period_min": 34,
+        "hf_rms_hz": 0.005015187795148386,
+        "hour": 18,
+        "radar": "fhe",
+        "season_percentile": 0.0070921985815602835,
+        "state": "joint"
+      },
+      {
+        "category": "quiet",
+        "controls": 135,
+        "day": "2021-04-07",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.013552178948620958,
+        "hour": 20,
+        "radar": "fhe",
+        "season_percentile": 0.007407407407407408,
+        "state": "joint"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "category": "quiet",
+        "controls": 123,
+        "day": "2021-04-07",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.013552178948620958,
+        "hour": 20,
+        "radar": "fhw",
+        "season_percentile": 0.024390243902439025,
+        "state": "joint"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "bks",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "bks",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "bks",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "bks",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "cve",
+        "state": "absent"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "cvw",
+        "state": "absent"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 16,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "pgr",
+        "state": "absent"
+      },
+      {
+        "category": "quiet",
+        "controls": 42,
+        "day": "2021-04-07",
+        "hf_period_min": 46,
+        "hf_rms_hz": 0.02573260090498195,
+        "hour": 16,
+        "radar": "pgr",
+        "season_percentile": 0.2857142857142857,
+        "state": "joint"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 18,
+        "radar": "pgr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "pgr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 14,
+        "radar": "sas",
+        "state": "QC rejected"
+      },
+      {
+        "category": "quiet",
+        "controls": 106,
+        "day": "2021-04-07",
+        "hf_period_min": 46,
+        "hf_rms_hz": 0.02573260090498195,
+        "hour": 16,
+        "radar": "sas",
+        "season_percentile": 0.009433962264150943,
+        "state": "joint"
+      },
+      {
+        "category": "quiet",
+        "controls": 130,
+        "day": "2021-04-07",
+        "hf_period_min": 34,
+        "hf_rms_hz": 0.005015187795148386,
+        "hour": 18,
+        "radar": "sas",
+        "season_percentile": 0.015384615384615385,
+        "state": "joint"
+      },
+      {
+        "day": "2021-04-07",
+        "hour": 20,
+        "radar": "sas",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "fhe",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "fhe",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "fhe",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "fhe",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "fhw",
+        "state": "QC rejected"
+      },
+      {
+        "bearing_error": 146.18592516570962,
+        "category": "mstid",
+        "controls": 158,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.1448939441566019,
+        "hour": 14,
+        "period_error_min": 17.57894736842097,
+        "radar": "bks",
+        "radar_azimuth": 138.81407483429038,
+        "radar_period_min": 38.42105263157903,
+        "season_percentile": 1.0,
+        "state": "joint"
+      },
+      {
+        "bearing_error": 62.43140797117252,
+        "category": "mstid",
+        "controls": 159,
+        "day": "2022-01-15",
+        "hf_period_min": 48,
+        "hf_rms_hz": 0.05156580947197645,
+        "hour": 16,
+        "period_error_min": 9.57894736842097,
+        "radar": "bks",
+        "radar_azimuth": 142.43140797117252,
+        "radar_period_min": 38.42105263157903,
+        "season_percentile": 0.9937106918238994,
+        "state": "joint"
+      },
+      {
+        "bearing_error": 67.87890360333856,
+        "category": "mstid",
+        "controls": 165,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.07201780072568353,
+        "hour": 18,
+        "period_error_min": 0.15384615384620304,
+        "radar": "bks",
+        "radar_azimuth": 137.12109639666144,
+        "radar_period_min": 56.1538461538462,
+        "season_percentile": 0.8121212121212121,
+        "state": "joint"
+      },
+      {
+        "bearing_error": 162.99461679191648,
+        "category": "mstid",
+        "controls": 102,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.06422712331158335,
+        "hour": 20,
+        "period_error_min": 30.82758620689655,
+        "radar": "bks",
+        "radar_azimuth": 122.0053832080835,
+        "radar_period_min": 25.17241379310345,
+        "season_percentile": 0.9901960784313726,
+        "state": "joint"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "wal",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "kap",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "cve",
+        "state": "absent"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "cve",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "cvw",
+        "state": "absent"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "cvw",
+        "state": "QC rejected"
+      },
+      {
+        "bearing_error": 93.43494882292202,
+        "category": "mstid",
+        "controls": 135,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.1448939441566019,
+        "hour": 14,
+        "period_error_min": 26.80000000000002,
+        "radar": "gbr",
+        "radar_azimuth": 18.434948822922028,
+        "radar_period_min": 29.19999999999998,
+        "season_percentile": 0.7555555555555555,
+        "state": "joint"
+      },
+      {
+        "bearing_error": 67.26477372789242,
+        "category": "mstid",
+        "controls": 140,
+        "day": "2022-01-15",
+        "hf_period_min": 48,
+        "hf_rms_hz": 0.05156580947197645,
+        "hour": 16,
+        "period_error_min": 16.26086956521743,
+        "radar": "gbr",
+        "radar_azimuth": 147.26477372789242,
+        "radar_period_min": 31.73913043478257,
+        "season_percentile": 1.0,
+        "state": "joint"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "gbr",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "pgr",
+        "state": "absent"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "pgr",
+        "state": "QC rejected"
+      },
+      {
+        "category": "quiet",
+        "controls": 152,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.07201780072568353,
+        "hour": 18,
+        "radar": "pgr",
+        "season_percentile": 0.3092105263157895,
+        "state": "joint"
+      },
+      {
+        "bearing_error": 105.0,
+        "category": "mstid",
+        "controls": 165,
+        "day": "2022-01-15",
+        "hf_period_min": 56,
+        "hf_rms_hz": 0.06422712331158335,
+        "hour": 20,
+        "period_error_min": 26.80000000000002,
+        "radar": "pgr",
+        "radar_azimuth": 180.0,
+        "radar_period_min": 29.19999999999998,
+        "season_percentile": 0.9393939393939394,
+        "state": "joint"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 14,
+        "radar": "sas",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 16,
+        "radar": "sas",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 18,
+        "radar": "sas",
+        "state": "QC rejected"
+      },
+      {
+        "day": "2022-01-15",
+        "hour": 20,
+        "radar": "sas",
+        "state": "QC rejected"
+      }
+    ],
+    "regional": [
+      {
+        "day": "2021-04-07",
+        "hf_rms_hz": 0.02176561920104093,
+        "hour": 14,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2021-04-07",
+        "hf_rms_hz": 0.02573260090498195,
+        "hour": 16,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2021-04-07",
+        "hf_rms_hz": 0.005015187795148386,
+        "hour": 18,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2021-04-07",
+        "hf_rms_hz": 0.013552178948620958,
+        "hour": 20,
+        "median_percentile": 0.015898825654923218,
+        "n": 2
+      },
+      {
+        "day": "2022-01-15",
+        "hf_rms_hz": 0.1448939441566019,
+        "hour": 14,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2022-01-15",
+        "hf_rms_hz": 0.05156580947197645,
+        "hour": 16,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2022-01-15",
+        "hf_rms_hz": 0.07201780072568353,
+        "hour": 18,
+        "median_percentile": null,
+        "n": 1
+      },
+      {
+        "day": "2022-01-15",
+        "hf_rms_hz": 0.06422712331158335,
+        "hour": 20,
+        "median_percentile": null,
+        "n": 1
+      }
+    ]
+  },
+  "sopron": {
+    "case_total": {
+      "balanced_accuracy": 0.6038961038961039,
+      "censored": 21,
+      "fn": 3,
+      "fp": 4,
+      "issued": 39,
+      "tn": 7,
+      "tp": 4
+    },
+    "cases": {
+      "2023-11-05": {
+        "balanced_accuracy": 1.0,
+        "censored": 10,
+        "fn": 0,
+        "fp": 0,
+        "issued": 14,
+        "tn": 2,
+        "tp": 2
+      },
+      "2023-11-06": {
+        "censored": 1,
+        "fn": 0,
+        "fp": 1,
+        "issued": 3,
+        "tn": 1,
+        "tp": 0
+      },
+      "2023-12-01": {
+        "censored": 1,
+        "fn": 0,
+        "fp": 0,
+        "issued": 3,
+        "tn": 2,
+        "tp": 0
+      },
+      "2023-12-02": {
+        "balanced_accuracy": 0.5,
+        "censored": 2,
+        "fn": 1,
+        "fp": 0,
+        "issued": 5,
+        "tn": 2,
+        "tp": 0
+      },
+      "2024-03-24": {
+        "balanced_accuracy": 0.16666666666666666,
+        "censored": 4,
+        "fn": 2,
+        "fp": 2,
+        "issued": 9,
+        "tn": 0,
+        "tp": 1
+      },
+      "2024-03-25": {
+        "balanced_accuracy": 0.5,
+        "censored": 2,
+        "fn": 0,
+        "fp": 1,
+        "issued": 4,
+        "tn": 0,
+        "tp": 1
+      },
+      "2024-05-10": {
+        "censored": 1,
+        "fn": 0,
+        "fp": 0,
+        "issued": 1,
+        "tn": 0,
+        "tp": 0
+      },
+      "2024-05-11": {
+        "censored": 0,
+        "fn": 0,
+        "fp": 0,
+        "issued": 0,
+        "tn": 0,
+        "tp": 0
+      }
+    },
+    "controls": [
+      {
+        "balanced_accuracy": 0.5212105263157895,
+        "censored": 1432,
+        "fn": 72,
+        "fp": 58,
+        "issued": 1709,
+        "tn": 94,
+        "tp": 53
+      },
+      {
+        "balanced_accuracy": 0.5261788120024495,
+        "censored": 1406,
+        "fn": 79,
+        "fp": 63,
+        "issued": 1709,
+        "tn": 98,
+        "tp": 63
+      },
+      {
+        "balanced_accuracy": 0.5718268851164627,
+        "censored": 1424,
+        "fn": 69,
+        "fp": 52,
+        "issued": 1709,
+        "tn": 97,
+        "tp": 67
+      },
+      {
+        "balanced_accuracy": 0.4875524109014675,
+        "censored": 1406,
+        "fn": 86,
+        "fp": 68,
+        "issued": 1709,
+        "tn": 91,
+        "tp": 58
+      },
+      {
+        "balanced_accuracy": 0.5266190075693861,
+        "censored": 1400,
+        "fn": 86,
+        "fp": 58,
+        "issued": 1709,
+        "tn": 106,
+        "tp": 59
+      },
+      {
+        "balanced_accuracy": 0.5220831159798296,
+        "censored": 1405,
+        "fn": 77,
+        "fp": 67,
+        "issued": 1709,
+        "tn": 95,
+        "tp": 65
+      },
+      {
+        "balanced_accuracy": 0.4901108904336312,
+        "censored": 1398,
+        "fn": 90,
+        "fp": 68,
+        "issued": 1709,
+        "tn": 91,
+        "tp": 62
+      },
+      {
+        "balanced_accuracy": 0.5569852941176471,
+        "censored": 1411,
+        "fn": 72,
+        "fp": 55,
+        "issued": 1709,
+        "tn": 115,
+        "tp": 56
+      },
+      {
+        "balanced_accuracy": 0.5010504201680672,
+        "censored": 1450,
+        "fn": 72,
+        "fp": 55,
+        "issued": 1709,
+        "tn": 85,
+        "tp": 47
+      },
+      {
+        "balanced_accuracy": 0.5231164383561644,
+        "censored": 1443,
+        "fn": 75,
+        "fp": 48,
+        "issued": 1709,
+        "tn": 98,
+        "tp": 45
+      },
+      {
+        "balanced_accuracy": 0.5347068923227863,
+        "censored": 1396,
+        "fn": 79,
+        "fp": 66,
+        "issued": 1709,
+        "tn": 96,
+        "tp": 72
+      },
+      {
+        "balanced_accuracy": 0.5500203485145585,
+        "censored": 1379,
+        "fn": 76,
+        "fp": 71,
+        "issued": 1709,
+        "tn": 108,
+        "tp": 75
+      },
+      {
+        "balanced_accuracy": 0.5298382598996096,
+        "censored": 1392,
+        "fn": 94,
+        "fp": 56,
+        "issued": 1709,
+        "tn": 98,
+        "tp": 69
+      },
+      {
+        "balanced_accuracy": 0.5606273134619131,
+        "censored": 1387,
+        "fn": 84,
+        "fp": 53,
+        "issued": 1709,
+        "tn": 124,
+        "tp": 61
+      },
+      {
+        "balanced_accuracy": 0.5361532322426177,
+        "censored": 1390,
+        "fn": 72,
+        "fp": 74,
+        "issued": 1709,
+        "tn": 105,
+        "tp": 68
+      },
+      {
+        "balanced_accuracy": 0.5156429721647113,
+        "censored": 1382,
+        "fn": 76,
+        "fp": 79,
+        "issued": 1709,
+        "tn": 110,
+        "tp": 62
+      },
+      {
+        "balanced_accuracy": 0.5640687701628767,
+        "censored": 1388,
+        "fn": 77,
+        "fp": 59,
+        "issued": 1709,
+        "tn": 120,
+        "tp": 65
+      },
+      {
+        "balanced_accuracy": 0.5504055150040552,
+        "censored": 1392,
+        "fn": 76,
+        "fp": 62,
+        "issued": 1709,
+        "tn": 118,
+        "tp": 61
+      },
+      {
+        "balanced_accuracy": 0.5472564475396036,
+        "censored": 1384,
+        "fn": 80,
+        "fp": 64,
+        "issued": 1709,
+        "tn": 115,
+        "tp": 66
+      },
+      {
+        "balanced_accuracy": 0.5379099565064065,
+        "censored": 1387,
+        "fn": 75,
+        "fp": 71,
+        "issued": 1709,
+        "tn": 110,
+        "tp": 66
+      },
+      {
+        "balanced_accuracy": 0.5442539578377492,
+        "censored": 1396,
+        "fn": 78,
+        "fp": 63,
+        "issued": 1709,
+        "tn": 104,
+        "tp": 68
+      },
+      {
+        "balanced_accuracy": 0.5003748125937031,
+        "censored": 1397,
+        "fn": 80,
+        "fp": 73,
+        "issued": 1709,
+        "tn": 101,
+        "tp": 58
+      },
+      {
+        "balanced_accuracy": 0.519889080130044,
+        "censored": 1417,
+        "fn": 80,
+        "fp": 54,
+        "issued": 1709,
+        "tn": 112,
+        "tp": 46
+      },
+      {
+        "balanced_accuracy": 0.5660598413842827,
+        "censored": 1411,
+        "fn": 71,
+        "fp": 58,
+        "issued": 1709,
+        "tn": 94,
+        "tp": 75
+      },
+      {
+        "balanced_accuracy": 0.5630400707367067,
+        "censored": 1391,
+        "fn": 71,
+        "fp": 65,
+        "issued": 1709,
+        "tn": 114,
+        "tp": 68
+      },
+      {
+        "balanced_accuracy": 0.5580429827417779,
+        "censored": 1395,
+        "fn": 80,
+        "fp": 57,
+        "issued": 1709,
+        "tn": 109,
+        "tp": 68
+      },
+      {
+        "balanced_accuracy": 0.5472906885758998,
+        "censored": 1352,
+        "fn": 79,
+        "fp": 76,
+        "issued": 1709,
+        "tn": 137,
+        "tp": 65
+      },
+      {
+        "balanced_accuracy": 0.5404788491854966,
+        "censored": 1360,
+        "fn": 101,
+        "fp": 59,
+        "issued": 1709,
+        "tn": 117,
+        "tp": 72
+      },
+      {
+        "balanced_accuracy": 0.5842424242424242,
+        "censored": 1361,
+        "fn": 77,
+        "fp": 63,
+        "issued": 1709,
+        "tn": 135,
+        "tp": 73
+      },
+      {
+        "balanced_accuracy": 0.4956247456247456,
+        "censored": 1392,
+        "fn": 85,
+        "fp": 69,
+        "issued": 1709,
+        "tn": 113,
+        "tp": 50
+      },
+      {
+        "balanced_accuracy": 0.5499282305931644,
+        "censored": 1387,
+        "fn": 79,
+        "fp": 64,
+        "issued": 1709,
+        "tn": 109,
+        "tp": 70
+      },
+      {
+        "balanced_accuracy": 0.5209874734451688,
+        "censored": 1376,
+        "fn": 86,
+        "fp": 69,
+        "issued": 1709,
+        "tn": 118,
+        "tp": 60
+      },
+      {
+        "balanced_accuracy": 0.5121015100671141,
+        "censored": 1400,
+        "fn": 83,
+        "fp": 67,
+        "issued": 1709,
+        "tn": 93,
+        "tp": 66
+      },
+      {
+        "balanced_accuracy": 0.49630597863150716,
+        "censored": 1384,
+        "fn": 96,
+        "fp": 67,
+        "issued": 1709,
+        "tn": 99,
+        "tp": 63
+      },
+      {
+        "balanced_accuracy": 0.5664530451537237,
+        "censored": 1398,
+        "fn": 71,
+        "fp": 61,
+        "issued": 1709,
+        "tn": 112,
+        "tp": 67
+      },
+      {
+        "balanced_accuracy": 0.5486392262708052,
+        "censored": 1382,
+        "fn": 87,
+        "fp": 59,
+        "issued": 1709,
+        "tn": 112,
+        "tp": 69
+      },
+      {
+        "balanced_accuracy": 0.5218096611391492,
+        "censored": 1373,
+        "fn": 82,
+        "fp": 75,
+        "issued": 1709,
+        "tn": 115,
+        "tp": 64
+      },
+      {
+        "balanced_accuracy": 0.5491393578285336,
+        "censored": 1360,
+        "fn": 94,
+        "fp": 59,
+        "issued": 1709,
+        "tn": 131,
+        "tp": 65
+      },
+      {
+        "balanced_accuracy": 0.5336271567891973,
+        "censored": 1382,
+        "fn": 86,
+        "fp": 65,
+        "issued": 1709,
+        "tn": 107,
+        "tp": 69
+      },
+      {
+        "balanced_accuracy": 0.5183098591549296,
+        "censored": 1387,
+        "fn": 80,
+        "fp": 72,
+        "issued": 1709,
+        "tn": 108,
+        "tp": 62
+      },
+      {
+        "balanced_accuracy": 0.5491203429923122,
+        "censored": 1379,
+        "fn": 79,
+        "fp": 68,
+        "issued": 1709,
+        "tn": 110,
+        "tp": 73
+      },
+      {
+        "balanced_accuracy": 0.5324858757062148,
+        "censored": 1388,
+        "fn": 72,
+        "fp": 77,
+        "issued": 1709,
+        "tn": 100,
+        "tp": 72
+      },
+      {
+        "balanced_accuracy": 0.583770055631702,
+        "censored": 1394,
+        "fn": 83,
+        "fp": 48,
+        "issued": 1709,
+        "tn": 110,
+        "tp": 74
+      },
+      {
+        "balanced_accuracy": 0.5712400162447544,
+        "censored": 1365,
+        "fn": 78,
+        "fp": 69,
+        "issued": 1709,
+        "tn": 109,
+        "tp": 88
+      },
+      {
+        "balanced_accuracy": 0.5321794448116326,
+        "censored": 1395,
+        "fn": 73,
+        "fp": 71,
+        "issued": 1709,
+        "tn": 107,
+        "tp": 63
+      },
+      {
+        "balanced_accuracy": 0.517953102100635,
+        "censored": 1370,
+        "fn": 91,
+        "fp": 71,
+        "issued": 1709,
+        "tn": 107,
+        "tp": 70
+      },
+      {
+        "balanced_accuracy": 0.4902205576362879,
+        "censored": 1396,
+        "fn": 80,
+        "fp": 76,
+        "issued": 1709,
+        "tn": 102,
+        "tp": 55
+      },
+      {
+        "balanced_accuracy": 0.54100333600777,
+        "censored": 1391,
+        "fn": 62,
+        "fp": 79,
+        "issued": 1709,
+        "tn": 120,
+        "tp": 57
+      },
+      {
+        "balanced_accuracy": 0.4639572458364405,
+        "censored": 1398,
+        "fn": 88,
+        "fp": 78,
+        "issued": 1709,
+        "tn": 84,
+        "tp": 61
+      },
+      {
+        "balanced_accuracy": 0.4944687419603808,
+        "censored": 1402,
+        "fn": 84,
+        "fp": 68,
+        "issued": 1709,
+        "tn": 101,
+        "tp": 54
+      },
+      {
+        "balanced_accuracy": 0.5517819302639183,
+        "censored": 1385,
+        "fn": 83,
+        "fp": 58,
+        "issued": 1709,
+        "tn": 121,
+        "tp": 62
+      },
+      {
+        "balanced_accuracy": 0.547717924379054,
+        "censored": 1390,
+        "fn": 74,
+        "fp": 69,
+        "issued": 1709,
+        "tn": 103,
+        "tp": 73
+      },
+      {
+        "balanced_accuracy": 0.5276131178301846,
+        "censored": 1399,
+        "fn": 74,
+        "fp": 68,
+        "issued": 1709,
+        "tn": 111,
+        "tp": 57
+      },
+      {
+        "balanced_accuracy": 0.5223667577376341,
+        "censored": 1393,
+        "fn": 75,
+        "fp": 73,
+        "issued": 1709,
+        "tn": 106,
+        "tp": 62
+      },
+      {
+        "balanced_accuracy": 0.5055038287504351,
+        "censored": 1404,
+        "fn": 83,
+        "fp": 64,
+        "issued": 1709,
+        "tn": 105,
+        "tp": 53
+      },
+      {
+        "balanced_accuracy": 0.45620510774142053,
+        "censored": 1390,
+        "fn": 85,
+        "fp": 86,
+        "issued": 1709,
+        "tn": 93,
+        "tp": 55
+      }
+    ],
+    "period": {
+      "balanced_accuracy": 0.6046489906950137,
+      "censored": 1123,
+      "fn": 127,
+      "fp": 103,
+      "issued": 1709,
+      "tn": 204,
+      "tp": 152
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Closure is a receive-only network experiment for ionospheric Doppler sounding, built on [QuartzLab](https://github.com/nazeeh111/QuartzLab).
 
-This first revision records the [experiment protocol](experiments/PROTOCOL.md), [predictions](evidence/forecast.json) and [source file identifiers](experiments/sources.json) before station reveal. The records are historical. This snapshot is for verifying the prediction order, with the field software and scored release to follow.
+Read the [measured results and failed forecasts](docs/results.md). The first register records the [experiment protocol](experiments/PROTOCOL.md), [predictions](evidence/forecast.json) and [source file identifiers](experiments/sources.json) before station reveal. The records are historical. The [second register](experiments/EXTERNAL.md) records the independent radar and cross-station tests.
 
 Use Python 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 wheel](https://github.com/nazeeh111/QuartzLab/releases/download/v0.1.0/quartzlab-0.1.0-py3-none-any.whl). From this directory run the issue phase.
 

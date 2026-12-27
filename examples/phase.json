@@ -1,0 +1,76 @@
+{
+  "beacon": "WWV",
+  "candidates": {
+    "EL09": {
+      "grid": "EL09",
+      "sigma_s": 120
+    },
+    "EM15": {
+      "grid": "EM15",
+      "sigma_s": 120
+    },
+    "EM48": {
+      "grid": "EM48",
+      "sigma_s": 120
+    },
+    "EM65": {
+      "grid": "EM65",
+      "sigma_s": 120
+    },
+    "EN11": {
+      "grid": "EN11",
+      "sigma_s": 120
+    },
+    "EN34": {
+      "grid": "EN34",
+      "sigma_s": 120
+    },
+    "EN50": {
+      "grid": "EN50",
+      "sigma_s": 120
+    },
+    "EN52": {
+      "grid": "EN52",
+      "sigma_s": 120
+    },
+    "FM05": {
+      "grid": "FM05",
+      "sigma_s": 120
+    },
+    "FM18": {
+      "grid": "FM18",
+      "sigma_s": 120
+    },
+    "FN31": {
+      "grid": "FN31",
+      "sigma_s": 120
+    }
+  },
+  "fractions": [
+    0.5,
+    0.25,
+    0.75
+  ],
+  "observations": [
+    {
+      "delay_s": -113.23699426243007,
+      "grid": "EN91fh",
+      "sigma_s": 120
+    },
+    {
+      "delay_s": -695.3611589267149,
+      "grid": "FN21ei",
+      "sigma_s": 120
+    },
+    {
+      "delay_s": 1643.6556007590673,
+      "grid": "EM73sj",
+      "sigma_s": 120
+    }
+  ],
+  "period_s": 3360,
+  "speed_m_s": [
+    80,
+    1200
+  ]
+}

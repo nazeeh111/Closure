@@ -26,3 +26,7 @@ The independent comparisons use N. A. Frissell’s [SuperDARN MSTID index, v1.0.
 > Canadian Space Agency's (CSA) Geospace Observatory (GO) Canada program, and Innovation
 > Saskatchewan. The Wallops Island radar is maintained and operated by JHU Applied Physics
 > Laboratory with support from NSF under AGS-2426201.
+
+## Report font
+
+The unmodified [Geist variable font](https://github.com/google/fonts/tree/0d11d80dc5c949c0c8e6157fd18d79d6f786c334/ofl/geist) © 2024 The Geist Project Authors is distributed under the [SIL Open Font License 1.1](src/closure/view/OFL.txt). The same license is embedded in offline reports.

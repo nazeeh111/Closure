@@ -1,0 +1,61 @@
+# What the receivers resolved
+
+Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
+
+## What was fixed before reveal
+
+The public [first register](https://github.com/nazeeh111/Closure/tree/predictions-001) records the numerical predictions, code and labels for the US station, receiver and Ebro tests. The [second register](https://github.com/nazeeh111/Closure/tree/predictions-002) adds two-hour reconstructions and an independent comparison against two winters of SuperDARN observations and a later Sopron series. Both are retrospective. The source archives were public at issue. A Git tag establishes reproducible content and sequence, without proving exclusive access or a live prediction. The named earthquake, storm and sunrise periods were already known. The time of the Tonga eruption is a hypothesis input.
+
+## The two-stream measurement
+
+At W2NAF, one [HamSCI archive](https://github.com/HamSCI/HamSCI_DRF_Plot/tree/39f1fe733f0c5327c5d260680f7445c46582596c) interleaves hourly nine-channel integer recordings and one-channel complex float minutes. Both have a 10 MHz channel at 10 complex samples per second. We separated receiver identifiers, sample clocks and carrier metadata. Calling every file in this directory one recording would silently mix overlapping streams. This is real receiver replay. The metadata do not prove independent antennas, absolute timing, or two independent propagation paths.
+
+From April 8 we predicted **+0.139 Hz** single-band minus multiband for May. A 1 kHz audio intermediate frequency predicts −12.01 seconds per day of relative lag. This hypothesis follows the [Grape low-IF design](https://www.hamsci.org/grape111-archive). Each date gets a fresh intercept from its first two hours. No held-day slope was used for prediction.
+
+| UTC day | Joint line minutes | Median offset, Hz | Valid half-hours / 48 | Timing error, s | Fixed delay error, s | In-tolerance beats / eligible | Shifted control |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [Apr 8 · development](../evidence/2024-04-08.json) | 835 | +0.138779 | 48 | 0.028 | 6.05 | 1,312 / 1,312 | 24 |
+| [May 10 · held](../evidence/2024-05-10.json) | 344 | +0.137791 | 41 | 0.052 | 5.10 | 1,092 / 1,312 | 1 |
+| [May 11 · held](../evidence/2024-05-11.json) | 199 | +0.134472 | 15 | 0.046 | 8.30 | 411 / 1,312 | 3 |
+
+Timing error is median absolute error over supported later half-hours on a 0.1 s lag grid. A sub-grid median residual does not establish sub-grid clock accuracy. The 10 MHz timebase competitor performed almost identically to constant delay. Both May days passed the three [specified checks](../experiments/PROTOCOL.md). May 11 provided just 12 supported test half-hours after calibration. Selection on coherence is consequential. The ordinary carrier picks on May 11 had correlation −0.18. Do not substitute a beat for an absolute frequency or use agreement on the surviving minutes to infer full-day accuracy.
+
+On the two held days **681 of 789** matched minutes with an ambiguous split in one or both streams produced a confirmed differential beat within 0.015 Hz. The same shifted control produced **one**. Across all eligible minutes the corresponding counts are 1,503 and 4 out of 2,624. Held-day median confirmed beats were 0.138703 and 0.138778 Hz. The two dates are parts of one storm. Adjacent minutes, streams at one site and successive days are not independent replications.
+
+## Where forecasts failed
+
+| Station and feature | Forecast UTC | Recorded UTC | Absolute error | Interpretation |
+|---|---|---|---:|---|
+| Apr 7, 2021 · node 15 | 12:02 | 11:47:30 | 14.6 min | Spatial sunrise comparison |
+| Jan 15, 2022 · node 14 | 13:19 | 12:46:30 | 32.9 min | Peak preceded 13:10 issue |
+| Jan 15 · node 22 | 13:08 | 13:06:30 | 1.2 min | Both times preceded issue |
+| Jan 15 · node 30 | 12:56 | 12:54:30 | 1.4 min | Both times preceded issue |
+| Jan 19, 2026 · N6RFM | 01:00:14 | 01:13:54 | 13.7 min | Derived CWT track, spatial only |
+
+The January 2022 clock in the predictor only used the Ohio prefix, although the development team had seen later Ohio data. Only node 14 had a primary prediction after issue. It failed. A solar-time competitor was 9.2 min off there. A coherent traveling front is one possible cause of an HF crest alongside sunrise ionization, path changes and mode mixing. The peaks alone cannot identify a volcanic source. The 2026 CWT result fell outside its model range. Its spline sensitivity missed by 13.8 min. The January 2026 interval predates the [storm commencement](https://www.geomag2.bgs.ac.uk/data_service/space_weather/alerts/update_2026-01-19.html). See [station scores](../evidence/scores.json).
+
+In the [separate all-day test](../experiments/PULSES.md) the designated forecasts timed **28 of 81 alerts** within five minutes across 176 scoreable blocks. A fixed centre-of-window prediction on those alerts timed 31. The target picker labeled 160 blocks, a warning that this threshold mostly measures local fluctuation. [All scores](../evidence/pulse-scores.json). In the simpler five-minute Doppler replay, carrying the Ohio history forward lowered MAE relative to zero on all four links, with 286 scored windows each. That is a different target from peak arrival.
+
+## A phase fit with incompatible explanations
+
+On January 15 at 18–20 UTC, the strongest shared harmonic was 56 minutes, on the upper edge of the search, accounting for a mean 24.5% of the robust residual variation after removing local trends. Three sites give only two independent phase differences. In a midpoint model each of these fronts reproduces the three fitted phases exactly, to floating-point tolerance.
+
+| Travel bearing | Apparent speed | Cycle counts relative to Ohio |
+|---:|---:|---:|
+| 322.6° | 194.9 m/s | 0, −1 |
+| 206.6° | 253.4 m/s | 0, 0 |
+| 182.2° | 89.7 m/s | 0, +1 |
+| 82.4° | 88.9 m/s | +1, −1 |
+
+Changing the dominant bounce to a quarter or three-quarter path produces 16 total solutions. The [design calculation](../evidence/design.json) ranks 11 coarse grids assuming independent 120 s pick uncertainty, equal costs and working receivers. The best single addition, EN52, separates the hardest **different cycle counts** by only 0.61 propagated standard deviations. A coordinated pair at EM65 and FM18 reaches 3.40, while EN52, EN50 and EM48 together reach 6.06. These are conditional separation margins, not discovery significances. Same-count alternative routes can still look almost identical. An independent direction or height measurement would be valuable even with that network.
+
+## Independent instruments and transfer
+
+- **SuperDARN.** Of 80 radar windows, 16 had joint support. Seven had a strongest MUSIC period. Only one of eight regional windows had the required two radars, so the registered daily ranking is untestable. At 18–20 UTC Blackstone yielded 56.2 min and 137.1°, versus 56 min and 205° for the gridded midpoint fit. Period agreement at a bound and a 68° bearing disagreement do not validate the front. The radar observes another volume, and its first daytime window starts at 14 UTC. [Comparisons](../evidence/external-scores.json) · [Radar credit and method](../NOTICE.md).
+- **Ebro.** Of 947 alerts, 297 had usable observations. Of these 212 reached the high threshold, 71.4%, versus a mean of 57.1% in whole-day shifts. None of the March or April 2023 case-day alerts was scoreable. This is a censored, nearest-filled activity association. [First transfer test](../evidence/scores.json).
+- **Sopron.** In [register 002](../experiments/EXTERNAL.md), July 2023 through July 2024, 586 of 1,709 issued comparisons were scoreable. Balanced accuracy was 60.5%, against a median 53.3% over 56 shifted controls. Of 39 issued case-hour predictions, 18 were scoreable, with 4 true positives, 7 true negatives, 4 false positives and 3 false negatives. March 24 performed poorly. May 10–11 had no scoreable case hour. The target is HF interferometry activity, not direct propagation between the stations. The [GNSS values](../evidence/external-scores.json) describe regional activity only.
+- **Quiet periods and magnetometry.** In the exploratory [W2NAF comparison](../evidence/context.json), median absolute 15 MHz Doppler from 17–24 UTC was 1.226 Hz on May 10 versus 0.204 Hz on [May 9, a quiet reference](https://doi.org/10.1029/2024JA033071). Six further reference days are included. On May 10 the local magnetometer’s median absolute minute step rose from 4.57 to 9.71 nT between 00–16 and 17–24 UTC. Median published HF spread rose from 252 to 1,092 mHz. Spread had Spearman correlation 0.44 with minus SYM-H and 0.24 with the magnitude of the local field step. Shared storm timing can explain this association. A magnetic sensor cannot time an HF crest.
+
+## An additional observable
+
+The [intensity analysis](../evidence/fringes.json) uses only fluctuations shared by the two receivers after timing alignment. It retained 518 and 39 split minutes on May 10 and 11. Its median finite-difference fluctuation rate over accepted minutes was 0.483 and 0.241 Hz respectively. Only 169 of 1,312 matched minutes passed on May 11. A difference in the accepted sample is not evidence that the entire ionosphere faded more slowly. The rate responds to a mixture of fringes, modulation, gain changes, filters and noise. Treat it as an exploratory receiver-pair observable pending controlled replication.
