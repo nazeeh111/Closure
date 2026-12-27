@@ -1,6 +1,6 @@
 # Reading Closure’s tables
 
-[Download the CSV archive](https://github.com/nazeeh111/Closure/releases/download/v0.1.0/Closure-0.1.0-observations.zip)
+[Download the CSV archive](https://github.com/nazeeh111/Closure/raw/refs/heads/main/downloads/v0.1.0/Closure-0.1.0-observations.zip)
 
 These UTF-8 CSVs are derived measurements and model comparisons. A blank means no value was available. A zero is a value. Times are in UTC. In indicator columns 1 means yes and 0 means no. The recordings stay with their providers. See the [full evidence](https://github.com/nazeeh111/Closure/tree/v0.1.0/evidence), [attributions](https://github.com/nazeeh111/Closure/blob/v0.1.0/NOTICE.md) and [interpretation](https://github.com/nazeeh111/Closure/blob/v0.1.0/docs/results.md).
 

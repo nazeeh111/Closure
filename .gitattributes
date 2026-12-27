@@ -3,3 +3,7 @@
 *.png binary
 *.pdf binary
 *.zip binary
+
+/downloads/** linguist-generated=true
+/docs/*.html linguist-generated=true
+/evidence/*.json linguist-generated=true
