@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+<title id="title">Relative receiver lag at W2NAF on 10 and 11 May 2024</title>
+<desc id="desc">A slope fixed in April predicts a loss of about 12 seconds in a day. Measured dots track the predicted line. Coverage falls from 41 of 48 half-hours to 15 of 48.</desc>
+<rect width="1100" height="420" rx="13" fill="#f4f6fa"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#19202b">
+<text x="34" y="44" font-size="24" font-weight="bold">Relative lag at 10 MHz</text>
+<circle cx="564" cy="36" r="5" fill="#2057ab"/>
+<text x="579" y="43">Measured</text>
+<path d="M700 36h31" stroke="#19202b" stroke-width="2.8"/>
+<text x="742" y="43">Clock model</text>
+<path d="M891 36h31" stroke="#6c737c" stroke-dasharray="6 6" stroke-width="2"/>
+<text x="934" y="43">Fixed delay</text>
+<g transform="translate(34,0)">
+<text x="0" y="97" font-size="21" font-weight="bold">May 10, 2024</text>
+<text x="487" y="97" text-anchor="end">41 / 48 half-hours</text>
+<rect x="53" y="126" width="425" height="190" fill="white"/>
+<rect x="53" y="126" width="35.42" height="190" fill="#dfe9f7"/>
+<path d="M53 126.00h425" stroke="#d2d8e1"/>
+<text x="45" y="131.00" text-anchor="end" fill="#505965">0 s</text>
+<path d="M53 173.50h425" stroke="#d2d8e1"/>
+<text x="45" y="178.50" text-anchor="end" fill="#505965">-4 s</text>
+<path d="M53 221.00h425" stroke="#d2d8e1"/>
+<text x="45" y="226.00" text-anchor="end" fill="#505965">-8 s</text>
+<path d="M53 268.50h425" stroke="#d2d8e1"/>
+<text x="45" y="273.50" text-anchor="end" fill="#505965">-12 s</text>
+<path d="M53 316.00h425" stroke="#d2d8e1"/>
+<text x="45" y="321.00" text-anchor="end" fill="#505965">-16 s</text>
+<text x="53.00" y="343" text-anchor="middle" fill="#505965">00</text>
+<text x="159.25" y="343" text-anchor="middle" fill="#505965">06</text>
+<text x="265.50" y="343" text-anchor="middle" fill="#505965">12</text>
+<text x="371.75" y="343" text-anchor="middle" fill="#505965">18</text>
+<text x="478.00" y="343" text-anchor="middle" fill="#505965">24</text>
+<path d="M53 147.38h425" stroke="#6c737c" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M53 141.73L478 284.32" stroke="#19202b" stroke-width="2.5"/>
+<circle cx="57.43" cy="143.81" r="4.1" fill="#2057ab"/>
+<circle cx="66.28" cy="146.19" r="4.1" fill="#2057ab"/>
+<circle cx="75.14" cy="148.56" r="4.1" fill="#2057ab"/>
+<circle cx="83.99" cy="152.12" r="4.1" fill="#2057ab"/>
+<circle cx="92.84" cy="154.50" r="4.1" fill="#2057ab"/>
+<circle cx="101.70" cy="156.88" r="4.1" fill="#2057ab"/>
+<circle cx="110.55" cy="160.44" r="4.1" fill="#2057ab"/>
+<circle cx="119.41" cy="164.00" r="4.1" fill="#2057ab"/>
+<circle cx="128.26" cy="166.38" r="4.1" fill="#2057ab"/>
+<circle cx="137.11" cy="169.94" r="4.1" fill="#2057ab"/>
+<circle cx="145.97" cy="172.31" r="4.1" fill="#2057ab"/>
+<circle cx="154.82" cy="175.88" r="4.1" fill="#2057ab"/>
+<circle cx="163.68" cy="178.25" r="4.1" fill="#2057ab"/>
+<circle cx="172.53" cy="181.81" r="4.1" fill="#2057ab"/>
+<circle cx="181.39" cy="184.19" r="4.1" fill="#2057ab"/>
+<circle cx="190.24" cy="187.75" r="4.1" fill="#2057ab"/>
+<circle cx="199.09" cy="190.12" r="4.1" fill="#2057ab"/>
+<circle cx="207.95" cy="193.69" r="4.1" fill="#2057ab"/>
+<circle cx="216.80" cy="196.06" r="4.1" fill="#2057ab"/>
+<circle cx="225.66" cy="199.62" r="4.1" fill="#2057ab"/>
+<circle cx="234.51" cy="202.00" r="4.1" fill="#2057ab"/>
+<circle cx="243.36" cy="205.56" r="4.1" fill="#2057ab"/>
+<circle cx="252.22" cy="207.94" r="4.1" fill="#2057ab"/>
+<circle cx="261.07" cy="211.50" r="4.1" fill="#2057ab"/>
+<circle cx="269.93" cy="213.88" r="4.1" fill="#2057ab"/>
+<circle cx="278.78" cy="216.25" r="4.1" fill="#2057ab"/>
+<circle cx="287.64" cy="219.81" r="4.1" fill="#2057ab"/>
+<circle cx="296.49" cy="223.38" r="4.1" fill="#2057ab"/>
+<circle cx="305.34" cy="224.56" r="4.1" fill="#2057ab"/>
+<circle cx="314.20" cy="229.31" r="4.1" fill="#2057ab"/>
+<circle cx="323.05" cy="231.69" r="4.1" fill="#2057ab"/>
+<circle cx="331.91" cy="235.25" r="4.1" fill="#2057ab"/>
+<circle cx="340.76" cy="237.62" r="4.1" fill="#2057ab"/>
+<circle cx="349.61" cy="240.00" r="4.1" fill="#2057ab"/>
+<circle cx="358.47" cy="243.56" r="4.1" fill="#2057ab"/>
+<circle cx="376.18" cy="249.50" r="4.1" fill="#2057ab"/>
+<circle cx="385.03" cy="251.88" r="4.1" fill="#2057ab"/>
+<circle cx="393.89" cy="255.44" r="4.1" fill="#2057ab"/>
+<circle cx="402.74" cy="257.81" r="4.1" fill="#2057ab"/>
+<circle cx="420.45" cy="263.75" r="4.1" fill="#2057ab"/>
+<circle cx="473.57" cy="281.56" r="4.1" fill="#2057ab"/>
+</g>
+<g transform="translate(574,0)">
+<text x="0" y="97" font-size="21" font-weight="bold">May 11, 2024</text>
+<text x="487" y="97" text-anchor="end">15 / 48 half-hours</text>
+<rect x="53" y="126" width="425" height="190" fill="white"/>
+<rect x="53" y="126" width="35.42" height="190" fill="#dfe9f7"/>
+<path d="M53 126.00h425" stroke="#d2d8e1"/>
+<text x="45" y="131.00" text-anchor="end" fill="#505965">0 s</text>
+<path d="M53 173.50h425" stroke="#d2d8e1"/>
+<text x="45" y="178.50" text-anchor="end" fill="#505965">-4 s</text>
+<path d="M53 221.00h425" stroke="#d2d8e1"/>
+<text x="45" y="226.00" text-anchor="end" fill="#505965">-8 s</text>
+<path d="M53 268.50h425" stroke="#d2d8e1"/>
+<text x="45" y="273.50" text-anchor="end" fill="#505965">-12 s</text>
+<path d="M53 316.00h425" stroke="#d2d8e1"/>
+<text x="45" y="321.00" text-anchor="end" fill="#505965">-16 s</text>
+<text x="53.00" y="343" text-anchor="middle" fill="#505965">00</text>
+<text x="159.25" y="343" text-anchor="middle" fill="#505965">06</text>
+<text x="265.50" y="343" text-anchor="middle" fill="#505965">12</text>
+<text x="371.75" y="343" text-anchor="middle" fill="#505965">18</text>
+<text x="478.00" y="343" text-anchor="middle" fill="#505965">24</text>
+<path d="M53 147.38h425" stroke="#6c737c" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M53 139.95L478 282.55" stroke="#19202b" stroke-width="2.5"/>
+<circle cx="57.43" cy="141.44" r="4.1" fill="#2057ab"/>
+<circle cx="75.14" cy="147.38" r="4.1" fill="#2057ab"/>
+<circle cx="83.99" cy="152.12" r="4.1" fill="#2057ab"/>
+<circle cx="119.41" cy="164.00" r="4.1" fill="#2057ab"/>
+<circle cx="128.26" cy="165.19" r="4.1" fill="#2057ab"/>
+<circle cx="261.07" cy="210.31" r="4.1" fill="#2057ab"/>
+<circle cx="287.64" cy="219.81" r="4.1" fill="#2057ab"/>
+<circle cx="296.49" cy="222.19" r="4.1" fill="#2057ab"/>
+<circle cx="305.34" cy="224.56" r="4.1" fill="#2057ab"/>
+<circle cx="429.30" cy="267.31" r="4.1" fill="#2057ab"/>
+<circle cx="438.16" cy="269.69" r="4.1" fill="#2057ab"/>
+<circle cx="447.01" cy="273.25" r="4.1" fill="#2057ab"/>
+<circle cx="455.86" cy="275.62" r="4.1" fill="#2057ab"/>
+<circle cx="464.72" cy="279.19" r="4.1" fill="#2057ab"/>
+<circle cx="473.57" cy="281.56" r="4.1" fill="#2057ab"/>
+</g>
+<text x="34" y="389" fill="#505965">UTC hours. Shading marks the two-hour calibration. Lines continue through gaps in the measurements.</text>
+</g></svg>

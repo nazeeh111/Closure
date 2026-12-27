@@ -1,0 +1,54 @@
+import csv
+from pathlib import Path
+from zipfile import ZipFile
+
+import numpy as np
+import pytest
+
+from closure.inputs import sigmf_frames, utc
+from experiments.prepare_pair import export
+from experiments.tables import archive
+from paper.timing import chart
+
+
+def test_tables_with_real_counts(tmp_path):
+    out = tmp_path / "tables.zip"
+    archive(out)
+    with ZipFile(out) as z:
+        assert z.testzip() is None
+
+        def get(key):
+            return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
+
+        assert len(get("directions")) == 16
+        assert len(get("timing")) == 144
+        assert sum(bool(r["lag_s"]) for r in get("timing")) == 48 + 41 + 15
+        assert sum(int(r["positive_lead_hit"]) for r in get("crests")) == 0
+        windows = get("windows")
+        assert len(windows) == 176
+        assert [sum(int(y[k]) for y in windows) for k in ("alert", "hit", "midpoint_hit")] == [
+            81,
+            28,
+            31,
+        ]
+        intensity = get("spacing")
+        assert len(intensity) == 11520
+        assert sum(r["same_hit"] != "" for r in intensity) == 1170
+        assert sum(r["final_hit"] != "" for r in intensity) == 1139
+    with pytest.raises(FileExistsError):
+        archive(out)
+    assert chart() == (Path(__file__).resolve().parents[1] / "docs/timing.svg").read_text()
+
+
+def test_sigmf_export_keeps_real_gaps(tmp_path):
+    # A non-contiguous day with a different gap on each receiver.
+    day = "2024-05-10"
+    raw = np.full((1440, 10, 600), complex(np.nan, np.nan), dtype=np.complex64)
+    raw[[0, 1, 10], 4] = 0.01 + 0.02j
+    raw[[1, 3], 9] = 0.03 - 0.01j
+    export(raw, day, tmp_path / "pair")
+    start = utc(day + "T00:00:00Z")
+    for name, idx, minutes in (("multiband", 4, [0, 1, 10]), ("single", 9, [1, 3])):
+        frames = list(sigmf_frames(tmp_path / "pair" / name, 60))
+        assert [(row[0] - start) // 60 for row in frames] == minutes
+        assert np.allclose(np.stack([row[-1] for row in frames]), raw[minutes, idx])

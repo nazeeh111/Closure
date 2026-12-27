@@ -70,21 +70,42 @@ The [third study](../experiments/BANDS.md) holds out one column of multichannel 
 
 The [fourth study](../experiments/POWER.md) uses the same multichannel files. The power analysis takes the first 20 seconds of each minute, predicts the spacing and verifies both the current and a later spectrum. The repeated-time and spacing cutoff sensitivity checks are part of `--part stations`. The [injected polarization bench](polarization.md) and the exploratory cross-receiver spacing comparison are part of `--part hardware` because both use the W2NAF day archives. The [additional controls](../experiments/sensitivity.py) use the fourth register after reveal.
 
+## Try the receiver tools on real recordings
+
+After downloading the storm files, convert the two overlapping 10 MHz streams into separate QuartzLab bundles. To download just this archive group, start with `python -m experiments.data storm`. The conversion preserves the sample indices and UTC gaps of all complete minutes. Keep the raw bundles local.
+
+```sh
+python -m experiments.prepare_pair 2024-05-10 work/pair
+closure pair work/pair/multiband work/pair/single --out work/field-clock.json
+python -m experiments.replication redact practice work/pair/multiband work/power.json
+python -m experiments.replication issue work/power.json work/spacing.json
+```
+
+The last command prints a filename followed by a digest. In this practice run only, the same person can operate both sides. Substitute the printed digest for `ISSUED_DIGEST`.
+
+```sh
+python -m experiments.replication score work/spacing.json work/pair/multiband \
+  work/check.json --sha256 ISSUED_DIGEST
+```
+
+The May 10 practice run returned 187 hits on 331 matched same-window comparisons, and 70 on 314 later comparisons. It is a demonstration on previously examined data. Both outcomes say `no prediction` because the [prospective hypotheses](../experiments/REPLICATION.md) concern other recordings. The field clock fit learns a slope from an early part of this day. The registered clock study instead uses the slope predicted in April.
+
 ## Rebuild displays without the archives
 
 ```sh
+python -m experiments.tables observations.zip
 python -m experiments.view work/observatory.html
 closure demo work/my-array
 closure design examples/phase.json --sites 3 --out work/my-design.json
 ```
 
-Open the HTML files directly. The data, scripts, style and font are embedded. There is no background upload. The replay's Hide button is a viewing aid only. The target readings are present in the document.
+The [CSV guide](tables.md) explains the columns and the missing values. To rebuild the project overview plot, run `python paper/timing.py` from the checkout. Open the HTML files directly. The data, scripts, style and font are embedded. There is no background upload. The replay's Hide button is a viewing aid only. The target readings are present in the document.
 
 For a complete packet replay, follow [the field instructions](field.md). With the training and reveal files in place, reduce all five registered 10 MHz paths to 120 one-minute observations each. An arbitrary independent clock per site gives zero independent contrasts. That negative result is a useful end-to-end calibration check.
 
 ## Rebuild the research note
 
-The [six-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The published render used ReportLab 4.4.10.
+The [seven-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The published render used ReportLab 4.4.10.
 
 ```sh
 python -m pip install 'reportlab==4.4.10'

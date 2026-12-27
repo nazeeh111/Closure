@@ -103,7 +103,7 @@ class Paper:
         self.line(X, 745, R, 745)
         self.text(X, 762, "github.com/nazeeh111/Closure", 9, REG, BLUE, href=URL)
         self.text(R - 98, 762, "27 DEC 2026", 8.2, BOLD, GRAY, "right")
-        self.text(R, 762, f"{self.p:02}   /   06", 9.2, BOLD, INK, "right")
+        self.text(R, 762, f"{self.p:02}   /   07", 9.2, BOLD, INK, "right")
 
     def section(self, y, s):
         self.text(X, y, s, 14.4, BOLD)
@@ -595,9 +595,93 @@ def comparison(p):
     )
 
 
+def intensity(p):
+    p.start(
+        "06   /   An intensity measurement",
+        "What survives when phase is lost?",
+        "Two components can make the received power rise and fall at their frequency "
+        "difference. We used that oscillation to predict the spacing of two spectral peaks.",
+    )
+    score = load("power-scores")
+    forecasts = load("power-forecast")["predictions"]
+    p.section(181, "Ohio at 3.33 MHz on 26 July 2024")
+    p.para(
+        202,
+        "For each minute, the predictor saw only the power in seconds 0–20. "
+        "We published its estimates before calculating either comparison spectrum. "
+        "We could score a candidate only when the complex voltage showed two strong peaks. "
+        "The left plot checks the same 20 seconds. The right plot checks seconds 40–60.",
+        bottom=249,
+    )
+    case = score["N8GA"]["3.33"]
+    for column, name in enumerate(("same", "later")):
+        raw = case[name]
+        x0 = X + column * 270
+        p.text(x0, 275, "Same window" if column == 0 else "Final window", 11.5, BOLD)
+        p.text(x0 + 248, 275, f"{raw['hits']} / {raw['paired']} hits", 10.4, BOLD, BLUE, "right")
+
+        def plot(u, i=column):
+            return 0.0 + X + i * 270 + 32 + 204 * math.log(u / 0.12) / math.log(4.4 / 0.12)
+
+        def level(v):
+            return 410 - 117 * math.log(v / 0.12) / math.log(4.4 / 0.12)
+
+        for v in (0.15, 0.3, 0.6, 1.2, 2.4, 4):
+            p.line(plot(v), 293, plot(v), 410, GRID, 0.5)
+            p.line(plot(0.12), level(v), plot(4.4), level(v), GRID, 0.5)
+            p.text(plot(v), 424, v, 8.4, REG, GRAY, "middle")
+            p.text(x0 + 25, level(v) + 2.5, v, 8.4, REG, GRAY, "right")
+        p.line(plot(0.12), 410, plot(4.4), 293, INK, 0.8, [3, 2])
+        hits = matched = 0
+        for pred, y in zip(forecasts["N8GA"]["3.33"], case["labels"], strict=True):
+            if "difference_hz" not in (pred or {}) or not (y and y[column]):
+                continue
+            a, b = pred["difference_hz"], y[column][0]
+            good = abs(a - b) <= 0.0375 + 1e-12
+            matched += 1
+            hits += good
+            p.dot(plot(a), level(b), 1.64, BLUE if good else "#9ca4b0")
+        assert (hits, matched) == (raw["hits"], raw["paired"])
+    p.para(
+        447,
+        "Horizontal axis, predicted spacing in Hz. Vertical axis, measured spacing in Hz. "
+        "Both use logarithmic scales. Dots within 0.0375 Hz are blue. The dashed diagonal "
+        "marks exact agreement. The best constant chosen after reveal had 53 and 57 hits.",
+        size=9.3,
+        leading=12.5,
+        color=GRAY,
+        bottom=477,
+    )
+    p.section(508, "A useful signal in a selected subset")
+    series = [q for site in score.values() for q in site.values()]
+    issued = sum(q["same"]["issued"] for q in series)
+    matched = sum(q["same"]["paired"] for q in series)
+    p.para(
+        529,
+        f"Of {issued:,} candidates at two sites and four frequencies, {matched:,} "
+        "had a same-window comparison. All six sufficiently supported combinations beat "
+        "a constant and a shifted control by at least ten percentage points. Only one passed "
+        "the later test. In Ohio an hour-specific constant chosen after reveal scored 95 later "
+        "hits, more than the 85 shown above.",
+        bottom=596,
+    )
+    p.para(
+        625,
+        "In a separate exploratory check at W2NAF on April 8, power in one stream "
+        "predicted spectral spacing in the other. For 324 minutes where both timing choices "
+        "could be scored, correcting the sample clock raised hits from 134 to 228. "
+        "Gain changes, transmitter modulation and interference can mimic the effect. "
+        "Power alone cannot assign a sign or a propagation mode.",
+        bottom=698,
+    )
+    p.link(
+        727, "Interactive comparison, including bands with too few measurements", SITE + "#spacing"
+    )
+
+
 def last(p):
     p.start(
-        "06   /   Replication",
+        "07   /   Replication",
         "A test another team can run",
         "A small group can test a physical distinction even when no individual receiver "
         "can recover the absolute signal. Archive the misses and every missing interval.",
@@ -630,9 +714,12 @@ def last(p):
         bottom=441,
     )
     links = [
-        ("Interactive plots and per-minute measurements", SITE),
         (
-            "Protocols and historical forecasts     /     predictions-001, 002 and 003",
+            "Prospective tests for 13 February 2027 and instructions for independent scorers",
+            URL + "/blob/predictions-005/experiments/REPLICATION.md",
+        ),
+        (
+            "Historical and prospective forecasts     /     predictions-001 through 005",
             URL + "/tags",
         ),
         ("Theory, source papers and exact acquisition instructions", URL + "/tree/v0.1.0/docs"),
@@ -659,7 +746,7 @@ def last(p):
 
 def build(path):
     note = Paper(path)
-    for section in (overview, method, timing, geometry, comparison, last):
+    for section in (overview, method, timing, geometry, comparison, intensity, last):
         section(note)
     note.c.save()
 

@@ -1,0 +1,13 @@
+# Reading Closure’s tables
+
+[Download the CSV archive](https://github.com/nazeeh111/Closure/releases/download/v0.1.0/Closure-0.1.0-observations.zip)
+
+These UTF-8 CSVs are derived measurements and model comparisons. A blank means no value was available. A zero is a value. Times are in UTC. In indicator columns 1 means yes and 0 means no. The recordings stay with their providers. See the [full evidence](https://github.com/nazeeh111/Closure/tree/v0.1.0/evidence), [attributions](https://github.com/nazeeh111/Closure/blob/v0.1.0/NOTICE.md) and [interpretation](https://github.com/nazeeh111/Closure/blob/v0.1.0/docs/results.md).
+
+- **timing.csv** has 144 half-hour centres. Plot lag in seconds against time separately for each day. Positive lag would mean looking later in the single-band W2NAF recording to match a given multiband time. Lines extend across the missing data. April 8 was used for development. The first four blocks of each day set the intercept. Compare the two predictions on the same remaining, supported blocks.
+- **crests.csv** has the four main Grape station holdouts. Negative measured lead means the peak had already occurred at the nominal issue time. A small absolute error does not establish a warning.
+- **windows.csv** contains all 176 blocks of the [separate all-day test](https://github.com/nazeeh111/Closure/blob/v0.1.0/experiments/PULSES.md). Forecast and target times are offsets in minutes after issue. The predicted and measured peaks still need to exceed the amplitude threshold to count as an alert or event. Midpoint hits use the same alerts.
+- **directions.csv** lists the 16 phase-equivalent fronts in the 56-minute example. The fraction locates the reflection point along each path. Cycle counts are relative to Ohio. Travel bearing is clockwise from geographic north. These alternatives fit three phase estimates. None is a unique determination of the wave.
+- **spacing.csv** has one row per scheduled minute per receiver and frequency, including unsupported rows. The prediction uses linear power in seconds 0–20. “Same” uses the complex spectrum in that window. “Final” uses seconds 40–60 of that minute. Only a resolved reference pair and a prediction together produce a hit indicator. The error tolerance is 0.0375 Hz. A candidate alone is not a two-line detection. [Study and controls](https://github.com/nazeeh111/Closure/blob/v0.1.0/docs/spacing.md).
+
+Recreate the ZIP with `python -m experiments.tables observations.zip` from a source checkout. It requires only Python’s standard library. The archive contains a copy of the project’s credits. Follow its provider links in [NOTICE.md in the repository](https://github.com/nazeeh111/Closure/blob/v0.1.0/NOTICE.md) for relative links.
