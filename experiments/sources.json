@@ -1,0 +1,266 @@
+{
+  "15MHz_GannonStorm_obs.csv": {
+    "blob": "5ea585120f332a088ce399fcac7405275fc059f8",
+    "bytes": 217363,
+    "path": "15MHz_GannonStorm_obs.csv",
+    "phase": "storm",
+    "ref": "b46789ab1d32159ad7c43dd82a3f6ecbe69a9a85",
+    "repo": "HamSCI/ke2ebi_hf_doppler_undergrad_thesis"
+  },
+  "2021-04-07T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv.bz2": {
+    "blob": "39ca6b14f86ebd7553b5dd746a7bf631d9c3cecd",
+    "bytes": 472268,
+    "path": "2021-04-07T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv.bz2",
+    "phase": "train",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2021-04-07T000000Z_N0000015_G1_FN20mp_FRQ_WWV10.csv.bz2": {
+    "blob": "b44bac32f1a21fa10dac49f950340f34c008fa48",
+    "bytes": 457293,
+    "path": "2021-04-07T000000Z_N0000015_G1_FN20mp_FRQ_WWV10.csv.bz2",
+    "phase": "reveal",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv.bz2": {
+    "blob": "dc6e9b8cecead9d75614e164a1437c7b823b2550",
+    "bytes": 511436,
+    "path": "tonga_data/2022-01-15T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv.bz2",
+    "phase": "train",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000008_S1_EN91fl_FRQ_WWV10.csv.bz2": {
+    "blob": "6359ada1e92e66a493b59f5cce8abf4f6fdca62b",
+    "bytes": 495744,
+    "path": "tonga_data/2022-01-15T000000Z_N0000008_S1_EN91fl_FRQ_WWV10.csv.bz2",
+    "phase": "train",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000014_G1_FN21ei_FRQ_WWV10.csv.bz2": {
+    "blob": "defcf9b99e5667f0f10da37257fbef70728cf2aa",
+    "bytes": 480128,
+    "path": "tonga_data/2022-01-15T000000Z_N0000014_G1_FN21ei_FRQ_WWV10.csv.bz2",
+    "phase": "reveal",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000022_G1_EN91he_FRQ_WWV10.csv.bz2": {
+    "blob": "1c79beb8a1c7029348a2406e36c3ee24a1883e7a",
+    "bytes": 464852,
+    "path": "tonga_data/2022-01-15T000000Z_N0000022_G1_EN91he_FRQ_WWV10.csv.bz2",
+    "phase": "reveal",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000030_G1_EM73sj_FRQ_WWV10.csv.bz2": {
+    "blob": "ba9853bc935dada453fbd8dc0bdcaf6cb9ba9b26",
+    "bytes": 495998,
+    "path": "tonga_data/2022-01-15T000000Z_N0000030_G1_EM73sj_FRQ_WWV10.csv.bz2",
+    "phase": "reveal",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "ACF_FWL_data__15.0MHz_2024-05-10_0-24.csv": {
+    "blob": "a8fa777df9cb7563af97746f99e37559669cc6ea",
+    "bytes": 58074,
+    "path": "ACF_FWL_data__15.0MHz_2024-05-10_0-24.csv",
+    "phase": "storm",
+    "ref": "b46789ab1d32159ad7c43dd82a3f6ecbe69a9a85",
+    "repo": "HamSCI/ke2ebi_hf_doppler_undergrad_thesis"
+  },
+  "ACF_FWL_data__15.0MHz_2024-05-11_0-24.csv": {
+    "blob": "9327041a0bde78fcb2dadd3a3ac5478128bc58dc",
+    "bytes": 59089,
+    "path": "ACF_FWL_data__15.0MHz_2024-05-11_0-24.csv",
+    "phase": "storm",
+    "ref": "b46789ab1d32159ad7c43dd82a3f6ecbe69a9a85",
+    "repo": "HamSCI/ke2ebi_hf_doppler_undergrad_thesis"
+  },
+  "OBS2024-04-08T00-00.zip": {
+    "blob": "ccf8c41b2c787b44ef345285dc9786b9c224afaa",
+    "bytes": 40317481,
+    "path": "data/psws_grapeDRF/OBS2024-04-08T00-00.zip",
+    "phase": "hardware",
+    "ref": "39f1fe733f0c5327c5d260680f7445c46582596c",
+    "repo": "HamSCI/HamSCI_DRF_Plot"
+  },
+  "OBS2024-05-10T00-00.zip": {
+    "blob": "20f324502ae427e353ac0fbb0e95450fbc4ff1ab",
+    "bytes": 38643358,
+    "path": "data/psws_grapeDRF/OBS2024-05-10T00-00.zip",
+    "phase": "storm",
+    "ref": "39f1fe733f0c5327c5d260680f7445c46582596c",
+    "repo": "HamSCI/HamSCI_DRF_Plot"
+  },
+  "OBS2024-05-11T00-00.zip": {
+    "blob": "31f586f9f5d129784dc9255a66bf49cff56a16bb",
+    "bytes": 32521859,
+    "path": "data/psws_grapeDRF/OBS2024-05-11T00-00.zip",
+    "phase": "storm",
+    "ref": "39f1fe733f0c5327c5d260680f7445c46582596c",
+    "repo": "HamSCI/HamSCI_DRF_Plot"
+  },
+  "W2NAF_May_2024_quiet_days(15MHz).csv": {
+    "blob": "1a97f50df1d31e7552cdc24b04d1410e3d20836d",
+    "bytes": 203833,
+    "path": "W2NAF_May_2024_quiet_days(15MHz).csv",
+    "phase": "storm",
+    "ref": "b46789ab1d32159ad7c43dd82a3f6ecbe69a9a85",
+    "repo": "HamSCI/ke2ebi_hf_doppler_undergrad_thesis"
+  },
+  "aa6bd_spline_tid.csv": {
+    "blob": "837fce94ba084c56a57bcd4bff830b43de5080d5",
+    "bytes": 6291,
+    "path": "examples/tid_event_20260119/aa6bd_spline_tid.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "aa6bd_tid_zoom_clean_prophet_preview.csv": {
+    "blob": "2eb2350105cf3a72c1d98e9c261910c9d3d33bfa",
+    "bytes": 5469,
+    "path": "examples/tid_event_20260119/aa6bd_tid_zoom_clean_prophet_preview.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "ac0g_nd_spline_tid.csv": {
+    "blob": "e73efdca109be1f443852c9155dd9ae01b3fc336",
+    "bytes": 6307,
+    "path": "examples/tid_event_20260119/ac0g_nd_spline_tid.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "ac0g_nd_tid_zoom_clean_prophet_preview.csv": {
+    "blob": "92a729ded0cd4ccfbc8b9c0bcfaa60b04feaf966",
+    "bytes": 5599,
+    "path": "examples/tid_event_20260119/ac0g_nd_tid_zoom_clean_prophet_preview.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "gnss_2023-03-16.csv": {
+    "blob": "2edb17762c2b89c00a26a46bb8be36d59eeb7c5d",
+    "bytes": 27163,
+    "path": "datasets/gnss/gnss_2023-03-16.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "gnss_2023-03-23.csv": {
+    "blob": "65fda09ee9c78ae35f51c886e382a9e560f36155",
+    "bytes": 27371,
+    "path": "datasets/gnss/gnss_2023-03-23.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "gnss_2023-03-24.csv": {
+    "blob": "5a435814ae7266c18095a14e2896dabb33510ffb",
+    "bytes": 25414,
+    "path": "datasets/gnss/gnss_2023-03-24.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "gnss_2023-04-16.csv": {
+    "blob": "5bc03a177540d3dbcc2dfd6fc339b37f1eec6c91",
+    "bytes": 26369,
+    "path": "datasets/gnss/gnss_2023-04-16.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "gnss_2023-04-23.csv": {
+    "blob": "8f7e1c2b9568da097fa6771fabcf4f9bd1f9cc79",
+    "bytes": 27216,
+    "path": "datasets/gnss/gnss_2023-04-23.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "gnss_2023-04-24.csv": {
+    "blob": "ee027ad292164fa8e283d5bc9203bbb800ea9bbc",
+    "bytes": 27217,
+    "path": "datasets/gnss/gnss_2023-04-24.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "n6rfm_spline_tid.csv": {
+    "blob": "fe81f3a08739a0525e9386db3ecf1274b669c7a3",
+    "bytes": 6302,
+    "path": "examples/tid_event_20260119/n6rfm_spline_tid.csv",
+    "phase": "reveal",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "n6rfm_tid_zoom_clean_prophet_preview.csv": {
+    "blob": "5db749f617ee70545a6569a553310f52ddaafba6",
+    "bytes": 5480,
+    "path": "examples/tid_event_20260119/n6rfm_tid_zoom_clean_prophet_preview.csv",
+    "phase": "reveal",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "oe_hfi_DB049_nearestfill_20220101_20230630.csv": {
+    "blob": "03d4072cde7375baccebcc2cdcc22d5a0b1cf7e0",
+    "bytes": 3931221,
+    "path": "datasets/DB049/oe_hfi_DB049_nearestfill_20220101_20230630.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "oe_hfi_EB040_nearestfill_20220101_20230630.csv": {
+    "blob": "3edbd306c88bbe41ab7430348dd1ca2a410d9d7f",
+    "bytes": 3931221,
+    "path": "datasets/EB040/oe_hfi_EB040_nearestfill_20220101_20230630.csv",
+    "phase": "reveal",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "oe_hfi_JR055_nearestfill_20220101_20230630.csv": {
+    "blob": "7911aaf516935d19a7092ce90a995abc216fc508",
+    "bytes": 3931221,
+    "path": "datasets/JR055/oe_hfi_JR055_nearestfill_20220101_20230630.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "oe_hfi_SO148_nearestfill_20220101_20230630.csv": {
+    "blob": "4ee654223c3662204b71aa30a3a25c1600d86cd0",
+    "bytes": 3931221,
+    "path": "datasets/SO148/oe_hfi_SO148_nearestfill_20220101_20230630.csv",
+    "phase": "transfer",
+    "ref": "72eb719ffc6449a7682d4c30ab261606ca3863dd",
+    "repo": "themelis/LSTIDs_forecasting"
+  },
+  "w2naf-20240510-runmag.log.bz2": {
+    "blob": "60ae584bda28d5d0b862318d895dbb1904d45218",
+    "bytes": 1028820,
+    "path": "data/psws_gmag/w2naf-20240510-runmag.log.bz2",
+    "phase": "storm",
+    "ref": "41dff8cbacc17f0c8e6cd91c4483e4a1aff08e17",
+    "repo": "HamSCI/mag_lab"
+  },
+  "w7lux_spline_tid.csv": {
+    "blob": "be1c22ebbf92f21e5afa95b71fae3f287ec89747",
+    "bytes": 6293,
+    "path": "examples/tid_event_20260119/w7lux_spline_tid.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  },
+  "w7lux_tid_zoom_clean_prophet_preview.csv": {
+    "blob": "c31bed73e43e06d10952be4fda3c5454baa79a0e",
+    "bytes": 5470,
+    "path": "examples/tid_event_20260119/w7lux_tid_zoom_clean_prophet_preview.csv",
+    "phase": "train",
+    "ref": "50be685413ba2d4d88272e2ce8fb9163533b3cb6",
+    "repo": "N6RFM/psws-drf-tid-tools"
+  }
+}
