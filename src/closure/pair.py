@@ -86,11 +86,11 @@ def compare(a, b, *, block=10):
         z.hz for i, z, _ in _aligned_frames(a, c, lag, slope) if i >= split and z.status == "ok"
     ]
     result["confirmed"] = len(test)
-    result["within_15_mhz"] = sum(abs(f - bias) <= 0.015 for f in test)
-    result["shifted_within_15_mhz"] = sum(abs(f - bias) <= 0.015 for f in control)
+    result["within_15_millihz"] = sum(abs(f - bias) <= 0.015 for f in test)
+    result["shifted_within_15_millihz"] = sum(abs(f - bias) <= 0.015 for f in control)
     if len(test) < 10:
         result["status"] = "insufficient test beats"
-    elif result["within_15_mhz"] > max(len(test) / 2, 2 * result["shifted_within_15_mhz"]):
+    elif result["within_15_millihz"] > max(len(test) / 2, 2 * result["shifted_within_15_millihz"]):
         result["status"] = "relative transfer supported"
     else:
         result["status"] = "beat transfer failed"

@@ -31,7 +31,7 @@ allow-direct-references = true
 packages = ["src/closure"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "paper", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md", "requirements-replay.txt"]
+include = ["src", "paper", "output/pdf/closure-research-note.pdf", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md", "requirements-replay.txt"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src", "."]

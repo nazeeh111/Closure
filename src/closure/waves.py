@@ -42,7 +42,7 @@ class Data:
 
 def prepare(plan, rows):
     grouped = defaultdict(dict)
-    keys = list(plan.paths)
+    keys = sorted(plan.paths)
     counts = Counter()
     support = Counter()
     for row in rows:

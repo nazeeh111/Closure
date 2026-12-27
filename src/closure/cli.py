@@ -12,7 +12,7 @@ import numpy as np
 
 from . import __version__
 from .demo import example, simulate
-from .inputs import drf_frames, grape, sigmf_frames, stream_frames, utc
+from .inputs import drf_frames, sigmf_frames, stream_frames, utc
 from .link import parse, server, submit
 from .network import Plan, collect, decode, encode, read
 from .radio import measure, polarized
@@ -45,6 +45,8 @@ def packets(a, plan):
     def packet(t, r):
         return plan.packet(a.path, t, r, a.timing_s)
 
+    if getattr(a, "grape_node", None) and not a.grape:
+        raise ValueError("--grape-node requires a Grape input")
     if a.other:
         if not a.sigmf or not a.jones or path["port"] != "+":
             raise ValueError(
@@ -77,9 +79,9 @@ def packets(a, plan):
     if path["port"] != "I" or a.jones:
         raise ValueError("polarization ports require a coherent, calibrated SigMF pair")
     if a.grape:
-        if path["beacon"] == "REF":
-            raise ValueError("a Grape skywave cannot certify a local reference")
-        for t, r in grape(a.grape, carrier, start=plan.start, stop=plan.stop, seconds=plan.seconds):
+        from .station import station_grape
+
+        for t, r in station_grape(a.grape, plan, a.path, a.grape_node):
             yield packet(t, r)
     elif a.sigmf:
         for t, rate, center, x in sigmf_frames(a.sigmf, plan.seconds):
@@ -151,6 +153,7 @@ def parser():
         "--timing-s", type=float, required=True, help="upper bound on absolute UTC error in seconds"
     )
     n.add_argument("--width", type=float, default=3.0, help="carrier search half-width in Hz")
+    n.add_argument("--grape-node", help="original node ID for a pseudonymous station label")
     n.add_argument("--other", type=Path, help="coherent orthogonal Y SigMF channel")
     n.add_argument("--jones", type=Path, help="2-by-2 calibrated complex response")
     n.add_argument("--channel", type=int, help="zero-based DRF subchannel")

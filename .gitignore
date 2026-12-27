@@ -15,3 +15,5 @@ __pycache__/
 *.bz2
 *.sqlite*
 /pytest-cache-files-*/
+
+/tmp/pdfs/

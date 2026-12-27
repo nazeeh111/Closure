@@ -73,3 +73,12 @@ closure design examples/phase.json --sites 3 --out work/my-design.json
 Open the HTML files directly. The data, scripts, style and font are embedded. There is no background upload. The replay's Hide button is a viewing aid only. The target readings are present in the document.
 
 For a complete packet replay, follow [the field instructions](field.md). With the training and reveal files in place, reduce all five registered 10 MHz paths to 120 one-minute observations each. An arbitrary independent clock per site gives zero independent contrasts. That negative result is a useful end-to-end calibration check.
+
+## Rebuild the research note
+
+The [six-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The published render used ReportLab 4.4.10.
+
+```sh
+python -m pip install 'reportlab==4.4.10'
+python paper/report.py work/research-note.pdf
+```

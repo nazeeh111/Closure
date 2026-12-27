@@ -7,6 +7,7 @@ import math
 import re
 import sqlite3
 from contextlib import contextmanager
+from copy import deepcopy
 from dataclasses import asdict
 from hashlib import sha256
 from pathlib import Path
@@ -72,6 +73,7 @@ class Plan:
         exact(obj, "format id start_utc seconds epochs origin paths search")
         if obj["format"] != FORMAT:
             raise ValueError("unsupported plan version")
+        obj = deepcopy(obj)
         name(obj["id"])
         self.start = utc(obj["start_utc"])
         self.seconds = obj["seconds"]
@@ -136,8 +138,13 @@ class Plan:
                 raise ValueError("duplicate candidate")
         if math.prod(len(v) for v in self.search.values()) > 20000:
             raise ValueError("search grid too large")
-        self.obj = obj
+        self._obj = obj
         self.digest = sha256(encode(obj).encode()).hexdigest()
+
+    @property
+    def obj(self):
+        """A draft the operator can edit without changing this plan's digest or roster."""
+        return deepcopy(self._obj)
 
     @classmethod
     def load(cls, path):

@@ -30,14 +30,18 @@ $$
 y=G\theta+Nb+\epsilon,\qquad \operatorname{Cov}(\epsilon)=C\succ0.
 $$
 
+Here $y$ collects measured rates, $G$ predicts the sky contribution from parameters $\theta$, $N$ maps clock errors $b$ to measurements, and $\epsilon$ is the remaining noise. The positive definite matrix $C$ records noise variances and correlations. The superscript $T$ means transpose.
+
 For fractional clocks each row of $N$ contains a receiver-clock $+1$ and a transmitter-carrier $-1$. The unknowns are signed clock errors in rate units. A local reference has no transmitter or sky term and assumes an independently characterized source. A common additive Hz error within a receiver adds a column proportional to $10^7/f_e$. A different tuner may require its own column. The sky is unrestricted until the operator declares $G$.
 
-Let $W$ be inverse Cholesky whitening and $U_0$ an orthonormal basis for the orthogonal complement of the columns of $WN$. With $Q=U_0^T W$,
+To put the residuals on a common noise scale, let $W$ be the inverse of the lower Cholesky factor of $C$ and $U_0$ an orthonormal basis for the orthogonal complement of the columns of $WN$. With $Q=U_0^T W$,
 
 $$
 QN=0,\qquad QCQ^T=I,\qquad
 \min_b\|W(y-G\theta-Nb)\|^2=\|Q(y-G\theta)\|^2.
 $$
+
+**Meaning.** Each row of $Q$ is a weighted sum of links. Clock errors cancel in these sums. Under the declared noise model, each sum has unit variance and the sums are mutually uncorrelated. Removing the clock terms therefore loses no information about how well a wave fits once the clocks are free to vary.
 
 **Proof.** The best nuisance fit is the Euclidean projection of the whitened residual onto the column space of $WN$. Its unexplained part is the orthogonal projection onto $U_0$. Multiplication by $U_0^T$ preserves lengths in that subspace. The other identities follow by orthogonality and whitening. This also explains why overlapping hand-formed differences cannot all be counted as independent data. Compare [Blackburn et al. on closure statistics](https://arxiv.org/abs/1910.02062).
 
@@ -51,7 +55,7 @@ $$
 
 cancels arbitrary fractional receiver and transmitter errors. It need not cancel an additive IF error on different bands. Running separate unmapped receivers fails this test. No increase in the number of one-beacon stations can restore a missing cycle when their errors are independent and unconstrained.
 
-Stack the projected epochs without filling gaps. For $H=\operatorname{stack}_t Q_tG_t$, a linear functional $\ell^T\theta$ is identifiable exactly when $\ell$ is perpendicular to $\ker H$. If not, adding a null vector alters the requested quantity without changing the data. The reported minimum-norm representative has covariance $H^+(H^+)^T$ on the identifiable subspace under the stated model. A zero in a null direction is not zero uncertainty. The implementation normalizes nuisance columns, uses a relative singular-value cutoff of $10^{-10}$, and compares projected wave amplitudes against a pre-projection scale to suppress roundoff.
+Stack the projected epochs without filling gaps. For $H=\operatorname{stack}_t Q_tG_t$, a linear functional $\ell^T\theta$ is identifiable exactly when $\ell$ is perpendicular to $\ker H$. If not, adding a null vector alters the requested quantity without changing the data. Here $\ker H$ is the set of parameter changes that leave every fitted combination unchanged. A superscript $+$ denotes the Moore–Penrose pseudoinverse, which chooses the shortest solution when several agree. The reported minimum-norm representative has covariance $H^+(H^+)^T$ on the identifiable subspace under the stated model. A zero in a null direction is not zero uncertainty. The implementation normalizes nuisance columns, uses a relative singular-value cutoff of $10^{-10}$, and compares projected wave amplitudes against a pre-projection scale to suppress roundoff.
 
 [Contrast.witness](../src/closure/inverse.py) constructs the nuisance change needed to make one proposed sky look like another. If $d=g_1-g_2$ and $WN\hat b$ is the projection of $Wd$, the residual distance is $\|Qd\|$. A zero distance proves equivalence for the specified observation set. A nonzero distance is a measure of separability under the noise model. The command line gives a witness on a well-connected observed epoch. Identifiability over the entire run uses every retained epoch.
 
@@ -74,7 +78,7 @@ The real and imaginary parts form two columns of $G$, with path gain and radial 
 
 The solver profiles two amplitudes per grid point. It separately selects a grid point from the first two thirds of the schedule and evaluates the fixed coefficients on the last third. At least eight early and four late usable epochs, two full periods of span, rank two and nonzero energy are required. A candidate must reduce weighted misfit at least 20% versus the common and zero models both in the full fit and in the temporal comparison. This screening rule is not a false-alarm probability. The late comparison and full fit need not select identical parameters. Serial correlation, a large search, incomplete alternatives and uncertain hardware can make the winning parameters misleading.
 
-**Acquisition.** For fixed alternatives $i,j$, let $F(S)=\|Q_S(g_i-g_j)\|^2/2$. This is the equal-covariance Gaussian KL distance after nuisance elimination. For action $A$ compute $F(S\cup A)-F(S)$, including all new nuisance parameters and cross-covariances. Reprojecting matters. For instance, the first new beacon measurement can add a new unknown and zero information, while the same beacon at two sites closes a cycle. Rank actions by the minimum pairwise increment times availability divided by cost. The library accepts arbitrary covariance and candidate bundles. The field solver uses independent working variances, unit availability and six future epochs at the most connected roster, with up to 60 pairs per added channel family. It assumes proposed reference hardware can actually be supplied. Treat the recommendation as conditional on the candidates and model set. See [goal-oriented design](https://doi.org/10.1137/21M1466542) and [model discrepancy in experimental design](https://doi.org/10.1016/j.jcp.2025.114469).
+**Acquisition.** For fixed alternatives $i,j$, let $F(S)=\|Q_S(g_i-g_j)\|^2/2$. This is the expected log likelihood ratio in natural units (the Gaussian Kullback–Leibler divergence for equal covariance) after nuisance elimination. For action $A$ compute $F(S\cup A)-F(S)$, including all new nuisance parameters and cross-covariances. Reprojecting matters. For instance, the first new beacon measurement can add a new unknown and zero information, while the same beacon at two sites closes a cycle. Rank actions by the minimum pairwise increment times availability divided by cost. The library accepts arbitrary covariance and candidate bundles. The field solver uses independent working variances, unit availability and six future epochs at the most connected roster, with up to 60 pairs per added channel family. It assumes proposed reference hardware can actually be supplied. Treat the recommendation as conditional on the candidates and model set. See [goal-oriented design](https://doi.org/10.1137/21M1466542) and [model discrepancy in experimental design](https://doi.org/10.1016/j.jcp.2025.114469).
 
 ## 4. Exactly equal wavefronts
 

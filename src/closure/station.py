@@ -1,0 +1,72 @@
+"""Field checks applied before the fixed archive reducers see a volunteer recording."""
+
+from __future__ import annotations
+
+import bz2
+import csv
+import gzip
+import re
+
+from .inputs import grape, utc
+
+
+def _check_header(row, path, source):
+    """Read only identifiers needed for the check. Never forward site metadata."""
+    if len(row) < 5:
+        raise ValueError("incomplete Grape station header")
+    if row[2] != source:
+        raise ValueError("Grape node mismatch. Use --grape-node for a local pseudonym mapping")
+    # Some early PSWS headers truncate the sixth character of the locator.
+    grid = row[3].upper()
+    planned = path["grid"].upper()
+    if len(grid) < 4 or not (grid.startswith(planned) or planned.startswith(grid)):
+        raise ValueError("Grape locator does not match plan")
+    beacon = re.fullmatch(r"(WWV|CHU)(\d+(?:\.\d+)?)", row[-1].upper().replace(" ", ""))
+    if not beacon or beacon[1] != path["beacon"] or float(beacon[2]) * 1e6 != path["carrier_hz"]:
+        raise ValueError("unknown or mismatched Grape beacon")
+    return utc(row[1]) // 86400
+
+
+def station_grape(file, plan, key, source=None):
+    """Reduce only covered scheduled epochs. A mistimed file cannot fill in an outage."""
+    path = plan.paths[key]
+    if path["beacon"] == "REF":
+        raise ValueError("a Grape skywave cannot certify a local reference")
+    opener = {".bz2": bz2.open, ".gz": gzip.open}.get(file.suffix, open)
+    day = first = last = None
+    header = False
+    with opener(file, "rt", encoding="utf-8-sig", newline="") as fp:
+        for fields in csv.reader(fp):
+            row = [s.strip() for s in fields]
+            if not row or not row[0]:
+                continue
+            if row[0].startswith("#"):
+                if row[0] == "#" and len(row) > 1 and row[1].endswith("Z"):
+                    if day is not None or header:
+                        raise ValueError("multiple Grape station headers")
+                    day = _check_header(row, path, source or path["station"])
+                continue
+            if not header:
+                if row[:3] != ["UTC", "Freq", "Vpk"]:
+                    raise ValueError("expected Grape UTC,Freq,Vpk")
+                header = True
+                continue
+            t = utc(row[0])
+            if day is not None and t // 86400 != day:
+                raise ValueError("Grape row outside the declared UTC day")
+            if plan.start <= t < plan.stop:
+                frame = (t - plan.start) // plan.seconds
+                if first is None:
+                    first = frame
+                last = frame
+    if day is None and source:
+        raise ValueError("missing station header for --grape-node")
+    if first is None or last is None:
+        raise ValueError("no Grape timestamps overlap the schedule")
+    yield from grape(
+        file,
+        path["carrier_hz"],
+        start=plan.start + first * plan.seconds,
+        stop=plan.start + (last + 1) * plan.seconds,
+        seconds=plan.seconds,
+    )

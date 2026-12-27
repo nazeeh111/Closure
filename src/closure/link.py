@@ -34,13 +34,9 @@ def handler(plan, path):
             self.wfile.write(b)
 
         def do_POST(self):
-            if (
-                self.path != "/v1/packets"
-                or self.headers.get_content_type() != "application/x-ndjson"
-                or "Origin" in self.headers
-                or "Transfer-Encoding" in self.headers
-            ):
-                self.respond(400, {"error": "expected local NDJSON upload"})
+            # Never interpret unbounded or chunked bodies on this length-framed endpoint.
+            if "Transfer-Encoding" in self.headers:
+                self.respond(400, {"error": "expected length-framed request"})
                 return
             try:
                 lengths = self.headers.get_all("Content-Length", [])
@@ -50,6 +46,15 @@ def handler(plan, path):
                 body = self.rfile.read(length)
                 if len(body) != length:
                     raise ValueError("truncated upload")
+                # Drain a valid-sized request before closing. Clients can send headers
+                # and body separately and need to receive the rejection reliably.
+                if (
+                    self.path != "/v1/packets"
+                    or self.headers.get_content_type() != "application/x-ndjson"
+                    or "Origin" in self.headers
+                ):
+                    self.respond(400, {"error": "expected local NDJSON upload"})
+                    return
                 receipt = collect(path, plan, parse(body.decode("utf-8")))
             except (KeyError, ValueError, TypeError, RecursionError, OverflowError):
                 self.respond(400, {"error": "invalid or conflicting batch"})
@@ -73,6 +78,8 @@ def submit(port, plan, body):
     if len(data) > LIMIT:
         raise ValueError("split batches larger than 4 MB")
     rows = list(parse(body))
+    if not rows:
+        raise ValueError("no packets to submit")
     for row in rows:
         plan.validate(row)
     c = HTTPConnection("127.0.0.1", port, timeout=15)
@@ -84,8 +91,14 @@ def submit(port, plan, body):
         receipt = decode(response.read(8192))
         if (
             response.status != 200
+            or not isinstance(receipt, dict)
             or receipt.get("plan") != plan.digest
-            or receipt.get("added", -1) + receipt.get("duplicates", -1) != len(rows)
+            or any(
+                type(receipt.get(k)) is not int or receipt[k] < 0
+                for k in ("added", "duplicates", "total")
+            )
+            or receipt["total"] < receipt["added"]
+            or receipt["added"] + receipt["duplicates"] != len(rows)
         ):
             raise ValueError("no valid receipt, check the collector before retrying")
         return receipt

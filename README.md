@@ -4,7 +4,7 @@
 
 Closure is an open-source, receive-only HF observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Read the results](docs/results.md) · [Download the software](https://github.com/nazeeh111/Closure/releases)
+[Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Research note (PDF)](output/pdf/closure-research-note.pdf) · [All results](docs/results.md) · [Download the software](https://github.com/nazeeh111/Closure/releases)
 
 ## Try the measurement
 
