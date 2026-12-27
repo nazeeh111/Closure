@@ -15,8 +15,11 @@ from . import (
     forecast,
     fringes,
     hardware,
+    power,
+    powerpair,
     pulses,
     score,
+    sensitivity,
     view,
 )
 from .data import EVIDENCE, RAW, digest, source
@@ -60,7 +63,7 @@ def fetch(phase, args):
 
 
 def check_commits():
-    for file in ("commitment.sha256", "external.sha256", "band.sha256"):
+    for file in ("commitment.sha256", "external.sha256", "band.sha256", "power.sha256"):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
             if digest(EVIDENCE / name.split("/")[-1]) != expected:
@@ -106,12 +109,23 @@ def replay(args):
                 EVIDENCE / "band-forecast.json", (EVIDENCE / "band.sha256").read_text().split()[0]
             ),
         )
+    if args.part in ("all", "power"):
+        if not args.offline and args.part == "power":
+            bands.fetch(args.gh)
+        check("power-forecast", power.issue())
+        check(
+            "power-scores",
+            power.reveal(
+                EVIDENCE / "power-forecast.json", (EVIDENCE / "power.sha256").read_text().split()[0]
+            ),
+        )
+        check("sensitivity", sensitivity.collect())
     if args.part in ("all", "hardware"):
         fetch("hardware", args)
         fetch("storm", args)
         if args.part != "all":
             fetch("transfer", args)
-        results = {}
+        results, pairs = {}, {}
         for d in ("2024-04-08", "2024-05-10", "2024-05-11"):
             phase = "hardware" if d == "2024-04-08" else "storm"
             x = streams(d, phase)
@@ -119,15 +133,19 @@ def replay(args):
             r.update(day=d, sha256=digest(source("OBS" + d, allowed={phase})))
             check(d, r)
             results[d] = fringes.day(x, r)
+            pairs[d] = powerpair.on_day(x, r)
             del x
         check("fringes", results)
+        check("power-pair", pairs)
         check("context", context.collect())
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
-        "--part", choices=["all", "stations", "external", "hardware", "bands"], default="all"
+        "--part",
+        choices=["all", "stations", "external", "hardware", "bands", "power"],
+        default="all",
     )
     g = p.add_mutually_exclusive_group()
     g.add_argument(

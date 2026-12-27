@@ -55,7 +55,26 @@ closure node plan.json flint-WWV --stream cf32_le --rate 10 \
 
 **Pair calibration.** Run `closure pair reference.sigmf-meta second.sigmf-meta --out pair.json` on recordings of the same signal with minute-aligned UTC, identical tune and 10 complex samples/s for two hours to one day. A useful input has shared, time-variable fading. Avoid strong clipping. The first third estimates the lag line and beat. The remaining blocks test them with a seven-minute displacement control. The diagnostic requires support, not just a fit. Positive beat means the second receiver reads higher. The time prediction samples B at A's time plus the fitted lag. Keep the original files. Do not apply the correction to another device, carrier, reboot or unrelated path. The field algorithm and the [registered April-to-May experiment](../experiments/PROTOCOL.md) have different splits.
 
-**Polarization.** Calibrate relative orientation, complex gain, cable delays and leakage using independent known states in a controlled receive chain. Provide `closure.radio.calibrate` with two 2×N complex matrices, known input then measured output. Use multiple independent states and check held states before and after collection. Reject ill-conditioned fits or an environment-dependent calibration. JSON represents the measured forward Jones matrix as `{"jones":[["1+0j","0j"],["0j","1+0j"]]}` for an ideal test only. A positive-port path and a matching negative-port path must share the tuned band, station and clock. Then run
+### Recover spacing without retaining phase
+
+```sh
+closure fringe --sigmf capture.sigmf-meta --out fringes.ndjson
+closure fringe --power levels.ndjson --out power-only.ndjson
+```
+
+These are two alternative inputs. From complex samples, the first command immediately takes squared magnitude. In the second, each line is a JSON object with `utc` (first sample, whole UTC second ending Z), integer `rate_hz` (7–50,000) and `power` (exactly 20 seconds of nonnegative linear power relative to full scale, in order). For example, 10 samples/s means 200 values per line. No decibels, signed voltages or automatic rescaling of each window. Use `--power -` to read stdin. Exclude a lost frame and restart with the actual UTC. Any power at least 0.999 squared is treated as possible clipping.
+
+The output `difference_hz` is a candidate spacing, even in a frame with only one signal or noise. A `strong` flag means one harmonic explained a substantial fraction of the power fluctuations under the [specified checks](../experiments/POWER.md). The power ratio requires two stationary components, negligible background and a linear receiver. In the field, retain a separate coherent receiver for verification. Do not send these unsigned estimates as Doppler packets. [Evidence and limits](spacing.md).
+
+### Calibrate two coherent polarization channels
+
+Calibrate relative orientation, complex gain, cable delays and leakage using independent known states in a controlled receive chain. Start with the [calibration format](../examples/response.json) and [two-port plan](../examples/polarization.json). Both are synthetic examples. Replace the carrier and complex entries with your own measurements. In each section the two rows are the orthogonal components and each column is a known state. `fit` trains the receiver response. `check` uses distinct states reserved for verification. Each section includes what you applied (`ideal`) and what you received (`measured`), in the same phase convention. Supply independently measured states. A file cannot prove their independence.
+
+```sh
+closure calibrate examples/response.json --max-error 0.03 --out calibrated.json
+```
+
+Choose the tolerance before testing. The example 0.03 sets a 3% upper bound on the relative fit residual and each reconstructed verification state’s relative voltage error. Use a tighter limit when needed to bound leakage into a weak port. The output records the carrier, input digest, fitted response and check errors. The station rejects a supplied calibration tagged for another frequency. Use multiple independent states and check held states before and after collection. Reject ill-conditioned fits or an environment-dependent calibration. JSON represents the measured forward Jones matrix as `{"jones":[["1+0j","0j"],["0j","1+0j"]]}` for an ideal test only. A positive-port path and a matching negative-port path must share the tuned band, station and clock. Then run
 
 ```sh
 closure node plan.json plus --sigmf x.sigmf-meta --other y.sigmf-meta \

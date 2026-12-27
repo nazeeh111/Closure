@@ -6,6 +6,7 @@ import argparse
 import json
 import sqlite3
 import sys
+from contextlib import nullcontext
 from pathlib import Path
 
 import numpy as np
@@ -62,7 +63,10 @@ def packets(a, plan):
         ]
         if len(keys) != 1 or a.sigmf.resolve() == a.other.resolve():
             raise ValueError("need one matching minus path and two distinct input streams")
-        J = np.asarray(decode(a.jones.read_text())["jones"], dtype=complex)
+        response = decode(a.jones.read_text())
+        if response.get("carrier_hz", carrier) != carrier:
+            raise ValueError("polarization calibration is for a different frequency")
+        J = np.asarray(response["jones"], dtype=complex)
         for x, y in zip(
             sigmf_frames(a.sigmf, plan.seconds), sigmf_frames(a.other, plan.seconds), strict=True
         ):
@@ -129,6 +133,24 @@ def parser():
     pair.add_argument("reference", type=Path)
     pair.add_argument("other", type=Path)
     pair.add_argument("--out", type=Path)
+
+    polar = cmds.add_parser(
+        "calibrate", help="fit a paired receiver and check held polarization states"
+    )
+    polar.add_argument(
+        "states", type=Path, help="known and recorded fields in a calibration JSON file"
+    )
+    polar.add_argument(
+        "--max-error", type=float, required=True, help="chosen relative error ceiling"
+    )
+    polar.add_argument("--out", type=Path, required=True)
+    fringe = cmds.add_parser(
+        "fringe", help="estimate an unsigned frequency spacing from power alone"
+    )
+    field = fringe.add_mutually_exclusive_group(required=True)
+    field.add_argument("--sigmf", type=Path, help="take squared magnitude of a QuartzLab recording")
+    field.add_argument("--power", type=Path, help="20-second linear power records in NDJSON, or -")
+    fringe.add_argument("--out", type=Path, help="new NDJSON file, defaults to stdout")
 
     def task(key, help_text, db=False):
         c = cmds.add_parser(key, help=help_text)
@@ -231,6 +253,27 @@ def run(args):
         else:
             print(dump(report), end="")
         return
+    if args.cmd == "calibrate":
+        from .diagnostics import fit_response
+
+        result = fit_response(args.states.read_bytes(), args.max_error)
+        save(args.out, dump(result))
+        print(
+            encode({"calibration": str(args.out), "worst_check_error": max(result["check_errors"])})
+        )
+        return
+    if args.cmd == "fringe":
+        from .diagnostics import fringe_packets
+
+        source = (
+            args.power.open(encoding="utf-8")
+            if args.power and str(args.power) != "-"
+            else nullcontext(sys.stdin)
+        )
+        with source as f, args.out.open("x") if args.out else nullcontext(sys.stdout) as out:
+            for result in fringe_packets(sigmf=args.sigmf, power=f):
+                print(encode(result), file=out, flush=True)
+        return
     plan = Plan.load(args.plan)
     if args.cmd == "check":
         print(encode({"id": plan.obj["id"], "paths": list(plan.paths), "sha256": plan.digest}))
@@ -302,6 +345,7 @@ def main(argv=None):
         sqlite3.Error,
         ImportError,
         OverflowError,
+        np.linalg.LinAlgError,
     ) as e:
         p.error(str(e))
     except KeyboardInterrupt:

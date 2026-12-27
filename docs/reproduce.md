@@ -21,9 +21,11 @@ Run all experiment commands **from the source tree**. The installed wheel suppli
 git show predictions-001:evidence/commitment.sha256
 git show predictions-002:evidence/external.sha256
 git show predictions-003:evidence/band.sha256
+git show predictions-004:evidence/power.sha256
 shasum -a 256 -c evidence/commitment.sha256
 shasum -a 256 -c evidence/external.sha256
 shasum -a 256 -c evidence/band.sha256
+shasum -a 256 -c evidence/power.sha256
 ```
 
 The method digests in the receipts refer to the exact committed bytes, including line endings. Use a checkout that preserves LF. Check out a numbered tag to inspect the original issue-only view. Source archives downloaded without Git do not contain tag history. SHA-256 establishes byte identity with a separately observed commitment. Independently published timestamps are needed to establish order, and no file can prove that no prior knowledge existed.
@@ -38,7 +40,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 ## Rehearse an issue and reveal
@@ -61,6 +63,8 @@ python -m experiments.pulses score work/my-pulse-scores.json \
 The examples above verify the published bytes. To test a new study use the receipt and SHA-256 you separately published, with a new study ID. Do not edit a registered forecast to accommodate the observations.
 
 The [third study](../experiments/BANDS.md) holds out one column of multichannel recordings. It uses a code-level split instead of separate files. Anyone with access to the original HDF5 files can read all the columns. To run it in isolation use `python -m experiments.reproduce --part bands`.
+
+The [fourth study](../experiments/POWER.md) uses the same multichannel files. The power analysis takes the first 20 seconds of each minute, predicts the spacing and verifies both the current and a later spectrum. The exploratory cross-receiver spacing comparison is part of `--part hardware` because it uses the W2NAF day archives. The [additional controls](../experiments/sensitivity.py) use the fourth register after reveal.
 
 ## Rebuild displays without the archives
 

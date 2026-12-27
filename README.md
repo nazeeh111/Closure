@@ -12,7 +12,9 @@ Open the replay, select **May 11**, and move the time slider. The model continue
 
 The most convincing result so far is a **relative clock correction**. Two overlapping 10 MHz streams exhibited a lag change of about 12 seconds per day. On May 10 and 11, 2024, 681 of 789 eligible minutes with split carrier peaks still yielded a confirmed differential beat near the predicted offset. Only one matched minute in the shifted control did.
 
-The station forecasts also failed an important test. Across 176 future windows, 28 of 81 alerts timed a peak within five minutes, compared with 31 for a fixed midpoint on those alerts. **Research instrument. No validated TID warning service or unique atmospheric discovery.** No newly installed receiver network is claimed.
+We also tested a measurement that needs only signal power. On all six site–frequency combinations with enough two-peak spectra, power oscillations recovered the frequency spacing more often than both controls. Only 1,170 of 11,442 candidates had a qualifying comparison. Just one combination passed a short persistence test. [Inspect the results, rival explanations and replication target](docs/spacing.md).
+
+The station forecasts failed an important test. Across 176 future windows, 28 of 81 alerts timed a peak within five minutes, compared with 31 for a fixed midpoint on those alerts. **Research instrument. No validated TID warning service or unique atmospheric discovery.** No newly installed receiver network is claimed.
 
 ## Run a five-station experiment
 
@@ -46,7 +48,7 @@ The one-beacon example should say **no independent contrasts**. Its unknown rece
 
 | If you want to… | Start here |
 |---|---|
-| Inspect the historical forecasts before reveal | [First register](https://github.com/nazeeh111/Closure/tree/predictions-001), [independent validation](https://github.com/nazeeh111/Closure/tree/predictions-002) and [missing band](https://github.com/nazeeh111/Closure/tree/predictions-003) |
+| Inspect the historical forecasts before reveal | [First register](https://github.com/nazeeh111/Closure/tree/predictions-001), [independent validation](https://github.com/nazeeh111/Closure/tree/predictions-002), [missing band](https://github.com/nazeeh111/Closure/tree/predictions-003) and [power-only spacing](https://github.com/nazeeh111/Closure/tree/predictions-004) |
 | Audit all misses, controls and gaps | [Results](docs/results.md), [per-window evidence](evidence/) and [experiment protocols](experiments/) |
 | Process your own recording | [Observe, collect and score](docs/field.md) |
 | Test a competing physical explanation | [Mathematical foundations](docs/theory.md) and [phase design example](examples/phase.json) |

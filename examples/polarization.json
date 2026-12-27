@@ -1,0 +1,85 @@
+{
+  "format": "closure/1",
+  "id": "coherent-pair",
+  "start_utc": "2027-02-13T14:00:00Z",
+  "seconds": 60,
+  "epochs": 300,
+  "origin": "EN20",
+  "paths": {
+    "plus": {
+      "station": "flint",
+      "grid": "EM15",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "+",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "minus": {
+      "station": "flint",
+      "grid": "EM15",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "WWV",
+      "carrier_hz": 10000000,
+      "port": "-",
+      "floor_hz": 0.006,
+      "gain": 1.0,
+      "delay_s": 0
+    }
+  },
+  "search": {
+    "period_min": [
+      30,
+      36,
+      42,
+      48,
+      54,
+      60
+    ],
+    "speed_m_s": [
+      150,
+      225,
+      300,
+      450,
+      600,
+      900
+    ],
+    "azimuth_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345
+    ],
+    "height_km": [
+      260
+    ],
+    "hops": [
+      1,
+      2
+    ]
+  }
+}
