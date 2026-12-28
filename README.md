@@ -8,6 +8,10 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
+## Can two radios recover a lost timestamp?
+
+In the [sixth prediction register](https://github.com/nazeeh111/Closure/tree/predictions-006), two Dutch receivers matched the right quarter hour 46 times out of 96, including 23 in a row. A second pair in Ohio got 23 out of 96 all day. Neither pair improved on the midpoint for predicting a later peak. [Inspect the held receivers, timing and daylight checks](docs/neighbors.md).
+
 ## Try the measurement
 
 Open the replay, select **May 11**, and move the time slider. The model continues across the day. Blue points disappear when the receivers no longer support a timing estimate. Switch to **Station holdouts**, compare the prediction with the issue time and reveal the measurement. Under **Wave geometry**, change the wave model and watch which directions could have produced the same three phases.

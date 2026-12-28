@@ -1,6 +1,8 @@
 # Reproduce the evidence
 
-Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
+Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 version 0.1.0 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
+
+The subsequent [timing study](neighbors.md) adds six station files on the main branch and has its own commands and [manifest](../experiments/neighbors.json). The original 113-file study remains reproducible independently.
 
 ## Install
 
