@@ -138,11 +138,12 @@ def design(obj):
     }
 
 
-def joint_design(obj, *, max_sites=3):
+def joint_design(obj, *, max_sites=3, all_sets=False):
     """Exhaustive small-array design. Retain shared phase-pick covariance and periodicity.
 
     For each rival pair, find the closest wrapped Mahalanobis distance under
-    either rival's propagated covariance. A coordinate bound follows from
+    either rival's propagated covariance. With all_sets, return every tested
+    combination in increasing size. A coordinate bound follows from
     Cauchy-Schwarz in the covariance metric.
     """
     result = design(obj)
@@ -202,6 +203,8 @@ def joint_design(obj, *, max_sites=3):
                     "score": float(best[i] * available / cost),
                 }
             )
-        if trials:
+        if all_sets:
+            out.extend(trials)
+        elif trials:
             out.append(max(trials, key=lambda a: a["score"]))
     return out

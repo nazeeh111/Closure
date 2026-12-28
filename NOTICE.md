@@ -30,3 +30,7 @@ The independent comparisons use N. A. Frissell’s [SuperDARN MSTID index, v1.0.
 ## Report font
 
 The unmodified [Geist variable font](https://github.com/google/fonts/tree/0d11d80dc5c949c0c8e6157fd18d79d6f786c334/ofl/geist) © 2024 The Geist Project Authors is distributed under the [SIL Open Font License 1.1](src/closure/view/OFL.txt). The same license is embedded in offline reports.
+
+## Field lab
+
+Cartography is simplified and quantized from [Natural Earth at 1:50 million](https://github.com/nvkelso/natural-earth-vector/tree/ca96624a56bd078437bca8184e78163e5039ad19/geojson), [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The map uses land, lakes, country boundaries and selected subdivision boundaries. It is for orientation only. The light estimate uses [NOAA's solar equations](https://www.gml.noaa.gov/grad/solcalc/solareqns.PDF). The display contains derived ten-second medians, windowed spectra and short normalized amplitude envelopes. Source recordings stay with the providers above. See the [additional station manifest](experiments/neighbors.json).

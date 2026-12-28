@@ -1,0 +1,153 @@
+// Exercise the numerical JS included in the offline page against the independent Python scoring tables.
+// Run in the repository root. No browser, network or install step.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
+
+const page = readFileSync(process.argv[2] || "docs/lab.html", "utf8");
+const records = page.match(/<script type="application\/json" id="record">([^<]+)<\/script>/)[1];
+const script = page.split("<script>")[1].split("</script>")[0];
+const json = (k) => JSON.parse(readFileSync("evidence/" + k + ".json", "utf8"));
+const test = runInNewContext(
+  script.slice(0, script.indexOf("const routes =")) +
+    "\n({clockFit,aprilRate,alignMinute,arrayPlane,compareSites,deck,hunt,hourStrip,fieldKey,summaryRows,net,data,arc,unit})",
+  { atob, document: { getElementById: (id) => (id === "record" ? { textContent: records } : null) } },
+  { timeout: 10000 },
+);
+const {
+  clockFit,
+  aprilRate,
+  alignMinute,
+  arrayPlane,
+  compareSites,
+  hunt,
+  hourStrip,
+  fieldKey,
+  summaryRows,
+  net,
+  data,
+  arc,
+  unit,
+} = test;
+const d = json("2024-05-10");
+const close = (a, b, tol = 1e-6) =>
+  assert.ok(Number.isFinite(a) && Number.isFinite(b) && Math.abs(a - b) <= tol, a + " vs " + b);
+for (const [key, rate] of [
+  ["if", aprilRate()],
+  ["fixed", 0],
+]) {
+  const fit = clockFit(rate);
+  close(fit.base, d[key + "_initial_lag_s"]);
+  close(fit.err, d[key + "_test_mad_s"]);
+  assert.equal(fit.count, 37);
+  console.log(key, fit.count, "blocks, median |error|", fit.err.toFixed(4), "s");
+}
+for (let k = 0; k < 48; k++) {
+  for (const rate of [aprilRate(), 0, -16.5, 6]) {
+    const { a, b, corr } = alignMinute(rate, k);
+    if (!data.clock.examples[k]) {
+      assert.equal(corr, null);
+      continue;
+    }
+    assert.equal(a.length, 240);
+    assert.equal(b.length, 240);
+    assert.ok([...a, ...b].every((t) => t >= 0 && t <= 1));
+    assert.ok(corr === null || Math.abs(corr) <= 1 + 1e-12);
+  }
+}
+const noon = alignMinute(aprilRate(), 24).corr;
+console.log("12 UTC example r", alignMinute(0, 24).corr, "→", noon);
+assert.ok(noon > 0.95);
+assert.equal(Object.keys(net.sets).length, 231);
+assert.equal(net.worlds.length, 16);
+for (const [i, best] of net.best.entries()) {
+  const ids = best.split("+");
+  assert.equal(ids.length, i + 1);
+  const all = Object.entries(net.sets).filter(([k]) => k.split("+").length === i + 1);
+  close(compareSites(ids)[0], Math.max(...all.map(([k, v]) => v[0])));
+}
+const wrap = (t) => t - Math.round(t / net.period) * net.period;
+const saved = json("design");
+for (const [i, r] of net.worlds.entries()) {
+  const plane = arrayPlane(r);
+  const original = saved.result.worlds[i];
+  const rad = Math.PI / 180;
+  // Every contour point on the map should have the requested fitted phase back in the Python plane.
+  for (const along of [-1450, -900, 0, 500, 1250]) {
+    for (const across of [-1700, -800, 0, 750]) {
+      const [lat, lon] = plane.inverse(along, across);
+      const [a, b] = plane.center;
+      const u = unit([lat, lon]),
+        v = unit([a, b]);
+      const d = Math.acos(
+        Math.min(
+          1,
+          u.reduce((s, q, j) => s + q * v[j], 0),
+        ),
+      );
+      const ang = Math.atan2(
+        Math.sin((lon - b) * rad) * Math.cos(lat * rad),
+        Math.cos(a * rad) * Math.sin(lat * rad) -
+          Math.sin(a * rad) * Math.cos(lat * rad) * Math.cos((lon - b) * rad),
+      );
+      const [sx, sy] = original.slowness_s_km;
+      const delay = 6371.0088 * d * (sx * Math.sin(ang) + sy * Math.cos(ang));
+      close(wrap(delay - (1000 * along) / r.speed_m_s), 0, 0.002);
+    }
+  }
+  for (const [k, pt] of Object.entries(net.options)) {
+    const [lat, lon] = arc(net.tx, pt, r.fraction);
+    const [a, b] = plane.center;
+    const dl = (lon - b) * rad;
+    const east = Math.cos(lat * rad) * Math.sin(dl),
+      north =
+        Math.cos(a * rad) * Math.sin(lat * rad) - Math.sin(a * rad) * Math.cos(lat * rad) * Math.cos(dl);
+    const angle = Math.asin(Math.hypot(east, north));
+    const [sx, sy] = original.slowness_s_km;
+    close(
+      wrap(
+        r.epoch_s +
+          ((6371.0088 * angle) / Math.sin(angle)) * (sx * east + sy * north) -
+          net.predicted[k][i][0],
+      ),
+      0,
+      0.003,
+    );
+  }
+}
+for (const [site, r] of Object.entries(data.route)) {
+  hunt.site = site;
+  assert.equal(new Set(hunt.decks[site]).size, 96);
+  // No markup difference, including accessible labels, can expose which unplayed quarter is selected.
+  for (let i = 0; i < 24; i++) {
+    const pre = new Set(
+      [0, 1, 2, 3].map((k) => {
+        hunt.current = 4 * i + k;
+        return hourStrip();
+      }),
+    );
+    assert.equal(pre.size, 1);
+  }
+  assert.equal(r.alert_rows.length, 44);
+  assert.equal(r.alert_rows.filter((v) => v[5]).length, r.future.hit);
+  for (const key of ["level", "doppler"]) {
+    assert.equal(r[key].choices.filter((v, k) => k % 4 === v).length, r.common[key]);
+    assert.equal(r[key].choices.length, 96);
+    assert.ok(r[key].choices.every(Number.isInteger));
+    for (const node of ["ref", "target"]) assert.ok(r[key][node].traces.every((t) => t.length === 90));
+  }
+  for (let q = 0; q < 96; q++) {
+    hunt.history.set(fieldKey(site, q), {
+      site,
+      q,
+      feature: "doppler",
+      truth: q % 4,
+      pick: 1,
+      machine: r.doppler.choices[q],
+    });
+  }
+}
+assert.equal(summaryRows().length, 192);
+assert.equal(summaryRows().filter((v) => v[5]).length, 48);
+assert.equal(summaryRows().filter((v) => v[6]).length, 69);
+console.log("PASS 192 fragments, 88 forecasts, 16 wave maps, 231 designs");
