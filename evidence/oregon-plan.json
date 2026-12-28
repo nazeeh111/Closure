@@ -1,0 +1,26 @@
+{
+  "comparison": "fhe",
+  "operating_pair": [
+    "cve",
+    "cvw"
+  ],
+  "predictions": [
+    "activity",
+    "activity_on_mode_pairs"
+  ],
+  "rules": {
+    "evidence/radar-issued.csv": "ebbcd8abaebb1209c19ba0b1c5ab20a10510fd1d2e8310b1ec4c88ee577949b7",
+    "experiments/OREGON.md": "cc9921933fab76ee83fc0a90c2cebc5377058f9229eebe1956e501b7b855fe56",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/oregon.json": "37b3bda11eca745fb921fe47e1bf4f18a16874c4019d44d25549a3b93d208f5a",
+    "experiments/radar_check.py": "0b965b88a1808e6a476ae58055a57f481fc57319544be20358befa39fb2a8de2",
+    "experiments/radars.py": "69f1b5102b278cb540b966bc384603addc776ba0daba1ff4731cbcc6523aee16",
+    "experiments/twins.py": "a2fcb7bb6a3191fb94e7b3f160a28899b24402b31b345faaee4e968bc8bb7972",
+    "src/closure/exchange.py": "9c1d5404473bb5e8f128412932cc3e7560ac8951346c563e6e10f33358d8f2b5"
+  },
+  "start_offsets_h": [
+    0,
+    4
+  ],
+  "windows_per_radar": 7252
+}
