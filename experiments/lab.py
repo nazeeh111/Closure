@@ -12,6 +12,7 @@ from closure.aliases import joint_design
 from closure.geometry import BEACONS, Site
 from closure.recovery import normalized
 
+from . import clip_lab
 from .data import EVIDENCE, HERE, ROOT
 from .radar_lab import dataset
 from .skycheck import ROUTES, sun
@@ -141,6 +142,7 @@ def package():
         "network": network(),
         "clock": read("spectra"),
         "radar": dataset(),
+        "clips": clip_lab.package(),
         "credit": acknowledgment(),
     }
 
@@ -158,6 +160,7 @@ def render():
             "network.js",
             "loss.js",
             "radar.js",
+            "clips.js",
             "scores.js",
             "boot.js",
         )

@@ -1,0 +1,80 @@
+{
+  "multiband": {
+    "census": {
+      "over_fraction": 0.605972222,
+      "over_or_unresolved_fraction": 0.625694444,
+      "priority_naive_fraction": 0.699305556,
+      "survey_naive_expectation": 0.652638889,
+      "total_clips": 7200,
+      "total_over": 4363,
+      "total_unresolved": 142,
+      "weighted_expectation": 0.605972222,
+      "weighted_upper_expectation": 0.625694444
+    },
+    "realized": {
+      "assumption": "One fixed threshold, independent uniform tickets, all eligible minutes kept",
+      "bounds_without_randomization": [
+        0.13347222222222221,
+        0.9377777777777778
+      ],
+      "estimated_over_fraction": 0.6217592592592592,
+      "estimated_over_or_unresolved_fraction": 0.6393518518518518,
+      "minutes": 1440,
+      "outer_95": [
+        0.550181024534803,
+        0.7109300865763081
+      ],
+      "population_clips": 7200,
+      "randomization_radius": 0.07157823472445626,
+      "saved_over_threshold": 961,
+      "saved_unresolved": 31,
+      "threshold_hz": 0.5
+    },
+    "saved_data_sha512": "e92e2838f9deaaf17b5fc01c0d5ebb65e880f865a39069f7100d191e3e00f164553d36885619db8c38963f0b39c8ea1acad0ef656e65a53096569aa3de726c83"
+  },
+  "single": {
+    "census": {
+      "over_fraction": 0.707927677,
+      "over_or_unresolved_fraction": 0.707927677,
+      "priority_naive_fraction": 0.810848401,
+      "survey_naive_expectation": 0.759388039,
+      "total_clips": 7190,
+      "total_over": 5090,
+      "total_unresolved": 0,
+      "weighted_expectation": 0.707927677,
+      "weighted_upper_expectation": 0.707927677
+    },
+    "realized": {
+      "assumption": "One fixed threshold, independent uniform tickets, all eligible minutes kept",
+      "bounds_without_randomization": [
+        0.15285118219749652,
+        0.9528511821974965
+      ],
+      "estimated_over_fraction": 0.6912378303198887,
+      "estimated_over_or_unresolved_fraction": 0.6912378303198887,
+      "minutes": 1438,
+      "outer_95": [
+        0.6196098366497466,
+        0.7628658239900309
+      ],
+      "population_clips": 7190,
+      "randomization_radius": 0.07162799367014216,
+      "saved_over_threshold": 1099,
+      "saved_unresolved": 0,
+      "threshold_hz": 0.5
+    },
+    "saved_data_sha512": "e2491263f501084bc1f4b9f128cc42dc77f4b28c16830ce36c9ec973ffd49bd08e2564d872a5cc8e110a39ad8e198ebde3c1883bd592b247e761e76b322b9339"
+  },
+  "threshold_hz": 0.5,
+  "tokyo": {
+    "over_fraction": 0.306445448,
+    "over_or_unresolved_fraction": 0.306445448,
+    "priority_naive_fraction": 0.423558026,
+    "survey_naive_expectation": 0.365001737,
+    "total_clips": 57560,
+    "total_over": 17639,
+    "total_unresolved": 0,
+    "weighted_expectation": 0.306445448,
+    "weighted_upper_expectation": 0.306445448
+  }
+}

@@ -154,6 +154,9 @@ def test_lab_is_offline_and_derived_from_receipts():
     }
     assert len(p["route"]["ohio"]["alert_rows"]) == 44
     assert "AGS-2426201" in p["credit"]
+    assert len(base64.b64decode(p["clips"]["deficit"], validate=True)) == 11512 * 60
+    assert len(base64.b64decode(p["clips"]["records"], validate=True)) == 11512 * 30
+    assert p["clips"]["step_db"] == 0.2
     for name, count in [("kansas", 3104), ("oregon", 2257), ("virginia", 600)]:
         assert sum(len(w["pairs"]) for w in p["radar"][name]["0"]["years"]) == count
     original = EVIDENCE / "neighbor-forecast.json"

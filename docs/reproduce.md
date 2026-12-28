@@ -128,7 +128,7 @@ python -m paper.transfer work/radar-study.pdf
 
 ## Field lab
 
-The published page embeds the selected measurements, map geometry and fonts. To rebuild and compare it, run the following in the source tree. The first two commands need no raw input archives. The JavaScript test requires Node.js 20 or later and uses no packages. It checks the mapping of 192 fragments, 88 timed forecasts, 16 modeled wavefronts, 231 receiver layouts and 7,767 paired radar comparisons. The complete radar sets count comparisons across both start-time offsets and include repeated dates.
+The published page embeds the selected measurements, map geometry and fonts. To rebuild and compare it, run the following in the source tree. The first two commands need no raw input archives. The JavaScript test requires Node.js 20 or later and uses no packages. It checks the mapping of 192 fragments, 88 timed forecasts, 16 modeled wavefronts, 231 receiver layouts, 7,767 paired radar comparisons, all 57,560 frequency scores and 323 survey settings. The complete radar sets count comparisons across both start-time offsets and include repeated dates.
 
 ```sh
 python -m experiments.lab docs/lab.html --check
@@ -138,4 +138,4 @@ python -m experiments.spectra evidence/spectra.json
 python -m experiments.coastlines
 ```
 
-The third command expects the six recordings from `--part neighbors`. The fourth expects the 10 May archive from `--part hardware`. These commands check existing files without overwriting them. The final command retrieves four hashed [Natural Earth](../NOTICE.md#field-lab) layers in `work/map/` and verifies the simplified coastlines, lakes and boundaries. Add `--gh` to use the GitHub CLI for the map. The page rebuild itself uses the verified geometry included in the repository. To write a new copy, use `python -m experiments.lab work/new-lab.html`.
+Rebuild the level display with `python -m experiments.clip_lab` after `--part tokyo`. The Tokyo plot rounds each relative level to 0.2 dB. The hardware replay also checks the [cross-receiver comparison](retain.md) and [published survey draws](survey.md).\n\nThe third command expects the six recordings from `--part neighbors`. The fourth expects the 10 May archive from `--part hardware`. These commands check existing files without overwriting them. The final command retrieves four hashed [Natural Earth](../NOTICE.md#field-lab) layers in `work/map/` and verifies the simplified coastlines, lakes and boundaries. Add `--gh` to use the GitHub CLI for the map. The page rebuild itself uses the verified geometry included in the repository. To write a new copy, use `python -m experiments.lab work/new-lab.html`.

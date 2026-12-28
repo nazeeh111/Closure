@@ -7,12 +7,14 @@ datatype, with a separate capture and correctly timed global index per clip.
 from __future__ import annotations
 
 import re
+import secrets
 from hashlib import sha256, sha512
 from pathlib import Path
 
 import numpy as np
 from quartzlab import recording
 
+from . import survey as sampling
 from .buffer import SECONDS, select
 from .inputs import stamp, utc
 
@@ -30,7 +32,7 @@ def whole_utc(value):
     return utc(value)
 
 
-def schedule(source):
+def schedule(source, *, survey=False, tickets=None):
     """Inspect a local recording and make a deterministic plan before creating output."""
     source = Path(source)
     meta_path = source / META if source.is_dir() else source.with_suffix(".sigmf-meta")
@@ -43,6 +45,9 @@ def schedule(source):
         raise ValueError("first sample must have a UTC time")
     start = whole_utc(meta["captures"][0]["core:datetime"])
     clock = raw.segments[0].clock
+    if survey and rate < 2:
+        raise ValueError("survey requires at least two samples per second")
+    draws = iter(tickets) if tickets is not None else None
     frames = []
     captures = []
     size = rate * 60
@@ -67,6 +72,9 @@ def schedule(source):
                 result = select(np.abs(data).reshape(60, rate).mean(axis=1))
             else:
                 result = {"status": "nonfinite", "offset_s": None}
+            if survey and result["status"] != "nonfinite":
+                ticket = secrets.randbelow(10) if draws is None else next(draws, None)
+                result = sampling.allocation(result, ticket)
             entry = {"utc": stamp(when), "source_start": i, "frequency_hz": seg.center, **result}
             if result["status"] == "ok":
                 offset = result["offset_s"]
@@ -83,10 +91,12 @@ def schedule(source):
                 saved += keep
             frames.append(entry)
         partial += seg.stop - seg.start - used
+    if draws is not None and list(draws):
+        raise ValueError("unexpected extra survey tickets")
     if not captures:
         raise ValueError("no complete UTC minute with a unique valid selection")
     inventory = {
-        "format": "closure-buffer/1",
+        "format": sampling.SCHEME if survey else "closure-buffer/1",
         "source_data_sha512": raw.checksum,
         "source_metadata_sha256": sha256(meta_path.read_bytes()).hexdigest(),
         "sample_rate_hz": rate,
@@ -115,12 +125,47 @@ def contents(raw, inventory):
             yield raw.samples[a : a + inventory["clip_samples"]].tobytes()
 
 
-def retain(source, folder, *, verify=False):
+def preflight(log, meta, *, survey):
+    """Budget for the longest indices under any draw, including metadata hashes."""
+    g = meta["global"]
+    g["core:sha512"] = log["output_data_sha512"] = "0" * 128
+    limit = 4_000_000
+    if survey:
+        log["output_metadata_sha256"] = "0" * 64
+        # Only three numeric lengths can vary. Set all offsets to the final
+        # clip. Each ticket, probability in tenths and clip index is one digit.
+        rate = log["sample_rate_hz"]
+        latest = 4 * SECONDS
+        frames, caps = [], []
+        captures = iter(meta["captures"])
+        for row in log["frames"]:
+            if row["status"] != "ok":
+                frames.append(row)
+                continue
+            cap = next(captures)
+            delta = (latest - row["offset_s"]) * rate
+            frames.append({**row, "offset_s": latest, "start_sample": row["start_sample"] + delta})
+            caps.append({**cap, "core:global_index": cap["core:global_index"] + delta})
+        meta = {**meta, "captures": caps}
+        log = {**log, "frames": frames}
+    if len(recording.dump(meta).encode()) > limit or (
+        survey and len(recording.dump(log).encode()) > limit
+    ):
+        raise ValueError("clip metadata exceeds 4 MB, split the input into shorter recordings")
+
+
+def retain(source, folder, *, verify=False, survey=False, tickets=None):
     """Create a new directory, or verify it against the original recording without writes."""
     folder = Path(folder)
     if not verify and folder.exists():
         raise FileExistsError(f"refusing to replace {folder}")
-    raw, log, meta = schedule(source)
+    if tickets is not None and (not survey or verify):
+        raise ValueError("explicit tickets require a new survey replay")
+    if survey and verify:
+        frames = sampling.inventory(folder)["frames"]
+        tickets = [row["ticket"] for row in frames if row["status"] == "ok"]
+    raw, log, meta = schedule(source, survey=survey, tickets=tickets)
+    preflight(log, meta, survey=survey)
     if not verify:
         folder.mkdir(parents=True, exist_ok=False)
     h = sha512()
@@ -135,6 +180,8 @@ def retain(source, folder, *, verify=False):
         if verify and f.read(1):
             raise ValueError("unexpected extra samples")
     meta["global"]["core:sha512"] = log["output_data_sha512"] = h.hexdigest()
+    if survey:
+        log["output_metadata_sha256"] = sha256(recording.dump(meta).encode()).hexdigest()
     for key, obj in ((META, meta), (INVENTORY, log)):
         expected = recording.dump(obj).encode()
         if not verify:
@@ -146,6 +193,11 @@ def retain(source, folder, *, verify=False):
     if len(new.samples) != log["stored_samples"] or len(new.segments) != len(meta["captures"]):
         raise ValueError("clip inventory mismatch")
     return {
+        **(
+            {"inventory_sha256": sha256((folder / INVENTORY).read_bytes()).hexdigest()}
+            if survey
+            else {}
+        ),
         "clips": len(new.segments),
         "complete_minutes": len(log["frames"]),
         "partial_samples": log["partial_samples"],

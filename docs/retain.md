@@ -1,6 +1,6 @@
 # Keep phase information on a small recording budget
 
-Use this when you want short examples of fades or changing frequency estimates. A short clip can reveal interference or a measurement failure. Saving only these examples gives a biased picture of the sky. Keep a full reference for work on propagation times, rare events or rates.
+Use this when you want short examples of fades or changing frequency estimates. [Try choosing among five clips](https://nazeeh111.github.io/Closure/lab.html#clips). For a rate estimate on a storage budget, follow the [randomized survey protocol](survey.md) before making the recording. A short clip can reveal interference or a measurement failure. Saving only these examples gives a biased picture of the sky. Keep a full reference for work on propagation times, rare events or rates.
 
 ## Try two real recordings
 

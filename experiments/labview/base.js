@@ -17,7 +17,10 @@ function time(m) {
   if (!finite(m)) return "—";
   const s = Math.round(m * 60);
   return (
-    two(Math.floor(s / 3600)) + ":" + two(Math.floor(s / 60) % 60) + (s % 60 ? ":" + two(s % 60) : "")
+    two(Math.floor(s / 3600)) +
+    ":" +
+    two(Math.floor(s / 60) % 60) +
+    (s % 60 ? ":" + two(s % 60) : "")
   );
 }
 function esc(v) {
@@ -41,6 +44,7 @@ const icons = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
   array:
     '<circle cx="12" cy="5" r="2.5"/><circle cx="4.8" cy="18.6" r="2.5"/><circle cx="19.2" cy="18.6" r="2.5"/><path d="M7.3 18.6h9.4M6 16l5-9M13 7l5 9"/>',
+  clips: '<path d="M3 5v14m18-14v14M5 12h3l2-5 4 10 2-5h3"/>',
   radar:
     '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 6.4-6.4"/><circle cx="6.3" cy="14.3" r="1.2" fill="currentColor"/>',
   log: '<path d="M6 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 0v18m3-13h6m-6 4h5"/>',
@@ -73,6 +77,7 @@ const tabs = {
   hunt: "Find the time",
   clock: "Tune the clock",
   array: "Build an array",
+  clips: "Keep a clip",
   radar: "Compare radars",
   log: "Field notes",
 };
@@ -252,6 +257,10 @@ function guide() {
     array: `<p>Three sets of observations fit sixteen combinations of path geometry and wave direction. The network needs new evidence to tell them apart.</p>
  <h3>Choose up to three new sites</h3><p>Select squares on the map or use the list. A high minimum separation means even the hardest two hypotheses with different whole-cycle counts predict more distinct arrival times. The shaded waves are hypothetical. No new sites have been installed.</p>
  <p>Timing scatter is assumed to be two minutes at every site. The calculation includes shared prediction uncertainty and a full 56-minute wrap. Identical cycle counts on different paths can still look alike. This is a design score, not a detection significance.</p>`,
+    clips: `<p>Save twelve seconds of a minute recorded on a Grape 1 in Tokyo. Look for a strong dip, pick a numbered segment and reveal its change in measured frequency. The trace shows rounded four-second averages. The registered selector also used earlier samples to reconstruct shorter fades.</p>
+    <p>Use the date menu and minute slider to try any of 11,512 buffers. Your first choices stay in this tab until reload. The answer is embedded for offline practice.</p>
+    <h3>Can your sample represent a whole day?</h3>
+    <p>Move the saving chance from 20% (uniform selection) to 100% (always save the favorite). The amber line counts clips above the threshold in the saved sample. The green line uses all five clips of every minute. A real survey also records the chance of each choice so you can compensate for oversampling.</p>`,
     radar: `<p>Two radars observed the same dates. Can you tell which day had stronger spectral activity at the second radar? Blue arrows show the direction of the strongest reported wave at the first one. Compare its activity values, pick a date and reveal the second radar in amber.</p>
     <p>Agreement on activity can coexist with different wave directions. The period test asks which date had a longer period. Direction compares actual date labels with swapping the two target dates. Every pair in this view was included by the stated support rules. View any pair with the slider.</p>
     <p>In the gap experiment you can try hypothetical missing values. Each uses the same observed data. A lower bound above zero means the advantage survives all the missing outcomes covered by the model.</p>`,
@@ -262,13 +271,15 @@ function guide() {
     copy[active] +
       "<p>" +
       source(
-        active === "radar"
-          ? "docs/oregon.md"
-          : active === "array"
-            ? "docs/theory.md"
-            : active === "clock"
-              ? "docs/results.md"
-              : "docs/neighbors.md",
+        active === "clips"
+          ? "docs/tokyo.md"
+          : active === "radar"
+            ? "docs/oregon.md"
+            : active === "array"
+              ? "docs/theory.md"
+              : active === "clock"
+                ? "docs/results.md"
+                : "docs/neighbors.md",
         "Read the measurement method ↗",
       ) +
       "</p>",

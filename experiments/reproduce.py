@@ -8,7 +8,9 @@ import math
 
 from . import (
     bands,
+    clip_lab,
     clip_pair,
+    clip_survey,
     completions,
     context,
     data,
@@ -184,6 +186,7 @@ def replay(args):
     if args.part in ("all", "tokyo"):
         tokyo.run_check(offline=args.offline, gh=args.gh)
         check("tokyo-recount", verify_tokyo.verify())
+        check("tokyo-levels", clip_lab.levels())
     if args.part in ("all", "gaps"):
         check("selection", selection.study())
         outcomes, donors = completions.study()
@@ -205,6 +208,7 @@ def replay(args):
             check(d, r)
             if d == "2024-05-10":
                 check("spectra", spectra.build(x))
+                check("clip-survey", clip_survey.check(x))
             results[d] = fringes.day(x, r)
             pairs[d] = powerpair.on_day(x, r)
             clips[d] = clip_pair.on_day(x, r)

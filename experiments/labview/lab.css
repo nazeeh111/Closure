@@ -1919,7 +1919,7 @@ table.tiny tr > *:first-child {
 }
 @media (max-width: 830px) {
   #tools {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
   .brand span {
     display: inline;
@@ -2001,5 +2001,135 @@ table.tiny tr > *:first-child {
   }
   .brand span {
     display: none;
+  }
+}
+
+.envelope,
+#keepPolicy {
+  width: 100%;
+  display: block;
+  height: clamp(194px, 23vh, 270px);
+}
+.envelope {
+  cursor: crosshair;
+}
+#keepPolicy {
+  height: clamp(162px, 20vh, 232px);
+  margin: 12px 0;
+}
+.clipScale {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 19px 0 4px;
+}
+.fiveChoices {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 9px 0 0;
+}
+.fiveChoices button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  height: auto;
+  min-height: 64px;
+  padding: 9px 0;
+  font-size: 13px;
+  justify-content: center;
+}
+.fiveChoices b {
+  font-size: 15px;
+  font-weight: 600;
+}
+.fiveChoices button:disabled {
+  opacity: 1;
+  color: var(--muted);
+}
+.fiveChoices button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: #78baff18;
+  color: var(--blue);
+}
+.fiveChoices .clipWin:disabled {
+  border-color: var(--ok);
+  background: #66cba91c;
+  color: var(--ok);
+}
+.fiveChoices + .clipScale {
+  margin: 10px 0 18px;
+}
+.clips .zoomtime {
+  margin: 27px 0 5px;
+}
+#keepText {
+  max-width: 360px;
+}
+.clipLabel {
+  margin: 18px 0 4px;
+  font-size: 13px;
+}
+.clipLabel output {
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.clips .contrast {
+  border-top: 1px solid var(--line);
+}
+.surveyPlay .meta > div:first-child strong {
+  color: var(--blue);
+}
+.surveyPlay .meta > div:nth-child(2) strong {
+  color: var(--gold);
+}
+.surveyPlay .meta > div:last-child strong {
+  color: var(--ok);
+}
+#resetPolicy {
+  font-size: 12px;
+  min-height: 32px;
+  padding: 4px 11px;
+}
+@media (min-width: 831px) and (max-width: 980px) {
+  .mast {
+    gap: 16px;
+  }
+  .tabs {
+    gap: 12px;
+  }
+  .archive {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  .fiveChoices {
+    gap: 5px;
+  }
+  .fiveChoices button {
+    font-size: 11.5px;
+  }
+  .clipScale {
+    font-size: 11px;
+  }
+  .clips .panelFoot .primary {
+    width: 100%;
+  }
+  .clips .panelFoot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+@media (max-width: 365px) {
+  #tools span {
+    font-size: 10px;
+  }
+  #tools a {
+    padding: 0;
+  }
+  .fiveChoices button {
+    font-size: 10px;
   }
 }

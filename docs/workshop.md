@@ -91,3 +91,11 @@ In [Compare radars](https://nazeeh111.github.io/Closure/lab.html#radar), pick **
 5. Change the gap treatment. The examples use deliberately unfavorable or favorable hypothetical values. They leave the observed data alone. Why can the result change sign at one location and stay positive at another?
 
 Read the [Oregon test](oregon.md), [Kansas and Virginia comparison](radars.md) and [missing-record analysis](gaps.md). The radar and amateur examples have different observation windows, instruments and research questions. The radar exercise cannot certify the time or direction of an amateur-radio crest.
+
+## 8. Keep twelve seconds
+
+Open [Keep a clip](https://nazeeh111.github.io/Closure/lab.html#clips). Choose a numbered span from the blue strength trace, then reveal the measured scores. The highest score marks the biggest bend in estimated frequency over four-second steps. Try five minutes in order. The one-in-five guessing rate assumes a uniform choice. The exercise stores your choices only until reload.
+
+Set the chance of saving the model's pick to **20%**, then **100%**. Leave the threshold at **0.50 Hz**. How much does the rate in the saved sample change? Does the underlying archive change? Try **Survey setting** and explain why the largest weight is two. A uniformly random clip gives better precision for this bound. Why might a field team still favor a promising clip?
+
+The displayed survey uses exact expectations over the full archive. For a real experiment choose the threshold first and keep the first draw. Use the [survey protocol](survey.md) to check it on the other radio in a pair.

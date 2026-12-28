@@ -26,13 +26,13 @@ At [Christmas Valley, Oregon](docs/oregon.md), we fixed a replication test befor
 
 ## Which twelve seconds should a receiver keep?
 
-Given a minute of signal strength, Closure identified the clip with the largest four-second-lag change in the frequency estimate **4,831 times in 11,512 minutes**. Picking the lowest average signal got 4,276. An alternative using inverse power got 4,713. A minute later the advantage disappeared. The measurements share one receiver and filter. A weak signal can increase measurement error. [Test and limitations](docs/tokyo.md) · [See the choices before scoring](https://github.com/nazeeh111/Closure/tree/predictions-009)
+[Try choosing a clip in Tokyo](https://nazeeh111.github.io/Closure/lab.html#clips). Given a minute of signal strength, Closure identified the clip with the largest four-second-lag change in the frequency estimate **4,831 times in 11,512 minutes**. Picking the lowest average signal got 4,276. An alternative using inverse power got 4,713. A minute later the advantage disappeared. The measurements share one receiver and filter. A weak signal can increase measurement error. [Test and limitations](docs/tokyo.md) · [See the choices before scoring](https://github.com/nazeeh111/Closure/tree/predictions-009)
 
 ## Can two radios recover a lost timestamp?
 
 In the [sixth prediction register](https://github.com/nazeeh111/Closure/tree/predictions-006), two Dutch receivers matched the right quarter hour 46 times out of 96, including 23 in a row. A second pair in Ohio got 23 out of 96 all day. Neither pair improved on the midpoint for predicting a later peak. [Inspect the held receivers, timing and daylight checks](docs/neighbors.md).
 
-[Retain one clip per minute from your own radio](docs/retain.md) and verify the original sample bytes. Compare which clips survive when a second receiver supplies the phase.
+[Retain one clip per minute from your own radio](docs/retain.md) and verify the original sample bytes. Compare which clips survive when a second receiver supplies the phase. To estimate how often a change occurs, [use survey mode](docs/survey.md). On one storm recording, keeping only the model’s picks raised the apparent fraction above a 0.5 Hz threshold from 70.8% to 81.1%.
 
 ## Try the measurement
 

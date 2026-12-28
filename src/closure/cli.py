@@ -141,6 +141,13 @@ def parser():
     keep = cmds.add_parser(
         "retain", help="keep a sample-exact 12-second clip per eligible UTC minute"
     )
+    keep.add_argument(
+        "--survey", action="store_true", help="give each clip a known chance for rate estimation"
+    )
+    rates = cmds.add_parser("rates", help="estimate a clip fraction from a retained survey")
+    rates.add_argument("folder", type=Path, help="bundle from retain --survey")
+    rates.add_argument("--threshold-hz", type=float, required=True, help="fixed lag-four threshold")
+    rates.add_argument("--receipt", help="SHA-256 of the original survey inventory")
     keep.add_argument("source", type=Path, help="SigMF recording or QuartzLab bundle")
     keep.add_argument("folder", type=Path, help="new clip bundle or existing bundle to verify")
     keep.add_argument(
@@ -316,10 +323,17 @@ def run(args):
         )
         save(args.out, dump(values))
         return
+    if args.cmd == "rates":
+        from .survey import rates
+
+        print(dump(rates(args.folder, args.threshold_hz, receipt=args.receipt)), end="")
+        return
     if args.cmd == "retain":
         from .retention import retain
 
-        print(dump(retain(args.source, args.folder, verify=args.verify)), end="")
+        print(
+            dump(retain(args.source, args.folder, verify=args.verify, survey=args.survey)), end=""
+        )
         return
     if args.cmd == "match":
         from .fragments import report

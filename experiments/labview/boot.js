@@ -2,6 +2,7 @@ const routes = {
   hunt: renderHunt,
   clock: renderClock,
   array: renderNetwork,
+  clips: renderKeep,
   radar: renderRadar,
   log: renderLog,
 };
@@ -41,7 +42,7 @@ put(
   Object.entries(tabs)
     .map(
       ([k, name]) =>
-        `<a href="#${k}" data-view="${k}" title="${name}" aria-label="${name}">${icon(k, 21)}<span>${{ hunt: "Find time", clock: "Clock", array: "Array", radar: "Radars", log: "Notes" }[k]}</span></a>`,
+        `<a href="#${k}" data-view="${k}" title="${name}" aria-label="${name}">${icon(k, 21)}<span>${{ hunt: "Find time", clock: "Clock", array: "Array", clips: "Clips", radar: "Radars", log: "Notes" }[k]}</span></a>`,
     )
     .join(""),
 );
@@ -57,6 +58,7 @@ listen("credits", () =>
     `<p>Closure is an independent open-source project built with <a href="https://github.com/nazeeh111/QuartzLab">QuartzLab</a>. All computations in this view run in your tab. You can keep a downloaded copy and open it offline.</p>
  <h3>Real recordings</h3>
  <p>Credit the <a href="https://github.com/HamSCI/grape_analysis_demo/tree/9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041">HamSCI Grape archive</a>, Kristina Collins and the Personal Space Weather Station volunteers. The May displays use <a href="https://github.com/HamSCI/HamSCI_DRF_Plot/tree/39f1fe733f0c5327c5d260680f7445c46582596c">HamSCI Digital RF Plot</a>, W2NAF and the Grape and WSPRDaemon teams. Thanks to the WWV, CHU and SuperDARN operators.</p>
+ <p>The clip study uses <a href="https://github.com/jj1bdx/hamsci-202112-freqdata/tree/5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5">Tokyo Grape 1 measurements</a> by Kenji Rikitake, JJ1BDX (CC0). Relative strength is rounded to 0.2 dB. The five frequency scores are retained at published precision.</p>
  <p>The radar comparisons adapt the <a href="https://doi.org/10.5281/zenodo.22697960">SuperDARN MSTID index dataset</a> by N. A. Frissell (2026), under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The selected measurement rows are rounded and paired by date. See the <a href="https://doi.org/10.1002/2015JA022168">methods paper</a> and <a href="https://github.com/nazeeh111/Closure/blob/main/NOTICE.md#radar-data">operator acknowledgments</a>.</p>
  <details><summary>SuperDARN acknowledgment</summary><p>${esc(data.credit)}</p></details>
  <h3>Models and maps</h3>

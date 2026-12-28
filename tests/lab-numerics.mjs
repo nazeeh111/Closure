@@ -10,8 +10,11 @@ const script = page.split("<script>")[1].split("</script>")[0];
 const json = (k) => JSON.parse(readFileSync("evidence/" + k + ".json", "utf8"));
 const test = runInNewContext(
   script.slice(0, script.indexOf("const routes =")) +
-    "\n({clockFit,aprilRate,alignMinute,arrayPlane,compareWindows,compareSites,riskMetrics,robustSites,deck,hunt,hourStrip,fieldKey,summaryRows,net,data,arc,unit})",
-  { atob, document: { getElementById: (id) => (id === "record" ? { textContent: records } : null) } },
+    "\n({clipRecords,envelopeAt,clipCounts,clipPolicy,clockFit,aprilRate,alignMinute,arrayPlane,compareWindows,compareSites,riskMetrics,robustSites,deck,hunt,hourStrip,fieldKey,summaryRows,net,data,arc,unit})",
+  {
+    atob,
+    document: { getElementById: (id) => (id === "record" ? { textContent: records } : null) },
+  },
   { timeout: 10000 },
 );
 const {
@@ -101,7 +104,8 @@ for (const [i, r] of net.worlds.entries()) {
     const dl = (lon - b) * rad;
     const east = Math.cos(lat * rad) * Math.sin(dl),
       north =
-        Math.cos(a * rad) * Math.sin(lat * rad) - Math.sin(a * rad) * Math.cos(lat * rad) * Math.cos(dl);
+        Math.cos(a * rad) * Math.sin(lat * rad) -
+        Math.sin(a * rad) * Math.cos(lat * rad) * Math.cos(dl);
     const angle = Math.asin(Math.hypot(east, north));
     const [sx, sy] = original.slowness_s_km;
     close(
@@ -134,7 +138,8 @@ for (const [site, r] of Object.entries(data.route)) {
     assert.equal(r[key].choices.filter((v, k) => k % 4 === v).length, r.common[key]);
     assert.equal(r[key].choices.length, 96);
     assert.ok(r[key].choices.every(Number.isInteger));
-    for (const node of ["ref", "target"]) assert.ok(r[key][node].traces.every((t) => t.length === 90));
+    for (const node of ["ref", "target"])
+      assert.ok(r[key][node].traces.every((t) => t.length === 90));
   }
   for (let q = 0; q < 96; q++) {
     hunt.history.set(fieldKey(site, q), {
@@ -186,4 +191,55 @@ for (const site of Object.values(data.radar)) {
   }
 }
 assert.equal(checked, 7767);
-console.log("PASS", checked, "radar comparisons, measured periods and directions, plus one-loss layouts");
+console.log(
+  "PASS",
+  checked,
+  "radar comparisons, measured periods and directions, plus one-loss layouts",
+);
+
+// Check the browser calculations against every published choice and frequency label.
+{
+  const csv = (name) =>
+    readFileSync("evidence/" + name + ".csv", "utf-8")
+      .trimEnd()
+      .split("\n")
+      .slice(1)
+      .map((line) => line.split(","));
+  const choices = csv("tokyo-choices"),
+    labels = csv("tokyo-labels");
+  const clips = test.clipRecords().rows;
+  assert.equal(clips.length, 11512);
+  for (const [i, row] of clips.entries()) {
+    const c = choices[i],
+      a = labels[i];
+    assert.equal(row.start, Number(c[2]));
+    assert.equal(row.selected, Number(c[3]));
+    assert.equal(row.weak, Number(c[4]));
+    assert.equal(row.winner, Number(a[2]));
+    for (let j = 0; j < 5; j++) assert.equal(row.scores[j], Math.round(1e6 * Number(a[3 + j])));
+    const amp = test.envelopeAt(i);
+    assert.equal(amp.length, 60);
+    assert.ok(Math.max(...amp) === 0 && Math.min(...amp) >= -51);
+  }
+  const t = test.clipCounts(500000),
+    truth = json("clip-survey").tokyo;
+  assert.equal(t.over, truth.total_over);
+  assert.equal(t.hits, 4831);
+  assert.equal(t.weakHits, 4276);
+  close(test.clipPolicy(t, 0.6).apparent, truth.survey_naive_expectation);
+  close(test.clipPolicy(t, 1).apparent, truth.priority_naive_fraction);
+  close(test.clipPolicy(t, 0.6).maxWeight, 2);
+  assert.equal(test.clipPolicy(t, 1).radius, null);
+  for (let b = 10; b <= 100; b += 5) {
+    const c = test.clipCounts(b * 10000);
+    const u = test.clipPolicy(c, 0.2);
+    close(u.win, 0.2);
+    close(u.apparent, u.actual);
+    for (let k = 20; k <= 100; k += 5) {
+      const r = test.clipPolicy(c, k / 100);
+      close(r.win, ((k / 100) * 4831 + ((100 - k) / 400) * (11512 - 4831)) / 11512);
+      assert.ok(r.apparent >= 0 && r.apparent <= 1);
+    }
+  }
+  console.log("Tokyo, all 57,560 labels and 323 survey settings verified");
+}
