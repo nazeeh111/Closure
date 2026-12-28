@@ -6,6 +6,8 @@ Imagine a field station with a minute of complex radio samples in memory and roo
 
 [Before reveal](https://github.com/nazeeh111/Closure/tree/predictions-009) · [Scoring rules](../experiments/TOKYO.md) · [Every choice](../evidence/tokyo-choices.csv) · [All five scores per minute](../evidence/tokyo-labels.csv) · [Daily results](../evidence/tokyo-scores.json) · [Second calculation](../evidence/tokyo-recount.json)
 
+[Try the selector on your radio and check the second-receiver experiment](retain.md)
+
 ## What won?
 
 The five clips start 0, 12, 24, 36 and 48 nominal seconds into the buffer. We measure how much the recorded frequency estimate bends at a four-second spacing. Within each clip, take the frequency after eight seconds, subtract twice its value after four seconds and add its starting value. Take the absolute value. Repeat starting one, two and three seconds later, then average the four values. The clip with the largest result wins. This score, called $J$, has units of Hz.

@@ -1,5 +1,7 @@
 # Field deployment
 
+For short, sample-exact recordings on a storage budget, see [retaining clips and checking timestamps](retain.md). For a full timing experiment keep continuous recording enabled.
+
 Start with a recording and a second volunteer. You can contribute an observation with a single HF receiver. A network measurement needs enough *shared* paths to distinguish propagation from instrument errors. No transmission, demodulation of private traffic, public listener or exchange of raw I/Q is required.
 
 ## Choose a role

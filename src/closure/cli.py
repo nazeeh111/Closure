@@ -138,6 +138,16 @@ def parser():
         action="store_true",
         help="trade typical separation against one new receiver failing, for two or three equal-cost sites",
     )
+    keep = cmds.add_parser(
+        "retain", help="keep a sample-exact 12-second clip per eligible UTC minute"
+    )
+    keep.add_argument("source", type=Path, help="SigMF recording or QuartzLab bundle")
+    keep.add_argument("folder", type=Path, help="new clip bundle or existing bundle to verify")
+    keep.add_argument(
+        "--verify",
+        action="store_true",
+        help="read back and compare each saved clip with the original",
+    )
     match = cmds.add_parser(
         "match", help="recover missing quarter-hour labels within a known UTC hour"
     )
@@ -305,6 +315,11 @@ def run(args):
             Plan.load(args.plan), args.path, args.packets, start_utc=args.start, role=args.role
         )
         save(args.out, dump(values))
+        return
+    if args.cmd == "retain":
+        from .retention import retain
+
+        print(dump(retain(args.source, args.folder, verify=args.verify)), end="")
         return
     if args.cmd == "match":
         from .fragments import report

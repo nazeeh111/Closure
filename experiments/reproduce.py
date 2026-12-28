@@ -8,6 +8,7 @@ import math
 
 from . import (
     bands,
+    clip_pair,
     completions,
     context,
     data,
@@ -195,7 +196,7 @@ def replay(args):
         fetch("storm", args)
         if args.part != "all":
             fetch("transfer", args)
-        results, pairs, injected = {}, {}, {}
+        results, pairs, injected, clips = {}, {}, {}, {}
         for d in ("2024-04-08", "2024-05-10", "2024-05-11"):
             phase = "hardware" if d == "2024-04-08" else "storm"
             x = streams(d, phase)
@@ -206,10 +207,12 @@ def replay(args):
                 check("spectra", spectra.build(x))
             results[d] = fringes.day(x, r)
             pairs[d] = powerpair.on_day(x, r)
+            clips[d] = clip_pair.on_day(x, r)
             injected[d] = polarimeter.day(x, d)
             del x
         check("fringes", results)
         check("power-pair", pairs)
+        check("clip-pair", clips)
         check("polarimeter", injected)
         check("context", context.collect())
 
