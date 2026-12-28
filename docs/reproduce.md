@@ -47,6 +47,8 @@ The runner compares the original forecast values, all scores, model alternatives
 - Use `--part stations`, `--part external`, `--part bands`, `--part power` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
+From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.
+
 ## Rehearse an issue and reveal
 
 Keep the target files absent at first. The source and target roles are validated by the manifest and individual functions. For stronger custody, separate the computers or have a third party hold the recordings. Use the full digest from an independently obtained register.

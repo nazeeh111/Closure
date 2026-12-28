@@ -59,6 +59,7 @@ If large public GitHub downloads are unavailable over the default transport, see
 | Check a polarization split | [Calibration and uncertainty](docs/polarization.md) and [recorded-envelope tests](evidence/polarimeter.json) |
 | Study the underlying research | [Source papers and open questions](docs/literature.md) |
 | Work in a spreadsheet | [CSV tables and column guide](docs/tables.md) |
+| Separate spectral interference from clock effects | [Follow-up using phase controls](experiments/PHASE_CONTROL.md) |
 | Recompute the archive studies | [Reproduction guide](docs/reproduce.md) |
 | Build on the work | [Contributing](CONTRIBUTING.md), [citation](CITATION.cff) and [data credits](NOTICE.md) |
 

@@ -27,6 +27,10 @@ The receiver files were already on the analysis machine for [the missing-band st
 
 **Resolution check.** The requirement of three Fourier bins between the peaks applies to the discrete maxima before their sub-bin refinement. The fit moved 64 of the 1,170 matched spacings below 0.15 Hz. A [second calculation](../evidence/quality.json) requiring the refined estimate to reach 0.15 Hz retained 1,106 same-window comparisons and all six favorable combinations. The later Ohio 3.33 MHz test then had 82 hits in 238 comparisons versus 57 for a constant and 28 for the shifted control. Its advantage over the constant was 10.5 percentage points, close to the threshold.
 
+### How much can the spectrum alone explain?
+
+A [post-release control](../experiments/PHASE_CONTROL.md) recovered 811 spacings from the strengths of the voltage’s frequency components alone. The original power trace recovered 864 on the same 1,170 windows. After adding a smooth receiver frequency sweep of +0.50 Hz over 20 seconds, only 303 of the 1,170 original pairs still yielded a reference with consistent spacing, even though the power trace was unchanged. A score against the complex spectrum therefore depends on the behavior of the reference receiver too. These controls were designed after seeing the measurements.
+
 ## Does the result survive a different receiver?
 
 At W2NAF we used power from the multiband stream to predict a spacing in the single-band stream at 10 MHz. At each minute we took the middle 20 seconds of the first receiver and applied the [transferred clock prediction](results.md) to find the matching samples in the second, rounding to the nearest 0.1 second. The first two hours fixed the lag intercept. The last seven minutes were reserved for the displacement control. These days informed development of the estimator and are **exploratory**.
