@@ -218,6 +218,7 @@ function arrayScore() {
     );
   }
   drawArray();
+  drawLoss();
 }
 function pickWorld(i) {
   networkState.world = i;
@@ -281,6 +282,7 @@ function renderNetwork() {
    <div class="rule"></div>
    <div class="flex best">${[1, 2, 3].map((v, i) => `<button id="best${v}">Best ${["site", "pair", "trio"][i]}</button>`).join("")}</div>
   </section></div>
+  ${riskPanel()}
   <div class="panel lower snug observation">
    <h2>What could settle this?</h2>
    <p>The radio fit peaks at 56 minutes, the upper limit of the search. Blackstone radar saw a similar period but disagreed with the gridded midpoint direction by about 68°. These records cannot identify one traveling disturbance. An independent direction measurement could help even after adding three radios.</p>
@@ -288,6 +290,7 @@ function renderNetwork() {
   <details class="methods"><summary>Assumptions and mathematics</summary>
   <p>Each grid is represented by its centre. A footprint is the point along the ground path where a model places the main interaction. We try 25%, 50% and 75%. A plane wave in a local equidistant projection can cross the three points with different whole cycle counts. The map uses the actual fitted models. The animation advances one cycle in 12 seconds, starting at the fitted phase reference.</p>
   <p>The two counts measure extra cycles relative to the first receiver. Every pair with different counts is tested, including those with different footprint assumptions. Models with the same counts can remain indistinguishable. The score is the smallest wrapped separation accounting for shared timing errors. Assume independent two-minute picking noise, all sites working and equal cost. The score describes this design. It does not give a detection probability.</p>
+  <p>The loss experiment keeps all three original observations. It gives each layout its full margin with weight 1 minus the slider value, and its weakest margin after removing one new site with the remaining weight. This is a lower bound on average separation under this scenario. The probability is yours to set. It was not estimated from the radios.</p>
   <p>The motion is a hypothesis. The independent radar samples another volume of the atmosphere. ${source("docs/theory.md", "Read the model ↗")} · ${source("evidence/design.json", "See the numerical predictions ↗")}</p></details>`,
   );
   const mark = (e) => {
@@ -360,6 +363,10 @@ function renderNetwork() {
     s.hover = "";
     document.removeEventListener("visibilitychange", hide);
   };
-  redraw = drawArray;
+  attachLoss();
+  redraw = () => {
+    drawArray();
+    drawLoss();
+  };
   arrayScore();
 }

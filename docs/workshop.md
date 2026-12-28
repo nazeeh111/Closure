@@ -79,3 +79,15 @@ closure match work/round/reference.json --query work/round/mystery.json \
 Hashes detect changes to the input files. They do not establish when a decision was made. Have a separate group record the decision file and time before the custodian reveals their log. Keep filenames neutral and review them before sharing. The values can still identify a public radio trace through matching. Retain all gaps and all trials. Do not present a reconstruction made inside the same hour as a forecast of a later event.
 
 For a real campaign try the [prospective experiment](../experiments/REPLICATION.md). That study has its own schedule, custody and scoring rules. No public site has committed to participate.
+
+## 7. A second instrument
+
+In [Compare radars](https://nazeeh111.github.io/Closure/lab.html#radar), pick **Christmas Valley** and **Same time**. The blue source radar recorded two dates. Pick the one you think had higher spectral activity at the other radar. Reveal the amber reading. The line length distinguishes the instruments. Only the orientation encodes a measured bearing. Activity is displayed separately.
+
+1. Would your prediction have changed if the question were which day had the longer period? Check the score for the two periods.
+2. Turn each date into a pair of arrows. Would either pair line up better if you exchanged the amber arrows? The direction score compares the average cosine agreement before and after that swap.
+3. Compare the all-eligible activity score with the activity score requiring a measured wave at both radars on both dates. The same rule can score differently when membership changes.
+4. Change to **4 hours later**. Each observation covers two hours, leaving a nominal two-hour gap. Think about how long it would actually take to process those records.
+5. Change the gap treatment. The examples use deliberately unfavorable or favorable hypothetical values. They leave the observed data alone. Why can the result change sign at one location and stay positive at another?
+
+Read the [Oregon test](oregon.md), [Kansas and Virginia comparison](radars.md) and [missing-record analysis](gaps.md). The radar and amateur examples have different observation windows, instruments and research questions. The radar exercise cannot certify the time or direction of an amateur-radio crest.

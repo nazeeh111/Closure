@@ -143,3 +143,36 @@ The band test is also conditional. If offsets on a shared tuner follow $a+bf+c/f
 - A reproducible periodic signal and a compatible propagation pattern support a conditional TID candidate. Independent time-of-flight, angle of arrival, polarization or colocated GNSS/ionosonde evidence can remove some alternatives. Time-varying ray weights can also produce a shifting peak.
 - Neither a geomagnetic index nor a coincident storm selects a wave's source. Separate the solar terminator, common ionization, modal switching, interference, changes in path count and drifting clocks as competitors. Never substitute a quiet-day prior for missing measurements.
 - A digest makes the prediction verifiable against its earlier publication. It does not prove an independent chain of custody. In a live campaign use separate operators and the [field protocol](field.md).
+
+## 8. If a new receiver goes offline
+
+The [phase example](../examples/phase.json) comes from the January 2022 fit. Every candidate layout assumes the original three observations remain available. Coverage in the proposed network is uncertain. Should a club favor maximum separation on a good day or protect the experiment against a lost receiver?
+
+Let $M(S)$ be the minimum wrapped separation from section 4 with the proposed set $S$. Each candidate timing measurement has its own noise and shares prediction uncertainty with the others. Define the worst margin after losing a single addition and a weighted score
+
+$$
+L(S)=\min_{s\in S} M(S\setminus\{s\}),\qquad
+R_q(S)=(1-q)M(S)+qL(S).
+$$
+
+Here $q$ is a **scenario**, the chance that exactly one new station is lost. Otherwise every station reports. It is not a per-station failure probability. For any distribution over which station fails, the expected margin is at least $R_q$. A distribution that always removes the weakest link in this sense attains the bound. We recompute the closest rivals and the covariance on every surviving subset. The two hardest models can change.
+
+For each layout $R_q$ is a straight line in $q$. Its interval of optimality is the intersection of $[0,1]$ with all the linear inequalities $R_q(S)\ge R_q(S')$. The [implementation](../src/closure/resilience.py) compares each undominated line with the others. Tied boundaries permit either neighbor. Identical scores use a deterministic representative. This is an exact finite search up to floating-point arithmetic.
+
+| Additions | Optimal range of $q$, approximately | All working | Worst single loss |
+|---|---:|---:|---:|
+| EM65, FM18 | 0–30.0% | 3.403 | 0.104 |
+| EN50, EN52 | 30.0–97.3% | 3.273 | 0.407 |
+| EN52, FN31 | 97.3–100% | 1.807 | 0.449 |
+| EM48, EN50, EN52 | 0–36.0% | 6.062 | 2.147 |
+| EM48, EN50, FM05 | 36.0–89.0% | 5.931 | 2.379 |
+| EN50, EN52, FM18 | 89.0–100% | 3.719 | 2.652 |
+
+The table compares layouts **at a fixed size**. Margins are in units of propagated timing uncertainty. A large number can still leave same-cycle alternatives indistinguishable. This test assumes a fixed period, a planar phase model, three possible footprints, equal costs and a 120-second measurement uncertainty per site. It cannot guarantee which path a receiver will see. The best layout can change if those assumptions change.
+
+```sh
+closure design examples/phase.json --sites 3 --one-loss --out three.json
+closure design examples/phase.json --sites 2 --one-loss --out two.json
+```
+
+In the output, `one_loss.envelope` lists the weight ranges and the alternatives that limit each surviving subset. The `one_loss` calculation excludes sites of zero availability. Positive availability values do not specify the failure distribution in this calculation. The original `bundles` score makes a different decision using availability and cost. In [Build an array](https://nazeeh111.github.io/Closure/lab.html#array), move the loss slider, apply the recommended layout, then remove its most consequential site. The displayed example is a design study. No new station was installed.

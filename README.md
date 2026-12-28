@@ -12,16 +12,17 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 1. [Find the missing time](https://nazeeh111.github.io/Closure/lab.html#hunt). Listen to a trace as changes in pitch or overlay it on four possible recordings. Lock your answer before the reveal.
 2. [Tune a receiver clock](https://nazeeh111.github.io/Closure/lab.html#clock). Scrub through a 24-hour frequency plot made from two HamSCI streams. Use the April correction on a May storm.
-3. [Build an array](https://nazeeh111.github.io/Closure/lab.html#array). Sixteen different wave models fit three observed phases. Try 231 ways to add receivers and compare their weakest predictions.
-4. [Inspect the evidence](https://nazeeh111.github.io/Closure/lab.html#log). Change the sunlight test, open a forecast and export the hits and misses.
+3. [Build an array](https://nazeeh111.github.io/Closure/lab.html#array). Sixteen different wave models fit three observed phases. Compare 231 layouts, then drop a station and measure the loss.
+4. [Compare radars](https://nazeeh111.github.io/Closure/lab.html#radar). Choose a pair of dates and reveal the second radar. Does agreement on the stronger day carry over to a particular wave?
+5. [Inspect the evidence](https://nazeeh111.github.io/Closure/lab.html#log). Change the sunlight test, open a forecast and export the hits and misses.
 
-The [offline lab](docs/lab.html) contains all four activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
+The [offline lab](docs/lab.html) contains all five activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
 
 ## Do two radars see the same wave?
 
 In a [ten-winter test](docs/radars.md), radars at Fort Hays agreed on the more active of two days 78.9% of the time. A second pair in Virginia scored 60.2%. In a follow-up using only Fort Hays observations with a measured period and direction at both instruments, the same 3,104 comparisons gave **75.5% for activity, 52.9% for period order and 51.5% for directional matching**. The result concerns what transfers between fields of view. It does not establish a common wave. [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-007) · [Data and checks](docs/radars.md#recheck-or-challenge-the-result)
 
-At [Christmas Valley, Oregon](docs/oregon.md), we fixed a replication test before acquiring either side. On the 2,257 comparisons with a leading wave estimate in all four recordings, **activity scored 67.0%, period 49.3% and direction 51.2%**. The prediction of a positive lower bound on the advantage under arbitrary target exclusions failed. [Initial protocol](https://github.com/nazeeh111/Closure/tree/methods-008) · [Calendar amendment](experiments/CALENDAR.md) · [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-008)
+At [Christmas Valley, Oregon](docs/oregon.md), we fixed a replication test before acquiring either side. On the 2,257 comparisons with a leading wave estimate in all four recordings, **activity scored 67.0%, period 49.3% and direction 51.2%**. A [missing-data stress test](docs/gaps.md) found that different completions of the Oregon gaps can reverse the winner. [Initial protocol](https://github.com/nazeeh111/Closure/tree/methods-008) · [Calendar amendment](experiments/CALENDAR.md) · [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-008)
 
 ## Can two radios recover a lost timestamp?
 

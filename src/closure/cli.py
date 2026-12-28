@@ -133,6 +133,11 @@ def parser():
     d.add_argument("input", type=Path)
     d.add_argument("--sites", type=int, choices=[1, 2, 3], default=1)
     d.add_argument("--out", type=Path)
+    d.add_argument(
+        "--one-loss",
+        action="store_true",
+        help="trade typical separation against one new receiver failing, for two or three equal-cost sites",
+    )
     match = cmds.add_parser(
         "match", help="recover missing quarter-hour labels within a known UTC hour"
     )
@@ -282,6 +287,10 @@ def run(args):
 
         obj = decode(args.input.read_text())
         result = design(obj)
+        if args.one_loss:
+            from .resilience import robust_design
+
+            result["one_loss"] = robust_design(obj, sites=args.sites)
         if args.sites > 1:
             result["bundles"] = joint_design(obj, max_sites=args.sites)
         if args.out:

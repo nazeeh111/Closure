@@ -41,6 +41,8 @@ const icons = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
   array:
     '<circle cx="12" cy="5" r="2.5"/><circle cx="4.8" cy="18.6" r="2.5"/><circle cx="19.2" cy="18.6" r="2.5"/><path d="M7.3 18.6h9.4M6 16l5-9M13 7l5 9"/>',
+  radar:
+    '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 6.4-6.4"/><circle cx="6.3" cy="14.3" r="1.2" fill="currentColor"/>',
   log: '<path d="M6 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 0v18m3-13h6m-6 4h5"/>',
   help: '<circle cx="12" cy="12" r="9.5"/><path d="M9.4 9a2.6 2.6 0 1 1 4 2.2c-1.1.8-1.4 1.2-1.4 2.5m0 3v.3"/>',
   docs: '<path d="M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-6a3 3 0 0 0-3 2 3 3 0 0 0-3-2H3zM12 8v13"/>',
@@ -71,6 +73,7 @@ const tabs = {
   hunt: "Find the time",
   clock: "Tune the clock",
   array: "Build an array",
+  radar: "Compare radars",
   log: "Field notes",
 };
 let active,
@@ -249,6 +252,9 @@ function guide() {
     array: `<p>Three sets of observations fit sixteen combinations of path geometry and wave direction. The network needs new evidence to tell them apart.</p>
  <h3>Choose up to three new sites</h3><p>Select squares on the map or use the list. A high minimum separation means even the hardest two hypotheses with different whole-cycle counts predict more distinct arrival times. The shaded waves are hypothetical. No new sites have been installed.</p>
  <p>Timing scatter is assumed to be two minutes at every site. The calculation includes shared prediction uncertainty and a full 56-minute wrap. Identical cycle counts on different paths can still look alike. This is a design score, not a detection significance.</p>`,
+    radar: `<p>Two radars observed the same dates. Can you tell which day had stronger spectral activity at the second radar? Blue arrows show the direction of the strongest reported wave at the first one. Compare its activity values, pick a date and reveal the second radar in amber.</p>
+    <p>Agreement on activity can coexist with different wave directions. The period test asks which date had a longer period. Direction compares actual date labels with swapping the two target dates. Every pair in this view was included by the stated support rules. View any pair with the slider.</p>
+    <p>In the gap experiment you can try hypothetical missing values. Each uses the same observed data. A lower bound above zero means the advantage survives all the missing outcomes covered by the model.</p>`,
     log: `<p>This notebook keeps your first choice on each radio fragment during this session. An answer cannot be changed after reveal. Different clues for the same recording count only once. Viewing the answers or the embedded data is possible. This is a learning exercise.</p><p>Download the table before closing or reloading your tab. No anonymous statistics, recordings or personal data are sent anywhere.</p>`,
   };
   dialog(
@@ -256,11 +262,13 @@ function guide() {
     copy[active] +
       "<p>" +
       source(
-        active === "array"
-          ? "docs/theory.md"
-          : active === "clock"
-            ? "docs/results.md"
-            : "docs/neighbors.md",
+        active === "radar"
+          ? "docs/oregon.md"
+          : active === "array"
+            ? "docs/theory.md"
+            : active === "clock"
+              ? "docs/results.md"
+              : "docs/neighbors.md",
         "Read the measurement method ↗",
       ) +
       "</p>",

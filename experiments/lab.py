@@ -13,6 +13,7 @@ from closure.geometry import BEACONS, Site
 from closure.recovery import normalized
 
 from .data import EVIDENCE, HERE, ROOT
+from .radar_lab import dataset
 from .skycheck import ROUTES, sun
 
 ASSETS = HERE / "labview"
@@ -123,6 +124,14 @@ def network():
     }
 
 
+def acknowledgment():
+    lines = (ROOT / "NOTICE.md").read_text(encoding="utf-8").splitlines()
+    body = " ".join(row[2:].strip() for row in lines if row.startswith("> "))
+    if not body.startswith("The authors acknowledge") or not body.endswith("AGS-2426201."):
+        raise ValueError("check radar acknowledgment")
+    return body
+
+
 def package():
     geo = json.loads((HERE / "coastlines.json").read_text())
     return {
@@ -131,6 +140,8 @@ def package():
         "sun": [point(sun(i * 15 + 7.5)) for i in range(96)],
         "network": network(),
         "clock": read("spectra"),
+        "radar": dataset(),
+        "credit": acknowledgment(),
     }
 
 
@@ -145,6 +156,8 @@ def render():
             "match.js",
             "clock.js",
             "network.js",
+            "loss.js",
+            "radar.js",
             "scores.js",
             "boot.js",
         )

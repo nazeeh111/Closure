@@ -123,7 +123,7 @@ python paper/report.py work/research-note.pdf
 
 ## Field lab
 
-The published page embeds all records, map geometry and fonts. To rebuild and compare it, run the following in the source tree. The first two commands need no raw input archives. The JavaScript test requires Node.js 20 or later and uses no packages.
+The published page embeds the selected measurements, map geometry and fonts. To rebuild and compare it, run the following in the source tree. The first two commands need no raw input archives. The JavaScript test requires Node.js 20 or later and uses no packages. It checks the mapping of 192 fragments, 88 timed forecasts, 16 modeled wavefronts, 231 receiver layouts and 7,767 paired radar comparisons. The complete radar sets count comparisons across both start-time offsets and include repeated dates.
 
 ```sh
 python -m experiments.lab docs/lab.html --check

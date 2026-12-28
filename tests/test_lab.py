@@ -153,6 +153,9 @@ def test_lab_is_offline_and_derived_from_receipts():
         "queries": [d["target"]["observed"][65]],
     }
     assert len(p["route"]["ohio"]["alert_rows"]) == 44
+    assert "AGS-2426201" in p["credit"]
+    for name, count in [("kansas", 3104), ("oregon", 2257), ("virginia", 600)]:
+        assert sum(len(w["pairs"]) for w in p["radar"][name]["0"]["years"]) == count
     original = EVIDENCE / "neighbor-forecast.json"
     assert digest(original) == (EVIDENCE / "neighbor.sha256").read_text().split()[0]
     for file, sha in json.loads(original.read_text())["rules"].items():

@@ -10,7 +10,7 @@ const script = page.split("<script>")[1].split("</script>")[0];
 const json = (k) => JSON.parse(readFileSync("evidence/" + k + ".json", "utf8"));
 const test = runInNewContext(
   script.slice(0, script.indexOf("const routes =")) +
-    "\n({clockFit,aprilRate,alignMinute,arrayPlane,compareSites,deck,hunt,hourStrip,fieldKey,summaryRows,net,data,arc,unit})",
+    "\n({clockFit,aprilRate,alignMinute,arrayPlane,compareWindows,compareSites,riskMetrics,robustSites,deck,hunt,hourStrip,fieldKey,summaryRows,net,data,arc,unit})",
   { atob, document: { getElementById: (id) => (id === "record" ? { textContent: records } : null) } },
   { timeout: 10000 },
 );
@@ -151,3 +151,39 @@ assert.equal(summaryRows().length, 192);
 assert.equal(summaryRows().filter((v) => v[5]).length, 48);
 assert.equal(summaryRows().filter((v) => v[6]).length, 69);
 console.log("PASS 192 fragments, 88 forecasts, 16 wave maps, 231 designs");
+
+for (const [risk, expected] of [
+  [0, "EM48+EN50+EN52"],
+  [0.5, "EM48+EN50+FM05"],
+  [1, "EN50+EN52+FM18"],
+]) {
+  const best = test.robustSites(3, risk);
+  assert.equal(best.ids.join("+"), expected);
+  const now = test.riskMetrics(best.ids, risk);
+  close(now.floor, Math.min(...now.losses.map((y) => compareSites(y.rest)[0])));
+}
+
+let checked = 0;
+for (const site of Object.values(data.radar)) {
+  for (const h of [0, 4]) {
+    const d = site[h];
+    const sums = [0, 0, 0];
+    for (const y of d.years) {
+      const avg = [0, 0, 0];
+      for (const [i, j] of y.pairs) {
+        const two = [y.rows[i], y.rows[j]];
+        assert.equal(two[0][1], two[1][1]);
+        assert.ok(two[0][1] + h <= 20);
+        for (const [k, v] of test.compareWindows(two).entries()) avg[k] += v / y.pairs.length;
+        checked++;
+      }
+      for (let i = 0; i < 3; i++) {
+        close(avg[i], y.rates[i], 1e-8);
+        sums[i] += avg[i] / d.years.length;
+      }
+    }
+    for (let i = 0; i < 3; i++) close(sums[i], d.rates[i], 1e-8);
+  }
+}
+assert.equal(checked, 7767);
+console.log("PASS", checked, "radar comparisons, measured periods and directions, plus one-loss layouts");
