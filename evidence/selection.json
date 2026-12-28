@@ -4,14 +4,14 @@
     "seasons": {
       "2010": {
         "enhanced_ppm": {
-          "+coverage": -609221,
-          "+curvature": -608425,
-          "+echo_model": -456533,
-          "+strength": -499774,
-          "-coverage": -503881,
-          "-curvature": -505531,
-          "-echo_model": -585576,
-          "-strength": -628908
+          "+coverage": -608282,
+          "+curvature": -607484,
+          "+echo_model": -455657,
+          "+strength": -498652,
+          "-coverage": -502775,
+          "-curvature": -504430,
+          "-echo_model": -585252,
+          "-strength": -628850
         },
         "free_ppm": {
           "+coverage": -643123,
@@ -27,14 +27,14 @@
         "one_missing": 692,
         "shared_groups": 99,
         "terminator_excluded_ppm": {
-          "+coverage": -606340,
-          "+curvature": -605536,
-          "+echo_model": -452589,
-          "+strength": -495883,
-          "-coverage": -500837,
-          "-curvature": -502505,
-          "-echo_model": -582974,
-          "-strength": -626787
+          "+coverage": -605390,
+          "+curvature": -604583,
+          "+echo_model": -451715,
+          "+strength": -494790,
+          "-coverage": -499729,
+          "-curvature": -501393,
+          "-echo_model": -582647,
+          "-strength": -626732
         },
         "terminator_pairs": 31,
         "two_missing": 2385
@@ -115,14 +115,14 @@
       },
       "2013": {
         "enhanced_ppm": {
-          "+coverage": -185704,
-          "+curvature": -184980,
+          "+coverage": -185275,
+          "+curvature": -184553,
           "+echo_model": -158280,
           "+strength": -182176,
           "-coverage": -152538,
           "-curvature": -153361,
-          "-echo_model": -182945,
-          "-strength": -167623
+          "-echo_model": -182620,
+          "-strength": -167582
         },
         "free_ppm": {
           "+coverage": -222006,
@@ -138,13 +138,13 @@
         "one_missing": 1057,
         "shared_groups": 155,
         "terminator_excluded_ppm": {
-          "+coverage": -170067,
-          "+curvature": -169330,
+          "+coverage": -169816,
+          "+curvature": -169080,
           "+echo_model": -136780,
           "+strength": -159698,
           "-coverage": -132642,
           "-curvature": -133483,
-          "-echo_model": -169864,
+          "-echo_model": -169701,
           "-strength": -157165
         },
         "terminator_pairs": 167,
@@ -225,8 +225,8 @@
         "two_missing": 548
       }
     },
-    "shared_floor_ppm": -179236,
-    "terminator_excluded_ppm": -149313
+    "shared_floor_ppm": -179049,
+    "terminator_excluded_ppm": -149131
   },
   "cve-cvw": {
     "original_floor_ppm": -37586,
@@ -613,7 +613,7 @@
           "+coverage": 25952,
           "+curvature": 27575,
           "+echo_model": -16369,
-          "+strength": -17095,
+          "+strength": -17033,
           "-coverage": 14973,
           "-curvature": 13754,
           "-echo_model": 62196,

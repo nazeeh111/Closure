@@ -4,7 +4,7 @@
 
 Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Research note (PDF)](output/pdf/closure-research-note.pdf) · [All results](docs/results.md) · [Download Closure 0.1.0](downloads/v0.1.0/)
+[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.1.0](downloads/v0.1.0/)
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 

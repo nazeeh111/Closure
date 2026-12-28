@@ -10,11 +10,12 @@ from __future__ import annotations
 import numpy as np
 
 
-def star(coverage, values, diff, tolerance):
+def star(coverage, values, diff, tolerance, *, maximum=100_000_000):
     """Smallest doubled total for each admitted count in one missing-centred group.
 
     coverage is a list of nonnegative integers in a fixed unit. The unknown
-    coverage is on the same grid. values need only be ordered. diff[i,j] is
+    coverage is on the same grid from zero to maximum (100% coverage).
+    The measured values need only be ordered. diff[i,j] is
     sign(source_missing - source_i) minus rival j's order against neighbour i.
     Retain the empty choice to allow the missing observation to be unavailable.
     """
@@ -33,16 +34,19 @@ def star(coverage, values, diff, tolerance):
         or not np.issubdtype(cov.dtype, np.integer)
         or not np.all(np.isfinite(power))
         or np.any(cov < 0)
-        or np.any(cov > 10**12)
+        or type(maximum) is not int
+        or not 0 < maximum <= 10**12
+        or np.any(cov > maximum)
         or np.any(a < -2)
         or np.any(a > 2)
         or type(tolerance) is not int
-        or not 0 <= tolerance <= 10**12
+        or not 0 <= tolerance <= maximum
     ):
         raise ValueError("invalid order group")
     cov = cov.astype(np.int64)
     # Include the first grid cell of every constant-membership interval.
     cuts = np.unique(np.maximum(0, np.r_[0, cov - tolerance, cov + tolerance + 1]))
+    cuts = cuts[cuts <= maximum]
     masks = np.abs(cov[None, :] - cuts[:, None]) <= tolerance
     masks = np.unique(masks, axis=0)
     _, idx = np.unique(power, return_inverse=True)

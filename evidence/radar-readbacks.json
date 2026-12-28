@@ -1,0 +1,46 @@
+{
+  "readbacks": [
+    {
+      "available_targets": 0,
+      "commit": "17891dc2c35f69e584c282b11d47a404b3e9da08",
+      "git_tag": "d2c82cfce9253a7d0560630a922a5842505ba4aa",
+      "read_utc": "2026-12-28T17:51:22.276117+00:00",
+      "receipt": "e59cbf116c79ce1134a647a5ecd37f28b8cebb848608342d78120219da5d04b9",
+      "table": "ebbcd8abaebb1209c19ba0b1c5ab20a10510fd1d2e8310b1ec4c88ee577949b7",
+      "tag": "predictions-007"
+    },
+    {
+      "available_sources": 0,
+      "available_targets": 0,
+      "commit": "16dc70d2515fb5dcc3d1f93fd30b7714fc13c3f3",
+      "git_tag": "4fd4a7c255e3262405743253a566bff1452187a6",
+      "plan": "4f746821ccc39e457de8394701e523a5d474b5b9fa7e60af056d753e842af78c",
+      "read_utc": "2026-12-28T18:44:59.103690+00:00",
+      "receipt": null,
+      "tag": "methods-008"
+    },
+    {
+      "amendment": "8fac13dd1efb5280acbb25b1efdb41a1bbb223ff869432d71b378e0de8425ed0",
+      "available_sources": 10,
+      "available_targets": 0,
+      "commit": "28e566a04373c355b589cca05c4f73e0822ba1c9",
+      "git_tag": "38372471c727da4bc6b816baf3ab42fdbdb88416",
+      "plan": "4f746821ccc39e457de8394701e523a5d474b5b9fa7e60af056d753e842af78c",
+      "read_utc": "2026-12-28T19:06:44.742769+00:00",
+      "receipt": null,
+      "tag": "methods-008a"
+    },
+    {
+      "amendment": "8fac13dd1efb5280acbb25b1efdb41a1bbb223ff869432d71b378e0de8425ed0",
+      "available_sources": 10,
+      "available_targets": 0,
+      "commit": "94bea19417f5c2c33a0e2d9c8729ba6dc53e5e51",
+      "git_tag": "d141212ddf8ad950d856c090789af2206ad28243",
+      "plan": "4f746821ccc39e457de8394701e523a5d474b5b9fa7e60af056d753e842af78c",
+      "read_utc": "2026-12-28T19:10:44.042015+00:00",
+      "receipt": "469f93d0a7624313e7d9aa0b9e00b07aef9ac28a60fa6dd9899856b0500ba08d",
+      "tag": "predictions-008"
+    }
+  ],
+  "scope": "Local records taken at public readback. Times and absence refer only to this working cache. These statements do not establish exclusive custody."
+}

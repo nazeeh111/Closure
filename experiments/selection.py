@@ -75,7 +75,7 @@ def tighter(source, target, registered, terminator):
         dates = [j for j, d in edges]
         cov = np.rint(y[dates, 0] * STEP).astype(int)
         mag = y[dates, 2]
-        sets.append(star(cov, mag, [d for j, d in edges], TOL))
+        sets.append(star(cov, mag, [d for j, d in edges], TOL, maximum=STEP))
         if not exclude[u]:
             admitted.append(sets[-1])
     adjusted = lower_ppm(base, n, admitted, abs(delta[both & ~veto]))

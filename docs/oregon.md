@@ -4,6 +4,8 @@
 
 [Original method](https://github.com/nazeeh111/Closure/tree/methods-008) · [Calendar amendment](https://github.com/nazeeh111/Closure/tree/methods-008a) · [Issued predictions](https://github.com/nazeeh111/Closure/tree/predictions-008) · [Target table](../evidence/oregon-observed.csv) · [Every score](../evidence/oregon-scores.json)
 
+[Read the illustrated comparison](../output/pdf/closure-radar-study.pdf) · [Inspect the public revision checks](../evidence/radar-readbacks.json)
+
 ## What was at risk
 
 After the first [Fort Hays and Virginia comparison](radars.md), we asked whether a contrast found at Fort Hays would carry to a second site. Christmas Valley East and West are two SuperDARN radars pointing in different directions from one facility in Oregon. We used ten winters from November 2010 through April 2020. This is a geographic replication within the same archive and processing system. It shares years with the first experiment.

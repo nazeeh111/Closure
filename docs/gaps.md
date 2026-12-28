@@ -14,7 +14,7 @@ We examine the advantage of activity over the best signed rival, in percentage p
 
 | Ground-scatter comparison | Observed gain | Lower bound with independent pairs | Lower bound with a shared missing value | Smallest gain we constructed | Other completion |
 |---|---:|---:|---:|---:|---:|
-| Virginia, six winters | +6.63 | −22.37 | −17.93 | −15.44 | +7.88 |
+| Virginia, six winters | +6.63 | −22.37 | −17.91 | −15.44 | +7.88 |
 | Fort Hays, ten winters | +26.83 | +11.62 | +12.82 | +13.94 | +25.90 |
 | Christmas Valley, ten winters | +13.39 | −3.76 | −2.72 | −2.08 | +20.59 |
 
@@ -28,7 +28,7 @@ The new calculation requires all comparisons between one missing window and its 
 
 For one signed rival, let $a$ and $b$ be the choices of activity and the rival, and $s$ the measured order. Each lies in $\{-1,0,1\}$. A zero denotes a tie, worth half credit. The difference in their scores is $(a-b)s/2$. For every missing window, group all its comparisons with known windows and orient the differences consistently toward the missing window.
 
-1. For a given candidate coverage $f$, a neighbor of coverage $f_i$ is eligible exactly when $|f-f_i|\leq0.10$. Work on the published integer grid of $10^{-8}$. The membership can change only on entry into one of these intervals or the first grid point after its end. Enumerate the distinct sets, including the option of no restoration.
+1. For a given candidate coverage $f$, a neighbor of coverage $f_i$ is eligible exactly when $|f-f_i|\leq0.10$. Require $0\leq f\leq 1$. Work on the published integer grid of $10^{-8}$. The membership can change only on entry into one of these intervals or the first grid point after its end. Enumerate the distinct sets, including the option of no restoration.
 2. For a given set, enumerate every possible order of the missing activity relative to the sorted known values, including equality. Keep the minimum doubled gain $L_g(k)$ for each group $g$ and attainable count $k$ of admitted comparisons.
 3. Let $D$ be the observed sum of doubled gains and $N$ the observed count. A proposed lower bound $t$ works for the relaxed problem exactly when
 
@@ -43,6 +43,8 @@ This follows by multiplying each candidate ratio by its positive denominator. Ea
 
 The [tests](../tests/test_selection.py) independently enumerate grid positions, target ranks, admission choices and signed contributions on small problems. The [archive analysis](../experiments/selection.py) also recovers the original independent-pair lower bounds to one millionth.
 
+An earlier version admitted grid points above 100% coverage. An independent review found a counterexample with two neighbors at 95% and 96% coverage. The [regression test](../tests/test_selection.py) now enforces the cap. Recomputing every admitted winter changed the Virginia lower bound from −17.93 to −17.91 points, rounded down. The aggregate Kansas and Oregon bounds and the original prediction scores were unchanged.
+
 ## Two concrete examples
 
 For each missing window with a usable source, borrow a real pair of **coverage and activity** from the same target radar at the same UTC hour. The donor may be from another month or winter and may be reused. This keeps each individual pair of values within the observed joint sample. It does not guarantee that the weather, solar geometry or instrument state permitted that observation on the missing day.
@@ -55,7 +57,7 @@ In Oregon the low example scores 60.34% for activity versus 62.43% for the best 
 
 The provider marks a window near the day-night boundary with rejection code 1. At Christmas Valley, 650 of the 908 missing west measurements considered here carry that code. They affect 4,690 of the 5,786 potential extra comparisons. What if these slots are permanently outside the observing population?
 
-The lower bound on gain with that exclusion is +9.23 points in Oregon, +21.32 points at Fort Hays and −14.94 points in Virginia. This is a different question. Near the day-night boundary, an additional instrument that can independently measure the same volume would address an important blind spot. Recovering an ordinary daytime outage would not resolve that limitation.
+The lower bound on gain with that exclusion is +9.23 points in Oregon, +21.32 points at Fort Hays and −14.92 points in Virginia. This is a different question. Near the day-night boundary, an additional instrument that can independently measure the same volume would address an important blind spot. Recovering an ordinary daytime outage would not resolve that limitation.
 
 ## Verify from the compact tables
 
