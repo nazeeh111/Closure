@@ -21,6 +21,8 @@ from . import (
     powerpair,
     pulses,
     quality,
+    radar_check,
+    radars,
     replication,
     score,
     sensitivity,
@@ -76,6 +78,7 @@ def check_commits():
         "power.sha256",
         "future.sha256",
         "neighbor.sha256",
+        "radar.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -149,6 +152,20 @@ def replay(args):
             ),
         )
         check("skycheck", skycheck.study())
+    if args.part in ("all", "radar"):
+        sha = (EVIDENCE / "radar.sha256").read_text().split()[0]
+        issued = radars.verified(sha)
+        if not args.offline:
+            radars.fetch("emitters", args.gh)
+        if issued != radars.table("emitters"):
+            raise ValueError("source radar table changed")
+        if not args.offline:
+            radars.fetch("reserved", args.gh)
+        observed = radars.table("reserved")
+        if observed != (EVIDENCE / "radar-observed.csv").read_text():
+            raise ValueError("target radar table changed")
+        radars.score(sha)
+        check("radar-check", radar_check.study())
     if args.part in ("all", "hardware"):
         fetch("hardware", args)
         fetch("storm", args)
@@ -177,7 +194,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "--part",
-        choices=["all", "stations", "external", "hardware", "bands", "power", "neighbors"],
+        choices=["all", "stations", "external", "hardware", "bands", "power", "neighbors", "radar"],
         default="all",
     )
     g = p.add_mutually_exclusive_group()

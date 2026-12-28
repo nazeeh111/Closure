@@ -2,7 +2,7 @@
 
 Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 version 0.1.0 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
 
-The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The original 113-file study remains reproducible independently.
+The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), bringing the full replay to 159 input files. The map geometry is separately reproducible from four source layers.
 
 ## Install
 
@@ -26,6 +26,7 @@ git show predictions-003:evidence/band.sha256
 git show predictions-004:evidence/power.sha256
 git show predictions-005:evidence/future.sha256
 git show predictions-006:evidence/neighbor.sha256
+git show predictions-007:evidence/radar.sha256
 shasum -a 256 -c evidence/commitment.sha256
 shasum -a 256 -c evidence/external.sha256
 shasum -a 256 -c evidence/band.sha256
@@ -47,7 +48,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.

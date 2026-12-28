@@ -1,6 +1,6 @@
 # What the measurements need to rule out
 
-A research map for Closure, checked 27 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
+A research map for Closure, checked 28 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
 
 ## A Doppler peak does not identify a moving layer
 
@@ -31,6 +31,10 @@ The [HamSCI physics software](https://github.com/HamSCI/hamsci-physics/tree/e993
 [Blackburn et al.](https://arxiv.org/abs/1910.02062) derive noise relationships among closure measurements in radio interferometry. Their visibility model and this time-standard network have different observables. The shared lesson is to account for reused noisy links. The rank calculation here applies to the declared receiver and transmitter columns and the retained paths of each epoch.
 
 [Goal-oriented optimal design](https://doi.org/10.1137/21M1466542) targets information about a quantity of interest. [Design under model discrepancy](https://doi.org/10.1016/j.jcp.2025.114469) asks what happens when the forward model itself needs correction. We use those ideas to frame a finite decision. Enumerate the competing whole-cycle counts and bounce choices, carry the old stations’ correlated errors into candidate predictions, and find which actual set of sites separates the hardest different counts. The [mathematical notes](theory.md) give the construction and its limits. The result remains conditional on the supplied propagation models and costs.
+
+## Which conclusions travel across instruments?
+
+[Heard signals can disagree on direction](https://amt.copernicus.org/articles/18/1909/2025/) even when radio and other measurements are associated with the same event. Short baselines, different sampled volumes and the selection of a dominant component can change the estimated bearing. The [SuperDARN study](https://doi.org/10.1002/2015JA022168) reports a preferred equatorward direction and strong seasonal structure. A high raw fraction of similar bearings is therefore hard to interpret. [Register 007](../experiments/RADARS.md) pairs dates from the same observing season and asks whether swapping their labels changes the agreement. The power comparison and the direction comparison have different physical meanings.
 
 ## Data reuse
 
