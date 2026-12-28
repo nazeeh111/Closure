@@ -1,0 +1,20 @@
+{
+  "calendar_sha256": "8fac13dd1efb5280acbb25b1efdb41a1bbb223ff869432d71b378e0de8425ed0",
+  "forecast": "Larger source activity predicts larger held activity in each matched date pair",
+  "modes": 1735,
+  "plan_sha256": "4f746821ccc39e457de8394701e523a5d474b5b9fa7e60af056d753e842af78c",
+  "source_sha256": "0a676d92cd0f57f0638ef41afda0931eadae5535ea9ce07f782b84892981b349",
+  "unavailable_by_winter": {
+    "2010": 121,
+    "2011": 121,
+    "2012": 121,
+    "2013": 121,
+    "2014": 121,
+    "2015": 121,
+    "2016": 121,
+    "2017": 121,
+    "2018": 121,
+    "2019": 121
+  },
+  "usable": 4041
+}
