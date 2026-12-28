@@ -1,0 +1,50 @@
+{
+  "2022-01-15T000000Z_N0000001_G1_EN91fh_FRQ_WWV5.csv.bz2": {
+    "blob": "84548455660814b40d61f562ce78c46a079f87b8",
+    "bytes": 531615,
+    "path": "tonga_data/2022-01-15T000000Z_N0000001_G1_EN91fh_FRQ_WWV5.csv.bz2",
+    "phase": "inputs",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000002_S1_EN91fl_FRQ_WWV2p5.csv.bz2": {
+    "blob": "d55cac85aa9149873a385a1a52f270ff806165e6",
+    "bytes": 469316,
+    "path": "tonga_data/2022-01-15T000000Z_N0000002_S1_EN91fl_FRQ_WWV2p5.csv.bz2",
+    "phase": "inputs",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000003_G1_EN91fh_FRQ_WWV2p5.csv.bz2": {
+    "blob": "cee52b293d59f3dd8375b9df1d6be53cc34e87c0",
+    "bytes": 532610,
+    "path": "tonga_data/2022-01-15T000000Z_N0000003_G1_EN91fh_FRQ_WWV2p5.csv.bz2",
+    "phase": "targets",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000004_S1_EN91fl_FRQ_CHU7.csv.bz2": {
+    "blob": "abadd489a73df7b788860113b7916d00a0e84ad1",
+    "bytes": 414579,
+    "path": "tonga_data/2022-01-15T000000Z_N0000004_S1_EN91fl_FRQ_CHU7.csv.bz2",
+    "phase": "inputs",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000024_G1_JO33kg_FRQ_CHU14.csv.bz2": {
+    "blob": "039afc3a48e5e474f0a54528a98f1ad57141a406",
+    "bytes": 411691,
+    "path": "tonga_data/2022-01-15T000000Z_N0000024_G1_JO33kg_FRQ_CHU14.csv.bz2",
+    "phase": "inputs",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  },
+  "2022-01-15T000000Z_N0000035_C1_JO33lg_FRQ_CHU14.csv.bz2": {
+    "blob": "4ba8ad7812a961ef70d385da52986b6d0829a7c2",
+    "bytes": 472037,
+    "path": "tonga_data/2022-01-15T000000Z_N0000035_C1_JO33lg_FRQ_CHU14.csv.bz2",
+    "phase": "targets",
+    "ref": "9fccf34e76ebc1dea72dcf0b26b7c2fe6aaf0041",
+    "repo": "HamSCI/grape_analysis_demo"
+  }
+}
