@@ -1,0 +1,162 @@
+{
+  "JJ1BDX_Z_9999kHz__2021-11-30_23-59-57-ampl.txt": {
+    "blob": "623ca99ed60c9617cb13f99694f40ff7bde04630",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-11-30_23-59-57-ampl.txt",
+    "phase": "trial",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-11-30_23-59-57-freq.txt": {
+    "blob": "71bc241bd22b7b29c7714dadecb26432ef9979fd",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-11-30_23-59-57-freq.txt",
+    "phase": "trial",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-01_23-59-56-ampl.txt": {
+    "blob": "967486e240eff78d4037e143bae65619e2310b88",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-01_23-59-56-ampl.txt",
+    "phase": "trial",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-01_23-59-56-freq.txt": {
+    "blob": "58f19ac662c459d3938a1e23c1b735ba690df9fc",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-01_23-59-56-freq.txt",
+    "phase": "trial",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-02_23-59-56-ampl.txt": {
+    "blob": "ffe9e0b9110f46de447d0eac06d84ec92d775385",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-02_23-59-56-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-02_23-59-56-freq.txt": {
+    "blob": "1e67fce89249e231163bba3cdbb16d1889ba8120",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-02_23-59-56-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-03_23-59-55-ampl.txt": {
+    "blob": "5fa70aae4fdea6461e71db7248b6c70b9dadbe3f",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-03_23-59-55-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-03_23-59-55-freq.txt": {
+    "blob": "29ee3017b1d839c6a67c4ed9ecec0db197c3d53d",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-03_23-59-55-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-04_23-59-54-ampl.txt": {
+    "blob": "bcc621c305b7aa249a454b31812918a9e110e778",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-04_23-59-54-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-04_23-59-54-freq.txt": {
+    "blob": "22748495e3995c03162bd5d549b11b6cadb193e2",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-04_23-59-54-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-05_23-59-53-ampl.txt": {
+    "blob": "cfcf978b58a2f9c80a5c9f4dc6ade12d022d92f7",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-05_23-59-53-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-05_23-59-53-freq.txt": {
+    "blob": "6be4020c9b952cdaaec73a7c713237c6e1846b43",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-05_23-59-53-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-06_23-59-52-ampl.txt": {
+    "blob": "ae7e2e1c3766147db3cabc0826477d3320d9f898",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-06_23-59-52-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-06_23-59-52-freq.txt": {
+    "blob": "1ebb2153de699ec9db3636662b53a6612f4e196f",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-06_23-59-52-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-07_23-59-51-ampl.txt": {
+    "blob": "22fca7634e481af3753d43945966886a36ace499",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-07_23-59-51-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-07_23-59-51-freq.txt": {
+    "blob": "10454c71c1d1f073396b64fb6b15261218b89055",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-07_23-59-51-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-08_23-59-50-ampl.txt": {
+    "blob": "1938b67f50e6744aa86a98f0e63baa3e70c39880",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-08_23-59-50-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-08_23-59-50-freq.txt": {
+    "blob": "06a72fd33c9549ca59298f8595f5defcf07c2afa",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-08_23-59-50-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-09_23-59-49-ampl.txt": {
+    "blob": "8d33c1476c696cb3311f0fec4a16ab26fd69ae80",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-09_23-59-49-ampl.txt",
+    "phase": "level",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  },
+  "JJ1BDX_Z_9999kHz__2021-12-09_23-59-49-freq.txt": {
+    "blob": "027bdc3aa4978d9696b129d7c3c80df716f5e903",
+    "bytes": 2678462,
+    "path": "measured-values/JJ1BDX_Z_9999kHz__2021-12-09_23-59-49-freq.txt",
+    "phase": "hidden",
+    "ref": "5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5",
+    "repo": "jj1bdx/hamsci-202112-freqdata"
+  }
+}

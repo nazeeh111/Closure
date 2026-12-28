@@ -1,0 +1,25 @@
+{
+  "certified": 3826,
+  "clip_seconds": 12,
+  "data_sha256": "5feb2bb0c9acd3b29d44c4d9b41e4d754e9a292dec41a0cc9a9c2f65313090a7",
+  "days": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "purpose": "Store one of five clips per buffered minute for a large frequency second difference",
+  "records": 11512,
+  "rules": {
+    "experiments/TOKYO.md": "14b7932b84364f220494860e76d1fefb38c454e6deabe910a6942a6808d8e909",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/tokyo.json": "639d2b07cee92ae1558cef78999790e788cd434078949c599342c50b7a360662",
+    "experiments/tokyo.py": "04d484c2dcdd9959997feb0cd24d207106fe4565c91f6d9a07377af9918556db",
+    "src/closure/buffer.py": "78a1c46b9d47d9e1208effeb61b0bfdc0d2e45b35083b084c745e88b26ef60b8"
+  },
+  "unit": "Nominal one-second blocks after skipping the first twelve source rows"
+}

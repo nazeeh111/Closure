@@ -1,0 +1,146 @@
+{
+  "daily": {
+    "1": {
+      "both_stable": 577,
+      "captured_fraction": 0.249119482,
+      "certified": 577,
+      "future_matches": {
+        "1": 278,
+        "2": 288,
+        "5": 286
+      },
+      "hourly_hits": [
+        26,
+        18,
+        16,
+        27,
+        22,
+        23,
+        33,
+        34,
+        27,
+        33,
+        36,
+        26,
+        31,
+        28,
+        29,
+        25,
+        35,
+        34,
+        32,
+        26,
+        16,
+        14,
+        23,
+        22
+      ],
+      "label_near_ties": 6,
+      "label_ties": 0,
+      "matches": {
+        "coldest_second": 590,
+        "inverse_4s": 609,
+        "inverse_curvature": 493,
+        "inverse_square": 617,
+        "level_swing": 271,
+        "selected": 636,
+        "weak_mean": 532,
+        "weak_middle": 589,
+        "weakest_single": 532
+      },
+      "mean_all_hz": 0.402492027,
+      "mean_retained_hz": 0.501343026,
+      "most_common_position": 326,
+      "n": 1439,
+      "position_counts": [
+        293,
+        271,
+        261,
+        288,
+        326
+      ],
+      "rotations": {
+        "1": 185,
+        "2": 199,
+        "3": 193,
+        "4": 226
+      },
+      "selection_ties": 0,
+      "stable_hits": 294,
+      "stable_weak_mean": 254,
+      "sum_all_microhz": 2895930134,
+      "sum_retained_microhz": 721432614
+    },
+    "2": {
+      "both_stable": 633,
+      "captured_fraction": 0.245358897,
+      "certified": 635,
+      "future_matches": {
+        "1": 279,
+        "2": 272,
+        "5": 289
+      },
+      "hourly_hits": [
+        25,
+        21,
+        19,
+        20,
+        20,
+        28,
+        24,
+        30,
+        22,
+        24,
+        29,
+        33,
+        28,
+        27,
+        25,
+        32,
+        30,
+        31,
+        18,
+        20,
+        24,
+        16,
+        17,
+        30
+      ],
+      "label_near_ties": 3,
+      "label_ties": 0,
+      "matches": {
+        "coldest_second": 595,
+        "inverse_4s": 578,
+        "inverse_curvature": 458,
+        "inverse_square": 566,
+        "level_swing": 269,
+        "selected": 593,
+        "weak_mean": 514,
+        "weak_middle": 585,
+        "weakest_single": 513
+      },
+      "mean_all_hz": 0.371729775,
+      "mean_retained_hz": 0.456036039,
+      "most_common_position": 295,
+      "n": 1439,
+      "position_counts": [
+        278,
+        288,
+        289,
+        289,
+        295
+      ],
+      "rotations": {
+        "1": 212,
+        "2": 220,
+        "3": 217,
+        "4": 197
+      },
+      "selection_ties": 0,
+      "stable_hits": 302,
+      "stable_weak_mean": 261,
+      "sum_all_microhz": 2674595734,
+      "sum_retained_microhz": 656235860
+    }
+  }
+}

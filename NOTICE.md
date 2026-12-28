@@ -11,6 +11,10 @@ The repository includes new code, study specifications, summary measurements and
 - Konstantinos Themelis and collaborators provide the [T-FORS research data](https://github.com/themelis/LSTIDs_forecasting/tree/72eb719ffc6449a7682d4c30ab261606ca3863dd). Credit the Digisonde operators, HF Interferometry and DLR GNSS activity providers. See [forecasting system metadata](https://esc.pithia.eu/acquisitions/Acquisition_T-FORS_LSTID_Forecasting_TFT/).
 - Thanks to NIST WWV and NRC CHU. Closure is independent of these agencies and HamSCI. No endorsement is implied.
 
+## Tokyo receiver
+
+Kenji Rikitake, JJ1BDX, released the [Tokyo Grape 1 measurement tables](https://github.com/jj1bdx/hamsci-202112-freqdata/tree/5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Closure uses the published level and frequency measurements for the December 2021 HamSCI campaign. See the [input manifest](experiments/tokyo.json) and [original recording metadata](https://doi.org/10.5281/zenodo.5774479).
+
 ## Radar data
 
 The [seventh register](experiments/RADARS.md) and [Oregon replication](experiments/CALENDAR.md) also use the ground-scatter spectra and strongest reported wave parameters from ten winters. Closure selects four daily slots, retains exclusions, rounds numeric fields, and calculates conditional pair comparisons. The radar tables and derived radar measurements retain the upstream [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. Credit Nathaniel A. Frissell, *SuperDARN MSTID Index, North American sector, 2010–2022*, [v1.0.0](https://doi.org/10.5281/zenodo.22697960).
