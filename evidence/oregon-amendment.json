@@ -1,0 +1,9 @@
+{
+  "base_sha256": "4f746821ccc39e457de8394701e523a5d474b5b9fa7e60af056d753e842af78c",
+  "decision": "Exclude missing slots from scoring and never substitute other hours",
+  "methods": {
+    "experiments/CALENDAR.md": "e4a0e5e158cbece42228d7776237ad122069f964f906b1a20e03d2ef580f4e97",
+    "experiments/oregon.py": "c79d3b0853fd0926e6a45050a4489ea505145f7f2bd17cae687c7e3c9a060f51"
+  },
+  "reason": "Missing 14 UTC records in the source archive prevented the original issue"
+}
