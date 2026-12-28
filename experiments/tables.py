@@ -150,11 +150,80 @@ def spacing():
                 )
 
 
+def quarters():
+    yield (
+        "pair",
+        "start_utc",
+        "choice_minute",
+        "truth_minute",
+        "hit",
+        "level_hit",
+        "reversed_hit",
+        "other_hit",
+        "score_00",
+        "score_15",
+        "score_30",
+        "score_45",
+        "margin_deg",
+        "sunlit_250km",
+    )
+    sky = load("skycheck")
+    for key, record in load("neighbor-scores").items():
+        comp = record["comparisons"]
+        for k in range(96):
+
+            def lookup(feature, k=k, comp=comp):
+                return comp[feature]["rows"][k // 4]["independent"][k % 4]
+
+            a = lookup("doppler")
+            yield (
+                key,
+                timestamp("2022-01-15", 15 * k),
+                a["choice"] * 15,
+                k % 4 * 15,
+                *(
+                    int(lookup(c)["choice"] == k % 4)
+                    for c in ("doppler", "level", "reversed", "other")
+                ),
+                *a["scores"],
+                sky[key]["angular_margins"][k],
+                int(k in sky[key]["illumination"]["250"]["quarters"]),
+            )
+
+
+def peak_forecasts():
+    yield (
+        "pair",
+        "issue_utc",
+        "alert",
+        "predicted_offset_min",
+        "observed_offset_min",
+        "event",
+        "hit",
+        "midpoint_hit",
+    )
+    issue = load("neighbor-forecast")["cases"]
+    for key, record in load("neighbor-scores").items():
+        for r in sorted(record["future"]["rows"], key=lambda x: x["issued_min"]):
+            t = r["issued_min"]
+            a = issue[key]["future"][str(t)]
+            yield (
+                key,
+                timestamp("2022-01-15", t),
+                int(r["alert"]),
+                a["offset_min"] if a else None,
+                r["observed"]["offset_min"] if r["observed"] else None,
+                int(r["event"]) if r["event"] is not None else None,
+                int(r["hit"]),
+                int(r["midpoint_hit"]),
+            )
+
+
 def tables():
-    for function in (timing, crests, windows, directions, spacing):
+    for function in (timing, crests, windows, directions, spacing, quarters, peak_forecasts):
         buf = io.StringIO(newline="")
         csv.writer(buf, lineterminator="\n").writerows(function())
-        yield function.__name__ + ".csv", buf.getvalue().encode()
+        yield function.__name__.replace("_", "-") + ".csv", buf.getvalue().encode()
     for f, k in (("docs/tables.md", "README.md"), ("NOTICE.md", "NOTICE.md")):
         yield k, (ROOT / f).read_bytes()
 

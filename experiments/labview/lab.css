@@ -1701,3 +1701,11 @@ a.cta:hover {
     scroll-behavior: auto !important;
   }
 }
+@media (max-width: 830px) {
+  #top:has(.icon:only-child) p {
+    padding-top: 6px;
+  }
+  #top .actions > .icon:only-child {
+    top: 11px;
+  }
+}

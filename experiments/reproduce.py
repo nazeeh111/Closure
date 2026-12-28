@@ -15,6 +15,7 @@ from . import (
     forecast,
     fringes,
     hardware,
+    matching,
     polarimeter,
     power,
     powerpair,
@@ -23,6 +24,8 @@ from . import (
     replication,
     score,
     sensitivity,
+    skycheck,
+    spectra,
     view,
 )
 from .data import EVIDENCE, RAW, digest, source
@@ -72,6 +75,7 @@ def check_commits():
         "band.sha256",
         "power.sha256",
         "future.sha256",
+        "neighbor.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -131,6 +135,20 @@ def replay(args):
             ),
         )
         check("sensitivity", sensitivity.collect())
+    if args.part in ("all", "neighbors"):
+        if not args.offline:
+            matching.fetch("inputs", args.gh)
+        check("neighbor-forecast", matching.issue())
+        if not args.offline:
+            matching.fetch("targets", args.gh)
+        check(
+            "neighbor-scores",
+            matching.score(
+                EVIDENCE / "neighbor-forecast.json",
+                (EVIDENCE / "neighbor.sha256").read_text().split()[0],
+            ),
+        )
+        check("skycheck", skycheck.study())
     if args.part in ("all", "hardware"):
         fetch("hardware", args)
         fetch("storm", args)
@@ -143,6 +161,8 @@ def replay(args):
             r = hardware.analyze(x, registered["receiver_transfer"])
             r.update(day=d, sha256=digest(source("OBS" + d, allowed={phase})))
             check(d, r)
+            if d == "2024-05-10":
+                check("spectra", spectra.build(x))
             results[d] = fringes.day(x, r)
             pairs[d] = powerpair.on_day(x, r)
             injected[d] = polarimeter.day(x, d)
@@ -157,7 +177,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "--part",
-        choices=["all", "stations", "external", "hardware", "bands", "power"],
+        choices=["all", "stations", "external", "hardware", "bands", "power", "neighbors"],
         default="all",
     )
     g = p.add_mutually_exclusive_group()

@@ -101,38 +101,29 @@ function drawArray() {
     g.fillRect(x - 5, y - 5, 10, 10);
     g.strokeRect(x - 5, y - 5, 10, 10);
     if (selected) dot(g, x, y, 10.2, null, colors.blue, 1.4);
-    const right = [
-      "EN50",
-      "EN52",
-      "EM65",
-      "FM18",
-      "FM05",
-      "EM48",
-      "EL09",
-      "EM15",
-      "EN34",
-      "EN11",
-    ].includes(k);
-    if (isHot || selected || w >= 570)
+    // Keep the printed name clear of the next marker in the northeastern cluster.
+    if (isHot || selected || w >= 570) {
+      const crowded = k === "EN11" || (k === "FN31" && w < 570);
       placeName(
         g,
         k,
-        x + (right ? 13 : -13),
-        y,
-        right ? "left" : "right",
+        crowded ? x : x + 13,
+        crowded ? y - 18 : y,
+        crowded ? "center" : "left",
         labelSize,
         selected ? "#b7deff" : colors.ink,
       );
+    }
   }
   for (const [k, q] of Object.entries(net.stations)) {
     const { x, y } = project(q);
     dot(g, x, y, 5.2, "white", colors.dark, 1.6);
-    if (w >= 500) placeName(g, k, x, y + (k === "EM73sj" ? 17 : -16), "center", labelSize);
+    if (w >= 570) placeName(g, k, x, y + (k === "EM73sj" ? 17 : -16), "center", labelSize);
   }
   dot(g, tx.x, tx.y, 6, colors.gold, colors.dark, 2);
   placeName(g, "WWV", tx.x, tx.y - 17, "center", labelSize, colors.gold);
-  const x = w - 44,
-    y = 44,
+  const x = w - 38,
+    y = w < 640 ? h - 52 : 44,
     a = model.azimuth_deg * rad;
   g.save();
   g.translate(x, y);
@@ -183,7 +174,7 @@ function arrayScore() {
     btn.title = used ? "Remove " + id : "Add " + id;
   }
   text("num", n + " of 3");
-  text("margin", n ? fmt(margin, 2) : "—");
+  text("margin", n ? (margin > 0 && margin < 0.005 ? "<0.01" : fmt(margin, 2)) : "—");
   text(
     "bestDescription",
     n

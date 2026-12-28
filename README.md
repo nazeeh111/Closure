@@ -4,9 +4,18 @@
 
 Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Research note (PDF)](output/pdf/closure-research-note.pdf) · [All results](docs/results.md) · [Download Closure 0.1.0](downloads/v0.1.0/)
+[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Research note (PDF)](output/pdf/closure-research-note.pdf) · [All results](docs/results.md) · [Download Closure 0.1.0](downloads/v0.1.0/)
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
+
+## Play the experiment
+
+1. [Find the missing time](https://nazeeh111.github.io/Closure/lab.html#hunt). Listen to a trace as changes in pitch or overlay it on four possible recordings. Lock your answer before the reveal.
+2. [Tune a receiver clock](https://nazeeh111.github.io/Closure/lab.html#clock). Scrub through a 24-hour frequency plot made from two HamSCI streams. Use the April correction on a May storm.
+3. [Build an array](https://nazeeh111.github.io/Closure/lab.html#array). Sixteen different wave models fit three observed phases. Try 231 ways to add receivers and compare their weakest predictions.
+4. [Inspect the evidence](https://nazeeh111.github.io/Closure/lab.html#log). Change the sunlight test, open a forecast and export the hits and misses.
+
+The [offline lab](docs/lab.html) contains all four activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
 
 ## Can two radios recover a lost timestamp?
 
@@ -33,7 +42,10 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install .
 closure demo first-run
+closure match examples/mystery.json
 ```
+
+The matcher reports a zero-based choice and minute within the hour. It reads the same files you can download from the field lab.
 
 Open `first-run/report.html` in your browser. The simulated wave has a **48 min** period, **450 m/s** apparent phase speed and **165°** travel bearing. The records include oscillator wander, lost packets and competing lines. The JSON report gives the rank, alternatives, late-window residuals and follow-up observations.
 

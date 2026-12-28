@@ -13,7 +13,8 @@
 .brand{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:610;letter-spacing:-.6px}
 .brand svg{width:36px;height:32px}
 .context{border-left:1px solid var(--line);padding-left:16px;color:var(--muted)}
-header button{margin-left:auto}
+header a{margin-left:auto;font-size:14px;font-weight:550;text-decoration:none;color:var(--ink);white-space:nowrap}header a:hover{text-decoration:underline}
+@media(max-width:660px){.header .context{display:none}}@media(max-width:410px){.header{gap:8px}.header a{font-size:12px}.header button{padding:6px 9px}}
 button,select{font:inherit;cursor:pointer;border:1px solid #cdd1d6;border-radius:6px;background:white;padding:7px 12px;min-height:36px;color:var(--ink);max-width:100%}
 button:hover,select:hover{background:#f4f5f6}button.primary{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:500}button.primary:hover{background:#34373a}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
@@ -89,6 +90,7 @@ details{max-width:100%}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-
 <header><div class="wrap header">
 <div class="brand"><svg viewBox="0 0 36 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 9H11L25 23H33M3 23H11L25 9H33M3 16H33"/><path d="M4 6V26M32 6V26"/></svg>Closure</div>
 <div class="context" id="context">Doppler observatory</div>
+<a href="https://nazeeh111.github.io/Closure/lab.html">Field lab ↗</a>
 <button id="download">Export data ↓</button>
 </div></header>
 <main class="wrap">

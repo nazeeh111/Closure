@@ -70,6 +70,12 @@ This is the smallest change in the normalized vector that reaches a tie with tha
 
 For an exploratory cut of at least 10° the Dutch pair had 17 correct of 17. Ohio had just one of four. That counterexample rules out treating large margins as universally reliable. Our conditional null also enumerates all 24 label permutations within each hour, convolving the 24 score-count distributions. Holding guesses fixed and assuming the four labels are exchangeable within each hour and permutations independent across hours, the fraction scoring at least as well is about 0.0000036 in the Netherlands and 0.64 in Ohio. The assumption can fail under time-varying reception. These are conditional reference values. They give no probability that the ionosphere caused the result.
 
+## Does the station software give the same answer?
+
+A separate [packet replay](../experiments/fieldcheck.py) passed the six archived files through the field importer. The reference at node 24 reported two different values for each of two seconds, 17:14:48 and 17:37:45 UTC. The registered reducer dropped the two conflicting seconds. The field importer stops by default. In a sensitivity check we used `--mask-conflicts` to exclude the entire affected ten-second bins. The field importer also withholds frozen bins.
+
+After a round trip through the packet format, all 192 main choices and all 192 alternate-channel choices agreed with the register. One time-reversed choice changed at 17:15 UTC in the Netherlands. Both answers for that fragment were wrong. The total remained 27. The [audit](../evidence/packet-report.json) includes the missing or rejected bins at each receiver. A one-second timing bound was supplied as an example. The recordings alone do not certify it.
+
 ## Repeat or contradict it
 
 Use Python 3.11 or newer with the [source checkout](reproduce.md) on the main branch. The `v0.1.0` tag predates this study.
@@ -79,8 +85,9 @@ python -m experiments.matching inputs
 python -m experiments.matching targets
 python -m experiments.matching check
 python -m experiments.skycheck work/skycheck.json
+python -m experiments.fieldcheck evidence/packet-report.json
 ```
 
-Use `--gh` for either download command if needed. The first three commands verify six source blobs and reproduce all predictions and scores. The fourth repeats the solar geometry, assignment and perturbation calculations. Compare with [the published JSON](../evidence/skycheck.json). All cases, including the failed ones, are retained. Credit the [Grape and PSWS volunteers](../NOTICE.md) and the [archive authors](https://doi.org/10.5194/essd-15-1403-2023).
+Use `--gh` for either download command if needed. The first three commands verify six source blobs and reproduce all predictions and scores. The fourth repeats the solar geometry, assignment and perturbation calculations. The fifth replays the field packets and checks them against the packet audit. Compare the fourth with [the published JSON](../evidence/skycheck.json). All cases, including the failed ones, are retained. Credit the [Grape and PSWS volunteers](../NOTICE.md) and the [archive authors](https://doi.org/10.5194/essd-15-1403-2023).
 
 The most useful next test would repeat the continental path at two sites with independent time references and simultaneous controls on the same equipment. Register multiple days, split by the same sunlight rule, keep all losses and compare with a local injected reference. A successful match on the reference as well as the sky signal would point to shared electronics or scheduling.

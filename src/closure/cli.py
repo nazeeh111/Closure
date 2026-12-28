@@ -47,6 +47,8 @@ def packets(a, plan):
     def packet(t, r):
         return plan.packet(a.path, t, r, a.timing_s)
 
+    if getattr(a, "mask_conflicts", False) and not a.grape:
+        raise ValueError("--mask-conflicts requires a Grape input")
     if getattr(a, "grape_node", None) and not a.grape:
         raise ValueError("--grape-node requires a Grape input")
     if a.other:
@@ -87,7 +89,9 @@ def packets(a, plan):
     if a.grape:
         from .station import station_grape
 
-        for t, r in station_grape(a.grape, plan, a.path, a.grape_node):
+        for t, r in station_grape(
+            a.grape, plan, a.path, a.grape_node, mask_conflicts=getattr(a, "mask_conflicts", False)
+        ):
             yield packet(t, r)
     elif a.sigmf:
         for t, rate, center, x in sigmf_frames(a.sigmf, plan.seconds):
@@ -129,6 +133,12 @@ def parser():
     d.add_argument("input", type=Path)
     d.add_argument("--sites", type=int, choices=[1, 2, 3], default=1)
     d.add_argument("--out", type=Path)
+    match = cmds.add_parser(
+        "match", help="recover missing quarter-hour labels within a known UTC hour"
+    )
+    match.add_argument("input", type=Path, help="puzzle JSON, or reference JSON with --query")
+    match.add_argument("--query", type=Path, help="separate unlabeled fragment file")
+    match.add_argument("--out", type=Path, help="new result file, defaults to stdout")
     pair = cmds.add_parser(
         "pair", help="calibrate two 10 sample/s SigMF recordings of the same sky signal"
     )
@@ -173,6 +183,16 @@ def parser():
             c.add_argument("database", type=Path)
         return c
 
+    frag = task(
+        "fragment", "extract a timestamp-free reference hour or single query from node packets"
+    )
+    frag.add_argument("path", help="path key in the shared plan")
+    frag.add_argument("packets", type=Path, help="NDJSON from one node")
+    frag.add_argument("--start", required=True, help="UTC hour or quarter boundary ending Z")
+    frag.add_argument("--role", choices=["reference", "query"], required=True)
+    frag.add_argument(
+        "--out", required=True, type=Path, help="new JSON with no station or UTC label"
+    )
     task("check", "validate a plan and print its digest")
     n = task("node", "reduce a recording to NDJSON, one packet per complete frame")
     n.add_argument("path", help="path key in the shared plan")
@@ -189,6 +209,11 @@ def parser():
         "--timing-s", type=float, required=True, help="upper bound on absolute UTC error in seconds"
     )
     n.add_argument("--width", type=float, default=3.0, help="carrier search half-width in Hz")
+    n.add_argument(
+        "--mask-conflicts",
+        action="store_true",
+        help="withhold entire Grape epochs containing conflicting repeated seconds",
+    )
     n.add_argument("--grape-node", help="original node ID for a pseudonymous station label")
     n.add_argument("--other", type=Path, help="coherent orthogonal Y SigMF channel")
     n.add_argument("--jones", type=Path, help="2-by-2 calibrated complex response")
@@ -264,6 +289,23 @@ def run(args):
         else:
             print(dump(result), end="")
         return
+    if args.cmd == "fragment":
+        from .fragments import export
+
+        values = export(
+            Plan.load(args.plan), args.path, args.packets, start_utc=args.start, role=args.role
+        )
+        save(args.out, dump(values))
+        return
+    if args.cmd == "match":
+        from .fragments import report
+
+        result = report(args.input, args.query)
+        if args.out:
+            save(args.out, dump(result))
+        else:
+            print(dump(result), end="")
+        return
     if args.cmd == "pair":
         from .pair import read_pair
 
@@ -308,20 +350,18 @@ def run(args):
     if args.cmd == "check":
         print(encode({"id": plan.obj["id"], "paths": list(plan.paths), "sha256": plan.digest}))
     elif args.cmd == "node":
-
-        def emit(f):
-            count = 0
-            for row in packets(args, plan):
-                print(encode(row), file=f, flush=True)
-                count += 1
-            if not count:
-                raise ValueError("no complete scheduled frames")
-
-        if args.out:
-            with args.out.open("x") as f:
-                emit(f)
-        else:
-            emit(sys.stdout)
+        # Check the first epoch before creating an output. Preserve later streamed
+        # packets if a running receiver is interrupted.
+        if args.out and args.out.exists():
+            raise FileExistsError(f"output exists: {args.out}")
+        rows = packets(args, plan)
+        first = next(rows, None)
+        if first is None:
+            raise ValueError("no complete scheduled frames")
+        with args.out.open("x") if args.out else nullcontext(sys.stdout) as out:
+            print(encode(first), file=out, flush=True)
+            for row in rows:
+                print(encode(row), file=out, flush=True)
     elif args.cmd == "collect":
         rows = (
             r

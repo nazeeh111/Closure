@@ -6,8 +6,10 @@ import bz2
 import csv
 import gzip
 import re
+import warnings
 
 from .inputs import grape, utc
+from .radio import rejected
 
 
 def _check_header(row, path, source):
@@ -21,19 +23,24 @@ def _check_header(row, path, source):
     planned = path["grid"].upper()
     if len(grid) < 4 or not (grid.startswith(planned) or planned.startswith(grid)):
         raise ValueError("Grape locator does not match plan")
-    beacon = re.fullmatch(r"(WWV|CHU)(\d+(?:\.\d+)?)", row[-1].upper().replace(" ", ""))
+    # Exact shorthand from the January 2022 Grape headers. The data reducer
+    # separately checks each scheduled frequency against the full carrier.
+    tag = row[-1].upper().replace(" ", "")
+    tag = {"CHU14": "CHU14.67", "CHU7": "CHU7.85", "WWV2P5": "WWV2.5"}.get(tag, tag)
+    beacon = re.fullmatch(r"(WWV|CHU)(\d+(?:\.\d+)?)", tag)
     if not beacon or beacon[1] != path["beacon"] or float(beacon[2]) * 1e6 != path["carrier_hz"]:
         raise ValueError("unknown or mismatched Grape beacon")
     return utc(row[1]) // 86400
 
 
-def station_grape(file, plan, key, source=None):
+def station_grape(file, plan, key, source=None, *, mask_conflicts=False):
     """Reduce only covered scheduled epochs. A mistimed file cannot fill in an outage."""
     path = plan.paths[key]
     if path["beacon"] == "REF":
         raise ValueError("a Grape skywave cannot certify a local reference")
     opener = {".bz2": bz2.open, ".gz": gzip.open}.get(file.suffix, open)
     day = first = last = previous = None
+    conflicts = set()
     header = False
     with opener(file, "rt", encoding="utf-8-sig", newline="") as fp:
         for fields in csv.reader(fp):
@@ -58,8 +65,12 @@ def station_grape(file, plan, key, source=None):
                 if len(row) < 3:
                     raise ValueError("incomplete Grape row")
                 reading = (t, float(row[1]), float(row[2]))
+                if previous is not None and t < previous[0]:
+                    raise ValueError("reversed station clock")
                 if previous is not None and t == previous[0] and previous != reading:
-                    raise ValueError("conflicting Grape observations at " + row[0])
+                    if not mask_conflicts:
+                        raise ValueError("conflicting Grape observations at " + row[0])
+                    conflicts.add(t - (t - plan.start) % plan.seconds)
                 previous = reading
                 frame = (t - plan.start) // plan.seconds
                 if first is None:
@@ -69,10 +80,17 @@ def station_grape(file, plan, key, source=None):
         raise ValueError("missing station header for --grape-node")
     if first is None or last is None:
         raise ValueError("no Grape timestamps overlap the schedule")
-    yield from grape(
+    if conflicts:
+        warnings.warn(
+            f"Withholding {len(conflicts)} complete epoch(s) with conflicting Grape seconds",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+    for t, reading in grape(
         file,
         path["carrier_hz"],
         start=plan.start + first * plan.seconds,
         stop=plan.start + (last + 1) * plan.seconds,
         seconds=plan.seconds,
-    )
+    ):
+        yield t, rejected("gap") if t in conflicts else reading

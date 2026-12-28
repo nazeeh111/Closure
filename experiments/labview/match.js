@@ -215,7 +215,7 @@ function renderHunt() {
       hourStrip() +
       `<details class="methods"><summary>How this experiment works</summary><p>Source and mystery traces come from HamSCI nodes ${rt.sites[0]} (${rt.grids[0]}) and ${rt.sites[1]} (${rt.grids[1]}). The map uses a great-circle ground path. The actual bounce path is unknown. The starting example was chosen for practice. Later rounds include every quarter of the day, without filtering on the result.</p>
  <p>The traces have their local trends removed and are rescaled for shape comparison. A gap breaks the line. Scores are correlations from −1 to +1. The known hour is a constraint. A timing match is not a measurement of wave speed. Listening maps the displayed measurements to pitch. All guesses live only in this tab.</p>
- <p><button id="downloadMatch" class="tool">${icon("export", 16)} Download this puzzle</button></p><p>The JSON includes the four reference quarters and one query, in ten-second bins. The query has no time label. The raw medians are in hertz for Doppler and in the recorded level unit for signal strength.</p>
+ <p><button id="downloadMatch" class="tool">${icon("export", 16)} Download this puzzle</button></p><p>The JSON includes the four reference quarters and one query, in ten-second bins. The query has no time label. The raw medians are in hertz for Doppler and in natural log peak voltage units for signal strength.</p>
  <p>${source("docs/neighbors.md", "Study and all scores ↗")}</p></details>`,
   );
   const focus = (id) => by(id)?.focus({ preventScroll: true });

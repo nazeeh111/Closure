@@ -1,0 +1,57 @@
+{
+  "format": "closure/1",
+  "id": "neighbors-chu",
+  "start_utc": "2022-01-15T16:00:00Z",
+  "seconds": 10,
+  "epochs": 360,
+  "origin": "JO33",
+  "paths": {
+    "N0000024": {
+      "station": "N0000024",
+      "grid": "JO33kg",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 14670000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    },
+    "N0000035": {
+      "station": "N0000035",
+      "grid": "JO33lg",
+      "clock": "main",
+      "error": "fractional",
+      "beacon": "CHU",
+      "carrier_hz": 14670000,
+      "port": "I",
+      "floor_hz": 0.03,
+      "gain": 1.0,
+      "delay_s": 0
+    }
+  },
+  "search": {
+    "period_min": [
+      30,
+      45,
+      56
+    ],
+    "speed_m_s": [
+      300,
+      450,
+      700
+    ],
+    "azimuth_deg": [
+      90,
+      180,
+      270
+    ],
+    "height_km": [
+      260
+    ],
+    "hops": [
+      1
+    ]
+  }
+}

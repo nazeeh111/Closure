@@ -1,0 +1,49 @@
+{
+  "bins_per_receiver": 8640,
+  "cases": {
+    "netherlands": {
+      "doppler": {
+        "changed_from_register": [],
+        "compared": 96,
+        "matched": 46
+      },
+      "other": {
+        "changed_from_register": [],
+        "compared": 96,
+        "matched": 28
+      },
+      "reversed": {
+        "changed_from_register": [
+          69
+        ],
+        "compared": 96,
+        "matched": 27
+      }
+    },
+    "ohio": {
+      "doppler": {
+        "changed_from_register": [],
+        "compared": 96,
+        "matched": 23
+      },
+      "other": {
+        "changed_from_register": [],
+        "compared": 96,
+        "matched": 21
+      },
+      "reversed": {
+        "changed_from_register": [],
+        "compared": 96,
+        "matched": 16
+      }
+    }
+  },
+  "missing_or_rejected": {
+    "1": 8,
+    "2": 0,
+    "24": 2,
+    "3": 2,
+    "35": 0,
+    "4": 0
+  }
+}

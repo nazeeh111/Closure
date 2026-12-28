@@ -1710,6 +1710,14 @@ a.cta:hover {
     scroll-behavior: auto !important;
   }
 }
+@media (max-width: 830px) {
+  #top:has(.icon:only-child) p {
+    padding-top: 6px;
+  }
+  #top .actions > .icon:only-child {
+    top: 11px;
+  }
+}
 </style>
 </head>
 <body>
@@ -2588,7 +2596,7 @@ function renderHunt() {
       hourStrip() +
       `<details class="methods"><summary>How this experiment works</summary><p>Source and mystery traces come from HamSCI nodes ${rt.sites[0]} (${rt.grids[0]}) and ${rt.sites[1]} (${rt.grids[1]}). The map uses a great-circle ground path. The actual bounce path is unknown. The starting example was chosen for practice. Later rounds include every quarter of the day, without filtering on the result.</p>
  <p>The traces have their local trends removed and are rescaled for shape comparison. A gap breaks the line. Scores are correlations from −1 to +1. The known hour is a constraint. A timing match is not a measurement of wave speed. Listening maps the displayed measurements to pitch. All guesses live only in this tab.</p>
- <p><button id="downloadMatch" class="tool">${icon("export", 16)} Download this puzzle</button></p><p>The JSON includes the four reference quarters and one query, in ten-second bins. The query has no time label. The raw medians are in hertz for Doppler and in the recorded level unit for signal strength.</p>
+ <p><button id="downloadMatch" class="tool">${icon("export", 16)} Download this puzzle</button></p><p>The JSON includes the four reference quarters and one query, in ten-second bins. The query has no time label. The raw medians are in hertz for Doppler and in natural log peak voltage units for signal strength.</p>
  <p>${source("docs/neighbors.md", "Study and all scores ↗")}</p></details>`,
   );
   const focus = (id) => by(id)?.focus({ preventScroll: true });
@@ -3134,38 +3142,29 @@ function drawArray() {
     g.fillRect(x - 5, y - 5, 10, 10);
     g.strokeRect(x - 5, y - 5, 10, 10);
     if (selected) dot(g, x, y, 10.2, null, colors.blue, 1.4);
-    const right = [
-      "EN50",
-      "EN52",
-      "EM65",
-      "FM18",
-      "FM05",
-      "EM48",
-      "EL09",
-      "EM15",
-      "EN34",
-      "EN11",
-    ].includes(k);
-    if (isHot || selected || w >= 570)
+    // Keep the printed name clear of the next marker in the northeastern cluster.
+    if (isHot || selected || w >= 570) {
+      const crowded = k === "EN11" || (k === "FN31" && w < 570);
       placeName(
         g,
         k,
-        x + (right ? 13 : -13),
-        y,
-        right ? "left" : "right",
+        crowded ? x : x + 13,
+        crowded ? y - 18 : y,
+        crowded ? "center" : "left",
         labelSize,
         selected ? "#b7deff" : colors.ink,
       );
+    }
   }
   for (const [k, q] of Object.entries(net.stations)) {
     const { x, y } = project(q);
     dot(g, x, y, 5.2, "white", colors.dark, 1.6);
-    if (w >= 500) placeName(g, k, x, y + (k === "EM73sj" ? 17 : -16), "center", labelSize);
+    if (w >= 570) placeName(g, k, x, y + (k === "EM73sj" ? 17 : -16), "center", labelSize);
   }
   dot(g, tx.x, tx.y, 6, colors.gold, colors.dark, 2);
   placeName(g, "WWV", tx.x, tx.y - 17, "center", labelSize, colors.gold);
-  const x = w - 44,
-    y = 44,
+  const x = w - 38,
+    y = w < 640 ? h - 52 : 44,
     a = model.azimuth_deg * rad;
   g.save();
   g.translate(x, y);
@@ -3216,7 +3215,7 @@ function arrayScore() {
     btn.title = used ? "Remove " + id : "Add " + id;
   }
   text("num", n + " of 3");
-  text("margin", n ? fmt(margin, 2) : "—");
+  text("margin", n ? (margin > 0 && margin < 0.005 ? "<0.01" : fmt(margin, 2)) : "—");
   text(
     "bestDescription",
     n
