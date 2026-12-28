@@ -1,0 +1,26 @@
+{
+  "methods": {
+    "experiments/RADARS.md": "97b165af03f2082a33c1fe6a8a94ec0a43f5c345277a96a92b92329c00532fde",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/radar_windows.json": "64eba29090231b1975054cae08cae253d4cc5020fe399dd2b9953e9eae05cd86",
+    "experiments/radars.py": "69f1b5102b278cb540b966bc384603addc776ba0daba1ff4731cbcc6523aee16",
+    "src/closure/exchange.py": "9c1d5404473bb5e8f128412932cc3e7560ac8951346c563e6e10f33358d8f2b5"
+  },
+  "offsets_hours": [
+    0,
+    4
+  ],
+  "power_order": "Higher source spectrum per observed cell predicts higher target value",
+  "primary": {
+    "bks": "wal",
+    "fhe": "fhw"
+  },
+  "scheduled": 14504,
+  "site_order": [
+    "bks",
+    "fhe"
+  ],
+  "source_modes": 4073,
+  "source_table_sha256": "ebbcd8abaebb1209c19ba0b1c5ab20a10510fd1d2e8310b1ec4c88ee577949b7",
+  "source_usable": 11229
+}

@@ -1,0 +1,322 @@
+{
+  "sdMSTIDindex_20101101_20110501_bks.csv": {
+    "blob": "5f099ca35034b78fdad2c4fd8e33aef74bc9cbd9",
+    "bytes": 367505,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20101101_20110501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20101101_20110501_fhe.csv": {
+    "blob": "6366174a9c65d1d9a1311f312056064ca05eef9a",
+    "bytes": 325725,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20101101_20110501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20101101_20110501_fhw.csv": {
+    "blob": "9d3afee6f248c7fbec377174ef0acbb543738b4f",
+    "bytes": 326444,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20101101_20110501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20101101_20110501_wal.csv": {
+    "blob": "d21ebb89e6cf804b5b9579f9805b305a97e7f211",
+    "bytes": 215825,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20101101_20110501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20111101_20120501_bks.csv": {
+    "blob": "2d0809410348b11d2e244968dcf9a1610e6346f0",
+    "bytes": 309646,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20111101_20120501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20111101_20120501_fhe.csv": {
+    "blob": "21d33b9069f7fb33c2c88ed8ffc94c3b011effa4",
+    "bytes": 354618,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20111101_20120501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20111101_20120501_fhw.csv": {
+    "blob": "61b1a5db8136f3248e35c5b33ba9e54483c143e5",
+    "bytes": 343544,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20111101_20120501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20111101_20120501_wal.csv": {
+    "blob": "7330d39ae42a4bed2ec9da0047d7f3f9e8f31d50",
+    "bytes": 336793,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20111101_20120501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20121101_20130501_bks.csv": {
+    "blob": "fcc36dadec5a3dbf34032705f0a05dd43559613f",
+    "bytes": 339540,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20121101_20130501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20121101_20130501_fhe.csv": {
+    "blob": "1a3082bab8e13afcb076e1cfb8b6032bf8a41f22",
+    "bytes": 367061,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20121101_20130501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20121101_20130501_fhw.csv": {
+    "blob": "5ec15722a7674c8be06bd64947958307a81bbb24",
+    "bytes": 347935,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20121101_20130501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20121101_20130501_wal.csv": {
+    "blob": "4c3184fbb41569214e5040b34def8112f139eb93",
+    "bytes": 351497,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20121101_20130501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20131101_20140501_bks.csv": {
+    "blob": "5b4e6e233b9563388817c93a7ae16b8bf3e9aeba",
+    "bytes": 354621,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20131101_20140501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20131101_20140501_fhe.csv": {
+    "blob": "c78b5e26278d591600ae0ca7095d74fdc36605a8",
+    "bytes": 328445,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20131101_20140501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20131101_20140501_fhw.csv": {
+    "blob": "6ed741762ff4bd8e5b0ab46a9afcf7b4d46a8483",
+    "bytes": 315896,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20131101_20140501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20131101_20140501_wal.csv": {
+    "blob": "2c6c8a2e29a76470af4fe5fc2c1088bc567f8e56",
+    "bytes": 290171,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20131101_20140501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20141101_20150501_bks.csv": {
+    "blob": "e31665eab2420e50d1e38058c8e28731ab20754b",
+    "bytes": 340464,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20141101_20150501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20141101_20150501_fhe.csv": {
+    "blob": "c60b1254dddce316a1b455a2ec91843091c0fac6",
+    "bytes": 351400,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20141101_20150501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20141101_20150501_fhw.csv": {
+    "blob": "370d853f2f242ff72c35594c9d5e982daa07d342",
+    "bytes": 340803,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20141101_20150501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20141101_20150501_wal.csv": {
+    "blob": "55ee45be212bde0a5b6bfc64cc0970c8d6f1ee45",
+    "bytes": 338645,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20141101_20150501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20151101_20160501_bks.csv": {
+    "blob": "7d135d6e05d6168c76327b4bfccc384f719d23a8",
+    "bytes": 339352,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20151101_20160501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20151101_20160501_fhe.csv": {
+    "blob": "19a8e143c92382f88b2e359836ce232790aa3685",
+    "bytes": 359100,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20151101_20160501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20151101_20160501_fhw.csv": {
+    "blob": "a6d5e97e4eaf0865cbc3aa6a2b926457056af588",
+    "bytes": 347927,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20151101_20160501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20151101_20160501_wal.csv": {
+    "blob": "214161cf45cbf0f162e0f0f6072f143ff74f2750",
+    "bytes": 285909,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20151101_20160501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20161101_20170501_bks.csv": {
+    "blob": "5b7e6ab249f25cd0c8ac1572f399e2b1247a4ae2",
+    "bytes": 346275,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20161101_20170501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20161101_20170501_fhe.csv": {
+    "blob": "c49b2d2c0302b9aac94d88fc1bceb4fa063dceed",
+    "bytes": 343489,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20161101_20170501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20161101_20170501_fhw.csv": {
+    "blob": "da4a3f5b744ab54402966a71857dc43dfa46fee3",
+    "bytes": 349682,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20161101_20170501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20161101_20170501_wal.csv": {
+    "blob": "6f84234f99575c056e71ea969aa705d66b71fc98",
+    "bytes": 149071,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20161101_20170501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20171101_20180501_bks.csv": {
+    "blob": "1f12e934d52f30ac81e0bf841bc8fbfcc5f2ceae",
+    "bytes": 350575,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20171101_20180501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20171101_20180501_fhe.csv": {
+    "blob": "a5f6b3b320c83557a0ef06ca65fab46cb68009c2",
+    "bytes": 355732,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20171101_20180501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20171101_20180501_fhw.csv": {
+    "blob": "b85f42e69ef5aa3a6be6ba1e99ff7d68a30c9ed4",
+    "bytes": 340135,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20171101_20180501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20171101_20180501_wal.csv": {
+    "blob": "96b4446c0b9341770f90a09faef870b1e401f8a8",
+    "bytes": 115305,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20171101_20180501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20181101_20190501_bks.csv": {
+    "blob": "f1ff7cd0f4f42c6f6e3471524a3edb4b2740b34e",
+    "bytes": 329418,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20181101_20190501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20181101_20190501_fhe.csv": {
+    "blob": "b59021ec48f155cd67a68679257b25560de8923a",
+    "bytes": 344428,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20181101_20190501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20181101_20190501_fhw.csv": {
+    "blob": "310022a49052ff37312cba123fc3e5dfdee4e957",
+    "bytes": 332900,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20181101_20190501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20181101_20190501_wal.csv": {
+    "blob": "3b53f6041e907c00032427763038419237eb7195",
+    "bytes": 115337,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20181101_20190501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20191101_20200501_bks.csv": {
+    "blob": "41d0c17196454bae9fab42b84d6b3bc6a2bb9219",
+    "bytes": 264918,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20191101_20200501_bks.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20191101_20200501_fhe.csv": {
+    "blob": "cba717b47789d460cf1b660a6f7a5866741c169c",
+    "bytes": 360015,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20191101_20200501_fhe.csv",
+    "phase": "emitters",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20191101_20200501_fhw.csv": {
+    "blob": "3c31319b2a2b374e20e1b24163fe781f79c9f1bd",
+    "bytes": 327156,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20191101_20200501_fhw.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  },
+  "sdMSTIDindex_20191101_20200501_wal.csv": {
+    "blob": "a85c8fcc10dca87057f6b2c9e1bd34e117e2fde6",
+    "bytes": 228133,
+    "path": "data/mongo_out/mstid_GSMR_fitexfilter_rtiThresh-0.25/guc/sdMSTIDindex_20191101_20200501_wal.csv",
+    "phase": "reserved",
+    "ref": "43ed1b644284d5ce48ec359b79d3d61e4c173724",
+    "repo": "w2naf-academia/superdarn-mstid-index-na-2010-2022"
+  }
+}

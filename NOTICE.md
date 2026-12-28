@@ -13,6 +13,8 @@ The repository includes new code, study specifications, summary measurements and
 
 ## Radar data
 
+The [seventh register](experiments/RADARS.md) also uses the ground-scatter spectra and strongest reported wave parameters from ten winters. Closure selects four daily slots, retains exclusions, rounds numeric fields, and calculates conditional pair comparisons. The radar tables and derived radar measurements retain the upstream [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. Credit Nathaniel A. Frissell, *SuperDARN MSTID Index, North American sector, 2010–2022*, [v1.0.0](https://doi.org/10.5281/zenodo.22697960).
+
 The independent comparisons use N. A. Frissell’s [SuperDARN MSTID index, v1.0.0](https://doi.org/10.5281/zenodo.22697960), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), calculated using [DARNtids](https://github.com/w2naf-academia/DARNtids) and defined in [Frissell et al. (2016)](https://doi.org/10.1002/2015JA022168). Closure computes within-winter percentiles and comparisons to its own HF estimates. The following acknowledgment comes from the [data provider](https://github.com/w2naf-academia/superdarn-mstid-index-na-2010-2022/blob/43ed1b644284d5ce48ec359b79d3d61e4c173724/README.md).
 
 > The authors acknowledge the use of SuperDARN data. SuperDARN is a collection of radars funded by
