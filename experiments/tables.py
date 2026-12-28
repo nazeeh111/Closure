@@ -224,6 +224,15 @@ def tables():
         buf = io.StringIO(newline="")
         csv.writer(buf, lineterminator="\n").writerows(function())
         yield function.__name__.replace("_", "-") + ".csv", buf.getvalue().encode()
+    for name in (
+        "radar-issued",
+        "radar-observed",
+        "oregon-issued",
+        "oregon-observed",
+        "tokyo-choices",
+        "tokyo-labels",
+    ):
+        yield name + ".csv", (ROOT / "evidence" / (name + ".csv")).read_bytes()
     for f, k in (("docs/tables.md", "README.md"), ("NOTICE.md", "NOTICE.md")):
         yield k, (ROOT / f).read_bytes()
 

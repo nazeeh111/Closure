@@ -21,6 +21,14 @@ def test_tables_with_real_counts(tmp_path):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
         assert len(get("directions")) == 16
+        choices, labels = get("tokyo-choices"), get("tokyo-labels")
+        assert len(choices) == len(labels) == 11512
+        assert (
+            sum(c["selected"] == y["winner"] for c, y in zip(choices, labels, strict=True)) == 4831
+        )
+        for part in ("issued", "observed"):
+            assert len(get("radar-" + part)) == 14504
+            assert len(get("oregon-" + part)) == 7252
         assert len(get("timing")) == 144
         assert sum(bool(r["lag_s"]) for r in get("timing")) == 48 + 41 + 15
         assert sum(int(r["positive_lead_hit"]) for r in get("crests")) == 0

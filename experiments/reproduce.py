@@ -32,7 +32,9 @@ from . import (
     sensitivity,
     skycheck,
     spectra,
+    tokyo,
     verify_donors,
+    verify_tokyo,
     view,
 )
 from .data import EVIDENCE, RAW, digest, source
@@ -87,6 +89,7 @@ def check_commits():
         "oregon-plan.sha256",
         "oregon-amendment.sha256",
         "oregon.sha256",
+        "tokyo.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -177,6 +180,9 @@ def replay(args):
         check("radar-check", radar_check.study())
     if args.part in ("all", "oregon"):
         oregon.check(gh=args.gh, offline=args.offline)
+    if args.part in ("all", "tokyo"):
+        tokyo.run_check(offline=args.offline, gh=args.gh)
+        check("tokyo-recount", verify_tokyo.verify())
     if args.part in ("all", "gaps"):
         check("selection", selection.study())
         outcomes, donors = completions.study()
@@ -222,6 +228,7 @@ if __name__ == "__main__":
             "neighbors",
             "radar",
             "oregon",
+            "tokyo",
             "gaps",
         ],
         default="all",
