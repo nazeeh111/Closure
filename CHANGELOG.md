@@ -1,5 +1,16 @@
 # Release history
 
+## 0.2.0
+
+[Field Lab](docs/workshop.md) brings the archived receivers into a single offline page. Find a missing timestamp, fit a drift model, place a network, choose a short recording or compare two radars. Use the field notes to export your first timestamp choices. A standalone HTML copy needs no installation.
+
+- Keep phase and timing with `closure retain`. Include `--survey` to give every clip a known sampling probability. Use `closure rates` with a fixed frequency threshold and [survey instructions](docs/survey.md) to estimate a property of the recording.
+- Recover a quarter-hour label with `closure match` and share short measurements with `closure fragment`. Compare all eleven possible receiver additions singly, in pairs and in trios, including a lost station.
+- Recompute four additional [registered archive comparisons](docs/results.md), 13 CSV tables and a [two-radar study](output/pdf/closure-radar-study.pdf). The replay uses 199 pinned upstream files. The original releases and issue tags are preserved.
+- Check the matched windows, timing controls, missing-data bounds, explicit opposing completions and negative results. A local readback records what the project checked. The archives were public. Registration establishes content and order in this repository, with no proof of exclusive access.
+
+The project is still experimental. In Tokyo the level-based choice found 4,831 winning clips in 11,512 minutes and had no demonstrated one-minute lead. Oregon radar activity transferred better than period or direction on matched windows, but alternative assignments to missing observations can reverse the wider comparison. The station arrival alerts still trail their time baseline. No new physical deployment or coherent dual-polarization observation is claimed.
+
 ## 0.1.0
 
 First research release, built on QuartzLab 0.1.0.

@@ -2,7 +2,7 @@
 
 Imagine a field station with a minute of complex radio samples in memory and room for twelve seconds on disk. We can save a fixed part of each minute or use the signal strength to choose a clip. We tried the second approach on a real HamSCI Grape 1 in Tokyo.
 
-**The level-only selector found the winning clip in 4,831 of 11,512 minutes (41.97%).** A uniform draw would average 20%. The strongest of eight other strength rules got 40.94%. Only 24.68% of the total score survived. A recording selected this way overrepresents fading. Keep a continuous reference or a separate random sample to estimate how often something happens.
+**The level-only selector found the winning clip in 4,831 of 11,512 minutes (41.96%).** A uniform draw would average 20%. The strongest of eight other strength rules got 40.94%. Only 24.68% of the total score survived. A recording selected this way overrepresents fading. Keep a continuous reference or a separate random sample to estimate how often something happens.
 
 [Explore every minute in your browser](https://nazeeh111.github.io/Closure/lab.html#clips) · [Before reveal](https://github.com/nazeeh111/Closure/tree/predictions-009) · [Scoring rules](../experiments/TOKYO.md) · [Every choice](../evidence/tokyo-choices.csv) · [All five scores per minute](../evidence/tokyo-labels.csv) · [Daily results](../evidence/tokyo-scores.json) · [Second calculation](../evidence/tokyo-recount.json)
 

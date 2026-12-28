@@ -1,6 +1,6 @@
 # Reading Closure’s tables
 
-[Earlier five-table archive from v0.1.0](https://github.com/nazeeh111/Closure/raw/refs/heads/main/downloads/v0.1.0/Closure-0.1.0-observations.zip) · The current source has 13 tables including the station pairs, radar comparisons and Tokyo clip test.
+[Release 0.2.0 with all 13 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.2.0) · [Earlier five-table archive from v0.1.0](https://github.com/nazeeh111/Closure/raw/refs/heads/main/downloads/v0.1.0/Closure-0.1.0-observations.zip) · The current source has 13 tables including the station pairs, radar comparisons and Tokyo clip test.
 
 These UTF-8 CSVs are derived measurements and model comparisons. A blank means no value was available. A zero is a value. Times are in UTC. In indicator columns 1 means yes and 0 means no. The recordings stay with their providers. See the [full evidence](https://github.com/nazeeh111/Closure/tree/main/evidence), [attributions](https://github.com/nazeeh111/Closure/blob/main/NOTICE.md) and [interpretation](https://github.com/nazeeh111/Closure/blob/main/docs/results.md).
 
