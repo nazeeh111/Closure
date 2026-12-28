@@ -68,6 +68,8 @@ For any fixed number of admissions, taking the smallest contributions is worst. 
 
 Only the Fort Hays gain stays positive under this relaxation. It is a bound on the ten-winter average, not each winter. The last column is a second exploratory check. Take the earliest ending eligible pair first, then the earlier starting date, then the earliest hour. Remove both dates from further consideration in that winter. No date repeats. Adjacent weather conditions may still be related.
 
+A [separate consistency check](gaps.md) now gives a tighter lower bound and explicit hypothetical completions of the missing windows.
+
 ## Recheck or challenge the result
 
 Use [the source environment](reproduce.md) and run

@@ -51,7 +51,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.

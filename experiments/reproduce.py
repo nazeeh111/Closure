@@ -8,10 +8,12 @@ import math
 
 from . import (
     bands,
+    completions,
     context,
     data,
     design,
     external,
+    fieldcheck,
     forecast,
     fringes,
     hardware,
@@ -26,9 +28,11 @@ from . import (
     radars,
     replication,
     score,
+    selection,
     sensitivity,
     skycheck,
     spectra,
+    verify_donors,
     view,
 )
 from .data import EVIDENCE, RAW, digest, source
@@ -156,6 +160,7 @@ def replay(args):
             ),
         )
         check("skycheck", skycheck.study())
+        check("packet-report", fieldcheck.audit())
     if args.part in ("all", "radar"):
         sha = (EVIDENCE / "radar.sha256").read_text().split()[0]
         issued = radars.verified(sha)
@@ -172,6 +177,13 @@ def replay(args):
         check("radar-check", radar_check.study())
     if args.part in ("all", "oregon"):
         oregon.check(gh=args.gh, offline=args.offline)
+    if args.part in ("all", "gaps"):
+        check("selection", selection.study())
+        outcomes, donors = completions.study()
+        check("completion-check", outcomes)
+        if (EVIDENCE / "hypothetical-donors.csv").read_text() != donors:
+            raise ValueError("counterfactual donor keys changed")
+        check("witnesses", verify_donors.validate())
     if args.part in ("all", "hardware"):
         fetch("hardware", args)
         fetch("storm", args)
@@ -210,6 +222,7 @@ if __name__ == "__main__":
             "neighbors",
             "radar",
             "oregon",
+            "gaps",
         ],
         default="all",
     )

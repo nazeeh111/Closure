@@ -49,6 +49,8 @@ The records were already public. This workflow records an order of operations an
 
 ## Limits and a next test
 
+In a [post-reveal sensitivity analysis](gaps.md), two explicit completions of the target gaps produced opposite winners. The uncertainty depends strongly on how we treat periods near the day-night boundary.
+
 A stronger ground-scatter fluctuation can reflect regional wave activity, shared electronics, changes in the area a radar samples or a mixture of these. A leading-mode bearing can also change when the two beams select different waves. These data cannot separate all of those explanations. Agreement on a more active day does not imply agreement about one crest or its time of arrival.
 
 To challenge a shared-instrument explanation, the next useful observation would be simultaneous measurements of the same two footprints with electronics independent of both radars. Register the times, geometry, independent clock checks, outage treatment and per-day scoring rule in advance. Keep broad activity separate from a wave-specific phase prediction.

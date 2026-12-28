@@ -1,0 +1,68 @@
+{
+  "bks-wal": {
+    "high": {
+      "activity": 0.682203123,
+      "best_rival": 0.603364695,
+      "completed_pairs": 17607,
+      "gain": 0.078838428,
+      "winters": 6
+    },
+    "low": {
+      "activity": 0.464718073,
+      "best_rival": 0.61908152,
+      "completed_pairs": 18188,
+      "gain": -0.154363447,
+      "winters": 6
+    },
+    "original_counts": {
+      "1": 121,
+      "2": 555,
+      "3": 287,
+      "4": 5
+    }
+  },
+  "cve-cvw": {
+    "high": {
+      "activity": 0.7468559,
+      "best_rival": 0.541001079,
+      "completed_pairs": 18201,
+      "gain": 0.205854821,
+      "winters": 10
+    },
+    "low": {
+      "activity": 0.603426708,
+      "best_rival": 0.624272612,
+      "completed_pairs": 19381,
+      "gain": -0.020845904,
+      "winters": 10
+    },
+    "original_counts": {
+      "1": 650,
+      "2": 15,
+      "3": 239,
+      "4": 4
+    }
+  },
+  "fhe-fhw": {
+    "high": {
+      "activity": 0.805172764,
+      "best_rival": 0.546156141,
+      "completed_pairs": 29654,
+      "gain": 0.259016623,
+      "winters": 10
+    },
+    "low": {
+      "activity": 0.683204858,
+      "best_rival": 0.54385361,
+      "completed_pairs": 31637,
+      "gain": 0.139351248,
+      "winters": 10
+    },
+    "original_counts": {
+      "1": 511,
+      "2": 11,
+      "3": 329,
+      "4": 20
+    }
+  }
+}

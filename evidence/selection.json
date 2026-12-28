@@ -1,0 +1,985 @@
+{
+  "bks-wal": {
+    "original_floor_ppm": -223661,
+    "seasons": {
+      "2010": {
+        "enhanced_ppm": {
+          "+coverage": -609221,
+          "+curvature": -608425,
+          "+echo_model": -456533,
+          "+strength": -499774,
+          "-coverage": -503881,
+          "-curvature": -505531,
+          "-echo_model": -585576,
+          "-strength": -628908
+        },
+        "free_ppm": {
+          "+coverage": -643123,
+          "+curvature": -642302,
+          "+echo_model": -485883,
+          "+strength": -538325,
+          "-coverage": -534032,
+          "-curvature": -535528,
+          "-echo_model": -621721,
+          "-strength": -653334
+        },
+        "max_group": 22,
+        "one_missing": 692,
+        "shared_groups": 99,
+        "terminator_excluded_ppm": {
+          "+coverage": -606340,
+          "+curvature": -605536,
+          "+echo_model": -452589,
+          "+strength": -495883,
+          "-coverage": -500837,
+          "-curvature": -502505,
+          "-echo_model": -582974,
+          "-strength": -626787
+        },
+        "terminator_pairs": 31,
+        "two_missing": 2385
+      },
+      "2011": {
+        "enhanced_ppm": {
+          "+coverage": 46296,
+          "+curvature": 45391,
+          "+echo_model": -1728,
+          "+strength": 22956,
+          "-coverage": 12909,
+          "-curvature": 12909,
+          "-echo_model": 44266,
+          "-strength": 23094
+        },
+        "free_ppm": {
+          "+coverage": -12950,
+          "+curvature": -12975,
+          "+echo_model": -30510,
+          "+strength": -13053,
+          "-coverage": -10915,
+          "-curvature": -10893,
+          "-echo_model": 5434,
+          "-strength": -10908
+        },
+        "max_group": 22,
+        "one_missing": 492,
+        "shared_groups": 50,
+        "terminator_excluded_ppm": {
+          "+coverage": 83415,
+          "+curvature": 81975,
+          "+echo_model": 21313,
+          "+strength": 49926,
+          "-coverage": 44607,
+          "-curvature": 45098,
+          "-echo_model": 91687,
+          "-strength": 66995
+        },
+        "terminator_pairs": 144,
+        "two_missing": 99
+      },
+      "2012": {
+        "enhanced_ppm": {
+          "+coverage": -47933,
+          "+curvature": -47620,
+          "+echo_model": -29201,
+          "+strength": -32170,
+          "-coverage": -2510,
+          "-curvature": -4460,
+          "-echo_model": -22872,
+          "-strength": -24384
+        },
+        "free_ppm": {
+          "+coverage": -79167,
+          "+curvature": -77266,
+          "+echo_model": -50355,
+          "+strength": -54185,
+          "-coverage": -19878,
+          "-curvature": -21911,
+          "-echo_model": -49133,
+          "-strength": -46339
+        },
+        "max_group": 23,
+        "one_missing": 566,
+        "shared_groups": 36,
+        "terminator_excluded_ppm": {
+          "+coverage": -7770,
+          "+curvature": -6045,
+          "+echo_model": -6989,
+          "+strength": 5652,
+          "-coverage": 15514,
+          "-curvature": 13822,
+          "-echo_model": 17251,
+          "-strength": -861
+        },
+        "terminator_pairs": 256,
+        "two_missing": 115
+      },
+      "2013": {
+        "enhanced_ppm": {
+          "+coverage": -185704,
+          "+curvature": -184980,
+          "+echo_model": -158280,
+          "+strength": -182176,
+          "-coverage": -152538,
+          "-curvature": -153361,
+          "-echo_model": -182945,
+          "-strength": -167623
+        },
+        "free_ppm": {
+          "+coverage": -222006,
+          "+curvature": -221274,
+          "+echo_model": -187931,
+          "+strength": -222459,
+          "-coverage": -192039,
+          "-curvature": -192880,
+          "-echo_model": -216917,
+          "-strength": -194153
+        },
+        "max_group": 28,
+        "one_missing": 1057,
+        "shared_groups": 155,
+        "terminator_excluded_ppm": {
+          "+coverage": -170067,
+          "+curvature": -169330,
+          "+echo_model": -136780,
+          "+strength": -159698,
+          "-coverage": -132642,
+          "-curvature": -133483,
+          "-echo_model": -169864,
+          "-strength": -157165
+        },
+        "terminator_pairs": 167,
+        "two_missing": 1119
+      },
+      "2014": {
+        "enhanced_ppm": {
+          "+coverage": 15115,
+          "+curvature": 15112,
+          "+echo_model": 41861,
+          "+strength": -101526,
+          "-coverage": -6665,
+          "-curvature": -6930,
+          "-echo_model": -34680,
+          "-strength": 102278
+        },
+        "free_ppm": {
+          "+coverage": -1393,
+          "+curvature": -1115,
+          "+echo_model": 33655,
+          "+strength": -123216,
+          "-coverage": -22858,
+          "-curvature": -23123,
+          "-echo_model": -58926,
+          "-strength": 95758
+        },
+        "max_group": 27,
+        "one_missing": 484,
+        "shared_groups": 32,
+        "terminator_excluded_ppm": {
+          "+coverage": 39242,
+          "+curvature": 39232,
+          "+echo_model": 65972,
+          "+strength": -56193,
+          "-coverage": 36484,
+          "-curvature": 36207,
+          "-echo_model": 9861,
+          "-strength": 129963
+        },
+        "terminator_pairs": 263,
+        "two_missing": 125
+      },
+      "2015": {
+        "enhanced_ppm": {
+          "+coverage": -272955,
+          "+curvature": -272592,
+          "+echo_model": -212467,
+          "+strength": -282721,
+          "-coverage": -230163,
+          "-curvature": -230542,
+          "-echo_model": -285149,
+          "-strength": -224279
+        },
+        "free_ppm": {
+          "+coverage": -375594,
+          "+curvature": -375297,
+          "+echo_model": -290880,
+          "+strength": -390726,
+          "-coverage": -324791,
+          "-curvature": -325124,
+          "-echo_model": -390652,
+          "-strength": -299004
+        },
+        "max_group": 26,
+        "one_missing": 1217,
+        "shared_groups": 117,
+        "terminator_excluded_ppm": {
+          "+coverage": -227638,
+          "+curvature": -227225,
+          "+echo_model": -172188,
+          "+strength": -239682,
+          "-coverage": -195469,
+          "-curvature": -195893,
+          "-echo_model": -246258,
+          "-strength": -186598
+        },
+        "terminator_pairs": 270,
+        "two_missing": 548
+      }
+    },
+    "shared_floor_ppm": -179236,
+    "terminator_excluded_ppm": -149313
+  },
+  "cve-cvw": {
+    "original_floor_ppm": -37586,
+    "seasons": {
+      "2010": {
+        "enhanced_ppm": {
+          "+coverage": 40565,
+          "+curvature": 42409,
+          "+echo_model": -43045,
+          "+strength": -72626,
+          "-coverage": 11117,
+          "-curvature": 9264,
+          "-echo_model": 88704,
+          "-strength": 112338
+        },
+        "free_ppm": {
+          "+coverage": 26862,
+          "+curvature": 28693,
+          "+echo_model": -48588,
+          "+strength": -81633,
+          "-coverage": 8547,
+          "-curvature": 6715,
+          "-echo_model": 78449,
+          "-strength": 106227
+        },
+        "max_group": 23,
+        "one_missing": 141,
+        "shared_groups": 29,
+        "terminator_excluded_ppm": {
+          "+coverage": 170370,
+          "+curvature": 174074,
+          "+echo_model": 28273,
+          "+strength": -12022,
+          "-coverage": 96412,
+          "-curvature": 92675,
+          "-echo_model": 235576,
+          "-strength": 274611
+        },
+        "terminator_pairs": 281,
+        "two_missing": 206
+      },
+      "2011": {
+        "enhanced_ppm": {
+          "+coverage": -7159,
+          "+curvature": -5365,
+          "+echo_model": 52095,
+          "+strength": 32475,
+          "-coverage": 60533,
+          "-curvature": 58940,
+          "-echo_model": 8545,
+          "-strength": 15457
+        },
+        "free_ppm": {
+          "+coverage": -22738,
+          "+curvature": -20900,
+          "+echo_model": 32777,
+          "+strength": 21334,
+          "-coverage": 40341,
+          "-curvature": 38789,
+          "-echo_model": -13580,
+          "-strength": -465
+        },
+        "max_group": 24,
+        "one_missing": 281,
+        "shared_groups": 31,
+        "terminator_excluded_ppm": {
+          "+coverage": 302171,
+          "+curvature": 304583,
+          "+echo_model": 280289,
+          "+strength": 284508,
+          "-coverage": 288299,
+          "-curvature": 285886,
+          "-echo_model": 310615,
+          "-strength": 305605
+        },
+        "terminator_pairs": 913,
+        "two_missing": 666
+      },
+      "2012": {
+        "enhanced_ppm": {
+          "+coverage": 43142,
+          "+curvature": 42834,
+          "+echo_model": 24643,
+          "+strength": -9054,
+          "-coverage": 55194,
+          "-curvature": 55501,
+          "-echo_model": 78589,
+          "-strength": 111472
+        },
+        "free_ppm": {
+          "+coverage": 31928,
+          "+curvature": 31289,
+          "+echo_model": 11015,
+          "+strength": -22675,
+          "-coverage": 44699,
+          "-curvature": 45338,
+          "-echo_model": 65613,
+          "-strength": 95466
+        },
+        "max_group": 25,
+        "one_missing": 313,
+        "shared_groups": 31,
+        "terminator_excluded_ppm": {
+          "+coverage": 271711,
+          "+curvature": 272570,
+          "+echo_model": 130060,
+          "+strength": 98022,
+          "-coverage": 181309,
+          "-curvature": 180447,
+          "-echo_model": 323301,
+          "-strength": 353826
+        },
+        "terminator_pairs": 803,
+        "two_missing": 520
+      },
+      "2013": {
+        "enhanced_ppm": {
+          "+coverage": 22774,
+          "+curvature": 22774,
+          "+echo_model": 46995,
+          "+strength": -13801,
+          "-coverage": 66102,
+          "-curvature": 66102,
+          "-echo_model": 35915,
+          "-strength": 89476
+        },
+        "free_ppm": {
+          "+coverage": 3984,
+          "+curvature": 3984,
+          "+echo_model": 39698,
+          "+strength": -22896,
+          "-coverage": 58589,
+          "-curvature": 58589,
+          "-echo_model": 22874,
+          "-strength": 81759
+        },
+        "max_group": 23,
+        "one_missing": 482,
+        "shared_groups": 36,
+        "terminator_excluded_ppm": {
+          "+coverage": 207536,
+          "+curvature": 207536,
+          "+echo_model": 130377,
+          "+strength": 105877,
+          "-coverage": 159482,
+          "-curvature": 159482,
+          "-echo_model": 227680,
+          "-strength": 246636
+        },
+        "terminator_pairs": 702,
+        "two_missing": 492
+      },
+      "2014": {
+        "enhanced_ppm": {
+          "+coverage": 136180,
+          "+curvature": 134737,
+          "+echo_model": 56035,
+          "+strength": 48571,
+          "-coverage": 68559,
+          "-curvature": 69994,
+          "-echo_model": 150591,
+          "-strength": 155127
+        },
+        "free_ppm": {
+          "+coverage": 124322,
+          "+curvature": 122897,
+          "+echo_model": 49329,
+          "+strength": 42486,
+          "-coverage": 64157,
+          "-curvature": 65583,
+          "-echo_model": 139150,
+          "-strength": 145993
+        },
+        "max_group": 18,
+        "one_missing": 240,
+        "shared_groups": 25,
+        "terminator_excluded_ppm": {
+          "+coverage": 296515,
+          "+curvature": 294773,
+          "+echo_model": 135967,
+          "+strength": 147632,
+          "-coverage": 155292,
+          "-curvature": 157033,
+          "-echo_model": 315615,
+          "-strength": 304317
+        },
+        "terminator_pairs": 632,
+        "two_missing": 414
+      },
+      "2015": {
+        "enhanced_ppm": {
+          "+coverage": 34795,
+          "+curvature": 38626,
+          "+echo_model": 37010,
+          "+strength": -2795,
+          "-coverage": 24320,
+          "-curvature": 20495,
+          "-echo_model": 21210,
+          "-strength": 61516
+        },
+        "free_ppm": {
+          "+coverage": 23909,
+          "+curvature": 26722,
+          "+echo_model": 30004,
+          "+strength": -9535,
+          "-coverage": 17815,
+          "-curvature": 15002,
+          "-echo_model": 11720,
+          "-strength": 49695
+        },
+        "max_group": 11,
+        "one_missing": 194,
+        "shared_groups": 50,
+        "terminator_excluded_ppm": {
+          "+coverage": 253926,
+          "+curvature": 256712,
+          "+echo_model": 226975,
+          "+strength": 182472,
+          "-coverage": 200784,
+          "-curvature": 198039,
+          "-echo_model": 225816,
+          "-strength": 269281
+        },
+        "terminator_pairs": 589,
+        "two_missing": 487
+      },
+      "2016": {
+        "enhanced_ppm": {
+          "+coverage": 7258,
+          "+curvature": 27375,
+          "+echo_model": 57443,
+          "+strength": -57852,
+          "-coverage": 38647,
+          "-curvature": 18533,
+          "-echo_model": -6146,
+          "-strength": 93322
+        },
+        "free_ppm": {
+          "+coverage": -11515,
+          "+curvature": 10236,
+          "+echo_model": 42519,
+          "+strength": -71824,
+          "-coverage": 30708,
+          "-curvature": 10236,
+          "-echo_model": -24285,
+          "-strength": 81889
+        },
+        "max_group": 9,
+        "one_missing": 183,
+        "shared_groups": 50,
+        "terminator_excluded_ppm": {
+          "+coverage": 108468,
+          "+curvature": 127255,
+          "+echo_model": 149857,
+          "+strength": 11396,
+          "-coverage": 123574,
+          "-curvature": 104662,
+          "-echo_model": 80246,
+          "-strength": 216318
+        },
+        "terminator_pairs": 195,
+        "two_missing": 151
+      },
+      "2017": {
+        "enhanced_ppm": {
+          "+coverage": -96585,
+          "+curvature": -82046,
+          "+echo_model": -12270,
+          "+strength": -49322,
+          "-coverage": 11398,
+          "-curvature": -1254,
+          "-echo_model": -70506,
+          "-strength": -39856
+        },
+        "free_ppm": {
+          "+coverage": -112029,
+          "+curvature": -94498,
+          "+echo_model": -20098,
+          "+strength": -59406,
+          "-coverage": 6153,
+          "-curvature": -12579,
+          "-echo_model": -84107,
+          "-strength": -49818
+        },
+        "max_group": 9,
+        "one_missing": 139,
+        "shared_groups": 55,
+        "terminator_excluded_ppm": {
+          "+coverage": 27603,
+          "+curvature": 28858,
+          "+echo_model": 75187,
+          "+strength": 43914,
+          "-coverage": 83854,
+          "-curvature": 83750,
+          "-echo_model": 37641,
+          "-strength": 68836
+        },
+        "terminator_pairs": 167,
+        "two_missing": 180
+      },
+      "2018": {
+        "enhanced_ppm": {
+          "+coverage": -67713,
+          "+curvature": -41026,
+          "+echo_model": -18353,
+          "+strength": -126873,
+          "-coverage": 26986,
+          "-curvature": -3494,
+          "-echo_model": -17696,
+          "-strength": 78372
+        },
+        "free_ppm": {
+          "+coverage": -96667,
+          "+curvature": -63479,
+          "+echo_model": -33487,
+          "+strength": -143627,
+          "-coverage": 16899,
+          "-curvature": -17986,
+          "-echo_model": -46966,
+          "-strength": 49228
+        },
+        "max_group": 24,
+        "one_missing": 206,
+        "shared_groups": 51,
+        "terminator_excluded_ppm": {
+          "+coverage": 90823,
+          "+curvature": 86834,
+          "+echo_model": 63610,
+          "+strength": -9000,
+          "-coverage": 109972,
+          "-curvature": 108108,
+          "-echo_model": 142050,
+          "-strength": 215759
+        },
+        "terminator_pairs": 261,
+        "two_missing": 254
+      },
+      "2019": {
+        "enhanced_ppm": {
+          "+coverage": -62500,
+          "+curvature": -16972,
+          "+echo_model": 7479,
+          "+strength": -20081,
+          "-coverage": 11520,
+          "-curvature": -35295,
+          "-echo_model": -57267,
+          "-strength": -30613
+        },
+        "free_ppm": {
+          "+coverage": -75854,
+          "+curvature": -26042,
+          "+echo_model": 1689,
+          "+strength": -28075,
+          "-coverage": 4504,
+          "-curvature": -46693,
+          "-echo_model": -69697,
+          "-strength": -44248
+        },
+        "max_group": 6,
+        "one_missing": 107,
+        "shared_groups": 42,
+        "terminator_excluded_ppm": {
+          "+coverage": 53645,
+          "+curvature": 81491,
+          "+echo_model": 92975,
+          "+strength": 70344,
+          "-coverage": 91160,
+          "-curvature": 63273,
+          "-echo_model": 48965,
+          "-strength": 74380
+        },
+        "terminator_pairs": 147,
+        "two_missing": 130
+      }
+    },
+    "shared_floor_ppm": -27136,
+    "terminator_excluded_ppm": 92314
+  },
+  "fhe-fhw": {
+    "original_floor_ppm": 116275,
+    "seasons": {
+      "2010": {
+        "enhanced_ppm": {
+          "+coverage": 25952,
+          "+curvature": 27575,
+          "+echo_model": -16369,
+          "+strength": -17095,
+          "-coverage": 14973,
+          "-curvature": 13754,
+          "-echo_model": 62196,
+          "-strength": 63434
+        },
+        "free_ppm": {
+          "+coverage": 14782,
+          "+curvature": 16380,
+          "+echo_model": -22037,
+          "+strength": -18921,
+          "-coverage": 11985,
+          "-curvature": 10387,
+          "-echo_model": 46743,
+          "-strength": 43148
+        },
+        "max_group": 24,
+        "one_missing": 226,
+        "shared_groups": 32,
+        "terminator_excluded_ppm": {
+          "+coverage": 100274,
+          "+curvature": 101648,
+          "+echo_model": 24702,
+          "+strength": 20566,
+          "-coverage": 75688,
+          "-curvature": 74736,
+          "-echo_model": 156678,
+          "-strength": 160493
+        },
+        "terminator_pairs": 293,
+        "two_missing": 220
+      },
+      "2011": {
+        "enhanced_ppm": {
+          "+coverage": 209969,
+          "+curvature": 207490,
+          "+echo_model": 188258,
+          "+strength": 169128,
+          "-coverage": 158117,
+          "-curvature": 160579,
+          "-echo_model": 189957,
+          "-strength": 194486
+        },
+        "free_ppm": {
+          "+coverage": 205158,
+          "+curvature": 202159,
+          "+echo_model": 172315,
+          "+strength": 164967,
+          "-coverage": 148770,
+          "-curvature": 151769,
+          "-echo_model": 181613,
+          "-strength": 188962
+        },
+        "max_group": 24,
+        "one_missing": 234,
+        "shared_groups": 67,
+        "terminator_excluded_ppm": {
+          "+coverage": 330242,
+          "+curvature": 327985,
+          "+echo_model": 307155,
+          "+strength": 284645,
+          "-coverage": 285918,
+          "-curvature": 288159,
+          "-echo_model": 318522,
+          "-strength": 324179
+        },
+        "terminator_pairs": 514,
+        "two_missing": 428
+      },
+      "2012": {
+        "enhanced_ppm": {
+          "+coverage": 181134,
+          "+curvature": 179995,
+          "+echo_model": 155844,
+          "+strength": 190259,
+          "-coverage": 157715,
+          "-curvature": 158852,
+          "-echo_model": 182946,
+          "-strength": 148241
+        },
+        "free_ppm": {
+          "+coverage": 172928,
+          "+curvature": 171797,
+          "+echo_model": 147351,
+          "+strength": 184698,
+          "-coverage": 150746,
+          "-curvature": 151878,
+          "-echo_model": 176324,
+          "-strength": 138976
+        },
+        "max_group": 22,
+        "one_missing": 265,
+        "shared_groups": 24,
+        "terminator_excluded_ppm": {
+          "+coverage": 298203,
+          "+curvature": 296883,
+          "+echo_model": 257987,
+          "+strength": 301583,
+          "-coverage": 253821,
+          "-curvature": 255139,
+          "-echo_model": 294272,
+          "-strength": 250263
+        },
+        "terminator_pairs": 607,
+        "two_missing": 593
+      },
+      "2013": {
+        "enhanced_ppm": {
+          "+coverage": 211453,
+          "+curvature": 211453,
+          "+echo_model": 134715,
+          "+strength": 172887,
+          "-coverage": 156557,
+          "-curvature": 156557,
+          "-echo_model": 233799,
+          "-strength": 195646
+        },
+        "free_ppm": {
+          "+coverage": 211139,
+          "+curvature": 211139,
+          "+echo_model": 134196,
+          "+strength": 172538,
+          "-coverage": 156217,
+          "-curvature": 156217,
+          "-echo_model": 233160,
+          "-strength": 194818
+        },
+        "max_group": 12,
+        "one_missing": 53,
+        "shared_groups": 42,
+        "terminator_excluded_ppm": {
+          "+coverage": 312921,
+          "+curvature": 312921,
+          "+echo_model": 211335,
+          "+strength": 254396,
+          "-coverage": 233880,
+          "-curvature": 233880,
+          "-echo_model": 336019,
+          "-strength": 292997
+        },
+        "terminator_pairs": 446,
+        "two_missing": 405
+      },
+      "2014": {
+        "enhanced_ppm": {
+          "+coverage": 218742,
+          "+curvature": 219885,
+          "+echo_model": 214628,
+          "+strength": 288553,
+          "-coverage": 234178,
+          "-curvature": 233036,
+          "-echo_model": 236625,
+          "-strength": 163690
+        },
+        "free_ppm": {
+          "+coverage": 207044,
+          "+curvature": 208173,
+          "+echo_model": 206931,
+          "+strength": 278618,
+          "-coverage": 226236,
+          "-curvature": 225107,
+          "-echo_model": 226349,
+          "-strength": 154662
+        },
+        "max_group": 14,
+        "one_missing": 183,
+        "shared_groups": 37,
+        "terminator_excluded_ppm": {
+          "+coverage": 310866,
+          "+curvature": 312147,
+          "+echo_model": 292286,
+          "+strength": 405585,
+          "-coverage": 316423,
+          "-curvature": 315142,
+          "-echo_model": 333461,
+          "-strength": 222222
+        },
+        "terminator_pairs": 503,
+        "two_missing": 404
+      },
+      "2015": {
+        "enhanced_ppm": {
+          "+coverage": 119167,
+          "+curvature": 120466,
+          "+echo_model": 164938,
+          "+strength": 115083,
+          "-coverage": 164624,
+          "-curvature": 163419,
+          "-echo_model": 117490,
+          "-strength": 165048
+        },
+        "free_ppm": {
+          "+coverage": 102651,
+          "+curvature": 103884,
+          "+echo_model": 153822,
+          "+strength": 102651,
+          "-coverage": 152589,
+          "-curvature": 151356,
+          "-echo_model": 101418,
+          "-strength": 152589
+        },
+        "max_group": 23,
+        "one_missing": 236,
+        "shared_groups": 32,
+        "terminator_excluded_ppm": {
+          "+coverage": 216157,
+          "+curvature": 217672,
+          "+echo_model": 254831,
+          "+strength": 206440,
+          "-coverage": 247227,
+          "-curvature": 245884,
+          "-echo_model": 206386,
+          "-strength": 252052
+        },
+        "terminator_pairs": 406,
+        "two_missing": 387
+      },
+      "2016": {
+        "enhanced_ppm": {
+          "+coverage": 206490,
+          "+curvature": 207623,
+          "+echo_model": 183070,
+          "+strength": 250506,
+          "-coverage": 186159,
+          "-curvature": 185020,
+          "-echo_model": 215097,
+          "-strength": 143030
+        },
+        "free_ppm": {
+          "+coverage": 197273,
+          "+curvature": 198877,
+          "+echo_model": 172413,
+          "+strength": 238572,
+          "-coverage": 178829,
+          "-curvature": 177225,
+          "-echo_model": 203688,
+          "-strength": 137530
+        },
+        "max_group": 15,
+        "one_missing": 234,
+        "shared_groups": 39,
+        "terminator_excluded_ppm": {
+          "+coverage": 308550,
+          "+curvature": 309800,
+          "+echo_model": 285150,
+          "+strength": 362453,
+          "-coverage": 287505,
+          "-curvature": 286245,
+          "-echo_model": 311395,
+          "-strength": 233983
+        },
+        "terminator_pairs": 328,
+        "two_missing": 151
+      },
+      "2017": {
+        "enhanced_ppm": {
+          "+coverage": 174193,
+          "+curvature": 175691,
+          "+echo_model": 201136,
+          "+strength": 198635,
+          "-coverage": 162131,
+          "-curvature": 158134,
+          "-echo_model": 135830,
+          "-strength": 136690
+        },
+        "free_ppm": {
+          "+coverage": 163104,
+          "+curvature": 168728,
+          "+echo_model": 190663,
+          "+strength": 191601,
+          "-coverage": 152230,
+          "-curvature": 146606,
+          "-echo_model": 124671,
+          "-strength": 123734
+        },
+        "max_group": 21,
+        "one_missing": 253,
+        "shared_groups": 59,
+        "terminator_excluded_ppm": {
+          "+coverage": 267733,
+          "+curvature": 272766,
+          "+echo_model": 290928,
+          "+strength": 290030,
+          "-coverage": 253017,
+          "-curvature": 245781,
+          "-echo_model": 228429,
+          "-strength": 231134
+        },
+        "terminator_pairs": 326,
+        "two_missing": 311
+      },
+      "2018": {
+        "enhanced_ppm": {
+          "+coverage": 127184,
+          "+curvature": 121290,
+          "+echo_model": 139659,
+          "+strength": 112347,
+          "-coverage": 134643,
+          "-curvature": 140468,
+          "-echo_model": 124489,
+          "-strength": 144922
+        },
+        "free_ppm": {
+          "+coverage": 112779,
+          "+curvature": 109483,
+          "+echo_model": 125045,
+          "+strength": 105455,
+          "-coverage": 126327,
+          "-curvature": 129622,
+          "-echo_model": 114060,
+          "-strength": 133650
+        },
+        "max_group": 26,
+        "one_missing": 304,
+        "shared_groups": 53,
+        "terminator_excluded_ppm": {
+          "+coverage": 235470,
+          "+curvature": 228144,
+          "+echo_model": 232044,
+          "+strength": 211849,
+          "-coverage": 213282,
+          "-curvature": 220895,
+          "-echo_model": 217910,
+          "-strength": 233063
+        },
+        "terminator_pairs": 356,
+        "two_missing": 376
+      },
+      "2019": {
+        "enhanced_ppm": {
+          "+coverage": -91319,
+          "+curvature": -86527,
+          "+echo_model": -83734,
+          "+strength": -134152,
+          "-coverage": -80019,
+          "-curvature": -86918,
+          "-echo_model": -80299,
+          "-strength": -51556
+        },
+        "free_ppm": {
+          "+coverage": -150146,
+          "+curvature": -146260,
+          "+echo_model": -117945,
+          "+strength": -174384,
+          "-coverage": -120558,
+          "-curvature": -125239,
+          "-echo_model": -145842,
+          "-strength": -96242
+        },
+        "max_group": 24,
+        "one_missing": 840,
+        "shared_groups": 115,
+        "terminator_excluded_ppm": {
+          "+coverage": 16311,
+          "+curvature": 23362,
+          "+echo_model": -21636,
+          "+strength": -55453,
+          "-coverage": -23649,
+          "-curvature": -33366,
+          "-echo_model": 18463,
+          "-strength": 29313
+        },
+        "terminator_pairs": 398,
+        "two_missing": 537
+      }
+    },
+    "shared_floor_ppm": 128214,
+    "terminator_excluded_ppm": 213249
+  }
+}

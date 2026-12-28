@@ -1,0 +1,426 @@
+{
+  "bks-wal": {
+    "seasons": {
+      "2010": {
+        "high": {
+          "activity": 0.7850689491203043,
+          "assigned": 425,
+          "comparisons": 2103,
+          "mean_echo": 0.2239657631954351
+        },
+        "low": {
+          "activity": 0.28464912280701754,
+          "assigned": 425,
+          "comparisons": 2280,
+          "mean_echo": 0.7166666666666667
+        }
+      },
+      "2011": {
+        "high": {
+          "activity": 0.6822476379910493,
+          "assigned": 62,
+          "comparisons": 2011,
+          "mean_echo": 0.460964694181999
+        },
+        "low": {
+          "activity": 0.5829885057471265,
+          "assigned": 62,
+          "comparisons": 2175,
+          "mean_echo": 0.5590804597701149
+        }
+      },
+      "2012": {
+        "high": {
+          "activity": 0.5871843095110156,
+          "assigned": 52,
+          "comparisons": 3722,
+          "mean_echo": 0.4641321869962386
+        },
+        "low": {
+          "activity": 0.5083219645293315,
+          "assigned": 52,
+          "comparisons": 3665,
+          "mean_echo": 0.5391541609822647
+        }
+      },
+      "2013": {
+        "high": {
+          "activity": 0.6752762785916216,
+          "assigned": 185,
+          "comparisons": 3891,
+          "mean_echo": 0.418786944230275
+        },
+        "low": {
+          "activity": 0.47856068204613844,
+          "assigned": 185,
+          "comparisons": 3988,
+          "mean_echo": 0.6332748244734202
+        }
+      },
+      "2014": {
+        "high": {
+          "activity": 0.6111256202663881,
+          "assigned": 48,
+          "comparisons": 3829,
+          "mean_echo": 0.5189344476364586
+        },
+        "low": {
+          "activity": 0.5259520083463746,
+          "assigned": 48,
+          "comparisons": 3834,
+          "mean_echo": 0.624282733437663
+        }
+      },
+      "2015": {
+        "high": {
+          "activity": 0.7523159434422233,
+          "assigned": 196,
+          "comparisons": 2051,
+          "mean_echo": 0.2930277913213067
+        },
+        "low": {
+          "activity": 0.40783615316117544,
+          "assigned": 196,
+          "comparisons": 2246,
+          "mean_echo": 0.6420302760463046
+        }
+      }
+    },
+    "summary": {
+      "high": {
+        "activity": 0.682203123,
+        "assigned": 968,
+        "comparisons": 17607,
+        "gain": 0.285567819,
+        "mean_echo": 0.396635305
+      },
+      "low": {
+        "activity": 0.464718073,
+        "assigned": 968,
+        "comparisons": 18188,
+        "gain": -0.154363447,
+        "mean_echo": 0.61908152
+      }
+    }
+  },
+  "cve-cvw": {
+    "seasons": {
+      "2010": {
+        "high": {
+          "activity": 0.6762266758811334,
+          "assigned": 68,
+          "comparisons": 1447,
+          "mean_echo": 0.5939875604699378
+        },
+        "low": {
+          "activity": 0.5996563573883161,
+          "assigned": 68,
+          "comparisons": 1455,
+          "mean_echo": 0.6690721649484536
+        }
+      },
+      "2011": {
+        "high": {
+          "activity": 0.8271867612293144,
+          "assigned": 93,
+          "comparisons": 2115,
+          "mean_echo": 0.42907801418439717
+        },
+        "low": {
+          "activity": 0.6156449044585988,
+          "assigned": 93,
+          "comparisons": 2512,
+          "mean_echo": 0.5790207006369427
+        }
+      },
+      "2012": {
+        "high": {
+          "activity": 0.761396526772793,
+          "assigned": 82,
+          "comparisons": 2764,
+          "mean_echo": 0.5732633863965267
+        },
+        "low": {
+          "activity": 0.6291564578228911,
+          "assigned": 82,
+          "comparisons": 2857,
+          "mean_echo": 0.636506825341267
+        }
+      },
+      "2013": {
+        "high": {
+          "activity": 0.7699798522498321,
+          "assigned": 95,
+          "comparisons": 2978,
+          "mean_echo": 0.525520483546004
+        },
+        "low": {
+          "activity": 0.6278735632183908,
+          "assigned": 95,
+          "comparisons": 3132,
+          "mean_echo": 0.6368135376756067
+        }
+      },
+      "2014": {
+        "high": {
+          "activity": 0.7493005906123718,
+          "assigned": 84,
+          "comparisons": 3217,
+          "mean_echo": 0.5413428660242462
+        },
+        "low": {
+          "activity": 0.6407142857142857,
+          "assigned": 84,
+          "comparisons": 3500,
+          "mean_echo": 0.5915714285714285
+        }
+      },
+      "2015": {
+        "high": {
+          "activity": 0.7960455037919827,
+          "assigned": 113,
+          "comparisons": 1846,
+          "mean_echo": 0.46505958829902494
+        },
+        "low": {
+          "activity": 0.6171538092956397,
+          "assigned": 113,
+          "comparisons": 2087,
+          "mean_echo": 0.6171538092956397
+        }
+      },
+      "2016": {
+        "high": {
+          "activity": 0.7271493212669683,
+          "assigned": 100,
+          "comparisons": 1105,
+          "mean_echo": 0.548868778280543
+        },
+        "low": {
+          "activity": 0.6146788990825688,
+          "assigned": 100,
+          "comparisons": 1090,
+          "mean_echo": 0.6614678899082569
+        }
+      },
+      "2017": {
+        "high": {
+          "activity": 0.7264851485148515,
+          "assigned": 96,
+          "comparisons": 808,
+          "mean_echo": 0.4381188118811881
+        },
+        "low": {
+          "activity": 0.5516206482593037,
+          "assigned": 96,
+          "comparisons": 833,
+          "mean_echo": 0.5864345738295318
+        }
+      },
+      "2018": {
+        "high": {
+          "activity": 0.753448275862069,
+          "assigned": 98,
+          "comparisons": 1160,
+          "mean_echo": 0.5422413793103448
+        },
+        "low": {
+          "activity": 0.5803802938634399,
+          "assigned": 98,
+          "comparisons": 1157,
+          "mean_echo": 0.6901469317199654
+        }
+      },
+      "2019": {
+        "high": {
+          "activity": 0.6813403416557161,
+          "assigned": 79,
+          "comparisons": 761,
+          "mean_echo": 0.461892247043364
+        },
+        "low": {
+          "activity": 0.5573878627968337,
+          "assigned": 79,
+          "comparisons": 758,
+          "mean_echo": 0.5745382585751979
+        }
+      }
+    },
+    "summary": {
+      "high": {
+        "activity": 0.7468559,
+        "assigned": 908,
+        "comparisons": 18201,
+        "gain": 0.234918588,
+        "mean_echo": 0.511937312
+      },
+      "low": {
+        "activity": 0.603426708,
+        "assigned": 908,
+        "comparisons": 19381,
+        "gain": -0.020845904,
+        "mean_echo": 0.624272612
+      }
+    }
+  },
+  "fhe-fhw": {
+    "seasons": {
+      "2010": {
+        "high": {
+          "activity": 0.6343250444049734,
+          "assigned": 60,
+          "comparisons": 2252,
+          "mean_echo": 0.5606127886323268
+        },
+        "low": {
+          "activity": 0.5910895456550507,
+          "assigned": 60,
+          "comparisons": 2267,
+          "mean_echo": 0.6043228936921041
+        }
+      },
+      "2011": {
+        "high": {
+          "activity": 0.8524697415767092,
+          "assigned": 83,
+          "comparisons": 3057,
+          "mean_echo": 0.4684331043506706
+        },
+        "low": {
+          "activity": 0.7293619594798911,
+          "assigned": 83,
+          "comparisons": 3307,
+          "mean_echo": 0.5566979135167825
+        }
+      },
+      "2012": {
+        "high": {
+          "activity": 0.8390309886866699,
+          "assigned": 93,
+          "comparisons": 4066,
+          "mean_echo": 0.4251106738809641
+        },
+        "low": {
+          "activity": 0.7027303754266212,
+          "assigned": 93,
+          "comparisons": 4395,
+          "mean_echo": 0.5120591581342434
+        }
+      },
+      "2013": {
+        "high": {
+          "activity": 0.7868897421832145,
+          "assigned": 57,
+          "comparisons": 3646,
+          "mean_echo": 0.4964344487109161
+        },
+        "low": {
+          "activity": 0.7144346013548724,
+          "assigned": 57,
+          "comparisons": 3838,
+          "mean_echo": 0.5388223032829599
+        }
+      },
+      "2014": {
+        "high": {
+          "activity": 0.8338870431893688,
+          "assigned": 74,
+          "comparisons": 4214,
+          "mean_echo": 0.3789748457522544
+        },
+        "low": {
+          "activity": 0.7486827033218786,
+          "assigned": 74,
+          "comparisons": 4365,
+          "mean_echo": 0.4561282932416953
+        }
+      },
+      "2015": {
+        "high": {
+          "activity": 0.7948890383322125,
+          "assigned": 88,
+          "comparisons": 2974,
+          "mean_echo": 0.48688634835238737
+        },
+        "low": {
+          "activity": 0.6850157728706625,
+          "assigned": 88,
+          "comparisons": 3170,
+          "mean_echo": 0.567981072555205
+        }
+      },
+      "2016": {
+        "high": {
+          "activity": 0.8240582191780822,
+          "assigned": 54,
+          "comparisons": 2336,
+          "mean_echo": 0.4079623287671233
+        },
+        "low": {
+          "activity": 0.724095895977245,
+          "assigned": 54,
+          "comparisons": 2461,
+          "mean_echo": 0.46647704185290534
+        }
+      },
+      "2017": {
+        "high": {
+          "activity": 0.8451516445963263,
+          "assigned": 113,
+          "comparisons": 2341,
+          "mean_echo": 0.44489534387014096
+        },
+        "low": {
+          "activity": 0.7171755725190839,
+          "assigned": 113,
+          "comparisons": 2620,
+          "mean_echo": 0.5145038167938931
+        }
+      },
+      "2018": {
+        "high": {
+          "activity": 0.8377648525135023,
+          "assigned": 86,
+          "comparisons": 2407,
+          "mean_echo": 0.47798088907353553
+        },
+        "low": {
+          "activity": 0.6967886482449589,
+          "assigned": 86,
+          "comparisons": 2678,
+          "mean_echo": 0.5821508588498879
+        }
+      },
+      "2019": {
+        "high": {
+          "activity": 0.8032613299449386,
+          "assigned": 163,
+          "comparisons": 2361,
+          "mean_echo": 0.391147818720881
+        },
+        "low": {
+          "activity": 0.5226735015772871,
+          "assigned": 163,
+          "comparisons": 2536,
+          "mean_echo": 0.6393927444794952
+        }
+      }
+    },
+    "summary": {
+      "high": {
+        "activity": 0.805172764,
+        "assigned": 871,
+        "comparisons": 29654,
+        "gain": 0.351328905,
+        "mean_echo": 0.453843859
+      },
+      "low": {
+        "activity": 0.683204858,
+        "assigned": 871,
+        "comparisons": 31637,
+        "gain": 0.139351248,
+        "mean_echo": 0.54385361
+      }
+    }
+  }
+}

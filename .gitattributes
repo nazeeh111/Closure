@@ -7,3 +7,5 @@
 /downloads/** linguist-generated=true
 /docs/*.html linguist-generated=true
 /evidence/*.json linguist-generated=true
+/evidence/*.csv linguist-generated=true
+/experiments/coastlines.json linguist-generated=true
