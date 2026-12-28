@@ -21,6 +21,8 @@ The [offline lab](docs/lab.html) contains all four activities in one file. Run t
 
 In a [ten-winter test](docs/radars.md), radars at Fort Hays agreed on the more active of two days 78.9% of the time. A second pair in Virginia scored 60.2%. In a follow-up using only Fort Hays observations with a measured period and direction at both instruments, the same 3,104 comparisons gave **75.5% for activity, 52.9% for period order and 51.5% for directional matching**. The result concerns what transfers between fields of view. It does not establish a common wave. [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-007) · [Data and checks](docs/radars.md#recheck-or-challenge-the-result)
 
+At [Christmas Valley, Oregon](docs/oregon.md), we fixed a replication test before acquiring either side. On the 2,257 comparisons with a leading wave estimate in all four recordings, **activity scored 67.0%, period 49.3% and direction 51.2%**. The prediction of a positive lower bound on the advantage under arbitrary target exclusions failed. [Initial protocol](https://github.com/nazeeh111/Closure/tree/methods-008) · [Calendar amendment](experiments/CALENDAR.md) · [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-008)
+
 ## Can two radios recover a lost timestamp?
 
 In the [sixth prediction register](https://github.com/nazeeh111/Closure/tree/predictions-006), two Dutch receivers matched the right quarter hour 46 times out of 96, including 23 in a row. A second pair in Ohio got 23 out of 96 all day. Neither pair improved on the midpoint for predicting a later peak. [Inspect the held receivers, timing and daylight checks](docs/neighbors.md).

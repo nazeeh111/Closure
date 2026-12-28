@@ -4,6 +4,8 @@
 
 [Public prediction commit](https://github.com/nazeeh111/Closure/tree/predictions-007) · [Rules fixed before reveal](../experiments/RADARS.md) · [Source predictions](../evidence/radar-issued.csv) · [Held measurements](../evidence/radar-observed.csv) · [All outcomes](../evidence/radar-scores.json) · [Follow-up checks](../evidence/radar-check.json)
 
+After this analysis, we fixed a test at a second facility and obtained [the Oregon result](oregon.md).
+
 ## What a score measures
 
 Suppose the Blackstone radar has a higher level of fluctuations on one Monday than a week later. On which of those days did the Wallops Island radar see more activity? A prediction based on Blackstone chooses the first Monday. One point for the right order, zero for the wrong order, half for ties. There is no requirement that the values themselves be equal at the two radars.

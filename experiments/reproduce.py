@@ -16,6 +16,7 @@ from . import (
     fringes,
     hardware,
     matching,
+    oregon,
     polarimeter,
     power,
     powerpair,
@@ -79,6 +80,9 @@ def check_commits():
         "future.sha256",
         "neighbor.sha256",
         "radar.sha256",
+        "oregon-plan.sha256",
+        "oregon-amendment.sha256",
+        "oregon.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -166,6 +170,8 @@ def replay(args):
             raise ValueError("target radar table changed")
         radars.score(sha)
         check("radar-check", radar_check.study())
+    if args.part in ("all", "oregon"):
+        oregon.check(gh=args.gh, offline=args.offline)
     if args.part in ("all", "hardware"):
         fetch("hardware", args)
         fetch("storm", args)
@@ -194,7 +200,17 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "--part",
-        choices=["all", "stations", "external", "hardware", "bands", "power", "neighbors", "radar"],
+        choices=[
+            "all",
+            "stations",
+            "external",
+            "hardware",
+            "bands",
+            "power",
+            "neighbors",
+            "radar",
+            "oregon",
+        ],
         default="all",
     )
     g = p.add_mutually_exclusive_group()
