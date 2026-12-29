@@ -1,0 +1,3388 @@
+{
+  "forecast_sha256": "21d147d550a2b26bab4dfbca6e73a751392f52fe7f1914bdef32c0126c9daaf1",
+  "records": {
+    "AB5YO-60m": {
+      "1409": {
+        "autocorrelation_us": 1625.0,
+        "delay_us": 1546.875,
+        "folded_us": 1640.625,
+        "lag_us": 859.375,
+        "mirror_height": 0.364344438,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 49.629731958,
+        "phase_residual_fraction": [
+          0.084266018,
+          0.084408511
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "f50fb721dc0288d4164d88e5ec0fd9195e41a423a90473960ebb472184b3b805",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.167131519,
+          "tone_hz": 993.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.601744833,
+          -0.014650891
+        ],
+        "status": "issued"
+      },
+      "1415": {
+        "autocorrelation_us": 1656.25,
+        "delay_us": 1640.625,
+        "folded_us": 1562.5,
+        "lag_us": 671.875,
+        "mirror_height": 0.347967437,
+        "pair_peak_us": -31.25,
+        "peak_to_floor": 49.247195102,
+        "phase_residual_fraction": [
+          0.088883075,
+          0.089018141
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "15ea74942a7ddcd8f8b942a1067f68518b6be36c966828ad519c4f7216398aa8",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.165702948,
+          "tone_hz": 995.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.48503045,
+          0.080264037
+        ],
+        "status": "issued"
+      },
+      "1425": {
+        "autocorrelation_us": 1609.375,
+        "delay_us": 1625.0,
+        "folded_us": 1609.375,
+        "lag_us": 734.375,
+        "mirror_height": 0.126037376,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 42.100259914,
+        "phase_residual_fraction": [
+          0.085166517,
+          0.085301984
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 11.45,
+          "pcm_sha256": "c600700c66126e3a389706f10a580e0c7f341ff52203414afc6dc9b867f9210f",
+          "rate_hz": 44100,
+          "read_frames": 504945,
+          "status": "pilot",
+          "tone_end_s": 8.68484127,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.454732482,
+          0.089636363
+        ],
+        "status": "issued"
+      },
+      "1436": {
+        "autocorrelation_us": 1640.625,
+        "delay_us": 1562.5,
+        "folded_us": 1484.375,
+        "lag_us": 515.625,
+        "mirror_height": 0.167129846,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 46.070873393,
+        "phase_residual_fraction": [
+          0.084011101,
+          0.084154602
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.85,
+          "pcm_sha256": "c306ab4e5eb689383b1e780b4d6b6b06a6af525893f87472def7719c676797f8",
+          "rate_hz": 44100,
+          "read_frames": 743085,
+          "status": "pilot",
+          "tone_end_s": 14.093503401,
+          "tone_hz": 997.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.490771348,
+          0.060110486
+        ],
+        "status": "issued"
+      },
+      "1446": {
+        "autocorrelation_us": 1703.125,
+        "delay_us": 1640.625,
+        "folded_us": 1578.125,
+        "lag_us": 203.125,
+        "mirror_height": 0.369354781,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 47.201413998,
+        "phase_residual_fraction": [
+          0.137990231,
+          0.138130042
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "bb264897f8f626d7441c6983796a3d463e0335237221bd96a0bc9d53a40901d1",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.254410431,
+          "tone_hz": 998.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.484164311,
+          0.057251819
+        ],
+        "status": "issued"
+      },
+      "1456": {
+        "autocorrelation_us": 1718.75,
+        "delay_us": 1640.625,
+        "folded_us": 1593.75,
+        "lag_us": -15.625,
+        "mirror_height": 0.317494548,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 46.803469555,
+        "phase_residual_fraction": [
+          0.098027283,
+          0.098171127
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "b7ae41d30bff85656e0c137add43c2d78a1188eb1c222197a0bbd62ce471bab8",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.273798186,
+          "tone_hz": 999.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.482518473,
+          0.054689387
+        ],
+        "status": "issued"
+      },
+      "1506": {
+        "autocorrelation_us": 1546.875,
+        "delay_us": 1625.0,
+        "folded_us": 1656.25,
+        "lag_us": 187.5,
+        "mirror_height": 0.216649526,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 53.671443578,
+        "phase_residual_fraction": [
+          0.088864534,
+          0.089021648
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "ef528cfd997b5cdce585e79c814ed92977a92f43900a740714f9ddf71476f85d",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.152732426,
+          "tone_hz": 999.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.463860771,
+          0.071052243
+        ],
+        "status": "issued"
+      },
+      "1516": {
+        "autocorrelation_us": 1625.0,
+        "delay_us": 1609.375,
+        "folded_us": 1687.5,
+        "lag_us": 109.375,
+        "mirror_height": 0.156845924,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 45.544010075,
+        "phase_residual_fraction": [
+          0.065108744,
+          0.065276834
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "cea492f0344973dec629bb355aafaaa778e6fb612193927bd53efc52433fe225",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.212823129,
+          "tone_hz": 999.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.472920508,
+          0.072610532
+        ],
+        "status": "issued"
+      },
+      "1526": {
+        "autocorrelation_us": 1484.375,
+        "delay_us": 1609.375,
+        "folded_us": 1625.0,
+        "lag_us": 359.375,
+        "mirror_height": 0.363997672,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.301627106,
+        "phase_residual_fraction": [
+          0.150757534,
+          0.150913946
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "2a2de4eb925b62f5a7319a2a430e1e81ec741f45d2f0084c47f4872acaf4024f",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.220351474,
+          "tone_hz": 1000.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.472371291,
+          0.056873856
+        ],
+        "status": "issued"
+      },
+      "1536": {
+        "autocorrelation_us": 1734.375,
+        "delay_us": 1609.375,
+        "folded_us": 1640.625,
+        "lag_us": 375.0,
+        "mirror_height": 0.265534034,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 55.330597348,
+        "phase_residual_fraction": [
+          0.085318141,
+          0.085444423
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "a3e0b01fc18366d08a3ea9e16ff2d1c8319af0b880b15f60e09983776b60acec",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.194365079,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.457964233,
+          0.077761135
+        ],
+        "status": "issued"
+      },
+      "1546": {
+        "autocorrelation_us": 1750.0,
+        "delay_us": 1531.25,
+        "folded_us": 1609.375,
+        "lag_us": 328.125,
+        "mirror_height": 0.126850905,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 47.978623523,
+        "phase_residual_fraction": [
+          0.084521172,
+          0.084653672
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "330064b4b4bcbbd5146c0aa9e3f93b4036c92bf99f7afed6088c921bbbfc00f7",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.125657596,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.481963291,
+          0.075375215
+        ],
+        "status": "issued"
+      },
+      "1556": {
+        "autocorrelation_us": 1781.25,
+        "delay_us": null,
+        "folded_us": 1625.0,
+        "lag_us": 671.875,
+        "mirror_height": 0.02285299,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 51.560933341,
+        "phase_residual_fraction": [
+          0.082226301,
+          0.082365418
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "975349a0046886342e4ae89a978f955255009f581dfd460834fe041eb7d5491d",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.340056689,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.466196366,
+          0.06154949
+        ],
+        "status": "no_contrast"
+      },
+      "1606": {
+        "autocorrelation_us": 1750.0,
+        "delay_us": 1656.25,
+        "folded_us": 1671.875,
+        "lag_us": 921.875,
+        "mirror_height": 0.098005737,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 48.415317741,
+        "phase_residual_fraction": [
+          0.105461381,
+          0.105605322
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "d1fee73a822f16da04dfa1c02b688066a50fa2e04ad56467f268b2780b281a4d",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.271303855,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.464862562,
+          0.059689219
+        ],
+        "status": "issued"
+      },
+      "1616": {
+        "autocorrelation_us": 1890.625,
+        "delay_us": 1859.375,
+        "folded_us": 1843.75,
+        "lag_us": 734.375,
+        "mirror_height": 0.078822795,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 47.757787023,
+        "phase_residual_fraction": [
+          0.082424082,
+          0.082579965
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "dc8d0fc6571856b590c4ec7e8821244120621bc0018cb573313eb90887f88f24",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.243208617,
+          "tone_hz": 1001.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.467877539,
+          0.05359012
+        ],
+        "status": "issued"
+      },
+      "1626": {
+        "autocorrelation_us": 1703.125,
+        "delay_us": 1859.375,
+        "folded_us": 1734.375,
+        "lag_us": 281.25,
+        "mirror_height": 0.121826815,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.616294332,
+        "phase_residual_fraction": [
+          0.08356361,
+          0.083713164
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "e24a69f9e9d9f60c2905083289a2ada06fc24452377486867e3cf5bad7ca4ada",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.322664399,
+          "tone_hz": 1001.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.462403466,
+          0.075213004
+        ],
+        "status": "issued"
+      },
+      "1636": {
+        "autocorrelation_us": 1765.625,
+        "delay_us": 1703.125,
+        "folded_us": 1734.375,
+        "lag_us": 437.5,
+        "mirror_height": 0.12039623,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 49.784346355,
+        "phase_residual_fraction": [
+          0.084397917,
+          0.084535337
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "e4f98d8b5999397605ea3a4add054b5d91508dafd6b01732f37269a358aa9229",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.371938776,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.469294521,
+          0.065049246
+        ],
+        "status": "issued"
+      },
+      "1647": {
+        "autocorrelation_us": 1546.875,
+        "delay_us": null,
+        "folded_us": 1718.75,
+        "lag_us": 984.375,
+        "mirror_height": 0.019643397,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 58.367807285,
+        "phase_residual_fraction": [
+          0.06415063,
+          0.064299283
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.55,
+          "pcm_sha256": "bcef0988032dcc6d23da9811d63dc33a3de3686a825991dc862ddfc34605dc93",
+          "rate_hz": 44100,
+          "read_frames": 773955,
+          "status": "pilot",
+          "tone_end_s": 14.748605442,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.465964329,
+          0.066235733
+        ],
+        "status": "no_contrast"
+      },
+      "1656": {
+        "autocorrelation_us": 1906.25,
+        "delay_us": null,
+        "folded_us": 1875.0,
+        "lag_us": 359.375,
+        "mirror_height": 0.0476521,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 54.553495945,
+        "phase_residual_fraction": [
+          0.06451209,
+          0.064667691
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "dae69473fe5ffc02c6f2e09a1b0fa1c1ce574da65dd4915bbd9ebaed7b0129f2",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.177993197,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.482463743,
+          0.056108949
+        ],
+        "status": "no_contrast"
+      },
+      "1706": {
+        "autocorrelation_us": 1843.75,
+        "delay_us": 1843.75,
+        "folded_us": 1796.875,
+        "lag_us": 328.125,
+        "mirror_height": 0.076132001,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 53.446943028,
+        "phase_residual_fraction": [
+          0.081024613,
+          0.081173007
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "412376c584bfdde7ba8835832929180cd1fa3b731b23ef256bedacfb9d979c04",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.374478458,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.468227523,
+          0.068707088
+        ],
+        "status": "issued"
+      },
+      "1716": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1765.625,
+        "folded_us": 1843.75,
+        "lag_us": 250.0,
+        "mirror_height": 0.131600256,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 55.31084949,
+        "phase_residual_fraction": [
+          0.075674317,
+          0.07582269
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "2cd994edb8cc3a96addd3880e3900f3b121cf62a3ae03cf09eb1de58653906ac",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.34899093,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.477861994,
+          0.054726564
+        ],
+        "status": "issued"
+      },
+      "1726": {
+        "autocorrelation_us": 1812.5,
+        "delay_us": 1937.5,
+        "folded_us": 1812.5,
+        "lag_us": 203.125,
+        "mirror_height": 0.237998725,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 49.600877926,
+        "phase_residual_fraction": [
+          0.10343236,
+          0.10358444
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.25,
+          "pcm_sha256": "46973f66ff32c26f851dfb9f3843bff63109d54fc5410d00949af011ff3728ad",
+          "rate_hz": 44100,
+          "read_frames": 760725,
+          "status": "pilot",
+          "tone_end_s": 14.494705215,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.449906057,
+          0.058602977
+        ],
+        "status": "issued"
+      },
+      "1736": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1953.125,
+        "folded_us": 1859.375,
+        "lag_us": 125.0,
+        "mirror_height": 0.124406415,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.623203103,
+        "phase_residual_fraction": [
+          0.09500627,
+          0.095155001
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "af0f9db23f9ef19fc4d44421e22358d11ed788da7fca31019ea630c5665e2348",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.33069161,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.472878755,
+          0.0609342
+        ],
+        "status": "issued"
+      },
+      "1746": {
+        "autocorrelation_us": 1828.125,
+        "delay_us": null,
+        "folded_us": 1781.25,
+        "lag_us": 515.625,
+        "mirror_height": 0.03647924,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 54.102024184,
+        "phase_residual_fraction": [
+          0.076044353,
+          0.076191349
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "df39d0f0cf6cfd726978ddcdfbea8675a5d93cf00ded175a5d7b99e1e6d68973",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.276428571,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.466294006,
+          0.07402515
+        ],
+        "status": "no_contrast"
+      },
+      "1756": {
+        "autocorrelation_us": 1843.75,
+        "delay_us": 1859.375,
+        "folded_us": 1812.5,
+        "lag_us": 531.25,
+        "mirror_height": 0.123321368,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 56.338158354,
+        "phase_residual_fraction": [
+          0.080511574,
+          0.080662711
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.35,
+          "pcm_sha256": "a9d72c1e2a5e56abee6bcf6e0eae4da423084a2a7e1be9675001cde06b26bf50",
+          "rate_hz": 44100,
+          "read_frames": 765135,
+          "status": "pilot",
+          "tone_end_s": 14.543684807,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.466057922,
+          0.065425453
+        ],
+        "status": "issued"
+      },
+      "1806": {
+        "autocorrelation_us": 1843.75,
+        "delay_us": 1859.375,
+        "folded_us": 1812.5,
+        "lag_us": 531.25,
+        "mirror_height": 0.123320406,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 56.33780272,
+        "phase_residual_fraction": [
+          0.080511441,
+          0.080662578
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.35,
+          "pcm_sha256": "843e0d38287a06f3041dfac78503a2f1dcb197bea02b7358337ad23c8ecdbbbe",
+          "rate_hz": 44100,
+          "read_frames": 765135,
+          "status": "pilot",
+          "tone_end_s": 14.543684807,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.466058387,
+          0.065425764
+        ],
+        "status": "issued"
+      },
+      "1816": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1812.5,
+        "folded_us": 1828.125,
+        "lag_us": 281.25,
+        "mirror_height": 0.563003724,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 47.41821291,
+        "phase_residual_fraction": [
+          0.242335372,
+          0.242485083
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "95b4261aab0711cadc074119ca251e18f04c04f2de38c060727db92f98efd23f",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.264410431,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.476054653,
+          0.064065152
+        ],
+        "status": "issued"
+      },
+      "1826": {
+        "autocorrelation_us": 1406.25,
+        "delay_us": 1734.375,
+        "folded_us": 1812.5,
+        "lag_us": -375.0,
+        "mirror_height": 0.059192464,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 41.401679819,
+        "phase_residual_fraction": [
+          0.135918507,
+          0.136069033
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "5e31f58dbeb76bbcb8aa0b252237e8cf0bd8f3f51b10da4c3d79bf9176669d9c",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.29239229,
+          "tone_hz": 1000.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.459111169,
+          0.0673496
+        ],
+        "status": "issued"
+      },
+      "1836": {
+        "autocorrelation_us": 1843.75,
+        "delay_us": 1765.625,
+        "folded_us": 1781.25,
+        "lag_us": 1406.25,
+        "mirror_height": 0.494241557,
+        "pair_peak_us": 1796.875,
+        "peak_to_floor": 46.161145408,
+        "phase_residual_fraction": [
+          0.232499125,
+          0.23265292
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.25,
+          "pcm_sha256": "f04fe825e3701b98c15f1e81da852b96f1fb18d92569c364aa667d7ec47a50d0",
+          "rate_hz": 44100,
+          "read_frames": 760725,
+          "status": "pilot",
+          "tone_end_s": 14.49638322,
+          "tone_hz": 1000.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.48622411,
+          0.060798019
+        ],
+        "status": "issued"
+      },
+      "1846": {
+        "autocorrelation_us": 1562.5,
+        "delay_us": 2046.875,
+        "folded_us": 1906.25,
+        "lag_us": -562.5,
+        "mirror_height": 0.133681152,
+        "pair_peak_us": 1859.375,
+        "peak_to_floor": 29.083085813,
+        "phase_residual_fraction": [
+          0.210643543,
+          0.210798479
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "8b296a68644379161adb6acbbcba038846b35d535f1a45431bf3322b3ce4322f",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.232732426,
+          "tone_hz": 1000.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.496714228,
+          0.065961667
+        ],
+        "status": "issued"
+      },
+      "1856": {
+        "autocorrelation_us": 1890.625,
+        "delay_us": 1859.375,
+        "folded_us": 1937.5,
+        "lag_us": 343.75,
+        "mirror_height": 0.214026428,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 41.042278691,
+        "phase_residual_fraction": [
+          0.134555757,
+          0.134690677
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "f00dd26e539f5ca836775ace22358298cc591e087bd93262ddb38e1354a7e94b",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.323866213,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.465304418,
+          0.073618985
+        ],
+        "status": "issued"
+      },
+      "1906": {
+        "autocorrelation_us": 1875.0,
+        "delay_us": 1921.875,
+        "folded_us": 1921.875,
+        "lag_us": 1234.375,
+        "mirror_height": 0.314143026,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 47.969805656,
+        "phase_residual_fraction": [
+          0.21568757,
+          0.21583799
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "630ffc9443b8890ea2b2a1f49cb5b14ae57d6eb33cf384474d71196cbe150d62",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.210011338,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.47652715,
+          0.073356012
+        ],
+        "status": "issued"
+      },
+      "1916": {
+        "autocorrelation_us": 1843.75,
+        "delay_us": 1921.875,
+        "folded_us": 1906.25,
+        "lag_us": 1781.25,
+        "mirror_height": 0.32530305,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 45.567764129,
+        "phase_residual_fraction": [
+          0.228715675,
+          0.22885848
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "a02ac7b246c197ebb25d9357c574b3ce29787dd62d0817be6744b3da9c9baed9",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.250736961,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.459804063,
+          0.068551501
+        ],
+        "status": "issued"
+      },
+      "1923": {
+        "autocorrelation_us": 1875.0,
+        "delay_us": 2109.375,
+        "folded_us": 1906.25,
+        "lag_us": 281.25,
+        "mirror_height": 0.090563979,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.102288787,
+        "phase_residual_fraction": [
+          0.111677744,
+          0.111828246
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "b3ed3ae6c425a7aa88dfe95348527ba29eb7c2f08881a21c757fabe3940cc798",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.269965986,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.462204891,
+          0.072741789
+        ],
+        "status": "issued"
+      },
+      "1928": {
+        "autocorrelation_us": 1890.625,
+        "delay_us": 1875.0,
+        "folded_us": 1968.75,
+        "lag_us": 406.25,
+        "mirror_height": 0.257171714,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.0927229,
+        "phase_residual_fraction": [
+          0.128167277,
+          0.128309964
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.25,
+          "pcm_sha256": "66f1f147a5862b2cb7ca009266e4d94a663903d786b7a11cf349abcb54f4377a",
+          "rate_hz": 44100,
+          "read_frames": 760725,
+          "status": "pilot",
+          "tone_end_s": 14.481417234,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.456084263,
+          0.076513946
+        ],
+        "status": "issued"
+      },
+      "1936": {
+        "autocorrelation_us": 1828.125,
+        "delay_us": 1765.625,
+        "folded_us": 1812.5,
+        "lag_us": 312.5,
+        "mirror_height": 0.271821747,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 48.895095928,
+        "phase_residual_fraction": [
+          0.115848637,
+          0.115993902
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "b01b12678520f0c3a1bb5eee6d69581fd25ec8ff114fdcfef8ce517cd6aa9d74",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.299263039,
+          "tone_hz": 1000.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.473167138,
+          0.049187862
+        ],
+        "status": "issued"
+      },
+      "1946": {
+        "autocorrelation_us": 1828.125,
+        "delay_us": 1640.625,
+        "folded_us": 1734.375,
+        "lag_us": 875.0,
+        "mirror_height": 0.083243253,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 52.468994101,
+        "phase_residual_fraction": [
+          0.086623058,
+          0.086770422
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 16.95,
+          "pcm_sha256": "35b5c6a6dfd58b0a1a2de33ac23049bb0a504ac127f041e9ab2acda9d9942a1b",
+          "rate_hz": 44100,
+          "read_frames": 747495,
+          "status": "pilot",
+          "tone_end_s": 14.126609977,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.463142891,
+          0.066934123
+        ],
+        "status": "issued"
+      },
+      "1956": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1687.5,
+        "folded_us": 1781.25,
+        "lag_us": 609.375,
+        "mirror_height": 0.060160719,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 49.722184032,
+        "phase_residual_fraction": [
+          0.092124866,
+          0.092285111
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.45,
+          "pcm_sha256": "262004066808986cf06548864a8617a6606bb326e8c4ebf51ba94eacffe40023",
+          "rate_hz": 44100,
+          "read_frames": 769545,
+          "status": "pilot",
+          "tone_end_s": 14.655544218,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.486822803,
+          0.063148064
+        ],
+        "status": "issued"
+      },
+      "2008": {
+        "autocorrelation_us": 1890.625,
+        "delay_us": null,
+        "folded_us": 1296.875,
+        "lag_us": 625.0,
+        "mirror_height": 0.03565115,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 51.531108712,
+        "phase_residual_fraction": [
+          0.078466882,
+          0.078616879
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "94638064305c0a0001bbda78386be45fab2f476966661723fd81657789b008bd",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.317063492,
+          "tone_hz": 1001.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.471101007,
+          0.062390887
+        ],
+        "status": "no_contrast"
+      },
+      "2016": {
+        "autocorrelation_us": 1531.25,
+        "delay_us": 1703.125,
+        "folded_us": 1703.125,
+        "lag_us": 609.375,
+        "mirror_height": 0.158377076,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 48.392231825,
+        "phase_residual_fraction": [
+          0.099994233,
+          0.100152098
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "0dc8b3db5a746e19959bdc9fc9669cde35714708aeb1132b39f021d09e7a89b3",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.387176871,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.462838502,
+          0.067004607
+        ],
+        "status": "issued"
+      }
+    },
+    "N5DUP-40m": {
+      "1413": {
+        "autocorrelation_us": 1609.375,
+        "delay_us": 1671.875,
+        "folded_us": 1640.625,
+        "lag_us": 1250.0,
+        "mirror_height": 0.339702911,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 62.860594149,
+        "phase_residual_fraction": [
+          0.087347988,
+          0.08739447
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "8dbfaabc3b1b067220c09ad8a7e9fb9245da3f0d38966469f5388eed638ac08a",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.248922902,
+          "tone_hz": 996.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.923386067,
+          0.177103995
+        ],
+        "status": "issued"
+      },
+      "1423": {
+        "autocorrelation_us": 1687.5,
+        "delay_us": 1703.125,
+        "folded_us": 1781.25,
+        "lag_us": 828.125,
+        "mirror_height": 0.235280901,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 57.017685018,
+        "phase_residual_fraction": [
+          0.045210587,
+          0.045256082
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.25,
+          "pcm_sha256": "4fa6ef093bcbd1b5ffb7a821a84f66f6d968ec1664f2e5d7faec1bb4ada6a2bf",
+          "rate_hz": 44100,
+          "read_frames": 804825,
+          "status": "pilot",
+          "tone_end_s": 15.494863946,
+          "tone_hz": 996.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.904748582,
+          0.165748211
+        ],
+        "status": "issued"
+      },
+      "1433": {
+        "autocorrelation_us": 2296.875,
+        "delay_us": 1796.875,
+        "folded_us": 1609.375,
+        "lag_us": 937.5,
+        "mirror_height": 0.172083358,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 64.664875116,
+        "phase_residual_fraction": [
+          0.035763784,
+          0.035816251
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 19.35,
+          "pcm_sha256": "078c52ede5516e517711cdeb205c803e29b80acf3b7ff711f5888bf47a5d26f2",
+          "rate_hz": 44100,
+          "read_frames": 853335,
+          "status": "pilot",
+          "tone_end_s": 16.54606576,
+          "tone_hz": 996.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.952558008,
+          0.116368331
+        ],
+        "status": "issued"
+      },
+      "1443": {
+        "autocorrelation_us": 2125.0,
+        "delay_us": 1703.125,
+        "folded_us": 1828.125,
+        "lag_us": 828.125,
+        "mirror_height": 0.05096218,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 65.625777756,
+        "phase_residual_fraction": [
+          0.022190502,
+          0.022245639
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.85,
+          "pcm_sha256": "1508aacc04345e332ca685af5d04f2c20b984f6ab8d436f229251d7a1b356bf3",
+          "rate_hz": 44100,
+          "read_frames": 787185,
+          "status": "pilot",
+          "tone_end_s": 15.058038549,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.926231198,
+          0.170330975
+        ],
+        "status": "issued"
+      },
+      "1454": {
+        "autocorrelation_us": 1796.875,
+        "delay_us": 1984.375,
+        "folded_us": 2046.875,
+        "lag_us": 859.375,
+        "mirror_height": 0.339725772,
+        "pair_peak_us": 31.25,
+        "peak_to_floor": 59.282526908,
+        "phase_residual_fraction": [
+          0.071998733,
+          0.072044964
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 15.85,
+          "pcm_sha256": "6da68356e1c19af3349df625e06de6ac24e61015aa17e9a651be34ae8f26fe4e",
+          "rate_hz": 44100,
+          "read_frames": 698985,
+          "status": "pilot",
+          "tone_end_s": 13.070986395,
+          "tone_hz": 997.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.985301327,
+          0.049289472
+        ],
+        "status": "issued"
+      },
+      "1503": {
+        "autocorrelation_us": 1781.25,
+        "delay_us": 1812.5,
+        "folded_us": 1859.375,
+        "lag_us": 484.375,
+        "mirror_height": 0.317252881,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 61.372506401,
+        "phase_residual_fraction": [
+          0.074481014,
+          0.074538264
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 15.45,
+          "pcm_sha256": "6dd0faa0d4e43cd8b124bd7c1765a7e4b7e157d379d570cfc64bd72002733ec1",
+          "rate_hz": 44100,
+          "read_frames": 681345,
+          "status": "pilot",
+          "tone_end_s": 12.668356009,
+          "tone_hz": 996.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.93408224,
+          0.162527857
+        ],
+        "status": "issued"
+      },
+      "1513": {
+        "autocorrelation_us": 2140.625,
+        "delay_us": null,
+        "folded_us": 1828.125,
+        "lag_us": -218.75,
+        "mirror_height": 0.029691032,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 58.300523118,
+        "phase_residual_fraction": [
+          0.036786525,
+          0.036850154
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.95,
+          "pcm_sha256": "be65204437442a28debfa09886615c9708e9dfc6dadc02b20e7c97c6d9189daa",
+          "rate_hz": 44100,
+          "read_frames": 791595,
+          "status": "pilot",
+          "tone_end_s": 15.130396825,
+          "tone_hz": 997.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.855562519,
+          0.276480328
+        ],
+        "status": "no_contrast"
+      },
+      "1523": {
+        "autocorrelation_us": 1703.125,
+        "delay_us": 2015.625,
+        "folded_us": 2046.875,
+        "lag_us": 968.75,
+        "mirror_height": 0.293991011,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 62.339127593,
+        "phase_residual_fraction": [
+          0.089113185,
+          0.089189578
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.55,
+          "pcm_sha256": "a6fb711ebd2b4c40aa8ccf04e917ed870c88fa585f3833f5813397ca628d8014",
+          "rate_hz": 44100,
+          "read_frames": 773955,
+          "status": "pilot",
+          "tone_end_s": 14.748038549,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.762284071,
+          0.321381098
+        ],
+        "status": "issued"
+      },
+      "1543": {
+        "autocorrelation_us": 1640.625,
+        "delay_us": 2031.25,
+        "folded_us": 1984.375,
+        "lag_us": 921.875,
+        "mirror_height": 0.13009232,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 65.580404268,
+        "phase_residual_fraction": [
+          0.030613706,
+          0.030672267
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.05,
+          "pcm_sha256": "1d1bc57caa86961eff6a6c07b9ffa9487d85ebb06d3ee220ed00830190392e9b",
+          "rate_hz": 44100,
+          "read_frames": 796005,
+          "status": "pilot",
+          "tone_end_s": 15.306405896,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.905138655,
+          0.226320223
+        ],
+        "status": "issued"
+      },
+      "1553": {
+        "autocorrelation_us": 1359.375,
+        "delay_us": 2093.75,
+        "folded_us": 1984.375,
+        "lag_us": 625.0,
+        "mirror_height": 0.17810563,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 65.125152584,
+        "phase_residual_fraction": [
+          0.037694689,
+          0.037751528
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.45,
+          "pcm_sha256": "990cdcd65b3440227d863476d1c1b4fdc03fed66af3cd23c524fae420a47d1c5",
+          "rate_hz": 44100,
+          "read_frames": 813645,
+          "status": "pilot",
+          "tone_end_s": 15.642437642,
+          "tone_hz": 996.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.930719992,
+          0.185899053
+        ],
+        "status": "issued"
+      },
+      "1603": {
+        "autocorrelation_us": 1937.5,
+        "delay_us": 1890.625,
+        "folded_us": 1875.0,
+        "lag_us": 609.375,
+        "mirror_height": 0.233998214,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 61.660270052,
+        "phase_residual_fraction": [
+          0.058610752,
+          0.058668248
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.05,
+          "pcm_sha256": "02ead2edc84374b05bc36ca639e633c17ce9f3585217e925cdff74a874331719",
+          "rate_hz": 44100,
+          "read_frames": 796005,
+          "status": "pilot",
+          "tone_end_s": 15.258197279,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.902012555,
+          0.217225996
+        ],
+        "status": "issued"
+      },
+      "1613": {
+        "autocorrelation_us": 2078.125,
+        "delay_us": 2078.125,
+        "folded_us": 2109.375,
+        "lag_us": 1093.75,
+        "mirror_height": 0.128738325,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 55.535530036,
+        "phase_residual_fraction": [
+          0.041974992,
+          0.042033148
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.75,
+          "pcm_sha256": "462281e14216752039e6c58a3d40899f59b68ae7129ea8a5987e489dcddc2017",
+          "rate_hz": 44100,
+          "read_frames": 782775,
+          "status": "pilot",
+          "tone_end_s": 15.00776644,
+          "tone_hz": 997.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.897344839,
+          0.210552901
+        ],
+        "status": "issued"
+      },
+      "1623": {
+        "autocorrelation_us": 2015.625,
+        "delay_us": 2000.0,
+        "folded_us": 1906.25,
+        "lag_us": 640.625,
+        "mirror_height": 0.073015871,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 66.062603851,
+        "phase_residual_fraction": [
+          0.021776183,
+          0.021838554
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.15,
+          "pcm_sha256": "8093fc8cc3777f72b5b0a11f2876d683896454f6f8f4795793d4d181d392ba14",
+          "rate_hz": 44100,
+          "read_frames": 800415,
+          "status": "pilot",
+          "tone_end_s": 15.326020408,
+          "tone_hz": 996.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.907192237,
+          0.203533297
+        ],
+        "status": "issued"
+      },
+      "1633": {
+        "autocorrelation_us": 2046.875,
+        "delay_us": 1906.25,
+        "folded_us": 1937.5,
+        "lag_us": 156.25,
+        "mirror_height": 0.092694023,
+        "pair_peak_us": 31.25,
+        "peak_to_floor": 61.906370898,
+        "phase_residual_fraction": [
+          0.038646987,
+          0.038726598
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.65,
+          "pcm_sha256": "a52d72f456c8a0d56c13a65c7ad11fcd42379ecfa9b4d33714e159ca29183529",
+          "rate_hz": 44100,
+          "read_frames": 778365,
+          "status": "pilot",
+          "tone_end_s": 14.832823129,
+          "tone_hz": 996.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.751434694,
+          0.410777628
+        ],
+        "status": "issued"
+      },
+      "1644": {
+        "autocorrelation_us": 1656.25,
+        "delay_us": 1843.75,
+        "folded_us": 1109.375,
+        "lag_us": 593.75,
+        "mirror_height": 0.076096222,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 65.057163275,
+        "phase_residual_fraction": [
+          0.025170596,
+          0.025230868
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.65,
+          "pcm_sha256": "a03b6815634958c917523c14014a14a079a1affc3fd030f2169c1bb76b944d69",
+          "rate_hz": 44100,
+          "read_frames": 778365,
+          "status": "pilot",
+          "tone_end_s": 14.901734694,
+          "tone_hz": 996.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.878160851,
+          0.270769927
+        ],
+        "status": "issued"
+      },
+      "1723": {
+        "autocorrelation_us": 2000.0,
+        "delay_us": 1781.25,
+        "folded_us": 1859.375,
+        "lag_us": 781.25,
+        "mirror_height": 0.119208683,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 69.595849264,
+        "phase_residual_fraction": [
+          0.025312867,
+          0.025376198
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.35,
+          "pcm_sha256": "5723f4a0a7245d9c044d0022f67536d6d59f2da5698c5caeec08887ad92a1255",
+          "rate_hz": 44100,
+          "read_frames": 765135,
+          "status": "pilot",
+          "tone_end_s": 14.558628118,
+          "tone_hz": 997.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.858364774,
+          0.265165239
+        ],
+        "status": "issued"
+      },
+      "1733": {
+        "autocorrelation_us": 1390.625,
+        "delay_us": null,
+        "folded_us": 1109.375,
+        "lag_us": 843.75,
+        "mirror_height": 0.037045441,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 66.711868612,
+        "phase_residual_fraction": [
+          0.019558446,
+          0.019609032
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.85,
+          "pcm_sha256": "2acf5e84c4b145abc047f1193ea20e8ca6a5c5be81d21b7e6a62187761759f97",
+          "rate_hz": 44100,
+          "read_frames": 787185,
+          "status": "pilot",
+          "tone_end_s": 15.103684807,
+          "tone_hz": 997.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.941509313,
+          0.125875155
+        ],
+        "status": "no_contrast"
+      },
+      "1743": {
+        "autocorrelation_us": 1656.25,
+        "delay_us": 2046.875,
+        "folded_us": 1968.75,
+        "lag_us": 562.5,
+        "mirror_height": 0.080718539,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 68.337035165,
+        "phase_residual_fraction": [
+          0.029211499,
+          0.029277465
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.55,
+          "pcm_sha256": "fd73fe125a70fd8fa61bb4e07188012691f44f3bc99f4abf1d08e3a255c3a80f",
+          "rate_hz": 44100,
+          "read_frames": 773955,
+          "status": "pilot",
+          "tone_end_s": 14.748922902,
+          "tone_hz": 997.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.822056048,
+          0.309809221
+        ],
+        "status": "issued"
+      },
+      "1753": {
+        "autocorrelation_us": 1406.25,
+        "delay_us": 2093.75,
+        "folded_us": 1109.375,
+        "lag_us": 734.375,
+        "mirror_height": 0.071557546,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 67.999348272,
+        "phase_residual_fraction": [
+          0.025355478,
+          0.025411657
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.95,
+          "pcm_sha256": "2748152f6d2ec6fef16a6fc38eca281069fd6e83b1ccec184c3c18e646d5736d",
+          "rate_hz": 44100,
+          "read_frames": 791595,
+          "status": "pilot",
+          "tone_end_s": 15.127947846,
+          "tone_hz": 997.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.915285244,
+          0.204466458
+        ],
+        "status": "issued"
+      },
+      "1803": {
+        "autocorrelation_us": 1968.75,
+        "delay_us": 1984.375,
+        "folded_us": 1890.625,
+        "lag_us": 453.125,
+        "mirror_height": 0.287226203,
+        "pair_peak_us": -31.25,
+        "peak_to_floor": 51.114562545,
+        "phase_residual_fraction": [
+          0.113927325,
+          0.114003103
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.15,
+          "pcm_sha256": "85c7117ae450b3277ce5627b9792d73c2db93baae45f6398c1d83c5e95024c01",
+          "rate_hz": 44100,
+          "read_frames": 756315,
+          "status": "pilot",
+          "tone_end_s": 14.338945578,
+          "tone_hz": 997.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.793874975,
+          0.344332381
+        ],
+        "status": "issued"
+      },
+      "1813": {
+        "autocorrelation_us": 2218.75,
+        "delay_us": 1906.25,
+        "folded_us": 1906.25,
+        "lag_us": 1093.75,
+        "mirror_height": 0.738426248,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 48.740246397,
+        "phase_residual_fraction": [
+          0.166414223,
+          0.166470881
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 14.85,
+          "pcm_sha256": "073951091c938e264aa6ce23cf7603540d924afef50a46c0c6813a98e34c16f3",
+          "rate_hz": 44100,
+          "read_frames": 654885,
+          "status": "pilot",
+          "tone_end_s": 12.076995465,
+          "tone_hz": 997.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.92423402,
+          0.207868226
+        ],
+        "status": "issued"
+      },
+      "1824": {
+        "autocorrelation_us": 1312.5,
+        "delay_us": 1890.625,
+        "folded_us": 1843.75,
+        "lag_us": 546.875,
+        "mirror_height": 0.163127428,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 62.611761336,
+        "phase_residual_fraction": [
+          0.055829057,
+          0.055884371
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.45,
+          "pcm_sha256": "783f57188572609f94beb69049bb21ff98a89035b590b0714d3cdded86d71b0b",
+          "rate_hz": 44100,
+          "read_frames": 769545,
+          "status": "pilot",
+          "tone_end_s": 14.645952381,
+          "tone_hz": 998.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.927163369,
+          0.183854189
+        ],
+        "status": "issued"
+      },
+      "1833": {
+        "autocorrelation_us": 2234.375,
+        "delay_us": null,
+        "folded_us": 1875.0,
+        "lag_us": 343.75,
+        "mirror_height": 0.042287202,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 43.202780371,
+        "phase_residual_fraction": [
+          0.099059792,
+          0.099119264
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.35,
+          "pcm_sha256": "3ee37ecd78a30ba8b078482c9db6afd008b42e425f449d9f777feadbaf830acb",
+          "rate_hz": 44100,
+          "read_frames": 765135,
+          "status": "pilot",
+          "tone_end_s": 14.580714286,
+          "tone_hz": 998.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.903303069,
+          0.204845019
+        ],
+        "status": "no_contrast"
+      },
+      "1845": {
+        "autocorrelation_us": 2125.0,
+        "delay_us": 2000.0,
+        "folded_us": 1890.625,
+        "lag_us": 1281.25,
+        "mirror_height": 0.071320405,
+        "pair_peak_us": 31.25,
+        "peak_to_floor": 46.138680313,
+        "phase_residual_fraction": [
+          0.109764595,
+          0.109825356
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.05,
+          "pcm_sha256": "3de2d634a912d4ab55dcd463e3334a9ba3a397914e991ec8c782fa7351f1493b",
+          "rate_hz": 44100,
+          "read_frames": 751905,
+          "status": "pilot",
+          "tone_end_s": 14.288650794,
+          "tone_hz": 997.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.898488733,
+          0.231590714
+        ],
+        "status": "issued"
+      },
+      "1854": {
+        "autocorrelation_us": 1671.875,
+        "delay_us": 1859.375,
+        "folded_us": 1859.375,
+        "lag_us": 1062.5,
+        "mirror_height": 0.504147496,
+        "pair_peak_us": -46.875,
+        "peak_to_floor": 38.584968393,
+        "phase_residual_fraction": [
+          0.226539744,
+          0.226616499
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.55,
+          "pcm_sha256": "c6312e83ba8620985a8dee311ea6ce7e939e4926b25d6fa39fbf6c46a86cc940",
+          "rate_hz": 44100,
+          "read_frames": 773955,
+          "status": "pilot",
+          "tone_end_s": 14.800079365,
+          "tone_hz": 996.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.794533574,
+          0.355224829
+        ],
+        "status": "issued"
+      },
+      "1904": {
+        "autocorrelation_us": 1281.25,
+        "delay_us": 1984.375,
+        "folded_us": 1890.625,
+        "lag_us": -312.5,
+        "mirror_height": 0.139794086,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 64.608143461,
+        "phase_residual_fraction": [
+          0.062639079,
+          0.062700646
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.85,
+          "pcm_sha256": "fa932365234c2c6c5af08576761384866480bc6fb068ed233962309276b35bf6",
+          "rate_hz": 44100,
+          "read_frames": 787185,
+          "status": "pilot",
+          "tone_end_s": 15.112460317,
+          "tone_hz": 996.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.88805901,
+          0.252976016
+        ],
+        "status": "issued"
+      },
+      "1921": {
+        "autocorrelation_us": 1359.375,
+        "delay_us": 1921.875,
+        "folded_us": 1109.375,
+        "lag_us": 718.75,
+        "mirror_height": 0.061167299,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 63.289505773,
+        "phase_residual_fraction": [
+          0.024244825,
+          0.024292268
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.95,
+          "pcm_sha256": "279d87da2a2be31654d612a467c2d0639e09a5c90297bcf42be94e7cc3e90e69",
+          "rate_hz": 44100,
+          "read_frames": 791595,
+          "status": "pilot",
+          "tone_end_s": 15.171077098,
+          "tone_hz": 996.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.959361517,
+          0.096597034
+        ],
+        "status": "issued"
+      },
+      "1926": {
+        "autocorrelation_us": 2125.0,
+        "delay_us": 1828.125,
+        "folded_us": 1843.75,
+        "lag_us": 703.125,
+        "mirror_height": 0.05295022,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 63.400571741,
+        "phase_residual_fraction": [
+          0.038738433,
+          0.038793598
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 15.25,
+          "pcm_sha256": "c5e74c30ec4b574b722e37196e57d1afcd83ac6df183c2fc7d4d71e083b0e424",
+          "rate_hz": 44100,
+          "read_frames": 672525,
+          "status": "pilot",
+          "tone_end_s": 12.47021542,
+          "tone_hz": 996.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.930458757,
+          0.155306447
+        ],
+        "status": "issued"
+      },
+      "1934": {
+        "autocorrelation_us": 1687.5,
+        "delay_us": 1859.375,
+        "folded_us": 1875.0,
+        "lag_us": 1328.125,
+        "mirror_height": 0.680037285,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 44.906482877,
+        "phase_residual_fraction": [
+          0.147507552,
+          0.147576615
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.65,
+          "pcm_sha256": "51314eac55b742c92034da7c1a72f7a46b06b6769029ab57e72ce4600c016bfb",
+          "rate_hz": 44100,
+          "read_frames": 778365,
+          "status": "pilot",
+          "tone_end_s": 14.849920635,
+          "tone_hz": 997.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.759365027,
+          0.355540931
+        ],
+        "status": "issued"
+      },
+      "1943": {
+        "autocorrelation_us": 1328.125,
+        "delay_us": 1968.75,
+        "folded_us": 1109.375,
+        "lag_us": 1062.5,
+        "mirror_height": 0.08895908,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 53.327018503,
+        "phase_residual_fraction": [
+          0.042423053,
+          0.042468844
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.35,
+          "pcm_sha256": "8e41a68952fdf7098cb43319764b64cc7814a731e333f4d492d3b5fdb60026ca",
+          "rate_hz": 44100,
+          "read_frames": 765135,
+          "status": "pilot",
+          "tone_end_s": 14.603276644,
+          "tone_hz": 995.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.963663566,
+          0.054284985
+        ],
+        "status": "issued"
+      },
+      "1953": {
+        "autocorrelation_us": 1875.0,
+        "delay_us": null,
+        "folded_us": 1781.25,
+        "lag_us": 703.125,
+        "mirror_height": 0.014598411,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 54.627006514,
+        "phase_residual_fraction": [
+          0.035734584,
+          0.035786925
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 17.25,
+          "pcm_sha256": "808f4d65e61bdcf4982a470a86a671058eacb3bc2b4642463ff18c4c1c7228a0",
+          "rate_hz": 44100,
+          "read_frames": 760725,
+          "status": "pilot",
+          "tone_end_s": 14.522414966,
+          "tone_hz": 995.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.927708709,
+          0.172795723
+        ],
+        "status": "no_contrast"
+      },
+      "2013": {
+        "autocorrelation_us": 1671.875,
+        "delay_us": 1765.625,
+        "folded_us": 1796.875,
+        "lag_us": 1328.125,
+        "mirror_height": 0.359380522,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 56.704226781,
+        "phase_residual_fraction": [
+          0.129385122,
+          0.129439521
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 18.75,
+          "pcm_sha256": "9e40f775325183e6209bb78b3ca51b0ca0b81c6f2523ba7aa23aa376731c7e89",
+          "rate_hz": 44100,
+          "read_frames": 826875,
+          "status": "pilot",
+          "tone_end_s": 15.938038549,
+          "tone_hz": 997.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.88990087,
+          0.24453842
+        ],
+        "status": "issued"
+      }
+    },
+    "N6RFM-40m": {
+      "1413": {
+        "autocorrelation_us": 1250.0,
+        "delay_us": 1484.375,
+        "folded_us": 1390.625,
+        "lag_us": 203.125,
+        "mirror_height": 0.223179167,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 44.842387236,
+        "phase_residual_fraction": [
+          0.154137573,
+          0.154235955
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.85,
+          "pcm_sha256": "82ec278aa2a73ed0a52ebec96a2b96b801dd6b86943248cbd9de5cdbdab7a89b",
+          "rate_hz": 48000,
+          "read_frames": 1240800,
+          "status": "pilot",
+          "tone_end_s": 23.040666667,
+          "tone_hz": 1010.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.48648951,
+          0.12631322
+        ],
+        "status": "issued"
+      },
+      "1422": {
+        "autocorrelation_us": 1562.5,
+        "delay_us": 1515.625,
+        "folded_us": 1468.75,
+        "lag_us": 46.875,
+        "mirror_height": 0.466615475,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 58.746015442,
+        "phase_residual_fraction": [
+          0.145213704,
+          0.145318575
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 38.25,
+          "pcm_sha256": "1ffd3defcf8c32684968bdde3c87dd114151521f84b16b32cca6e3f1236d44b4",
+          "rate_hz": 48000,
+          "read_frames": 1836000,
+          "status": "pilot",
+          "tone_end_s": 35.459541667,
+          "tone_hz": 1009.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.505608612,
+          0.138455225
+        ],
+        "status": "issued"
+      },
+      "1432": {
+        "autocorrelation_us": 1687.5,
+        "delay_us": 1453.125,
+        "folded_us": 1734.375,
+        "lag_us": 1406.25,
+        "mirror_height": 0.483644023,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 27.479935539,
+        "phase_residual_fraction": [
+          0.165515792,
+          0.165633391
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 36.45,
+          "pcm_sha256": "5b507ec72f4952f843952488c90a6972b7cf8c77094042bd0afb09d819afb420",
+          "rate_hz": 48000,
+          "read_frames": 1749600,
+          "status": "pilot",
+          "tone_end_s": 33.681020833,
+          "tone_hz": 1009.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.439491844,
+          0.116313375
+        ],
+        "status": "issued"
+      },
+      "1442": {
+        "autocorrelation_us": 1187.5,
+        "delay_us": 1734.375,
+        "folded_us": 1734.375,
+        "lag_us": 390.625,
+        "mirror_height": 0.419968547,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 56.453723721,
+        "phase_residual_fraction": [
+          0.179996478,
+          0.180090091
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 23.55,
+          "pcm_sha256": "438d3a79cb9c081b7328587a4e6bb9b3e7ff18aa905db7e6ed7f0d9be539e954",
+          "rate_hz": 48000,
+          "read_frames": 1130400,
+          "status": "pilot",
+          "tone_end_s": 20.783083333,
+          "tone_hz": 1009.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.521497933,
+          0.093285294
+        ],
+        "status": "issued"
+      },
+      "1452": {
+        "autocorrelation_us": 1171.875,
+        "delay_us": 1812.5,
+        "folded_us": 2031.25,
+        "lag_us": 1171.875,
+        "mirror_height": 0.136045923,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 65.639933032,
+        "phase_residual_fraction": [
+          0.067732364,
+          0.067806404
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.95,
+          "pcm_sha256": "ea31f4644c9f2e592e74d056226b5fabb39e378fe046c513a7c0ad0fba6ad2f3",
+          "rate_hz": 48000,
+          "read_frames": 1293600,
+          "status": "pilot",
+          "tone_end_s": 24.197958333,
+          "tone_hz": 1009.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.501499615,
+          0.034120754
+        ],
+        "status": "issued"
+      },
+      "1502": {
+        "autocorrelation_us": 1218.75,
+        "delay_us": 1968.75,
+        "folded_us": 1984.375,
+        "lag_us": 2046.875,
+        "mirror_height": 0.452685919,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 62.981186503,
+        "phase_residual_fraction": [
+          0.15508987,
+          0.155184605
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 23.85,
+          "pcm_sha256": "a659c151d661723e146a9ddfbe2cb7d97d5fc29ffada9f14d2396af3f7852704",
+          "rate_hz": 48000,
+          "read_frames": 1144800,
+          "status": "pilot",
+          "tone_end_s": 21.072104167,
+          "tone_hz": 1010.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.497114068,
+          0.116669182
+        ],
+        "status": "issued"
+      },
+      "1512": {
+        "autocorrelation_us": 1234.375,
+        "delay_us": 1671.875,
+        "folded_us": 1671.875,
+        "lag_us": -4078.125,
+        "mirror_height": 0.203041466,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 54.981531353,
+        "phase_residual_fraction": [
+          0.117929711,
+          0.118048697
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.65,
+          "pcm_sha256": "dedfdb5df851f003d6ad1ad9289dc2117bbf7160cd259f6ea52220c3ed9c1e95",
+          "rate_hz": 48000,
+          "read_frames": 1279200,
+          "status": "pilot",
+          "tone_end_s": 23.855041667,
+          "tone_hz": 1010.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.466294611,
+          0.152313509
+        ],
+        "status": "issued"
+      },
+      "1522": {
+        "autocorrelation_us": 1390.625,
+        "delay_us": 1109.375,
+        "folded_us": 1843.75,
+        "lag_us": 343.75,
+        "mirror_height": 0.153802933,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 10.549000175,
+        "phase_residual_fraction": [
+          0.329788385,
+          0.329878647
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 27.85,
+          "pcm_sha256": "16c511e0169840073c2a927f490664696ea02289b71d473d9551d19ac7e43218",
+          "rate_hz": 48000,
+          "read_frames": 1336800,
+          "status": "pilot",
+          "tone_end_s": 25.104166667,
+          "tone_hz": 851.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.528623256,
+          0.108593022
+        ],
+        "status": "issued"
+      },
+      "1532": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 2062.5,
+        "folded_us": 2078.125,
+        "lag_us": 625.0,
+        "mirror_height": 0.325001488,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 48.186537605,
+        "phase_residual_fraction": [
+          0.172209705,
+          0.172311114
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 24.25,
+          "pcm_sha256": "43160a4c3b5f78984d8acc84440fd926767e1f8a3ccb26dc9fa93af4e627e7c2",
+          "rate_hz": 48000,
+          "read_frames": 1164000,
+          "status": "pilot",
+          "tone_end_s": 21.472354167,
+          "tone_hz": 1009.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.439746679,
+          0.149016699
+        ],
+        "status": "issued"
+      },
+      "1542": {
+        "autocorrelation_us": 2078.125,
+        "delay_us": 2078.125,
+        "folded_us": 1953.125,
+        "lag_us": -1937.5,
+        "mirror_height": 0.127942477,
+        "pair_peak_us": 109.375,
+        "peak_to_floor": 56.630855169,
+        "phase_residual_fraction": [
+          0.113551561,
+          0.113704012
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 27.85,
+          "pcm_sha256": "2c457c28a4cade6601c879a5419b6d197c4f0d8ae81d006134c21ab9e1d04e24",
+          "rate_hz": 48000,
+          "read_frames": 1336800,
+          "status": "pilot",
+          "tone_end_s": 25.0651875,
+          "tone_hz": 1008.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.360310396,
+          0.304195192
+        ],
+        "status": "issued"
+      },
+      "1552": {
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 45.0,
+          "pcm_sha256": "fb77ce3015d331c5138f7c0915becad4584eb8f935d5431ea54486fc8fd81a17",
+          "rate_hz": 48000,
+          "read_frames": 2160000,
+          "status": "no_pilot"
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "status": "no_pilot"
+      },
+      "1602": {
+        "autocorrelation_us": 1828.125,
+        "delay_us": 1812.5,
+        "folded_us": 1718.75,
+        "lag_us": 578.125,
+        "mirror_height": 0.142678708,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 82.435293823,
+        "phase_residual_fraction": [
+          0.03423294,
+          0.034351755
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 28.35,
+          "pcm_sha256": "8c7ee2a9308a41c46f89899fd57c7c6dd713ba44614ee94b79864a43488cc8ff",
+          "rate_hz": 48000,
+          "read_frames": 1360800,
+          "status": "pilot",
+          "tone_end_s": 25.5845,
+          "tone_hz": 1008.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.481181301,
+          0.169114594
+        ],
+        "status": "issued"
+      },
+      "1612": {
+        "autocorrelation_us": 1218.75,
+        "delay_us": 2062.5,
+        "folded_us": 1171.875,
+        "lag_us": -125.0,
+        "mirror_height": 0.086887899,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 42.197812131,
+        "phase_residual_fraction": [
+          0.13001429,
+          0.130120563
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.25,
+          "pcm_sha256": "b49a7158cd949c28ced0a07e14c837196c5b382544f907fd758795283da8c42f",
+          "rate_hz": 48000,
+          "read_frames": 1212000,
+          "status": "pilot",
+          "tone_end_s": 22.520333333,
+          "tone_hz": 1008.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.53265902,
+          0.071918864
+        ],
+        "status": "issued"
+      },
+      "1622": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1828.125,
+        "folded_us": 1890.625,
+        "lag_us": 1921.875,
+        "mirror_height": 0.30442567,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 46.268712458,
+        "phase_residual_fraction": [
+          0.104440877,
+          0.104559675
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.45,
+          "pcm_sha256": "62fe6ef850802c20ee040324f75e3e0ab2d1e3a7462bcf0b9a44d72894e88e5f",
+          "rate_hz": 48000,
+          "read_frames": 1269600,
+          "status": "pilot",
+          "tone_end_s": 23.632041667,
+          "tone_hz": 1009.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.92742341,
+          0.008878937
+        ],
+        "status": "issued"
+      },
+      "1632": {
+        "autocorrelation_us": 1765.625,
+        "delay_us": 2531.25,
+        "folded_us": 1843.75,
+        "lag_us": -46.875,
+        "mirror_height": 0.057592773,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 60.267693879,
+        "phase_residual_fraction": [
+          0.020880267,
+          0.020993885
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.75,
+          "pcm_sha256": "e1c5b9450fe32fa7d0a03badaf9f324694330928428f941c41682b0f2420c7d3",
+          "rate_hz": 48000,
+          "read_frames": 1284000,
+          "status": "pilot",
+          "tone_end_s": 23.951625,
+          "tone_hz": 1008.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.862325235,
+          0.047241117
+        ],
+        "status": "issued"
+      },
+      "1642": {
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 45.0,
+          "pcm_sha256": "6dd0938ea52bb2f5392979b025c9964a87ffab8d16b045f0dd612dfbdae4d383",
+          "rate_hz": 48000,
+          "read_frames": 2160000,
+          "status": "no_pilot"
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "status": "no_pilot"
+      },
+      "1652": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1687.5,
+        "folded_us": 1671.875,
+        "lag_us": 765.625,
+        "mirror_height": 0.333496303,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 26.372365918,
+        "phase_residual_fraction": [
+          0.256379524,
+          0.256473388
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.55,
+          "pcm_sha256": "9bf5750e0089b3f548866eaa04e34b6f19787af64ba8e472a5b5ea535692c091",
+          "rate_hz": 48000,
+          "read_frames": 1274400,
+          "status": "pilot",
+          "tone_end_s": 23.824541667,
+          "tone_hz": 1008.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.641121213,
+          0.035923277
+        ],
+        "status": "issued"
+      },
+      "1702": {
+        "autocorrelation_us": 2000.0,
+        "delay_us": 1843.75,
+        "folded_us": 1812.5,
+        "lag_us": 625.0,
+        "mirror_height": 0.47800956,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 64.708639218,
+        "phase_residual_fraction": [
+          0.151562829,
+          0.151671757
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 21.55,
+          "pcm_sha256": "fb26758ad93511c6fa4789593c89e6b581504797718fb42bd05d468d610cd45c",
+          "rate_hz": 48000,
+          "read_frames": 1034400,
+          "status": "pilot",
+          "tone_end_s": 18.777354167,
+          "tone_hz": 1007.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.668107188,
+          0.136786298
+        ],
+        "status": "issued"
+      },
+      "1712": {
+        "autocorrelation_us": 1625.0,
+        "delay_us": 2453.125,
+        "folded_us": 1781.25,
+        "lag_us": 437.5,
+        "mirror_height": 0.32487025,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 33.02034281,
+        "phase_residual_fraction": [
+          0.096952427,
+          0.097049157
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 28.05,
+          "pcm_sha256": "707221b2bddc2b740250e45b1eb3807ce06e3d6bc700a2ab7965427ddd829c77",
+          "rate_hz": 48000,
+          "read_frames": 1346400,
+          "status": "pilot",
+          "tone_end_s": 25.292416667,
+          "tone_hz": 1008.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -1.20442998,
+          -0.162765647
+        ],
+        "status": "issued"
+      },
+      "1722": {
+        "autocorrelation_us": 1234.375,
+        "delay_us": 1109.375,
+        "folded_us": 1109.375,
+        "lag_us": -46.875,
+        "mirror_height": 0.125155407,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 69.782975095,
+        "phase_residual_fraction": [
+          0.041660853,
+          0.041712317
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 33.65,
+          "pcm_sha256": "47ddddad0f010dc2a67923770c5331ebf8ec1764ea9d7a5b35e1d694e61fa089",
+          "rate_hz": 48000,
+          "read_frames": 1615200,
+          "status": "pilot",
+          "tone_end_s": 30.8466875,
+          "tone_hz": 1009.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.358217356,
+          0.08688026
+        ],
+        "status": "issued"
+      },
+      "1732": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1656.25,
+        "folded_us": 1718.75,
+        "lag_us": 2812.5,
+        "mirror_height": 0.086693668,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 55.884628286,
+        "phase_residual_fraction": [
+          0.072607657,
+          0.072709267
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 40.95,
+          "pcm_sha256": "e94af1a58be0e65d2f25b95aa6967ba48bc635919fa3a35a438678a69dd23378",
+          "rate_hz": 48000,
+          "read_frames": 1965600,
+          "status": "pilot",
+          "tone_end_s": 38.2005,
+          "tone_hz": 1001.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.512098295,
+          0.116883499
+        ],
+        "status": "issued"
+      },
+      "1742": {
+        "autocorrelation_us": 2046.875,
+        "delay_us": 1109.375,
+        "folded_us": 1640.625,
+        "lag_us": 1015.625,
+        "mirror_height": 0.109376383,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 59.551848496,
+        "phase_residual_fraction": [
+          0.046589867,
+          0.046628839
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 28.15,
+          "pcm_sha256": "cf24924b488ba1ceb3107a413d140ad6b6e63f30b12a1c2b10ff3cae6e1e8e34",
+          "rate_hz": 48000,
+          "read_frames": 1351200,
+          "status": "pilot",
+          "tone_end_s": 25.348729167,
+          "tone_hz": 1008.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.528970822,
+          -0.098340179
+        ],
+        "status": "issued"
+      },
+      "1752": {
+        "autocorrelation_us": 1656.25,
+        "delay_us": 1109.375,
+        "folded_us": 1515.625,
+        "lag_us": -62.5,
+        "mirror_height": 0.11861494,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 47.929259717,
+        "phase_residual_fraction": [
+          0.084191941,
+          0.084302513
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 21.05,
+          "pcm_sha256": "a329f496be47f5f2e320a1c4c70a87838cf920b5e0d05943d9379d7ab65f5810",
+          "rate_hz": 48000,
+          "read_frames": 1010400,
+          "status": "pilot",
+          "tone_end_s": 18.281541667,
+          "tone_hz": 1009.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.582056877,
+          0.143369767
+        ],
+        "status": "issued"
+      },
+      "1802": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1671.875,
+        "folded_us": 1703.125,
+        "lag_us": 1953.125,
+        "mirror_height": 0.425618013,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 45.570015369,
+        "phase_residual_fraction": [
+          0.229038967,
+          0.229118771
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 28.15,
+          "pcm_sha256": "e341ffb1ab95133d6656a2a7fc966f440c63d3251cffa71723a5d56811a44041",
+          "rate_hz": 48000,
+          "read_frames": 1351200,
+          "status": "pilot",
+          "tone_end_s": 25.400708333,
+          "tone_hz": 1008.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.535963013,
+          0.046862531
+        ],
+        "status": "issued"
+      },
+      "1812": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1109.375,
+        "folded_us": 1109.375,
+        "lag_us": -421.875,
+        "mirror_height": 0.212371573,
+        "pair_peak_us": 437.5,
+        "peak_to_floor": 20.045827691,
+        "phase_residual_fraction": [
+          0.241867554,
+          0.241893981
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.05,
+          "pcm_sha256": "b2ca8871733796fb48519371ee4705af76b16c9fd8eeac02598e651199854ece",
+          "rate_hz": 48000,
+          "read_frames": 1202400,
+          "status": "pilot",
+          "tone_end_s": 22.2785625,
+          "tone_hz": 1009.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.290946349,
+          -0.167451718
+        ],
+        "status": "issued"
+      },
+      "1822": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1921.875,
+        "folded_us": 1734.375,
+        "lag_us": 468.75,
+        "mirror_height": 0.317016137,
+        "pair_peak_us": -1812.5,
+        "peak_to_floor": 26.472718641,
+        "phase_residual_fraction": [
+          0.237393772,
+          0.237453503
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 26.35,
+          "pcm_sha256": "d45a356ff5ba1693f9c9bd37a5efddb36f9c65deee3a51e7e3b7b063ffde2787",
+          "rate_hz": 48000,
+          "read_frames": 1264800,
+          "status": "pilot",
+          "tone_end_s": 23.56675,
+          "tone_hz": 1009.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.477979141,
+          -0.082442283
+        ],
+        "status": "issued"
+      },
+      "1832": {
+        "autocorrelation_us": 1234.375,
+        "delay_us": 1718.75,
+        "folded_us": 1109.375,
+        "lag_us": 1734.375,
+        "mirror_height": 0.071878858,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 51.776760548,
+        "phase_residual_fraction": [
+          0.072514478,
+          0.072599218
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.35,
+          "pcm_sha256": "ccc4a85ab827dfb78b83013c7d37c48dfffdbf3974ee67f7b517fc6995131825",
+          "rate_hz": 48000,
+          "read_frames": 1216800,
+          "status": "pilot",
+          "tone_end_s": 22.592958333,
+          "tone_hz": 1010.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.490707457,
+          0.083487582
+        ],
+        "status": "issued"
+      },
+      "1839": {
+        "autocorrelation_us": 1796.875,
+        "delay_us": 1640.625,
+        "folded_us": 1687.5,
+        "lag_us": 1906.25,
+        "mirror_height": 0.126206257,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 47.177918836,
+        "phase_residual_fraction": [
+          0.103174682,
+          0.103261149
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 4.95,
+          "pcm_sha256": "e915e1e8170a8e1dd1f858bdc06d19bcf9b363a5e667b79068ae8fe0b00639c7",
+          "rate_hz": 48000,
+          "read_frames": 237600,
+          "status": "pilot",
+          "tone_end_s": 2.1616875,
+          "tone_hz": 1009.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.474491192,
+          0.072404405
+        ],
+        "status": "issued"
+      },
+      "1842": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1843.75,
+        "folded_us": 1765.625,
+        "lag_us": 593.75,
+        "mirror_height": 0.56302444,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 26.494524476,
+        "phase_residual_fraction": [
+          0.258680526,
+          0.258780265
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.45,
+          "pcm_sha256": "d374a84b56642e205a39f75dac6d46f66e712f06e7b98b1b37f7c77cd9cde139",
+          "rate_hz": 48000,
+          "read_frames": 1221600,
+          "status": "pilot",
+          "tone_end_s": 22.685708333,
+          "tone_hz": 1008.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.514328335,
+          0.102200599
+        ],
+        "status": "issued"
+      },
+      "1852": {
+        "autocorrelation_us": 1218.75,
+        "delay_us": 1750.0,
+        "folded_us": 1750.0,
+        "lag_us": 531.25,
+        "mirror_height": 0.455610571,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 36.232472934,
+        "phase_residual_fraction": [
+          0.253425879,
+          0.253538374
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 24.75,
+          "pcm_sha256": "e6982a6a161cff92816fd4ae5f52243a140a380191db343851ed31e319bd285b",
+          "rate_hz": 48000,
+          "read_frames": 1188000,
+          "status": "pilot",
+          "tone_end_s": 21.940041667,
+          "tone_hz": 1007.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.484146802,
+          0.153277762
+        ],
+        "status": "issued"
+      },
+      "1901": {
+        "autocorrelation_us": 1218.75,
+        "delay_us": 1859.375,
+        "folded_us": 1875.0,
+        "lag_us": 1046.875,
+        "mirror_height": 0.6692382,
+        "pair_peak_us": -62.5,
+        "peak_to_floor": 19.240126724,
+        "phase_residual_fraction": [
+          0.301838105,
+          0.301940511
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 19.35,
+          "pcm_sha256": "a18fa5e5cced85b037151aebf5b72ab5b0a1be7b29deef3e42b3f31fecfe383b",
+          "rate_hz": 48000,
+          "read_frames": 928800,
+          "status": "pilot",
+          "tone_end_s": 16.549520833,
+          "tone_hz": 1007.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.525829737,
+          0.085042806
+        ],
+        "status": "issued"
+      },
+      "1902": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1812.5,
+        "folded_us": 1781.25,
+        "lag_us": 312.5,
+        "mirror_height": 0.222589936,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 59.521348962,
+        "phase_residual_fraction": [
+          0.0786698,
+          0.078754272
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 25.15,
+          "pcm_sha256": "c1a1bbdd368201ac923d01df8a2ed2c98b1f41caf8f6cfc9d88139f6ec3d4985",
+          "rate_hz": 48000,
+          "read_frames": 1207200,
+          "status": "pilot",
+          "tone_end_s": 22.409895833,
+          "tone_hz": 1008.25
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.530771876,
+          0.075664364
+        ],
+        "status": "issued"
+      },
+      "1912": {
+        "autocorrelation_us": 2109.375,
+        "delay_us": 1781.25,
+        "folded_us": 1750.0,
+        "lag_us": 4171.875,
+        "mirror_height": 0.064663376,
+        "pair_peak_us": 15.625,
+        "peak_to_floor": 37.619856874,
+        "phase_residual_fraction": [
+          0.184053793,
+          0.184174209
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 34.15,
+          "pcm_sha256": "8c514a4e8fab60c393041ee7c8f5e5d766be46b50a231a9fbf31f84da6192327",
+          "rate_hz": 48000,
+          "read_frames": 1639200,
+          "status": "pilot",
+          "tone_end_s": 31.380979167,
+          "tone_hz": 1007.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.477387006,
+          0.155169
+        ],
+        "status": "issued"
+      },
+      "1921": {
+        "autocorrelation_us": 1109.375,
+        "delay_us": 1781.25,
+        "folded_us": 1109.375,
+        "lag_us": 1375.0,
+        "mirror_height": 0.078620827,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 58.099078513,
+        "phase_residual_fraction": [
+          0.051561952,
+          0.051621542
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 20.95,
+          "pcm_sha256": "ca62ed761cfbb83b60a18cef65ca23981ae8850be2a43a24a1f5ee461891af64",
+          "rate_hz": 48000,
+          "read_frames": 1005600,
+          "status": "pilot",
+          "tone_end_s": 18.128104167,
+          "tone_hz": 1007.75
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.560818654,
+          0.022852383
+        ],
+        "status": "issued"
+      },
+      "1933": {
+        "autocorrelation_us": 1234.375,
+        "delay_us": 2062.5,
+        "folded_us": 1750.0,
+        "lag_us": 2453.125,
+        "mirror_height": 0.096137383,
+        "pair_peak_us": 46.875,
+        "peak_to_floor": 30.713301612,
+        "phase_residual_fraction": [
+          0.126946157,
+          0.127120717
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 31.35,
+          "pcm_sha256": "8ddaa77eb1298eea106658ca93453d76ebe40c88f1542ad9c0871b132a7c2289",
+          "rate_hz": 48000,
+          "read_frames": 1504800,
+          "status": "pilot",
+          "tone_end_s": 28.552791667,
+          "tone_hz": 1008.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.436555178,
+          0.389649824
+        ],
+        "status": "issued"
+      },
+      "1942": {
+        "autocorrelation_us": 1203.125,
+        "delay_us": 1109.375,
+        "folded_us": 1906.25,
+        "lag_us": 156.25,
+        "mirror_height": 0.070900601,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 51.320214711,
+        "phase_residual_fraction": [
+          0.087708431,
+          0.087790299
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 23.25,
+          "pcm_sha256": "1f74333e30198faf912d99ff36ee9cd919d3a7c45bed4efd951744d6447e0f01",
+          "rate_hz": 48000,
+          "read_frames": 1116000,
+          "status": "pilot",
+          "tone_end_s": 20.468041667,
+          "tone_hz": 1007.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.526799482,
+          0.069511354
+        ],
+        "status": "issued"
+      },
+      "1952": {
+        "autocorrelation_us": 1859.375,
+        "delay_us": 1109.375,
+        "folded_us": 1718.75,
+        "lag_us": 1218.75,
+        "mirror_height": 0.087134162,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 61.99696688,
+        "phase_residual_fraction": [
+          0.069914473,
+          0.07000061
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 24.15,
+          "pcm_sha256": "d2c4d2cbdd5cd8c789d5d05d1b1d977e99ddeff839446ad9dd3a8c31a06102c0",
+          "rate_hz": 48000,
+          "read_frames": 1159200,
+          "status": "pilot",
+          "tone_end_s": 21.406916667,
+          "tone_hz": 1007.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.41005152,
+          0.094706936
+        ],
+        "status": "issued"
+      },
+      "2005": {
+        "autocorrelation_us": 2281.25,
+        "delay_us": 2437.5,
+        "folded_us": 1718.75,
+        "lag_us": 703.125,
+        "mirror_height": 0.16948035,
+        "pair_peak_us": -15.625,
+        "peak_to_floor": 55.871225273,
+        "phase_residual_fraction": [
+          0.086725123,
+          0.086840864
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 39.75,
+          "pcm_sha256": "f0406496076ca7c69ddae7d7156c00d31e32ba2dace1ae551bd943654fd997ec",
+          "rate_hz": 48000,
+          "read_frames": 1908000,
+          "status": "pilot",
+          "tone_end_s": 37.01675,
+          "tone_hz": 1008.0
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.069243697,
+          0.261454136
+        ],
+        "status": "issued"
+      },
+      "2012": {
+        "autocorrelation_us": 1218.75,
+        "delay_us": 1812.5,
+        "folded_us": 1875.0,
+        "lag_us": -109.375,
+        "mirror_height": 0.248709827,
+        "pair_peak_us": 0.0,
+        "peak_to_floor": 67.494217591,
+        "phase_residual_fraction": [
+          0.059765835,
+          0.059818292
+        ],
+        "prefix": {
+          "bits": 16,
+          "channels": 1,
+          "issue_s": 28.05,
+          "pcm_sha256": "18846ddf12a51bf7b8609b86e18ad339bf1237720ab3cc8cdd3306b40aedff76",
+          "rate_hz": 48000,
+          "read_frames": 1346400,
+          "status": "pilot",
+          "tone_end_s": 25.287833333,
+          "tone_hz": 1008.5
+        },
+        "reference_sha256": "175d9d2b39bea5ded2863c02a0c8e4e958a896c27d8a38ee08d50b6d4fa39a29",
+        "schema": "closure-echo/1",
+        "shape": [
+          -0.510254239,
+          -0.097486311
+        ],
+        "status": "issued"
+      }
+    }
+  },
+  "schema": "closure-echo-prefix/1"
+}
