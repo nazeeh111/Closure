@@ -1,0 +1,10 @@
+{
+  "failed_check": "Node 15 reversed its timestamp. No score was produced.",
+  "original": "fe3e4cd8b42fc8426c8afa3d5d9d679ce3209fdc415ab386a195844521d51914",
+  "rule_sha256": {
+    "evidence/flash-clock.json": "6c522ccefb04e858f6f23d80fc2c8100c646c443053b5fabb223f6795aaaee90",
+    "experiments/ORDER.md": "5427232f36712c90b2fbad26ebd1d89ee28e83344442399a21349cfc5cb4cad5",
+    "experiments/flash_order.py": "a5d08c75e65ca080de5f624eca11b58997bd2ecac8652246d5b25498464f3442"
+  },
+  "scope": "Ordered reduction at original UTC with conflicting duplicate seconds masked, plus whole-node omission on the identical six-station denominator."
+}
