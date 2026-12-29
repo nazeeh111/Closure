@@ -1,0 +1,677 @@
+{
+  "assumptions_sha256": "30c0791c93e3acbc1aa73daec526cda5ab094b1df05d958425bb054751d8a56a",
+  "cases": {
+    "default": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.1,
+        "position_km": 10,
+        "timing_s": 60
+      },
+      "decision": "bounded",
+      "depth": 18,
+      "example": {
+        "age_s": 3021.961892469146,
+        "paths": [
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5967459007706238,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 3021.9618924691454,
+            "radial_shift_km": 4.547473508864641e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.593672992319065,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 3021.9618924691454,
+            "radial_shift_km": 4.547473508864641e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5441963762382565,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 3021.9618924691445,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 59.961057469457046,
+            "fraction": 0.4,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 3091.922949938603,
+            "radial_shift_km": -10.0
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5262923255725263,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 3021.961892469145,
+            "radial_shift_km": 9.094947017729282e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.4973096215994725,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 3021.9618924691445,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": -59.98574677524266,
+            "fraction": 0.5999999999999999,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 2951.976145693903,
+            "radial_shift_km": 10.0
+          },
+          {
+            "arrival_offset_s": 59.999000000000706,
+            "fraction": 0.4,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 3091.9608924691465,
+            "radial_shift_km": -10.0
+          }
+        ],
+        "pole_deg": [
+          66.16792083557176,
+          -103.09253117864989
+        ],
+        "speed_m_s": 1000.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T14:37:08Z",
+        "2021-10-28T14:37:09Z"
+      ],
+      "leaves": 1088,
+      "schema": "closure-launch/1",
+      "triangles": 1448,
+      "youngest_age_s": [
+        3021.722134341495,
+        3021.961892469146
+      ]
+    },
+    "eight_seconds": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.1,
+        "position_km": 10,
+        "timing_s": 8.0
+      },
+      "decision": "bounded",
+      "depth": 19,
+      "example": {
+        "age_s": 3264.187449329578,
+        "paths": [
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.556448258025668,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 3264.1874493295772,
+            "radial_shift_km": 9.094947017729282e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.553448553226709,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 3264.187449329577,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5067450879362889,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 3264.1874493295772,
+            "radial_shift_km": 9.094947017729282e-13
+          },
+          {
+            "arrival_offset_s": 7.9990000000011605,
+            "fraction": 0.4,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 3282.1864493295793,
+            "radial_shift_km": -10.0
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.48883895257955595,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 3264.1874493295772,
+            "radial_shift_km": 9.094947017729282e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.46167256340119034,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 3264.1874493295772,
+            "radial_shift_km": 9.094947017729282e-13
+          },
+          {
+            "arrival_offset_s": -7.99131558644558,
+            "fraction": 0.5999999999999999,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 3246.1961337431326,
+            "radial_shift_km": 10.0
+          },
+          {
+            "arrival_offset_s": 7.923615408726619,
+            "fraction": 0.4,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 3282.111064738305,
+            "radial_shift_km": -10.0
+          }
+        ],
+        "pole_deg": [
+          68.01193915773526,
+          -107.979751068115
+        ],
+        "speed_m_s": 1000.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T14:33:05Z",
+        "2021-10-28T14:33:07Z"
+      ],
+      "leaves": 1193,
+      "schema": "closure-launch/1",
+      "triangles": 1588,
+      "youngest_age_s": [
+        3263.938154835634,
+        3264.187449329578
+      ]
+    },
+    "middle": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.0,
+        "position_km": 10,
+        "timing_s": 60
+      },
+      "decision": "excluded",
+      "depth": 8,
+      "leaves": 1946,
+      "schema": "closure-launch/1",
+      "triangles": 2592
+    },
+    "no_displacement": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.1,
+        "position_km": 0.0,
+        "timing_s": 60
+      },
+      "decision": "bounded",
+      "depth": 19,
+      "example": {
+        "age_s": 3065.4984061297555,
+        "paths": [
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.5897130162731259,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 3065.498406129755,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.5866463844922477,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 3065.498406129755,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.5376292619954539,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 3065.498406129755,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": 59.999000000002525,
+            "fraction": 0.4,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 3125.497406129758,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -1.3642420526593924e-12,
+            "fraction": 0.519681926460879,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 3065.498406129754,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.4910124123413701,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 3065.498406129755,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -59.9159039267779,
+            "fraction": 0.5999999999999999,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 3005.5825022029776,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": 59.99745902915447,
+            "fraction": 0.4,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 3125.49586515891,
+            "radial_shift_km": 0.0
+          }
+        ],
+        "pole_deg": [
+          66.51482797616761,
+          -103.92828570867532
+        ],
+        "speed_m_s": 1000.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T14:36:24Z",
+        "2021-10-28T14:36:25Z"
+      ],
+      "leaves": 1067,
+      "schema": "closure-launch/1",
+      "triangles": 1420,
+      "youngest_age_s": [
+        3065.251940586269,
+        3065.4984061297555
+      ]
+    },
+    "perfect": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.1,
+        "position_km": 0.0,
+        "timing_s": 0.0
+      },
+      "decision": "bounded",
+      "depth": 20,
+      "example": {
+        "age_s": 3358.3069618254995,
+        "paths": [
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.5400453984947868,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.5370960365349091,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.4915999413746021,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -1.3642420526593924e-12,
+            "fraction": 0.40000166785340885,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 3358.306961825498,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.4738341740276737,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.44742009111513076,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.599761328594866,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          },
+          {
+            "arrival_offset_s": -4.547473508864641e-13,
+            "fraction": 0.4000238732568243,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 3358.306961825499,
+            "radial_shift_km": 0.0
+          }
+        ],
+        "pole_deg": [
+          68.6723193670882,
+          -110.0487986696975
+        ],
+        "speed_m_s": 1000.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T14:31:31Z",
+        "2021-10-28T14:31:32Z"
+      ],
+      "leaves": 1295,
+      "schema": "closure-launch/1",
+      "triangles": 1724,
+      "youngest_age_s": [
+        3358.0575147546,
+        3358.3069618254995
+      ]
+    },
+    "slow": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 200.0,
+        "half_span": 0.1,
+        "position_km": 10,
+        "timing_s": 60
+      },
+      "decision": "bounded",
+      "depth": 18,
+      "example": {
+        "age_s": 16219.95306751764,
+        "paths": [
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5598951660042896,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 3243.9906135035276,
+            "radial_shift_km": 4.547473508864641e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5568863910337243,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 3243.9906135035267,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5099350095011956,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 3243.9906135035267,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 59.83392806869415,
+            "fraction": 0.4,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 3265.957399117267,
+            "radial_shift_km": -10.0
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.49200987548508834,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 3243.9906135035276,
+            "radial_shift_km": 4.547473508864641e-13
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.4646863689284035,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 3243.9906135035267,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": -59.963883588618046,
+            "fraction": 0.5999999999999999,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 3221.9978367858043,
+            "radial_shift_km": 10.0
+          },
+          {
+            "arrival_offset_s": 59.9950000000008,
+            "fraction": 0.4,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 3265.9896135035283,
+            "radial_shift_km": -10.0
+          }
+        ],
+        "pole_deg": [
+          67.86568878389981,
+          -107.55019062637506
+        ],
+        "speed_m_s": 200.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T10:57:10Z",
+        "2021-10-28T10:57:12Z"
+      ],
+      "leaves": 1139,
+      "schema": "closure-launch/1",
+      "triangles": 1516,
+      "youngest_age_s": [
+        16218.737107278994,
+        16219.95306751764
+      ]
+    },
+    "wide": {
+      "assumptions": {
+        "coincident_utc": "2021-10-28T15:27:30Z",
+        "fastest_m_s": 1000,
+        "half_span": 0.25,
+        "position_km": 10,
+        "timing_s": 60
+      },
+      "decision": "bounded",
+      "depth": 17,
+      "example": {
+        "age_s": 2338.4097718256226,
+        "paths": [
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.6618560575460255,
+            "from": "WWVH",
+            "node": "7",
+            "nominal_km": 2338.409771825621,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.6591322366853518,
+            "from": "WWVH",
+            "node": "8",
+            "nominal_km": 2338.409771825621,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.6069582639788877,
+            "from": "WWVH",
+            "node": "14",
+            "nominal_km": 2338.409771825622,
+            "radial_shift_km": 4.547473508864641e-13
+          },
+          {
+            "arrival_offset_s": 59.999000000002525,
+            "fraction": 0.25,
+            "from": "WWV",
+            "node": "29",
+            "nominal_km": 2408.408771825625,
+            "radial_shift_km": -10.0
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.5922880556075873,
+            "from": "WWVH",
+            "node": "34",
+            "nominal_km": 2338.409771825621,
+            "radial_shift_km": 1.3642420526593924e-12
+          },
+          {
+            "arrival_offset_s": 0.0,
+            "fraction": 0.560676200420958,
+            "from": "WWVH",
+            "node": "36",
+            "nominal_km": 2338.4097718256203,
+            "radial_shift_km": 2.2737367544323206e-12
+          },
+          {
+            "arrival_offset_s": -59.99446292054654,
+            "fraction": 0.7499999999999996,
+            "from": "CHU",
+            "node": "4",
+            "nominal_km": 2268.415308905076,
+            "radial_shift_km": 10.0
+          },
+          {
+            "arrival_offset_s": 59.99026226848764,
+            "fraction": 0.25,
+            "from": "CHU",
+            "node": "35",
+            "nominal_km": 2408.40003409411,
+            "radial_shift_km": -10.0
+          }
+        ],
+        "pole_deg": [
+          60.08765675527774,
+          -96.99566140285332
+        ],
+        "speed_m_s": 1000.0
+      },
+      "latest_launch_interval_utc": [
+        "2021-10-28T14:48:31Z",
+        "2021-10-28T14:48:32Z"
+      ],
+      "leaves": 1163,
+      "schema": "closure-launch/1",
+      "triangles": 1548,
+      "youngest_age_s": [
+        2338.1781085059165,
+        2338.4097718256226
+      ]
+    }
+  },
+  "common_interval": {
+    "common_interval_km_if_connected_within_10_km": [
+      3760,
+      3786
+    ],
+    "nominal_common_interval_km": [
+      3750,
+      3796
+    ],
+    "paths": [
+      {
+        "endpoints_km": [
+          4104.041928448128,
+          3510.866245893345
+        ],
+        "from": "WWVH",
+        "node": "7"
+      },
+      {
+        "endpoints_km": [
+          4097.144134599021,
+          3498.8865084601875
+        ],
+        "from": "WWVH",
+        "node": "8"
+      },
+      {
+        "endpoints_km": [
+          3958.6122632177176,
+          3377.697949502652
+        ],
+        "from": "WWVH",
+        "node": "14"
+      },
+      {
+        "endpoints_km": [
+          3749.233557987174,
+          3862.8594898706556
+        ],
+        "from": "WWV",
+        "node": "29"
+      },
+      {
+        "endpoints_km": [
+          3898.431438282214,
+          3258.4172386404516
+        ],
+        "from": "WWVH",
+        "node": "34"
+      },
+      {
+        "endpoints_km": [
+          3796.2312794199775,
+          3184.2128299823935
+        ],
+        "from": "WWVH",
+        "node": "36"
+      },
+      {
+        "endpoints_km": [
+          3749.170998208487,
+          3796.2219609817325
+        ],
+        "from": "CHU",
+        "node": "4"
+      },
+      {
+        "endpoints_km": [
+          3587.3181236266655,
+          4015.000972871881
+        ],
+        "from": "CHU",
+        "node": "35"
+      }
+    ],
+    "pole_deg": [
+      71.86,
+      -117.41
+    ]
+  },
+  "source_score_sha256": "783a5bd7a8ad697cdfdccaa015752c5af8caca3d7040585e5c8023273b6fd8df",
+  "status": "post-reveal, hypothetical geometry"
+}

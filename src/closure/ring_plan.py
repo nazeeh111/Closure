@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
+from copy import deepcopy
 from functools import cache
 from itertools import product
 
@@ -149,7 +150,7 @@ def plan(doc, *, tolerance_km=0.2):
     verdicts = [p["decision"] for p in possibilities]
     return {
         "schema": "closure-rings/1",
-        "assumptions": doc,
+        "assumptions": deepcopy(doc),
         "radial_allowance_km": threshold,
         "counts": dict(Counter(verdicts)),
         "tree": decision_tree(names, assignments, verdicts),

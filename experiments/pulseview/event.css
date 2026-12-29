@@ -720,3 +720,139 @@ footer a {
     margin-left: 4px;
   }
 }
+
+.caseBoard {
+  margin: 36px 0 0;
+  padding: 32px var(--space);
+  display: grid;
+  grid-template-columns: minmax(210px, 1fr) minmax(324px, 398px) minmax(230px, 1fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 60px);
+  border-block: 1px solid var(--line);
+}
+.caseBoard h2 {
+  margin-top: 4px;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+.caseBoard p:not(.help, .kicker, .readout) {
+  margin: 14px 0;
+  color: #c5c8d0;
+  max-width: 54ch;
+}
+.caseBoard .readout {
+  font-size: 14px;
+  font-weight: 550;
+  margin-top: 12px;
+  letter-spacing: 0.02em;
+}
+#assignmentGrid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 36px repeat(8, minmax(0, 1fr));
+  gap: 4px;
+  align-items: center;
+}
+#assignmentGrid span {
+  font:
+    500 12px/1.5 ui-monospace,
+    monospace;
+  color: var(--softText);
+  text-align: center;
+}
+#assignmentGrid button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  min-height: 28px;
+  height: clamp(29px, 2.6vw, 38px);
+  color: #acb0b8;
+  background: #222328;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}
+#assignmentGrid button:hover {
+  border-color: var(--softText);
+}
+#assignmentGrid button[data-outcome="fits"] {
+  color: #8ae3c5;
+  background: #163d33;
+  font-size: 11px;
+}
+#assignmentGrid button[data-outcome="unresolved"] {
+  background: #483619;
+  color: #ffda95;
+}
+#assignmentGrid button[aria-pressed="true"] {
+  border-color: var(--blue);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+#assignmentGrid button:focus-visible {
+  outline-offset: 1px;
+  outline-color: white;
+}
+.timingTrial a {
+  color: var(--blue);
+  font-size: 14px;
+}
+.quick {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.quick button {
+  padding-inline: 10px;
+}
+.modeChoice {
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.modeChoice select {
+  font-size: 13px;
+  min-height: 36px;
+  padding: 6px 10px;
+}
+@media (max-width: 1060px) {
+  .caseBoard {
+    grid-template-columns: minmax(250px, 1fr) minmax(310px, 380px);
+    gap: 24px 38px;
+  }
+  .timingTrial {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .caseBoard > div:nth-child(2) {
+    grid-row: 1/3;
+    grid-column: 2;
+    align-self: center;
+  }
+}
+@media (max-width: 755px) {
+  .caseBoard {
+    display: flex;
+    flex-direction: column;
+    padding: 26px 0;
+    gap: 28px;
+  }
+  .caseBoard > div {
+    width: 100%;
+  }
+  .caseBoard > div:nth-child(2) {
+    max-width: 410px;
+    align-self: start;
+  }
+  .caseBoard h2 {
+    font-size: 18px;
+  }
+  #assignmentGrid {
+    gap: 3px;
+    grid-template-columns: 30px repeat(8, minmax(0, 1fr));
+  }
+  #assignmentGrid button {
+    height: clamp(28px, 9vw, 40px);
+  }
+  #assignmentGrid span {
+    font-size: 11px;
+  }
+}

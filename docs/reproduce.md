@@ -147,13 +147,14 @@ The third command expects the six recordings from `--part neighbors`. The fourth
 
 ## The 15:27 pulse
 
-Run `python -m experiments.reproduce --part flash` to start with the original station and satellite files. The following commands use just the archived [minute measurements](../evidence/flash-measurements.csv), scores and geometry in this repository. They are safe to repeat with no network connection. Give the output file in the last command a fresh name each time.
+Run `python -m experiments.reproduce --part flash` to start with the original station and satellite files. The following commands use just the archived [minute measurements](../evidence/flash-measurements.csv), scores and geometry in this repository. They are safe to repeat with no network connection. Give both output files fresh names each time.
 
 ```sh
 python -m experiments.reproduce --offline --part circles
 python -m experiments.pulse_lab docs/pulse.html --check
 node tests/pulse-numerics.mjs
 closure rings examples/rings.json --out my-identifications.json
+closure launch examples/rings.json --out my-launch.json
 ```
 
-The first command checks the [spherical search](rings.md), a second implementation and all map examples. Node.js 20 or later verifies the numerical part of the interactive study across 45 receiver windows, 192 geometric examples and 105 combinations of timing and path allowances. To create another self-contained page, run `python -m experiments.pulse_lab work/new-pulse.html`. The wider range of fractions and the alternative transmitter assignments were tried after seeing the peaks. No new radio measurements enter that calculation.
+The first command checks the [spherical search](rings.md), a second implementation and all map examples. Node.js 20 or later verifies the numerical part of the interactive study across 45 receiver windows, 192 geometric examples and 1,620 combinations of timing, displacement and path allowances. The [launch search](launch.md) also checks the latest start time, an exact-timing counterexample and the effect of adding one second of error. To create another self-contained page, run `python -m experiments.pulse_lab work/new-pulse.html`. The wider range of fractions and the alternative transmitter assignments were tried after seeing the peaks. No new radio measurements enter that calculation.

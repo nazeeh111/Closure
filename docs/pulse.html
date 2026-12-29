@@ -737,6 +737,142 @@ footer a {
   }
 }
 
+.caseBoard {
+  margin: 36px 0 0;
+  padding: 32px var(--space);
+  display: grid;
+  grid-template-columns: minmax(210px, 1fr) minmax(324px, 398px) minmax(230px, 1fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 60px);
+  border-block: 1px solid var(--line);
+}
+.caseBoard h2 {
+  margin-top: 4px;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+.caseBoard p:not(.help, .kicker, .readout) {
+  margin: 14px 0;
+  color: #c5c8d0;
+  max-width: 54ch;
+}
+.caseBoard .readout {
+  font-size: 14px;
+  font-weight: 550;
+  margin-top: 12px;
+  letter-spacing: 0.02em;
+}
+#assignmentGrid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 36px repeat(8, minmax(0, 1fr));
+  gap: 4px;
+  align-items: center;
+}
+#assignmentGrid span {
+  font:
+    500 12px/1.5 ui-monospace,
+    monospace;
+  color: var(--softText);
+  text-align: center;
+}
+#assignmentGrid button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  min-height: 28px;
+  height: clamp(29px, 2.6vw, 38px);
+  color: #acb0b8;
+  background: #222328;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}
+#assignmentGrid button:hover {
+  border-color: var(--softText);
+}
+#assignmentGrid button[data-outcome="fits"] {
+  color: #8ae3c5;
+  background: #163d33;
+  font-size: 11px;
+}
+#assignmentGrid button[data-outcome="unresolved"] {
+  background: #483619;
+  color: #ffda95;
+}
+#assignmentGrid button[aria-pressed="true"] {
+  border-color: var(--blue);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+#assignmentGrid button:focus-visible {
+  outline-offset: 1px;
+  outline-color: white;
+}
+.timingTrial a {
+  color: var(--blue);
+  font-size: 14px;
+}
+.quick {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.quick button {
+  padding-inline: 10px;
+}
+.modeChoice {
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.modeChoice select {
+  font-size: 13px;
+  min-height: 36px;
+  padding: 6px 10px;
+}
+@media (max-width: 1060px) {
+  .caseBoard {
+    grid-template-columns: minmax(250px, 1fr) minmax(310px, 380px);
+    gap: 24px 38px;
+  }
+  .timingTrial {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .caseBoard > div:nth-child(2) {
+    grid-row: 1/3;
+    grid-column: 2;
+    align-self: center;
+  }
+}
+@media (max-width: 755px) {
+  .caseBoard {
+    display: flex;
+    flex-direction: column;
+    padding: 26px 0;
+    gap: 28px;
+  }
+  .caseBoard > div {
+    width: 100%;
+  }
+  .caseBoard > div:nth-child(2) {
+    max-width: 410px;
+    align-self: start;
+  }
+  .caseBoard h2 {
+    font-size: 18px;
+  }
+  #assignmentGrid {
+    gap: 3px;
+    grid-template-columns: 30px repeat(8, minmax(0, 1fr));
+  }
+  #assignmentGrid button {
+    height: clamp(28px, 9vw, 40px);
+  }
+  #assignmentGrid span {
+    font-size: 11px;
+  }
+}
+
     </style>
   </head>
   <body>
@@ -932,7 +1068,7 @@ footer a {
               <div>
                 <p class="small">Your assignment</p>
                 <strong id="result"></strong>
-                <p class="help">Allowing 10 km displacement</p>
+                <p class="help" id="motionTag">All small shifts</p>
               </div>
               <div>
                 <p class="small">Fits across all choices</p>
@@ -950,17 +1086,68 @@ footer a {
               Switch a 10 MHz path between Colorado and Hawaii. The two CHU paths stay fixed.
             </p>
             <div id="choices"></div>
+            <div class="between modeChoice">
+              <label for="motion">Position uncertainty</label>
+              <select id="motion">
+                <option value="stable">All shifts up to 10 km</option>
+                <option value="free">Best shifts up to 10 km</option>
+                <option value="fixed">No displacement</option>
+              </select>
+            </div>
             <div class="between timing">
               <label for="precision">Timing allowance</label
               ><output id="allowance" for="precision"></output>
             </div>
-            <input id="precision" type="range" min="10" step="5" max="180" value="60" />
+            <input id="precision" type="range" min="1" step="1" max="180" value="60" />
             <div class="conclusion">
               <h3 id="judgement" aria-live="polite"></h3>
               <p id="explain"></p>
             </div>
           </aside>
         </div>
+        <section class="caseBoard" aria-labelledby="identityHead">
+          <div class="matrixIntro">
+            <p class="kicker">Six shared channels</p>
+            <h2 id="identityHead">All 64 assignments</h2>
+            <p>
+              Each cell is a different set of transmitters. C means Colorado (WWV). H means Hawaii
+              (WWVH). Rows set nodes 7, 8 and 14. Columns set 29, 34 and 36.
+            </p>
+            <p>
+              Select a cell or use the arrow keys to redraw the map. A dot marks a fit, a dash rules
+              it out and a question mark means the bounds overlap the timing limit.
+            </p>
+            <a href="#wave" class="go" id="showMap">View on globe <span>↑</span></a>
+          </div>
+          <div>
+            <h3 id="mapResult" aria-live="polite"></h3>
+            <p id="condition" class="help"></p>
+            <div
+              id="assignmentGrid"
+              role="group"
+              aria-label="Transmitter assignments, use arrow keys to choose a cell"
+            ></div>
+            <p id="pickedCase" class="readout" aria-live="polite"></p>
+          </div>
+          <div class="timingTrial">
+            <h2>One second changes the answer</h2>
+            <p>
+              Try a repeat with better clocks. Keep the middle 20% of each path. Let each sampled
+              point move up to 10 km in the most favorable direction.
+            </p>
+            <div class="quick">
+              <button id="precise">Try ±8 s</button><button id="slack">Try ±9 s</button
+              ><button id="tune">Reset all</button>
+            </div>
+            <p>
+              At eight seconds only one assignment fits. At nine, node 14 can also use Colorado. The
+              2021 records cannot resolve that difference.
+            </p>
+            <a href="https://github.com/nazeeh111/Closure/blob/main/docs/launch.md"
+              >Check the timing limits ↗</a
+            >
+          </div>
+        </section>
         <div class="after">
           <section>
             <h2>Try changing only node 34</h2>
@@ -978,12 +1165,12 @@ footer a {
             <h2>What would settle it?</h2>
             <p>
               For a repeat, record both nodes simultaneously. Identify the transmitter behind the
-              peak at 29 or 34 first. If a wave still fits, check the other node on the same
-              event. We also need independent evidence of where each path responded.
+              peak at 29 or 34 first. If a wave still fits, check the other node on the same event.
+              We also need independent evidence of where each path responded.
             </p>
             <p>
-              At the default settings, a wave would have to start before 14:49:12 UTC. A wave
-              launched at the 15:26 watch could never reach all the paths in time.
+              The latest feasible start under the default timing and path limits is about 14:37 UTC,
+              allowing favorable shifts. A wave launched at the 15:26 watch would arrive too late.
             </p>
             <a class="go" href="https://github.com/nazeeh111/Closure/blob/main/docs/rings.md"
               >Read the mathematics <span>↗</span></a
@@ -994,17 +1181,18 @@ footer a {
           <summary>Assumptions and solver checks</summary>
           <p>
             We selected eight strong peaks after seeing the data. For each assignment a numerical
-            search over the whole sphere bounds the smallest possible worst timing error. The
-            circle displayed is a numerical example at the upper bound. It is not an observed wave
-            or a source estimate.
+            search over the whole sphere bounds the smallest possible worst timing error. The circle
+            displayed is a numerical example at the upper bound. It is not an observed wave or a
+            source estimate.
           </p>
           <p>
             A single common launch time is free. Each position can move independently along a
             specified fraction of the shorter great-circle path. Of speeds up to 1,000 m/s, the
-            fastest is most favorable for simultaneous measurements. We allow up to 10 km of
-            displacement in either direction between the assumed and actual sampling regions.
-            “Unresolved” means the bounds overlap the tolerance. Counts are possibilities, not
-            probabilities.
+            fastest is most favorable for simultaneous measurements. With “All shifts”, a fit must
+            survive a change of up to 10 km between the actual and assumed regions in either
+            direction. “Best shifts” lets each point move up to 10 km in a favorable direction. The
+            globe always shows the nominal positions. “Unresolved” means the bounds overlap the
+            tolerance. Counts are possibilities, not probabilities.
           </p>
           <p>
             The model assumes one transmitter per path and one identified feature. Multiple
@@ -1153,7 +1341,16 @@ const clamp = (v, a, b) => Math.max(a, Math.min(v, b));
 const text = (id, v) => (by(id).textContent = v);
 const listen = (id, fn, ev = "click") => by(id).addEventListener(ev, fn);
 const idx = (n, depth = 10) => data.geometry[String(depth)][n];
-const state = { node: 14, set: "region", t: 925, cursor: 927, mask: 0, span: 10, seconds: 60 };
+const state = {
+  node: 14,
+  set: "region",
+  t: 925,
+  cursor: 927,
+  mask: 0,
+  span: 10,
+  seconds: 60,
+  mode: "stable",
+};
 function table(csv) {
   const [names, ...lines] = csv.trimEnd().split("\n");
   const columns = names.split(",");
@@ -1187,14 +1384,18 @@ function viewSeries(id, t) {
   result.push({ lines: [{ id, v: sat }], picked: sat });
   return result;
 }
-function evaluateFit(r, seconds) {
-  if (r.lower - 10 > seconds) return "excluded";
-  if (r.upper + 10 <= seconds) return "fits";
+function evaluateFit(r, seconds, mode = "stable") {
+  // At the speed cap, one kilometre costs one second. Independent shifts
+  // can reduce a discrepancy by up to 10 km in free mode. Stable mode
+  // requires that a fit also survives 10 km of adverse displacement.
+  const margin = mode === "fixed" ? 0 : 10;
+  if (r.lower - margin > seconds) return "excluded";
+  if (r.upper + (mode === "free" ? -margin : margin) <= seconds) return "fits";
   return "unresolved";
 }
-function tally(span, seconds) {
+function tally(span, seconds, mode = "stable") {
   const counts = { fits: 0, excluded: 0, unresolved: 0 };
-  for (const row of data.geometry[String(span)]) counts[evaluateFit(row, seconds)]++;
+  for (const row of data.geometry[String(span)]) counts[evaluateFit(row, seconds, mode)]++;
   return counts;
 }
 function flipMask(mask, i) {
@@ -1750,13 +1951,103 @@ function drawEarth() {
       ". Two CHU paths are fixed.",
   );
 }
+const cellCode = (i) => i.toString(2).padStart(3, "0").replaceAll("0", "C").replaceAll("1", "H");
+const describeIdentity = (i) => cellCode(i >> 3) + " · " + cellCode(i % 8);
+const fitModes = {
+  stable: "All small shifts",
+  free: "Best allowed shifts",
+  fixed: "No displacement",
+};
+function paintBoard() {
+  const cells = by("assignmentGrid").querySelectorAll("button");
+  const verdictText = { fits: "fits", excluded: "excluded", unresolved: "unresolved" };
+  for (const [i, b] of cells.entries()) {
+    const r = idx(i, state.span);
+    const outcome = evaluateFit(r, state.seconds, state.mode);
+    const selected = i === state.mask;
+    b.setAttribute("aria-pressed", String(selected));
+    b.setAttribute("aria-label", describeIdentity(i) + ", " + verdictText[outcome]);
+    b.title = describeIdentity(i) + " · " + verdictText[outcome];
+    b.dataset.outcome = outcome;
+    b.tabIndex = selected ? 0 : -1;
+    b.textContent = outcome === "fits" ? "●" : outcome === "excluded" ? "–" : "?";
+  }
+  const which = idx(state.mask, state.span);
+  const verdict = evaluateFit(which, state.seconds, state.mode);
+  text("pickedCase", describeIdentity(state.mask) + " · " + verdictText[verdict]);
+  const count = tally(state.span, state.seconds, state.mode);
+  text("mapResult", count.fits + " of 64 fit · " + count.unresolved + " unresolved");
+  text(
+    "condition",
+    fitModes[state.mode] +
+      " · ±" +
+      state.seconds +
+      " s · " +
+      (state.span ? 50 - state.span + "–" + (50 + state.span) + "%" : "midpoint"),
+  );
+}
+function preset(mask, seconds, mode) {
+  by("precision").value = state.seconds = seconds;
+  by("extent").value = state.span = 10;
+  by("motion").value = state.mode = mode;
+  state.mask = mask;
+  updateGeometry();
+}
+function buildBoard() {
+  const grid = by("assignmentGrid");
+  const addCode = (s) => {
+    const span = document.createElement("span");
+    span.textContent = s;
+    grid.appendChild(span);
+  };
+  addCode("");
+  for (let i = 0; i < 8; i++) addCode(cellCode(i));
+  const buttons = [];
+  for (let i = 0; i < 64; i++) {
+    if (i % 8 === 0) addCode(cellCode(i >> 3));
+    const b = document.createElement("button");
+    buttons.push(b);
+    b.addEventListener("click", () => {
+      state.mask = i;
+      updateGeometry();
+    });
+    b.addEventListener("keydown", (e) => {
+      const j = {
+        ArrowLeft: i - 1,
+        ArrowRight: i + 1,
+        ArrowUp: i - 8,
+        ArrowDown: i + 8,
+        Home: 0,
+        End: 63,
+      }[e.key];
+      if (j === undefined) return;
+      e.preventDefault();
+      const next = buttons[clamp(j, 0, 63)];
+      next.click();
+      next.focus();
+    });
+    grid.appendChild(b);
+  }
+  listen("precise", () => preset(59, 8, "free"));
+  listen("slack", () => preset(51, 9, "free"));
+  listen("tune", () => preset(0, 60, "stable"));
+  listen(
+    "motion",
+    () => {
+      state.mode = by("motion").value;
+      updateGeometry();
+    },
+    "change",
+  );
+}
 function updateGeometry() {
   const s = state,
     v = idx(s.mask, s.span),
-    verdict = evaluateFit(v, s.seconds),
-    total = tally(s.span, s.seconds);
+    verdict = evaluateFit(v, s.seconds, s.mode),
+    total = tally(s.span, s.seconds, s.mode);
   const desc = { fits: "A fit exists", excluded: "Excluded", unresolved: "Unresolved" };
   text("result", desc[verdict]);
+  text("motionTag", fitModes[s.mode]);
   by("result").dataset.value = verdict;
   text("allowance", "±" + s.seconds + " s");
   by("precision").setAttribute("aria-valuetext", "plus or minus " + s.seconds + " seconds");
@@ -1771,7 +2062,11 @@ function updateGeometry() {
   text("judgement", total.excluded + " excluded · " + total.unresolved + " unresolved");
   let note =
     verdict === "fits"
-      ? "One circle can match the timing even with the position allowance. A common response also fits."
+      ? {
+          stable: "A circle fits even with the position allowance.",
+          free: "A circle fits with favorable shifts of up to 10 km.",
+          fixed: "A circle fits at the nominal positions.",
+        }[s.mode] + " A common response also fits."
       : verdict === "excluded"
         ? "Even the best circle misses at least one path by more than the timing allowance."
         : "Position uncertainty or the solver bracket crosses the limit. An identification alone may leave this open.";
@@ -1780,6 +2075,7 @@ function updateGeometry() {
   for (const b of by("choices").querySelectorAll("button")) {
     b.setAttribute("aria-pressed", String(v.transmitters[Number(b.dataset.slot)] === b.dataset.tx));
   }
+  paintBoard();
   drawEarth();
 }
 function configureChoices() {
@@ -1815,12 +2111,7 @@ listen(
   },
   "input",
 );
-listen("restore", () => {
-  by("precision").value = state.seconds = 60;
-  by("extent").value = state.span = 10;
-  state.mask = 0;
-  updateGeometry();
-});
+listen("restore", () => preset(0, 60, "stable"));
 function saveFile(file, txt, mime) {
   const anchor = document.createElement("a"),
     link = URL.createObjectURL(new Blob([txt], { type: mime }));
@@ -1844,8 +2135,11 @@ listen("saveFit", () => {
     transmitter_positions: data.tx,
     half_span: state.span / 100,
     timing_s: state.seconds,
-    position_km: 10,
-    verdict: evaluateFit(r, state.seconds),
+    position_km: state.mode === "fixed" ? 0 : 10,
+    displacement_test: fitModes[state.mode],
+    example_geometry:
+      "Nominal position example. The verdict also uses the selected displacement test.",
+    verdict: evaluateFit(r, state.seconds, state.mode),
     ...r,
   };
   saveFile("circle-example.json", JSON.stringify(report, null, 2) + "\n", "application/json");
@@ -1889,6 +2183,7 @@ document.querySelector(".skip").addEventListener("click", (e) => {
   by("main").focus();
 });
 configureChoices();
+buildBoard();
 render();
 document.fonts.ready.then(resize);
 ;

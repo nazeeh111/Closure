@@ -23,6 +23,9 @@ from . import (
     forecast,
     fringes,
     hardware,
+    launch_check,
+    launch_sensitivity,
+    launches,
     matching,
     oregon,
     polarimeter,
@@ -197,6 +200,9 @@ def replay(args):
         check("circles", circles.study())
         check("circle-check", ring_check.validate())
         check("circle-views", ring_views.study())
+        check("launch", launches.study())
+        check("launch-check", launch_check.validate())
+        check("launch-sensitivity", launch_sensitivity.study())
     if args.part in ("all", "tokyo"):
         tokyo.run_check(offline=args.offline, gh=args.gh)
         check("tokyo-recount", verify_tokyo.verify())

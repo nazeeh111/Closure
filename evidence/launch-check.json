@@ -1,0 +1,33 @@
+{
+  "all_endpoints_checked": true,
+  "excluded_other_identities_at_8_s": 63,
+  "launch": {
+    "default": {
+      "excludes_age_at_most_s": 3021,
+      "identities_checked": 64
+    },
+    "eight_seconds": {
+      "excludes_age_at_most_s": 3263,
+      "identities_checked": 64
+    },
+    "middle": {
+      "excluded": 64
+    },
+    "no_displacement": {
+      "excludes_age_at_most_s": 3065,
+      "identities_checked": 64
+    },
+    "perfect": {
+      "excludes_age_at_most_s": 3358,
+      "identities_checked": 64
+    },
+    "slow": {
+      "excludes_age_at_most_s": 16218,
+      "identities_checked": 64
+    },
+    "wide": {
+      "excludes_age_at_most_s": 2338,
+      "identities_checked": 64
+    }
+  }
+}

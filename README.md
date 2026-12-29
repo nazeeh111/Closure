@@ -21,7 +21,9 @@ The [offline lab](docs/lab.html) contains all six activities in one file. Run th
 
 ## Could one wave reach eight paths in the same minute?
 
-[Replay the 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) on 15 radios alongside GOES-17. [Switch just one transmitter](https://nazeeh111.github.io/Closure/pulse.html#wave) and the answer changes. Under a 60-second timing allowance, a 1 km/s speed limit and sampling in the middle 20% of each path, **16 of 64** transmitter assignments fit a circular wave. Each needs Colorado at node 29 and Hawaii at node 34. A wave would have to start before **14:49:12 UTC**. Expand the allowed path range to 25–75% and all 64 fit.
+[Replay the 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) on 15 radios alongside GOES-17. [Switch just one transmitter](https://nazeeh111.github.io/Closure/pulse.html#wave) and the answer changes. Under a 60-second timing allowance, a 1 km/s speed limit and sampling in the middle 20% of each path, **16 of 64** transmitter assignments fit a circular wave. Each needs Colorado at node 29 and Hawaii at node 34. The [latest possible start](docs/launch.md) is about **14:37 UTC**, over 50 minutes before the peak. Expand the allowed path range to 25–75% and all 64 fit. The latest start still comes before 14:49.
+
+Try **±8 s** and **±9 s** in the map’s 64-cell table. With favorable shifts of up to 10 km, one second changes how many transmitter assignments work. The original minute averages cannot test that difference.
 
 This [exploratory calculation](docs/rings.md) follows a failed joint prediction. The receivers could also have responded together. The archive does not tell us which transmitter caused each peak. [Reproduce the search](docs/reproduce.md#the-1527-pulse) or [save the one-file replay](docs/pulse.html).
 

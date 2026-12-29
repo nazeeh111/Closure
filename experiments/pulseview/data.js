@@ -19,7 +19,16 @@ const clamp = (v, a, b) => Math.max(a, Math.min(v, b));
 const text = (id, v) => (by(id).textContent = v);
 const listen = (id, fn, ev = "click") => by(id).addEventListener(ev, fn);
 const idx = (n, depth = 10) => data.geometry[String(depth)][n];
-const state = { node: 14, set: "region", t: 925, cursor: 927, mask: 0, span: 10, seconds: 60 };
+const state = {
+  node: 14,
+  set: "region",
+  t: 925,
+  cursor: 927,
+  mask: 0,
+  span: 10,
+  seconds: 60,
+  mode: "stable",
+};
 function table(csv) {
   const [names, ...lines] = csv.trimEnd().split("\n");
   const columns = names.split(",");
@@ -53,14 +62,18 @@ function viewSeries(id, t) {
   result.push({ lines: [{ id, v: sat }], picked: sat });
   return result;
 }
-function evaluateFit(r, seconds) {
-  if (r.lower - 10 > seconds) return "excluded";
-  if (r.upper + 10 <= seconds) return "fits";
+function evaluateFit(r, seconds, mode = "stable") {
+  // At the speed cap, one kilometre costs one second. Independent shifts
+  // can reduce a discrepancy by up to 10 km in free mode. Stable mode
+  // requires that a fit also survives 10 km of adverse displacement.
+  const margin = mode === "fixed" ? 0 : 10;
+  if (r.lower - margin > seconds) return "excluded";
+  if (r.upper + (mode === "free" ? -margin : margin) <= seconds) return "fits";
   return "unresolved";
 }
-function tally(span, seconds) {
+function tally(span, seconds, mode = "stable") {
   const counts = { fits: 0, excluded: 0, unresolved: 0 };
-  for (const row of data.geometry[String(span)]) counts[evaluateFit(row, seconds)]++;
+  for (const row of data.geometry[String(span)]) counts[evaluateFit(row, seconds, mode)]++;
   return counts;
 }
 function flipMask(mask, i) {

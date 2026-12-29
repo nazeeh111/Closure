@@ -86,12 +86,36 @@ for (const h of [0, 10, 25]) {
     assert.ok(r.lower <= achieved + 1e-4 && achieved <= r.upper + 1e-4);
     for (let j = 0; j < 12; j++) close(distance(front(r, j / 12), r.pole), r.radius, 0.001);
   }
-  for (let t = 10; t <= 180; t += 5) {
-    const a = tally(h, t);
-    assert.equal(a.fits + a.excluded + a.unresolved, 64);
-    if (t > 10) assert.ok(a.fits >= tally(h, t - 5).fits);
+  for (let t = 1; t <= 180; t++) {
+    const [safe, nominal, best] = ["stable", "fixed", "free"].map((mode) => {
+      const a = tally(h, t, mode);
+      assert.equal(a.fits + a.excluded + a.unresolved, 64);
+      if (t > 1) assert.ok(a.fits >= tally(h, t - 1, mode).fits);
+      return a;
+    });
+    assert.ok(safe.fits <= nominal.fits && nominal.fits <= best.fits);
+    assert.ok(safe.excluded === best.excluded && best.excluded <= nominal.excluded);
   }
 }
+assert.equal(tally(10, 8, "free").fits, 1);
+assert.equal(tally(10, 8, "free").excluded, 63);
+assert.equal(tally(10, 9, "free").fits, 2);
+assert.equal(tally(10, 9, "free").excluded, 62);
+for (const [mask, code] of [
+  [59, "HHHCHH"],
+  [51, "HHCCHH"],
+]) {
+  const v = idx(mask);
+  assert.equal(
+    v.transmitters
+      .slice(0, 6)
+      .map((t) => (t === "WWVH" ? "H" : "C"))
+      .join(""),
+    code,
+  );
+  assert.equal(evaluateFit(v, 9, "free"), "fits");
+  assert.equal(evaluateFit(v, 8, "free"), mask === 59 ? "fits" : "excluded");
+}
 console.log(
-  "PASS 45 station windows, 192 spherical examples, 105 timing settings and all transmitter switches",
+  "PASS 45 station windows, 192 spherical examples, 1,620 timing and position settings and all transmitter switches",
 );

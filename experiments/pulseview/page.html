@@ -210,7 +210,7 @@
               <div>
                 <p class="small">Your assignment</p>
                 <strong id="result"></strong>
-                <p class="help">Allowing 10 km displacement</p>
+                <p class="help" id="motionTag">All small shifts</p>
               </div>
               <div>
                 <p class="small">Fits across all choices</p>
@@ -228,17 +228,68 @@
               Switch a 10 MHz path between Colorado and Hawaii. The two CHU paths stay fixed.
             </p>
             <div id="choices"></div>
+            <div class="between modeChoice">
+              <label for="motion">Position uncertainty</label>
+              <select id="motion">
+                <option value="stable">All shifts up to 10 km</option>
+                <option value="free">Best shifts up to 10 km</option>
+                <option value="fixed">No displacement</option>
+              </select>
+            </div>
             <div class="between timing">
               <label for="precision">Timing allowance</label
               ><output id="allowance" for="precision"></output>
             </div>
-            <input id="precision" type="range" min="10" step="5" max="180" value="60" />
+            <input id="precision" type="range" min="1" step="1" max="180" value="60" />
             <div class="conclusion">
               <h3 id="judgement" aria-live="polite"></h3>
               <p id="explain"></p>
             </div>
           </aside>
         </div>
+        <section class="caseBoard" aria-labelledby="identityHead">
+          <div class="matrixIntro">
+            <p class="kicker">Six shared channels</p>
+            <h2 id="identityHead">All 64 assignments</h2>
+            <p>
+              Each cell is a different set of transmitters. C means Colorado (WWV). H means Hawaii
+              (WWVH). Rows set nodes 7, 8 and 14. Columns set 29, 34 and 36.
+            </p>
+            <p>
+              Select a cell or use the arrow keys to redraw the map. A dot marks a fit, a dash rules
+              it out and a question mark means the bounds overlap the timing limit.
+            </p>
+            <a href="#wave" class="go" id="showMap">View on globe <span>↑</span></a>
+          </div>
+          <div>
+            <h3 id="mapResult" aria-live="polite"></h3>
+            <p id="condition" class="help"></p>
+            <div
+              id="assignmentGrid"
+              role="group"
+              aria-label="Transmitter assignments, use arrow keys to choose a cell"
+            ></div>
+            <p id="pickedCase" class="readout" aria-live="polite"></p>
+          </div>
+          <div class="timingTrial">
+            <h2>One second changes the answer</h2>
+            <p>
+              Try a repeat with better clocks. Keep the middle 20% of each path. Let each sampled
+              point move up to 10 km in the most favorable direction.
+            </p>
+            <div class="quick">
+              <button id="precise">Try ±8 s</button><button id="slack">Try ±9 s</button
+              ><button id="tune">Reset all</button>
+            </div>
+            <p>
+              At eight seconds only one assignment fits. At nine, node 14 can also use Colorado. The
+              2021 records cannot resolve that difference.
+            </p>
+            <a href="https://github.com/nazeeh111/Closure/blob/main/docs/launch.md"
+              >Check the timing limits ↗</a
+            >
+          </div>
+        </section>
         <div class="after">
           <section>
             <h2>Try changing only node 34</h2>
@@ -256,12 +307,12 @@
             <h2>What would settle it?</h2>
             <p>
               For a repeat, record both nodes simultaneously. Identify the transmitter behind the
-              peak at 29 or 34 first. If a wave still fits, check the other node on the same
-              event. We also need independent evidence of where each path responded.
+              peak at 29 or 34 first. If a wave still fits, check the other node on the same event.
+              We also need independent evidence of where each path responded.
             </p>
             <p>
-              At the default settings, a wave would have to start before 14:49:12 UTC. A wave
-              launched at the 15:26 watch could never reach all the paths in time.
+              The latest feasible start under the default timing and path limits is about 14:37 UTC,
+              allowing favorable shifts. A wave launched at the 15:26 watch would arrive too late.
             </p>
             <a class="go" href="https://github.com/nazeeh111/Closure/blob/main/docs/rings.md"
               >Read the mathematics <span>↗</span></a
@@ -272,17 +323,18 @@
           <summary>Assumptions and solver checks</summary>
           <p>
             We selected eight strong peaks after seeing the data. For each assignment a numerical
-            search over the whole sphere bounds the smallest possible worst timing error. The
-            circle displayed is a numerical example at the upper bound. It is not an observed wave
-            or a source estimate.
+            search over the whole sphere bounds the smallest possible worst timing error. The circle
+            displayed is a numerical example at the upper bound. It is not an observed wave or a
+            source estimate.
           </p>
           <p>
             A single common launch time is free. Each position can move independently along a
             specified fraction of the shorter great-circle path. Of speeds up to 1,000 m/s, the
-            fastest is most favorable for simultaneous measurements. We allow up to 10 km of
-            displacement in either direction between the assumed and actual sampling regions.
-            “Unresolved” means the bounds overlap the tolerance. Counts are possibilities, not
-            probabilities.
+            fastest is most favorable for simultaneous measurements. With “All shifts”, a fit must
+            survive a change of up to 10 km between the actual and assumed regions in either
+            direction. “Best shifts” lets each point move up to 10 km in a favorable direction. The
+            globe always shows the nominal positions. “Unresolved” means the bounds overlap the
+            tolerance. Counts are possibilities, not probabilities.
           </p>
           <p>
             The model assumes one transmitter per path and one identified feature. Multiple

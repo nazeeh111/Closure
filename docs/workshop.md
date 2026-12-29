@@ -109,5 +109,6 @@ Open [The 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html). Pick the
 2. Open **Test a wave**. Leave the timing allowance at 60 s. Change node 34 to WWVH, then node 29 to WWVH. Which change makes the wave possible and which rules it out?
 3. Choose **Midpoint only**, then **25–75% of the path**. You have changed only an assumption about where the radio samples the sky. Why are there now so many possible fits?
 4. Check the [two-path distance bound](rings.md#how-late-could-the-wave-have-started). Could a wave launched at the 15:26 watch reach every path? Propose an observation that would rule out one explanation even if all eight radios gave the same peak minute again.
+5. Look at **All 64 assignments**. Select the eight-second and nine-second examples, one after the other. Which node changes its transmitter? With the nine-second case selected, change the position setting to **No displacement**. The timing result depends on whether you allow a favorable change in position. Check the [construction for perfect clocks](launch.md#a-counterexample-at-perfect-timing).
 
 The station labels record the channel being monitored. The map uses hypothetical transmitter choices. A fit is only one way to explain the data. Compare it with [the original prediction and its misses](flash.md).

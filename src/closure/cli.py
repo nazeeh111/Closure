@@ -146,6 +146,11 @@ def parser():
         "input", type=Path, help="coincident epoch, ray geometry, timing allowance and alternatives"
     )
     rings.add_argument("--out", type=Path, help="new full report including example fits")
+    epoch = cmds.add_parser(
+        "launch", help="bound the latest launch of a spherical wave behind coincident peaks"
+    )
+    epoch.add_argument("input", type=Path, help="same coincident observations as rings")
+    epoch.add_argument("--out", type=Path, help="new full report with an example if feasible")
     pulse = cmds.add_parser("pulse-plan", help="separate a common pulse from a traveling front")
     pulse.add_argument("input", type=Path, help="receiver grids, speed and timing assumptions")
     pulse.add_argument("--sites", type=int, choices=(0, 1, 2), default=1)
@@ -321,6 +326,16 @@ def run(args):
         print(
             dump({k: v for k, v in report.items() if k not in ("assignments", "assumptions")}),
             end="",
+        )
+        return
+    if args.cmd == "launch":
+        from .launch import latest
+
+        result = latest(decode(args.input.read_text()))
+        if args.out:
+            save(args.out, dump(result))
+        print(
+            dump({k: v for k, v in result.items() if k not in ("example", "assumptions")}), end=""
         )
         return
     if args.cmd == "pulse-plan":

@@ -268,13 +268,103 @@ function drawEarth() {
       ". Two CHU paths are fixed.",
   );
 }
+const cellCode = (i) => i.toString(2).padStart(3, "0").replaceAll("0", "C").replaceAll("1", "H");
+const describeIdentity = (i) => cellCode(i >> 3) + " · " + cellCode(i % 8);
+const fitModes = {
+  stable: "All small shifts",
+  free: "Best allowed shifts",
+  fixed: "No displacement",
+};
+function paintBoard() {
+  const cells = by("assignmentGrid").querySelectorAll("button");
+  const verdictText = { fits: "fits", excluded: "excluded", unresolved: "unresolved" };
+  for (const [i, b] of cells.entries()) {
+    const r = idx(i, state.span);
+    const outcome = evaluateFit(r, state.seconds, state.mode);
+    const selected = i === state.mask;
+    b.setAttribute("aria-pressed", String(selected));
+    b.setAttribute("aria-label", describeIdentity(i) + ", " + verdictText[outcome]);
+    b.title = describeIdentity(i) + " · " + verdictText[outcome];
+    b.dataset.outcome = outcome;
+    b.tabIndex = selected ? 0 : -1;
+    b.textContent = outcome === "fits" ? "●" : outcome === "excluded" ? "–" : "?";
+  }
+  const which = idx(state.mask, state.span);
+  const verdict = evaluateFit(which, state.seconds, state.mode);
+  text("pickedCase", describeIdentity(state.mask) + " · " + verdictText[verdict]);
+  const count = tally(state.span, state.seconds, state.mode);
+  text("mapResult", count.fits + " of 64 fit · " + count.unresolved + " unresolved");
+  text(
+    "condition",
+    fitModes[state.mode] +
+      " · ±" +
+      state.seconds +
+      " s · " +
+      (state.span ? 50 - state.span + "–" + (50 + state.span) + "%" : "midpoint"),
+  );
+}
+function preset(mask, seconds, mode) {
+  by("precision").value = state.seconds = seconds;
+  by("extent").value = state.span = 10;
+  by("motion").value = state.mode = mode;
+  state.mask = mask;
+  updateGeometry();
+}
+function buildBoard() {
+  const grid = by("assignmentGrid");
+  const addCode = (s) => {
+    const span = document.createElement("span");
+    span.textContent = s;
+    grid.appendChild(span);
+  };
+  addCode("");
+  for (let i = 0; i < 8; i++) addCode(cellCode(i));
+  const buttons = [];
+  for (let i = 0; i < 64; i++) {
+    if (i % 8 === 0) addCode(cellCode(i >> 3));
+    const b = document.createElement("button");
+    buttons.push(b);
+    b.addEventListener("click", () => {
+      state.mask = i;
+      updateGeometry();
+    });
+    b.addEventListener("keydown", (e) => {
+      const j = {
+        ArrowLeft: i - 1,
+        ArrowRight: i + 1,
+        ArrowUp: i - 8,
+        ArrowDown: i + 8,
+        Home: 0,
+        End: 63,
+      }[e.key];
+      if (j === undefined) return;
+      e.preventDefault();
+      const next = buttons[clamp(j, 0, 63)];
+      next.click();
+      next.focus();
+    });
+    grid.appendChild(b);
+  }
+  listen("precise", () => preset(59, 8, "free"));
+  listen("slack", () => preset(51, 9, "free"));
+  listen("tune", () => preset(0, 60, "stable"));
+  listen(
+    "motion",
+    () => {
+      state.mode = by("motion").value;
+      updateGeometry();
+    },
+    "change",
+  );
+}
 function updateGeometry() {
   const s = state,
     v = idx(s.mask, s.span),
-    verdict = evaluateFit(v, s.seconds),
-    total = tally(s.span, s.seconds);
+    verdict = evaluateFit(v, s.seconds, s.mode),
+    total = tally(s.span, s.seconds, s.mode);
   const desc = { fits: "A fit exists", excluded: "Excluded", unresolved: "Unresolved" };
   text("result", desc[verdict]);
+  text("motionTag", fitModes[s.mode]);
   by("result").dataset.value = verdict;
   text("allowance", "±" + s.seconds + " s");
   by("precision").setAttribute("aria-valuetext", "plus or minus " + s.seconds + " seconds");
@@ -289,7 +379,11 @@ function updateGeometry() {
   text("judgement", total.excluded + " excluded · " + total.unresolved + " unresolved");
   let note =
     verdict === "fits"
-      ? "One circle can match the timing even with the position allowance. A common response also fits."
+      ? {
+          stable: "A circle fits even with the position allowance.",
+          free: "A circle fits with favorable shifts of up to 10 km.",
+          fixed: "A circle fits at the nominal positions.",
+        }[s.mode] + " A common response also fits."
       : verdict === "excluded"
         ? "Even the best circle misses at least one path by more than the timing allowance."
         : "Position uncertainty or the solver bracket crosses the limit. An identification alone may leave this open.";
@@ -298,6 +392,7 @@ function updateGeometry() {
   for (const b of by("choices").querySelectorAll("button")) {
     b.setAttribute("aria-pressed", String(v.transmitters[Number(b.dataset.slot)] === b.dataset.tx));
   }
+  paintBoard();
   drawEarth();
 }
 function configureChoices() {
@@ -333,12 +428,7 @@ listen(
   },
   "input",
 );
-listen("restore", () => {
-  by("precision").value = state.seconds = 60;
-  by("extent").value = state.span = 10;
-  state.mask = 0;
-  updateGeometry();
-});
+listen("restore", () => preset(0, 60, "stable"));
 function saveFile(file, txt, mime) {
   const anchor = document.createElement("a"),
     link = URL.createObjectURL(new Blob([txt], { type: mime }));
@@ -362,8 +452,11 @@ listen("saveFit", () => {
     transmitter_positions: data.tx,
     half_span: state.span / 100,
     timing_s: state.seconds,
-    position_km: 10,
-    verdict: evaluateFit(r, state.seconds),
+    position_km: state.mode === "fixed" ? 0 : 10,
+    displacement_test: fitModes[state.mode],
+    example_geometry:
+      "Nominal position example. The verdict also uses the selected displacement test.",
+    verdict: evaluateFit(r, state.seconds, state.mode),
     ...r,
   };
   saveFile("circle-example.json", JSON.stringify(report, null, 2) + "\n", "application/json");
@@ -407,5 +500,6 @@ document.querySelector(".skip").addEventListener("click", (e) => {
   by("main").focus();
 });
 configureChoices();
+buildBoard();
 render();
 document.fonts.ready.then(resize);
