@@ -1,0 +1,20 @@
+{
+  "absent_from_tag": [
+    "evidence/ion-scores.json",
+    "evidence/ion-forecast.json",
+    "evidence/ion-issued.csv"
+  ],
+  "commit": "a0d1b6e9de3029dabffd1c6f8c05cd45bc9a5375",
+  "fetched_sha256": {
+    "evidence/ion-method.json": "1ba38d7769ecf63f86ec10e5ba440aa4ab8fcb67bc96f96e21cfa915c165cf3c",
+    "evidence/ion-method.sha256": "a77a2af9bb768ffa612333a38bb2d6006d33c795bc017b943cdd6f73b7423e4a"
+  },
+  "held_source_present": false,
+  "held_target_present": false,
+  "registered_input_count": 9,
+  "scope": "Verified GitHub tag, tree, registered file identities, public receipt bytes and local stage. This local observation does not prove custody.",
+  "tag": "methods-012",
+  "tag_object": "88cbbf4136f729afbf21d71b8110fdb188b65757",
+  "tree": "18b88ca8208f2a9dea561b0633b9586da0635f84",
+  "verified_utc": "2026-12-29T14:18:47.640231+00:00"
+}
