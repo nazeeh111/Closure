@@ -1,0 +1,69 @@
+{
+  "results": {
+    "AL945": {
+      "high": {
+        "best_candidates": 1,
+        "decision": "a",
+        "forecast_pairs": 2871,
+        "limits": [
+          "1/2871",
+          "14/261"
+        ],
+        "next_gain": "28/2871",
+        "observed_pairs": 2646,
+        "one_error": [
+          "-26/2871",
+          "184/2871"
+        ]
+      },
+      "low": {
+        "best_candidates": 1,
+        "decision": "either",
+        "forecast_pairs": 1034,
+        "limits": [
+          "-167/1034",
+          "219/1034"
+        ],
+        "next_gain": "1/47",
+        "observed_pairs": 615,
+        "one_error": [
+          "-17/94",
+          "116/517"
+        ]
+      }
+    },
+    "MHJ45": {
+      "high": {
+        "best_candidates": 1,
+        "decision": "either",
+        "forecast_pairs": 2871,
+        "limits": [
+          "-247/5742",
+          "1/5742"
+        ],
+        "next_gain": "28/2871",
+        "observed_pairs": 2682,
+        "one_error": [
+          "-301/5742",
+          "49/5742"
+        ]
+      },
+      "low": {
+        "best_candidates": 1,
+        "decision": "either",
+        "forecast_pairs": 1034,
+        "limits": [
+          "-173/1034",
+          "3/22"
+        ],
+        "next_gain": "9/517",
+        "observed_pairs": 686,
+        "one_error": [
+          "-189/1034",
+          "157/1034"
+        ]
+      }
+    }
+  },
+  "schema": "closure-ion-tool/1"
+}

@@ -13,6 +13,7 @@ from . import (
     clip_lab,
     clip_pair,
     clip_survey,
+    compare_ion,
     completions,
     context,
     contrast_check,
@@ -256,6 +257,7 @@ def replay(args):
         check("count-floor", count_floor.study())
         check("count-check", count_check.verify())
         check("time-support", time_support.study())
+        check("compare-ion", compare_ion.study())
     if args.part in ("all", "voltage"):
         from . import echo_files
 

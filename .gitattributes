@@ -9,3 +9,5 @@
 /evidence/*.json linguist-generated=true
 /evidence/*.csv linguist-generated=true
 /experiments/coastlines.json linguist-generated=true
+*.woff2 binary
+/src/closure/compareview/OFL.txt -text
