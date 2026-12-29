@@ -237,6 +237,7 @@ def tables():
         "echo-delays",
         "echo-lines",
         "echo-heights",
+        "ion-issued",
     ):
         yield name + ".csv", (ROOT / "evidence" / (name + ".csv")).read_bytes()
     for f, k in (("docs/tables.md", "README.md"), ("NOTICE.md", "NOTICE.md")):

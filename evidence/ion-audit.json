@@ -1,0 +1,43 @@
+{
+  "files": 58,
+  "held_source": {
+    "detections": 4839,
+    "floor": 13,
+    "raw": 27969,
+    "repeated": 3101,
+    "unique": 24868
+  },
+  "results": {
+    "AL945": {
+      "changes": true,
+      "common_rotations": 15,
+      "complete_pairs": 1034,
+      "limits2": [
+        899,
+        1463
+      ],
+      "order_pairs": 615,
+      "order_score2": 742,
+      "peak": false,
+      "primary": false,
+      "removed_date_sets": 210
+    },
+    "MHJ45": {
+      "changes": true,
+      "common_rotations": 19,
+      "complete_pairs": 1034,
+      "limits2": [
+        911,
+        1395
+      ],
+      "order_pairs": 686,
+      "order_score2": 780,
+      "peak": false,
+      "primary": false,
+      "removed_date_sets": 210
+    }
+  },
+  "schema": "closure-ion-audit/1",
+  "test_slots": 880,
+  "training_slots": 396
+}

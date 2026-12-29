@@ -32,6 +32,8 @@ from . import (
     fringes,
     gain_exact,
     hardware,
+    ion,
+    ion_audit,
     launch_check,
     launch_sensitivity,
     launches,
@@ -123,6 +125,8 @@ def check_commits():
         "echo-prefix.sha256",
         "echo-side.sha256",
         "echo-duration.sha256",
+        "ion-method.sha256",
+        "ion-forecast.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -239,6 +243,9 @@ def replay(args):
         check("envelope-filter", envelope_study.controls(cascade=True))
         check("envelope", envelope_study.study())
         check("envelope-audit", envelope_check.audit())
+    if args.part in ("all", "ion"):
+        check("ion-scores", ion.replay(offline=args.offline, gh=args.gh))
+        check("ion-audit", ion_audit.verify())
     if args.part in ("all", "voltage"):
         from . import echo_files
 
@@ -321,6 +328,7 @@ if __name__ == "__main__":
             "echo",
             "envelope",
             "voltage",
+            "ion",
             "circles",
             "gaps",
         ],

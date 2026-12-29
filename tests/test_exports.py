@@ -21,6 +21,11 @@ def test_tables_with_real_counts(tmp_path):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
         assert len(get("flash-measurements")) == 1440
+        issues = get("ion-issued")
+        assert len(issues) == 880
+        assert sum(bool(r["MHJ45_hF2_km"]) for r in issues) == 583
+        assert sum(bool(r["AL945_foF2_MHz"]) for r in issues if r["band"] == "low") == 226
+        assert not any(r["source_height_km"] for r in issues if r["day"] == "2026-02-26")
         assert len(get("echo-issued")) == 146
         assert len(get("echo-lines")) == 1580
         assert len(get("echo-early")) == len(get("echo-delays")) == 159

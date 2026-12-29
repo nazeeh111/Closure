@@ -2,6 +2,12 @@
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## What did the independent sounders measure?
+
+For the [Scranton experiment](ion-results.md), we fixed a predictor on nine days and issued 583 forecasts per station in 880 time slots over twenty later days. We verified the [published decisions](https://github.com/nazeeh111/Closure/tree/predictions-012) before acquiring the reference files. At 3.5 MHz, order agreement with the minimum virtual height at Millstone Hill was 56.85%, below the required 58%. Alpena reached 60.33% but failed in the last ten days. Neither timed the maximum over three future blocks better than its strongest comparator.
+
+Both stations passed a separate order comparison of 90-minute changes, 60.96% and 56.53% on the observed subsets. Unmeasured reference changes could reverse the result. Neither a change in group delay nor correct ordering establishes an atmospheric wave. The low-cost sounder’s 4,839 distinct held echoes all agreed with its [delay grid](ion-method.md), including a lower limit of about 230.24 km of apparent height.
+
 ## What could make a second echo?
 
 In the [8 April 2024 eclipse test](echo-results.md) we used the opening noise in a recording to predict the spacing of two later radio components. The prediction reproduced with all later samples removed. Only **64 of 110** held files could be scored, below the required 74. Mean error was 150.26 microseconds, against 112.99 for the group medians fitted to the answers. Of three proposed paths, two versus one reflection gave the smallest height error at Austin. A fixed height did better still, 11.47 km against 12.05 km. The repeated outer-line phase at AB5YO remains an observation on a selected subset. The split did not establish a receiver calibration, a path count or an atmospheric arrival.

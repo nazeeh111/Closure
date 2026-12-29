@@ -19,6 +19,12 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 The [offline lab](docs/lab.html) contains all six activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
 
+## What can a low-cost sounder predict?
+
+[See all 880 decisions](evidence/ion-issued.csv) from a HamSCI chirp sounder in Scranton. Closure predicted which of two dates would have the higher reading at the same UTC time, then opened twenty days of measurements from two other ionosondes.
+
+Millstone Hill scored **56.85%** against a required 58%. Alpena reached 60.33% but fell below 50% in the second half. Both stations passed a narrower comparison of 90-minute changes on the observed subset. [See the scores, timing misses and the missing readings worth recovering first](docs/ion-results.md). [Rules before acquisition](https://github.com/nazeeh111/Closure/tree/methods-012) · [Forecasts before reveal](https://github.com/nazeeh111/Closure/tree/predictions-012) · [Recount from both archives](docs/reproduce.md#the-scranton-sounder)
+
 ## Six measurements can match nineteen
 
 [Choose calibration frequencies and drop one](https://nazeeh111.github.io/Closure/echo.html#calibrate). A filter can leave the power spectrum unchanged and still make two waves fail a [direct voltage test](docs/voltage.md). Measuring phase helps distinguish the possibilities.

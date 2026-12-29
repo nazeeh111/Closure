@@ -4,7 +4,7 @@ Use a clean checkout and an empty project-local `work/data/` for the closest rep
 
 The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the 0.3.0 replay to 216 inputs and 325,342,501 bytes. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
 
-The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The full replay now consumes **378 inputs and 858,819,706 bytes**. Allow space for the checkout, environment and temporary files.
+The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for **436 inputs and 861,167,410 bytes**. Allow space for the checkout, environment and temporary files.
 
 ## Install
 
@@ -46,6 +46,23 @@ shasum -a 256 -c evidence/future.sha256
 The method digests in the receipts refer to the exact committed bytes, including line endings. Use a checkout that preserves LF. Check out a numbered tag to inspect the original issue-only view. Source archives downloaded without Git do not contain tag history. SHA-256 establishes byte identity with a separately observed commitment. Independently published timestamps are needed to establish order, and no file can prove that no prior knowledge existed.
 
 The [fifth register](../experiments/REPLICATION.md) states prospective tests for 13 February 2027. The replay verifies the predeclared method and predictions only. A successful check cannot establish the result of a future observation.
+
+## The Scranton sounder
+
+[Register 012](../experiments/ION.md) uses 58 public files covering 29 dates from the [HamSCI sounder archive](../experiments/ion.json). Read the [provider terms](ion-method.md#sources-and-scope). Original GIRO records remain with their providers. The issued file contains source features, predictions and abstentions.
+
+```sh
+git show methods-012:evidence/ion-method.sha256
+git show predictions-012:evidence/ion-forecast.sha256
+git rev-parse 'methods-012^{}' 'predictions-012^'
+shasum -a 256 -c evidence/ion-method.sha256
+shasum -a 256 -c evidence/ion-forecast.sha256
+python -m experiments.reproduce --part ion
+python -I -S experiments/ion_audit.py
+```
+
+The two commit IDs printed together should agree. The [method](../evidence/ion-method-readback.json) and [prediction](../evidence/ion-forecast-readback.json) stages cover nine development dates and twenty held dates for each product. The replay checks a completed report and both public receipts, rebuilds the reference clock, reissues the Scranton decisions, verifies the CSV, then opens the later GIRO files. Add `--offline` to use only the checked local archive. The last command uses only Python's standard library and performs its own reduction and recount. It needs the 58 files already present. [Interpret the results](ion-results.md).
+
 
 ## The eclipse sounder
 
