@@ -1,0 +1,1356 @@
+{
+  "forecast_sha256": "9cdd45f9a252c07dfd29bc4047aea9ace5c31746cf83f16655e250172cfa23a6",
+  "method_sha256": "1ba38d7769ecf63f86ec10e5ba440aa4ab8fcb67bc96f96e21cfa915c165cf3c",
+  "results": {
+    "AL945": {
+      "confidence": [
+        {
+          "minimum": 0,
+          "order": {
+            "accuracy": 0.607051282,
+            "completion_limits": [
+              0.502901354,
+              0.672147002
+            ],
+            "days_with_four": 14,
+            "max2": 1390,
+            "min2": 1040,
+            "occurrence": 0.546794872,
+            "occurrence_score2": 853,
+            "pairs": 780,
+            "predictions": 226,
+            "reversed": 292,
+            "right": 459,
+            "score2": 947,
+            "seen": 198,
+            "ties": 29,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.603846154
+          }
+        },
+        {
+          "minimum": 80,
+          "order": {
+            "accuracy": 0.623076923,
+            "completion_limits": [
+              0.080270793,
+              0.948742747
+            ],
+            "days_with_four": 7,
+            "max2": 1962,
+            "min2": 166,
+            "occurrence": 0.5,
+            "occurrence_score2": 65,
+            "pairs": 65,
+            "predictions": 226,
+            "reversed": 22,
+            "right": 38,
+            "score2": 81,
+            "seen": 52,
+            "ties": 5,
+            "times_with_pairs": 13,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.623076923
+          }
+        }
+      ],
+      "halves": [
+        {
+          "accuracy": 0.674418605,
+          "completion_limits": [
+            0.448101266,
+            0.77721519
+          ],
+          "days_with_four": 8,
+          "max2": 614,
+          "min2": 354,
+          "occurrence": 0.520930233,
+          "occurrence_score2": 224,
+          "pairs": 215,
+          "predictions": 145,
+          "reversed": 64,
+          "right": 139,
+          "score2": 290,
+          "seen": 109,
+          "ties": 12,
+          "times_with_pairs": 23,
+          "total_pairs": 395,
+          "unclipped_accuracy": 0.679069767
+        },
+        {
+          "accuracy": 0.471590909,
+          "completion_limits": [
+            0.37804878,
+            0.589430894
+          ],
+          "days_with_four": 6,
+          "max2": 145,
+          "min2": 93,
+          "occurrence": 0.607954545,
+          "occurrence_score2": 107,
+          "pairs": 88,
+          "predictions": 81,
+          "reversed": 45,
+          "right": 40,
+          "score2": 83,
+          "seen": 68,
+          "ties": 3,
+          "times_with_pairs": 19,
+          "total_pairs": 123,
+          "unclipped_accuracy": 0.465909091
+        }
+      ],
+      "high": {
+        "foF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": 0.320886666,
+              "mae": [
+                0.876007078,
+                0.925339974
+              ],
+              "n": 389,
+              "sum_absolute_billionths": [
+                340766753228,
+                359957250000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": 0.242982254,
+              "mae": [
+                0.837780622,
+                0.893729592
+              ],
+              "n": 343,
+              "sum_absolute_billionths": [
+                287358753228,
+                306549250000
+              ]
+            },
+            "past_target_subset": {
+              "bias": 0.241354844,
+              "mae": [
+                0.849279699,
+                0.353159574,
+                0.903987082
+              ],
+              "n": 329,
+              "sum_absolute_billionths": [
+                279413020900,
+                116189500000,
+                297411750000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.685563114,
+            "completion_limits": [
+              0.6482062,
+              0.699059561
+            ],
+            "days_with_four": 18,
+            "max2": 4014,
+            "min2": 3722,
+            "occurrence": 0.343537415,
+            "occurrence_score2": 1818,
+            "pairs": 2646,
+            "predictions": 357,
+            "reversed": 806,
+            "right": 1788,
+            "score2": 3628,
+            "seen": 343,
+            "ties": 52,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.685185185
+          }
+        },
+        "hF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -2.121186433,
+              "mae": [
+                8.872283266,
+                9.028727506
+              ],
+              "n": 389,
+              "sum_absolute_billionths": [
+                3451318190559,
+                3512175000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": -2.09101027,
+              "mae": [
+                9.00464487,
+                9.182069971
+              ],
+              "n": 343,
+              "sum_absolute_billionths": [
+                3088593190559,
+                3149450000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -2.30398101,
+              "mae": [
+                9.014592934,
+                6.155471125,
+                9.212613982
+              ],
+              "n": 329,
+              "sum_absolute_billionths": [
+                2965801075242,
+                2025150000000,
+                3030950000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.500944822,
+            "completion_limits": [
+              0.47492163,
+              0.524730059
+            ],
+            "days_with_four": 18,
+            "max2": 3013,
+            "min2": 2727,
+            "occurrence": 0.566893424,
+            "occurrence_score2": 3000,
+            "pairs": 2646,
+            "predictions": 357,
+            "reversed": 1293,
+            "right": 1298,
+            "score2": 2651,
+            "seen": 343,
+            "ties": 55,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.500944822
+          }
+        },
+        "hmF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": 2.738482356,
+              "mae": [
+                15.130728491,
+                13.997107969
+              ],
+              "n": 389,
+              "sum_absolute_billionths": [
+                5885853383149,
+                5444875000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": 4.286063081,
+              "mae": [
+                14.689514237,
+                13.403862974
+              ],
+              "n": 343,
+              "sum_absolute_billionths": [
+                5038503383149,
+                4597525000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": 4.339550143,
+              "mae": [
+                14.980062554,
+                14.673404255,
+                13.689285714
+              ],
+              "n": 329,
+              "sum_absolute_billionths": [
+                4928440580337,
+                4827550000000,
+                4503775000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.590891912,
+            "completion_limits": [
+              0.560606061,
+              0.608672936
+            ],
+            "days_with_four": 18,
+            "max2": 3495,
+            "min2": 3219,
+            "occurrence": 0.447278912,
+            "occurrence_score2": 2367,
+            "pairs": 2646,
+            "predictions": 357,
+            "reversed": 970,
+            "right": 1451,
+            "score2": 3127,
+            "seen": 343,
+            "ties": 225,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.590702948
+          }
+        }
+      },
+      "low": {
+        "foF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -0.297479304,
+              "mae": [
+                0.748092198,
+                0.769807246
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                258091808153,
+                265583500000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": -0.232105141,
+              "mae": [
+                0.591003153,
+                0.633329096
+              ],
+              "n": 177,
+              "sum_absolute_billionths": [
+                104607558153,
+                112099250000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -0.231064071,
+              "mae": [
+                0.590072173,
+                0.265296053,
+                0.617060855
+              ],
+              "n": 152,
+              "sum_absolute_billionths": [
+                89690970266,
+                40325000000,
+                93793250000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.617073171,
+            "completion_limits": [
+              0.444874275,
+              0.716634429
+            ],
+            "days_with_four": 14,
+            "max2": 1482,
+            "min2": 920,
+            "occurrence": 0.377235772,
+            "occurrence_score2": 464,
+            "pairs": 615,
+            "predictions": 226,
+            "reversed": 222,
+            "right": 366,
+            "score2": 759,
+            "seen": 177,
+            "ties": 27,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.614634146
+          }
+        },
+        "hF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -6.678755362,
+              "mae": [
+                18.599498812,
+                18.777318841
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                6416827090222,
+                6478175000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": -4.300681355,
+              "mae": [
+                19.173881866,
+                19.520480226
+              ],
+              "n": 177,
+              "sum_absolute_billionths": [
+                3393777090222,
+                3455125000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -3.490891111,
+              "mae": [
+                18.643177857,
+                13.598355263,
+                19.598190789
+              ],
+              "n": 152,
+              "sum_absolute_billionths": [
+                2833763034329,
+                2066950000000,
+                2978925000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.603252033,
+            "candidate_recoveries": 49,
+            "completion_limits": [
+              0.434719536,
+              0.707446809
+            ],
+            "days_with_four": 14,
+            "max2": 1463,
+            "min2": 899,
+            "occurrence": 0.565853659,
+            "occurrence_score2": 696,
+            "pairs": 615,
+            "predictions": 226,
+            "recover": {
+              "date": "2026-02-17",
+              "guaranteed_reduction2": 20,
+              "issue": "1000",
+              "width_reduction": 0.00967118
+            },
+            "reversed": 233,
+            "right": 360,
+            "score2": 742,
+            "seen": 177,
+            "ties": 22,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.600813008
+          }
+        },
+        "hmF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -7.379741449,
+              "mae": [
+                27.696299393,
+                28.694492754
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                9555223290479,
+                9899600000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": 0.155447458,
+              "mae": [
+                20.635583562,
+                22.581214689
+              ],
+              "n": 177,
+              "sum_absolute_billionths": [
+                3652498290479,
+                3996875000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": 1.429305272,
+              "mae": [
+                19.323234533,
+                13.988486842,
+                21.805098684
+              ],
+              "n": 152,
+              "sum_absolute_billionths": [
+                2937131649059,
+                2126250000000,
+                3314375000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.669105691,
+            "completion_limits": [
+              0.47098646,
+              0.753384913
+            ],
+            "days_with_four": 14,
+            "max2": 1558,
+            "min2": 974,
+            "occurrence": 0.475609756,
+            "occurrence_score2": 585,
+            "pairs": 615,
+            "predictions": 226,
+            "reversed": 185,
+            "right": 393,
+            "score2": 823,
+            "seen": 177,
+            "ties": 37,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.668292683
+          }
+        }
+      },
+      "ninety_minutes": {
+        "accuracy": 0.565315315,
+        "completion_limits": [
+          0.366817156,
+          0.725733634
+        ],
+        "eligible_days": 14,
+        "max2": 643,
+        "min2": 325,
+        "pairs": 222,
+        "passes": true,
+        "predictions": 140,
+        "reversed": 96,
+        "right": 125,
+        "score2": 251,
+        "seen": 100,
+        "ties": 1,
+        "total_pairs": 443
+      },
+      "passes": false,
+      "remove_dates": {
+        "1": {
+          "max": 0.62037037,
+          "min": 0.585635359,
+          "worst": [
+            "2026-02-22"
+          ]
+        },
+        "2": {
+          "max": 0.63599182,
+          "min": 0.55888651,
+          "worst": [
+            "2026-02-21",
+            "2026-02-22"
+          ]
+        }
+      },
+      "rivals": {
+        "height_beats_clock": false,
+        "height_beats_occurrence": true
+      },
+      "rotations": {
+        "common_support": [
+          {
+            "offset": 1,
+            "pairs": 246,
+            "shifted": 0.459349593,
+            "true": 0.577235772
+          },
+          {
+            "offset": 2,
+            "pairs": 196,
+            "shifted": 0.451530612,
+            "true": 0.599489796
+          },
+          {
+            "offset": 3,
+            "pairs": 155,
+            "shifted": 0.548387097,
+            "true": 0.622580645
+          },
+          {
+            "offset": 4,
+            "pairs": 112,
+            "shifted": 0.535714286,
+            "true": 0.638392857
+          },
+          {
+            "offset": 5,
+            "pairs": 91,
+            "shifted": 0.527472527,
+            "true": 0.604395604
+          },
+          {
+            "offset": 6,
+            "pairs": 113,
+            "shifted": 0.407079646,
+            "true": 0.743362832
+          },
+          {
+            "offset": 7,
+            "pairs": 103,
+            "shifted": 0.466019417,
+            "true": 0.631067961
+          },
+          {
+            "offset": 8,
+            "pairs": 141,
+            "shifted": 0.475177305,
+            "true": 0.606382979
+          },
+          {
+            "offset": 9,
+            "pairs": 192,
+            "shifted": 0.4140625,
+            "true": 0.611979167
+          },
+          {
+            "offset": 10,
+            "pairs": 284,
+            "shifted": 0.440140845,
+            "true": 0.572183099
+          },
+          {
+            "offset": 11,
+            "pairs": 212,
+            "shifted": 0.485849057,
+            "true": 0.575471698
+          },
+          {
+            "offset": 12,
+            "pairs": 182,
+            "shifted": 0.489010989,
+            "true": 0.565934066
+          },
+          {
+            "offset": 13,
+            "pairs": 137,
+            "shifted": 0.434306569,
+            "true": 0.591240876
+          },
+          {
+            "offset": 14,
+            "pairs": 101,
+            "shifted": 0.376237624,
+            "true": 0.589108911
+          },
+          {
+            "offset": 15,
+            "pairs": 81,
+            "shifted": 0.512345679,
+            "true": 0.62345679
+          },
+          {
+            "offset": 16,
+            "pairs": 94,
+            "shifted": 0.521276596,
+            "true": 0.664893617
+          },
+          {
+            "offset": 17,
+            "pairs": 85,
+            "shifted": 0.441176471,
+            "true": 0.676470588
+          },
+          {
+            "offset": 18,
+            "pairs": 163,
+            "shifted": 0.503067485,
+            "true": 0.634969325
+          },
+          {
+            "offset": 19,
+            "pairs": 233,
+            "shifted": 0.611587983,
+            "true": 0.594420601
+          }
+        ],
+        "eligible": 15,
+        "strict_wins": 14
+      },
+      "timing": {
+        "centre": 18,
+        "clock": 42,
+        "issued": 210,
+        "oracle_fixed": 35,
+        "paired": 80,
+        "passes": false,
+        "peak": 40,
+        "scheduled": 420
+      }
+    },
+    "MHJ45": {
+      "confidence": [
+        {
+          "minimum": 0,
+          "order": {
+            "accuracy": 0.570354458,
+            "completion_limits": [
+              0.536266925,
+              0.595261122
+            ],
+            "days_with_four": 15,
+            "max2": 1231,
+            "min2": 1109,
+            "occurrence": 0.580021482,
+            "occurrence_score2": 1080,
+            "pairs": 931,
+            "predictions": 226,
+            "reversed": 384,
+            "right": 515,
+            "score2": 1062,
+            "seen": 215,
+            "ties": 32,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.568743287
+          }
+        },
+        {
+          "minimum": 80,
+          "order": {
+            "accuracy": 0.507352941,
+            "completion_limits": [
+              0.082688588,
+              0.916344294
+            ],
+            "days_with_four": 7,
+            "max2": 1895,
+            "min2": 171,
+            "occurrence": 0.588235294,
+            "occurrence_score2": 80,
+            "pairs": 68,
+            "predictions": 226,
+            "reversed": 29,
+            "right": 30,
+            "score2": 69,
+            "seen": 58,
+            "ties": 9,
+            "times_with_pairs": 17,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.470588235
+          }
+        }
+      ],
+      "halves": [
+        {
+          "accuracy": 0.678571429,
+          "completion_limits": [
+            0.511392405,
+            0.769620253
+          ],
+          "days_with_four": 9,
+          "max2": 608,
+          "min2": 404,
+          "occurrence": 0.62593985,
+          "occurrence_score2": 333,
+          "pairs": 266,
+          "predictions": 145,
+          "reversed": 79,
+          "right": 174,
+          "score2": 361,
+          "seen": 121,
+          "ties": 13,
+          "times_with_pairs": 23,
+          "total_pairs": 395,
+          "unclipped_accuracy": 0.669172932
+        },
+        {
+          "accuracy": 0.475308642,
+          "completion_limits": [
+            0.345528455,
+            0.605691057
+          ],
+          "days_with_four": 6,
+          "max2": 149,
+          "min2": 85,
+          "occurrence": 0.592592593,
+          "occurrence_score2": 96,
+          "pairs": 81,
+          "predictions": 81,
+          "reversed": 41,
+          "right": 37,
+          "score2": 77,
+          "seen": 65,
+          "ties": 3,
+          "times_with_pairs": 18,
+          "total_pairs": 123,
+          "unclipped_accuracy": 0.481481481
+        }
+      ],
+      "high": {
+        "foF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -0.067802651,
+              "mae": [
+                0.796205923,
+                0.81003133
+              ],
+              "n": 391,
+              "sum_absolute_billionths": [
+                311316515737,
+                316722250000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": -0.139702425,
+              "mae": [
+                0.766994249,
+                0.782663043
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                264613015737,
+                270018750000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -0.135499327,
+              "mae": [
+                0.761606437,
+                0.370781899,
+                0.778756677
+              ],
+              "n": 337,
+              "sum_absolute_billionths": [
+                256661369148,
+                124953500000,
+                262441000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.604958986,
+            "completion_limits": [
+              0.576628352,
+              0.621212121
+            ],
+            "days_with_four": 18,
+            "max2": 3567,
+            "min2": 3311,
+            "occurrence": 0.371737509,
+            "occurrence_score2": 1994,
+            "pairs": 2682,
+            "predictions": 357,
+            "reversed": 1028,
+            "right": 1591,
+            "score2": 3245,
+            "seen": 345,
+            "ties": 63,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.604958986
+          }
+        },
+        "hF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -7.659645859,
+              "mae": [
+                13.468039586,
+                14.038299233
+              ],
+              "n": 391,
+              "sum_absolute_billionths": [
+                5266003477999,
+                5488975000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": -7.455352263,
+              "mae": [
+                13.749502835,
+                14.395797101
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                4743578477999,
+                4966550000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -7.525056597,
+              "mae": [
+                13.76203886,
+                7.557418398,
+                14.4134273
+              ],
+              "n": 337,
+              "sum_absolute_billionths": [
+                4637807095956,
+                2546850000000,
+                4857325000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.568978374,
+            "completion_limits": [
+              0.544061303,
+              0.589690003
+            ],
+            "days_with_four": 18,
+            "max2": 3386,
+            "min2": 3124,
+            "occurrence": 0.547352722,
+            "occurrence_score2": 2936,
+            "pairs": 2682,
+            "predictions": 357,
+            "reversed": 1128,
+            "right": 1498,
+            "score2": 3052,
+            "seen": 345,
+            "ties": 56,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.568978374
+          }
+        },
+        "hmF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": 2.057215581,
+              "mae": [
+                14.076126598,
+                14.045012788
+              ],
+              "n": 391,
+              "sum_absolute_billionths": [
+                5503765499965,
+                5491600000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 451,
+            "paired": {
+              "bias": 2.672090702,
+              "mae": [
+                14.518160869,
+                14.482898551
+              ],
+              "n": 345,
+              "sum_absolute_billionths": [
+                5008765499965,
+                4996600000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": 2.732664399,
+              "mae": [
+                14.709878011,
+                13.259198813,
+                14.6115727
+              ],
+              "n": 337,
+              "sum_absolute_billionths": [
+                4957228889636,
+                4468350000000,
+                4924100000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.619873229,
+            "completion_limits": [
+              0.591954023,
+              0.636537792
+            ],
+            "days_with_four": 18,
+            "max2": 3655,
+            "min2": 3399,
+            "occurrence": 0.446122297,
+            "occurrence_score2": 2393,
+            "pairs": 2682,
+            "predictions": 357,
+            "reversed": 918,
+            "right": 1561,
+            "score2": 3325,
+            "seen": 345,
+            "ties": 203,
+            "times_with_pairs": 21,
+            "total_pairs": 2871,
+            "unclipped_accuracy": 0.619873229
+          }
+        }
+      },
+      "low": {
+        "foF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -0.300823139,
+              "mae": [
+                0.872174038,
+                0.875497312
+              ],
+              "n": 372,
+              "sum_absolute_billionths": [
+                324448742157,
+                325685000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": -0.261827729,
+              "mae": [
+                0.761241893,
+                0.767888441
+              ],
+              "n": 186,
+              "sum_absolute_billionths": [
+                141590992157,
+                142827250000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -0.258059884,
+              "mae": [
+                0.745302435,
+                0.352177019,
+                0.761720497
+              ],
+              "n": 161,
+              "sum_absolute_billionths": [
+                119993691983,
+                56700500000,
+                122637000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.596938776,
+            "completion_limits": [
+              0.457446809,
+              0.696324952
+            ],
+            "days_with_four": 15,
+            "max2": 1440,
+            "min2": 946,
+            "occurrence": 0.428571429,
+            "occurrence_score2": 588,
+            "pairs": 686,
+            "predictions": 226,
+            "reversed": 262,
+            "right": 395,
+            "score2": 819,
+            "seen": 186,
+            "ties": 29,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.597667638
+          }
+        },
+        "hF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -8.522222296,
+              "mae": [
+                22.288581278,
+                22.294018817
+              ],
+              "n": 372,
+              "sum_absolute_billionths": [
+                8291352235449,
+                8293375000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": -3.958154269,
+              "mae": [
+                22.516141051,
+                22.527016129
+              ],
+              "n": 186,
+              "sum_absolute_billionths": [
+                4188002235449,
+                4190025000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -4.744405867,
+              "mae": [
+                22.7032422,
+                17.840062112,
+                22.411645963
+              ],
+              "n": 161,
+              "sum_absolute_billionths": [
+                3655221994253,
+                2872250000000,
+                3608275000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.56851312,
+            "candidate_recoveries": 40,
+            "completion_limits": [
+              0.440522244,
+              0.674564797
+            ],
+            "days_with_four": 15,
+            "max2": 1395,
+            "min2": 911,
+            "occurrence": 0.601311953,
+            "occurrence_score2": 825,
+            "pairs": 686,
+            "predictions": 226,
+            "recover": {
+              "date": "2026-02-21",
+              "guaranteed_reduction2": 20,
+              "issue": "0730",
+              "width_reduction": 0.00967118
+            },
+            "reversed": 283,
+            "right": 377,
+            "score2": 780,
+            "seen": 186,
+            "ties": 26,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.566326531
+          }
+        },
+        "hmF2": {
+          "amplitude": {
+            "clock_fallback": {
+              "bias": -12.881556251,
+              "mae": [
+                30.479036715,
+                30.470833333
+              ],
+              "n": 372,
+              "sum_absolute_billionths": [
+                11338201657817,
+                11335150000000
+              ]
+            },
+            "minimum_nominal_lead_seconds": 452,
+            "paired": {
+              "bias": -5.950478094,
+              "mae": [
+                26.279847623,
+                26.26344086
+              ],
+              "n": 186,
+              "sum_absolute_billionths": [
+                4888051657817,
+                4885000000000
+              ]
+            },
+            "past_target_subset": {
+              "bias": -6.978617761,
+              "mae": [
+                26.538617644,
+                17.950310559,
+                26.595496894
+              ],
+              "n": 161,
+              "sum_absolute_billionths": [
+                4272717440687,
+                2890000000000,
+                4281875000000
+              ]
+            }
+          },
+          "order": {
+            "accuracy": 0.612244898,
+            "completion_limits": [
+              0.467601547,
+              0.71131528
+            ],
+            "days_with_four": 15,
+            "max2": 1471,
+            "min2": 967,
+            "occurrence": 0.515306122,
+            "occurrence_score2": 707,
+            "pairs": 686,
+            "predictions": 226,
+            "reversed": 244,
+            "right": 398,
+            "score2": 840,
+            "seen": 186,
+            "ties": 44,
+            "times_with_pairs": 23,
+            "total_pairs": 1034,
+            "unclipped_accuracy": 0.610058309
+          }
+        }
+      },
+      "ninety_minutes": {
+        "accuracy": 0.609625668,
+        "completion_limits": [
+          0.349887133,
+          0.778781038
+        ],
+        "eligible_days": 14,
+        "max2": 690,
+        "min2": 310,
+        "pairs": 187,
+        "passes": true,
+        "predictions": 140,
+        "reversed": 73,
+        "right": 114,
+        "score2": 228,
+        "seen": 92,
+        "ties": 0,
+        "total_pairs": 443
+      },
+      "passes": false,
+      "remove_dates": {
+        "1": {
+          "max": 0.595198675,
+          "min": 0.541946309,
+          "worst": [
+            "2026-02-22"
+          ]
+        },
+        "2": {
+          "max": 0.617260788,
+          "min": 0.519662921,
+          "worst": [
+            "2026-02-21",
+            "2026-02-22"
+          ]
+        }
+      },
+      "rivals": {
+        "height_beats_clock": false,
+        "height_beats_occurrence": false
+      },
+      "rotations": {
+        "common_support": [
+          {
+            "offset": 1,
+            "pairs": 269,
+            "shifted": 0.49070632,
+            "true": 0.594795539
+          },
+          {
+            "offset": 2,
+            "pairs": 173,
+            "shifted": 0.404624277,
+            "true": 0.586705202
+          },
+          {
+            "offset": 3,
+            "pairs": 108,
+            "shifted": 0.527777778,
+            "true": 0.560185185
+          },
+          {
+            "offset": 4,
+            "pairs": 102,
+            "shifted": 0.544117647,
+            "true": 0.56372549
+          },
+          {
+            "offset": 5,
+            "pairs": 100,
+            "shifted": 0.535,
+            "true": 0.46
+          },
+          {
+            "offset": 6,
+            "pairs": 144,
+            "shifted": 0.493055556,
+            "true": 0.555555556
+          },
+          {
+            "offset": 7,
+            "pairs": 144,
+            "shifted": 0.552083333,
+            "true": 0.527777778
+          },
+          {
+            "offset": 8,
+            "pairs": 172,
+            "shifted": 0.462209302,
+            "true": 0.584302326
+          },
+          {
+            "offset": 9,
+            "pairs": 200,
+            "shifted": 0.4775,
+            "true": 0.5675
+          },
+          {
+            "offset": 10,
+            "pairs": 268,
+            "shifted": 0.516791045,
+            "true": 0.524253731
+          },
+          {
+            "offset": 11,
+            "pairs": 182,
+            "shifted": 0.425824176,
+            "true": 0.535714286
+          },
+          {
+            "offset": 12,
+            "pairs": 168,
+            "shifted": 0.526785714,
+            "true": 0.556547619
+          },
+          {
+            "offset": 13,
+            "pairs": 147,
+            "shifted": 0.472789116,
+            "true": 0.496598639
+          },
+          {
+            "offset": 14,
+            "pairs": 140,
+            "shifted": 0.425,
+            "true": 0.535714286
+          },
+          {
+            "offset": 15,
+            "pairs": 107,
+            "shifted": 0.630841121,
+            "true": 0.495327103
+          },
+          {
+            "offset": 16,
+            "pairs": 124,
+            "shifted": 0.463709677,
+            "true": 0.584677419
+          },
+          {
+            "offset": 17,
+            "pairs": 109,
+            "shifted": 0.376146789,
+            "true": 0.591743119
+          },
+          {
+            "offset": 18,
+            "pairs": 169,
+            "shifted": 0.437869822,
+            "true": 0.609467456
+          },
+          {
+            "offset": 19,
+            "pairs": 243,
+            "shifted": 0.475308642,
+            "true": 0.631687243
+          }
+        ],
+        "eligible": 19,
+        "strict_wins": 16
+      },
+      "timing": {
+        "centre": 23,
+        "clock": 33,
+        "issued": 210,
+        "oracle_fixed": 44,
+        "paired": 99,
+        "passes": false,
+        "peak": 39,
+        "scheduled": 420
+      }
+    }
+  },
+  "schema": "closure-ion-scores/1",
+  "target_qc": {
+    "physical": 6972,
+    "repeated": 6,
+    "rows": 7364
+  }
+}

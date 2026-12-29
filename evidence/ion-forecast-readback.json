@@ -1,0 +1,22 @@
+{
+  "absent_from_tag": [
+    "evidence/ion-scores.json"
+  ],
+  "commit": "5b98b6f95c1eb8a12f0b186504d01ba86b13e35e",
+  "fetched_sha256": {
+    "evidence/ion-forecast.json": "9cdd45f9a252c07dfd29bc4047aea9ace5c31746cf83f16655e250172cfa23a6",
+    "evidence/ion-forecast.sha256": "3520ae70ed62237c357ace5da952fee45fc78392fae45de710bb6a3c5ed924f0",
+    "evidence/ion-issued.csv": "8f510e25659288f43756174f71f4df0d686723bb674a9eedc9d6ed657c7409d9",
+    "evidence/ion-method-readback.json": "efcc2a7d1d44f7106d6b177a25a17bdd74a48aaf572576337778109532b80023",
+    "evidence/ion-method.json": "1ba38d7769ecf63f86ec10e5ba440aa4ab8fcb67bc96f96e21cfa915c165cf3c",
+    "evidence/ion-method.sha256": "a77a2af9bb768ffa612333a38bb2d6006d33c795bc017b943cdd6f73b7423e4a"
+  },
+  "held_source_present": true,
+  "held_target_present": false,
+  "registered_input_count": 9,
+  "scope": "Verified GitHub tag, tree, registered file identities, public receipt bytes and local stage. This local observation does not prove custody.",
+  "tag": "predictions-012",
+  "tag_object": "7b876d3c432a99a705496fe0caa08e49997c7642",
+  "tree": "70fcef345573f02b8cc5c64b641251418ed9bcff",
+  "verified_utc": "2026-12-29T14:23:28.399683+00:00"
+}
