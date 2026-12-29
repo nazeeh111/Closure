@@ -57,6 +57,15 @@ The [model](gain.md) multiplies two components by a gain that rises and falls as
 
 [Compare all 159 records](echo-results.md) and [open the height measurements](../evidence/echo-heights.csv). On the 14:20 row, compare the first two height estimates with the independent reading at 14:20:05. A predicted virtual reflection height can differ from the height of peak electron density.
 
+## Test a wider family of gains
+
+```sh
+closure echo-envelope "$RX" --allowance 0.05 --out correlations.json
+python -m experiments.image_leakage
+```
+
+The first command refits all ten strong pairs from the WAV and tests a shared real gain on a table of complex correlations. At 5% total correlation error the measured example excludes six pairs, even with the two frequency and sweep-rate allowances. The other four are unresolved. This test uses a different quantity and different selection from `echo-gain`. The second command demonstrates how real-voltage mixing can exceed that budget in a noiseless example. [Check the assumptions](envelope.md) before comparing radios.
+
 ## Try to break it
 
 1. Copy `early.json` and change one number. With the original receipt the command must refuse the file. Even with a replacement receipt the recomputation must still agree with the prediction.

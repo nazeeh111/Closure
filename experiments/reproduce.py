@@ -20,6 +20,8 @@ from . import (
     echo_duration,
     echo_export,
     echo_verify,
+    envelope_check,
+    envelope_study,
     external,
     fieldcheck,
     flash_check,
@@ -33,6 +35,7 @@ from . import (
     launches,
     matching,
     oregon,
+    phase_selection,
     polarimeter,
     power,
     powerpair,
@@ -214,6 +217,20 @@ def replay(args):
         check("gain-audit", gain_exact.verify_archive())
         for stage in ("forecast", "early", "score"):
             echo_export.export(stage, check=True)
+    if args.part in ("all", "envelope"):
+        from . import echo_files
+
+        if args.part != "all":
+            echo_files.prepare(
+                ["reference", echo_files.SOURCE, *echo_files.RESERVED],
+                offline=args.offline,
+                gh=args.gh,
+            )
+        check("phase-selection", phase_selection.study())
+        check("envelope-controls", envelope_study.controls())
+        check("envelope-filter", envelope_study.controls(cascade=True))
+        check("envelope", envelope_study.study())
+        check("envelope-audit", envelope_check.audit())
     if args.part in ("all", "circles"):
         check("circles", circles.study())
         check("circle-check", ring_check.validate())
@@ -276,6 +293,7 @@ if __name__ == "__main__":
             "tokyo",
             "flash",
             "echo",
+            "envelope",
             "circles",
             "gaps",
         ],

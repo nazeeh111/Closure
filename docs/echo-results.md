@@ -82,6 +82,10 @@ The two AB5YO mean angles are just **0.56° apart**. The [held phase records](..
 
 We asked whether two components multiplied by a nonnegative sinusoidal gain could explain all four fitted lines. At 5% relative error in the complex vector, **208 of 576** selected sweeps admit that explanation. The other **368** exclude it under this model. [The derivation and an integer check](gain.md) give both a concrete fit and a lower limit on error. A fixed gain alone fits seven. The sweeps are clustered in 75 recordings over one day. No sweep count here is a count of independent atmospheric events.
 
+Two further checks matter for interpretation. [Direct fits to the original samples](phase-selection.md) preserved all 75 file signs. Even if every missing sign favored the opposite conclusion, the two 40 m schedules from AB5YO and N6RFM would still differ by at least 29.77 percentage points in their negative fractions. At 1% assumed error in each fitted coefficient the lower difference is 9.78 points. At 3% it can disappear.
+
+A [broader gain test](envelope.md) uses twelve measured correlations. Two complex components with an arbitrary shared real gain still require over 5% relative correlation error on 99 of 576 sweeps after allowing movement in frequency and sweep rate. This is a different error metric. The [real-voltage counterexample](envelope.md#a-counterexample-on-real-voltage) illustrates why the budget must include the negative-frequency image. The archive does not establish that budget.
+
 The next useful check is to split the same antenna feed into two receivers, swap their gain settings midway, and retain synchronized voltage samples and an independent reference. If the phase follows the gain setting, a propagation-only account loses support. If it follows the shared input, distinguish a transmitter effect from a propagation effect with a local reference. Use receive-only equipment and a qualified installation. The archive cannot perform this intervention.
 
 ## Check it yourself

@@ -1,0 +1,1562 @@
+{
+  "extremes": "negative files over the full schedule if every missing or ambiguous file may receive either sign",
+  "scope": "after reveal, retaining the original strong-pair cutoff and minimum four sweeps",
+  "sensitivity": {
+    "both-1": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.466771324,
+          0.897435897
+        ],
+        "1": [
+          0.138670853,
+          1.0
+        ],
+        "3": [
+          -0.734693878,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 48,
+          "angle_rad": -0.498799278,
+          "concentration": 0.936859615,
+          "negative": 48,
+          "negative_extremes": {
+            "0": [
+              48,
+              49
+            ],
+            "1": [
+              47,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 441,
+          "unchanged_removing_one": 48,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              6,
+              6
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 27,
+          "angle_rad": -0.563937226,
+          "concentration": 0.951117062,
+          "negative": 26,
+          "negative_extremes": {
+            "0": [
+              26,
+              38
+            ],
+            "1": [
+              26,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 212,
+          "unchanged_removing_one": 26,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              3,
+              3
+            ],
+            "17": [
+              2,
+              2
+            ],
+            "18": [
+              5,
+              5
+            ],
+            "19": [
+              4,
+              4
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 11,
+          "angle_rad": -1.182271367,
+          "concentration": 0.769297664,
+          "negative": 11,
+          "negative_extremes": {
+            "0": [
+              11,
+              32
+            ],
+            "1": [
+              9,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 70,
+          "unchanged_removing_one": 11,
+          "utc_hours": {
+            "14": [
+              3,
+              3
+            ],
+            "15": [
+              2,
+              2
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "18": [
+              3,
+              3
+            ],
+            "19": [
+              1,
+              1
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 23,
+          "angle_rad": 0.220569648,
+          "concentration": 0.808824605,
+          "negative": 4,
+          "negative_extremes": {
+            "0": [
+              4,
+              20
+            ],
+            "1": [
+              0,
+              32
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 153,
+          "unchanged_removing_one": 17,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              1,
+              2
+            ],
+            "16": [
+              0,
+              3
+            ],
+            "17": [
+              1,
+              4
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              5
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "both-2": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.369440084,
+          0.923076923
+        ],
+        "1": [
+          0.11826269,
+          1.0
+        ],
+        "3": [
+          -0.734693878,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 47,
+          "angle_rad": -0.497850058,
+          "concentration": 0.942522346,
+          "negative": 47,
+          "negative_extremes": {
+            "0": [
+              47,
+              49
+            ],
+            "1": [
+              46,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 422,
+          "unchanged_removing_one": 47,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              5,
+              5
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 23,
+          "angle_rad": -0.540886455,
+          "concentration": 0.946734009,
+          "negative": 22,
+          "negative_extremes": {
+            "0": [
+              22,
+              38
+            ],
+            "1": [
+              22,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 163,
+          "unchanged_removing_one": 22,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              3,
+              3
+            ],
+            "18": [
+              5,
+              5
+            ],
+            "19": [
+              3,
+              3
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 1,
+          "angle_rad": -0.815750861,
+          "concentration": 0.97240025,
+          "negative": 1,
+          "negative_extremes": {
+            "0": [
+              1,
+              32
+            ],
+            "1": [
+              1,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 7,
+          "unchanged_removing_one": 1,
+          "utc_hours": {
+            "14": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 19,
+          "angle_rad": 0.221924119,
+          "concentration": 0.828052951,
+          "negative": 3,
+          "negative_extremes": {
+            "0": [
+              3,
+              23
+            ],
+            "1": [
+              0,
+              32
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 116,
+          "unchanged_removing_one": 13,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              0,
+              1
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "17": [
+              1,
+              3
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              4
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "both-3": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.297749869,
+          0.974358974
+        ],
+        "1": [
+          0.097854526,
+          1.0
+        ],
+        "3": [
+          -0.709052852,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 46,
+          "angle_rad": -0.499155816,
+          "concentration": 0.944463511,
+          "negative": 46,
+          "negative_extremes": {
+            "0": [
+              46,
+              49
+            ],
+            "1": [
+              45,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 396,
+          "unchanged_removing_one": 46,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              4,
+              4
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 13,
+          "angle_rad": -0.508931527,
+          "concentration": 0.92564728,
+          "negative": 12,
+          "negative_extremes": {
+            "0": [
+              12,
+              38
+            ],
+            "1": [
+              12,
+              39
+            ],
+            "3": [
+              1,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 92,
+          "unchanged_removing_one": 12,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              2,
+              2
+            ],
+            "18": [
+              4,
+              4
+            ],
+            "19": [
+              1,
+              1
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 1,
+          "angle_rad": -0.91602785,
+          "concentration": 0.979535835,
+          "negative": 1,
+          "negative_extremes": {
+            "0": [
+              1,
+              32
+            ],
+            "1": [
+              1,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 5,
+          "unchanged_removing_one": 1,
+          "utc_hours": {
+            "14": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 15,
+          "angle_rad": 0.219906752,
+          "concentration": 0.836126865,
+          "negative": 1,
+          "negative_extremes": {
+            "0": [
+              1,
+              25
+            ],
+            "1": [
+              0,
+              32
+            ],
+            "3": [
+              0,
+              38
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 83,
+          "unchanged_removing_one": 10,
+          "utc_hours": {
+            "14": [
+              0,
+              3
+            ],
+            "16": [
+              0,
+              2
+            ],
+            "17": [
+              0,
+              2
+            ],
+            "18": [
+              1,
+              4
+            ],
+            "19": [
+              0,
+              3
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "both-5": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          -0.014652015,
+          0.948717949
+        ],
+        "1": [
+          -0.086342229,
+          1.0
+        ],
+        "3": [
+          -0.668236525,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 42,
+          "angle_rad": -0.47667629,
+          "concentration": 0.9445424,
+          "negative": 42,
+          "negative_extremes": {
+            "0": [
+              42,
+              49
+            ],
+            "1": [
+              41,
+              49
+            ],
+            "3": [
+              15,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 294,
+          "unchanged_removing_one": 42,
+          "utc_hours": {
+            "14": [
+              6,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              5,
+              5
+            ],
+            "17": [
+              4,
+              4
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              10,
+              10
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 4,
+          "angle_rad": -0.289955141,
+          "concentration": 0.956893347,
+          "negative": 3,
+          "negative_extremes": {
+            "0": [
+              3,
+              38
+            ],
+            "1": [
+              3,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 24,
+          "unchanged_removing_one": 3,
+          "utc_hours": {
+            "14": [
+              1,
+              2
+            ],
+            "18": [
+              2,
+              2
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 0,
+          "scheduled": 32,
+          "sweeps": 0
+        },
+        "N6RFM-40m": {
+          "accepted": 7,
+          "angle_rad": 0.178556457,
+          "concentration": 0.762615329,
+          "negative": 2,
+          "negative_extremes": {
+            "0": [
+              2,
+              34
+            ],
+            "1": [
+              0,
+              36
+            ],
+            "3": [
+              0,
+              38
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 39,
+          "unchanged_removing_one": 5,
+          "utc_hours": {
+            "14": [
+              0,
+              1
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "18": [
+              1,
+              3
+            ],
+            "19": [
+              0,
+              2
+            ]
+          }
+        }
+      }
+    },
+    "upper-1": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.466771324,
+          0.897435897
+        ],
+        "1": [
+          0.113029827,
+          1.0
+        ],
+        "3": [
+          -0.734693878,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 48,
+          "angle_rad": -0.498248815,
+          "concentration": 0.937240039,
+          "negative": 48,
+          "negative_extremes": {
+            "0": [
+              48,
+              49
+            ],
+            "1": [
+              47,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 449,
+          "unchanged_removing_one": 48,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              6,
+              6
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 29,
+          "angle_rad": -0.570365991,
+          "concentration": 0.953537363,
+          "negative": 28,
+          "negative_extremes": {
+            "0": [
+              28,
+              38
+            ],
+            "1": [
+              28,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 230,
+          "unchanged_removing_one": 28,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              3,
+              3
+            ],
+            "17": [
+              3,
+              3
+            ],
+            "18": [
+              5,
+              5
+            ],
+            "19": [
+              5,
+              5
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 11,
+          "angle_rad": -1.182334305,
+          "concentration": 0.776852033,
+          "negative": 11,
+          "negative_extremes": {
+            "0": [
+              11,
+              32
+            ],
+            "1": [
+              9,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 72,
+          "unchanged_removing_one": 11,
+          "utc_hours": {
+            "14": [
+              3,
+              3
+            ],
+            "15": [
+              2,
+              2
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "18": [
+              3,
+              3
+            ],
+            "19": [
+              1,
+              1
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 23,
+          "angle_rad": 0.217898408,
+          "concentration": 0.815240147,
+          "negative": 4,
+          "negative_extremes": {
+            "0": [
+              4,
+              20
+            ],
+            "1": [
+              0,
+              33
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 164,
+          "unchanged_removing_one": 17,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              1,
+              2
+            ],
+            "16": [
+              0,
+              3
+            ],
+            "17": [
+              1,
+              4
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              5
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "upper-2": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.49241235,
+          0.923076923
+        ],
+        "1": [
+          0.164311879,
+          1.0
+        ],
+        "3": [
+          -0.734693878,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 48,
+          "angle_rad": -0.499454273,
+          "concentration": 0.939659484,
+          "negative": 48,
+          "negative_extremes": {
+            "0": [
+              48,
+              49
+            ],
+            "1": [
+              47,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 443,
+          "unchanged_removing_one": 48,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              6,
+              6
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 28,
+          "angle_rad": -0.550413396,
+          "concentration": 0.956265713,
+          "negative": 27,
+          "negative_extremes": {
+            "0": [
+              27,
+              38
+            ],
+            "1": [
+              27,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 218,
+          "unchanged_removing_one": 27,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              3,
+              3
+            ],
+            "17": [
+              3,
+              3
+            ],
+            "18": [
+              5,
+              5
+            ],
+            "19": [
+              4,
+              4
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 1,
+          "angle_rad": -0.815750861,
+          "concentration": 0.97240025,
+          "negative": 1,
+          "negative_extremes": {
+            "0": [
+              1,
+              32
+            ],
+            "1": [
+              1,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 7,
+          "unchanged_removing_one": 1,
+          "utc_hours": {
+            "14": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 23,
+          "angle_rad": 0.23229521,
+          "concentration": 0.846739531,
+          "negative": 3,
+          "negative_extremes": {
+            "0": [
+              3,
+              19
+            ],
+            "1": [
+              0,
+              31
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 153,
+          "unchanged_removing_one": 16,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              0,
+              2
+            ],
+            "16": [
+              0,
+              3
+            ],
+            "17": [
+              1,
+              4
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              5
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "upper-3": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.466771324,
+          0.897435897
+        ],
+        "1": [
+          0.21559393,
+          1.0
+        ],
+        "3": [
+          -0.734693878,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 48,
+          "angle_rad": -0.500147714,
+          "concentration": 0.94256039,
+          "negative": 48,
+          "negative_extremes": {
+            "0": [
+              48,
+              49
+            ],
+            "1": [
+              47,
+              49
+            ],
+            "3": [
+              13,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 432,
+          "unchanged_removing_one": 48,
+          "utc_hours": {
+            "14": [
+              7,
+              7
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              6,
+              6
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 20,
+          "angle_rad": -0.516936899,
+          "concentration": 0.949695247,
+          "negative": 19,
+          "negative_extremes": {
+            "0": [
+              19,
+              38
+            ],
+            "1": [
+              19,
+              39
+            ],
+            "3": [
+              1,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 142,
+          "unchanged_removing_one": 19,
+          "utc_hours": {
+            "14": [
+              5,
+              6
+            ],
+            "15": [
+              4,
+              4
+            ],
+            "16": [
+              1,
+              1
+            ],
+            "17": [
+              1,
+              1
+            ],
+            "18": [
+              5,
+              5
+            ],
+            "19": [
+              3,
+              3
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 1,
+          "angle_rad": -0.91602785,
+          "concentration": 0.979535835,
+          "negative": 1,
+          "negative_extremes": {
+            "0": [
+              1,
+              32
+            ],
+            "1": [
+              1,
+              32
+            ],
+            "3": [
+              0,
+              32
+            ]
+          },
+          "scheduled": 32,
+          "sweeps": 5,
+          "unchanged_removing_one": 1,
+          "utc_hours": {
+            "14": [
+              1,
+              1
+            ]
+          }
+        },
+        "N6RFM-40m": {
+          "accepted": 23,
+          "angle_rad": 0.212040156,
+          "concentration": 0.862860145,
+          "negative": 4,
+          "negative_extremes": {
+            "0": [
+              4,
+              20
+            ],
+            "1": [
+              0,
+              29
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 143,
+          "unchanged_removing_one": 16,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              1,
+              2
+            ],
+            "16": [
+              0,
+              3
+            ],
+            "17": [
+              1,
+              4
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              5
+            ],
+            "20": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "upper-5": {
+      "AB5YO_minus_N6RFM_40m": {
+        "0": [
+          0.292517007,
+          0.897435897
+        ],
+        "1": [
+          0.143903715,
+          1.0
+        ],
+        "3": [
+          -0.668236525,
+          1.0
+        ]
+      },
+      "groups": {
+        "AB5YO-40m": {
+          "accepted": 47,
+          "angle_rad": -0.48372013,
+          "concentration": 0.952835743,
+          "negative": 47,
+          "negative_extremes": {
+            "0": [
+              47,
+              49
+            ],
+            "1": [
+              46,
+              49
+            ],
+            "3": [
+              15,
+              49
+            ]
+          },
+          "scheduled": 49,
+          "sweeps": 371,
+          "unchanged_removing_one": 47,
+          "utc_hours": {
+            "14": [
+              6,
+              6
+            ],
+            "15": [
+              6,
+              6
+            ],
+            "16": [
+              6,
+              6
+            ],
+            "17": [
+              6,
+              6
+            ],
+            "18": [
+              10,
+              10
+            ],
+            "19": [
+              12,
+              12
+            ],
+            "20": [
+              1,
+              1
+            ]
+          }
+        },
+        "AB5YO-60m": {
+          "accepted": 5,
+          "angle_rad": -0.329662537,
+          "concentration": 0.961480866,
+          "negative": 4,
+          "negative_extremes": {
+            "0": [
+              4,
+              38
+            ],
+            "1": [
+              4,
+              39
+            ],
+            "3": [
+              0,
+              39
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 30,
+          "unchanged_removing_one": 4,
+          "utc_hours": {
+            "14": [
+              1,
+              2
+            ],
+            "18": [
+              3,
+              3
+            ]
+          }
+        },
+        "N5DUP-40m": {
+          "accepted": 0,
+          "scheduled": 32,
+          "sweeps": 0
+        },
+        "N6RFM-40m": {
+          "accepted": 17,
+          "angle_rad": 0.204732251,
+          "concentration": 0.877867234,
+          "negative": 4,
+          "negative_extremes": {
+            "0": [
+              4,
+              26
+            ],
+            "1": [
+              0,
+              31
+            ],
+            "3": [
+              0,
+              38
+            ]
+          },
+          "scheduled": 39,
+          "sweeps": 100,
+          "unchanged_removing_one": 15,
+          "utc_hours": {
+            "14": [
+              0,
+              4
+            ],
+            "15": [
+              0,
+              2
+            ],
+            "16": [
+              1,
+              2
+            ],
+            "17": [
+              1,
+              3
+            ],
+            "18": [
+              2,
+              4
+            ],
+            "19": [
+              0,
+              2
+            ]
+          }
+        }
+      }
+    }
+  }
+}

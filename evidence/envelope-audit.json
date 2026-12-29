@@ -1,0 +1,47 @@
+{
+  "by_group": {
+    "AB5YO-40m": {
+      "1": 368,
+      "10": 11,
+      "3": 229,
+      "5": 95,
+      "files": 46,
+      "sweeps": 396
+    },
+    "AB5YO-60m": {
+      "1": 91,
+      "10": 0,
+      "3": 52,
+      "5": 23,
+      "files": 13,
+      "sweeps": 92
+    },
+    "N5DUP-40m": {
+      "1": 4,
+      "10": 0,
+      "3": 3,
+      "5": 1,
+      "files": 1,
+      "sweeps": 5
+    },
+    "N6RFM-40m": {
+      "1": 78,
+      "10": 6,
+      "3": 47,
+      "5": 25,
+      "files": 15,
+      "sweeps": 83
+    }
+  },
+  "measure": "necessary lower limit on relative error for the printed two-column table",
+  "nominal_verified": {
+    "1": 541,
+    "10": 17,
+    "3": 331,
+    "5": 144,
+    "files": 75,
+    "sweeps": 576
+  },
+  "offsets_verified": false,
+  "unit": 1000000
+}
