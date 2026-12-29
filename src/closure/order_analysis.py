@@ -62,6 +62,7 @@ def analyze(a, b, y):
     def weight(i, j):
         return sign(a[i], a[j]) - sign(b[i], b[j])
 
+    incident = [[0, 0] for _ in y]
     ka = kb = 0
     start = [0] * n
     replace = [[0, 0] for _ in y]
@@ -77,6 +78,8 @@ def analyze(a, b, y):
             block[rank[j]] += w
             direction = sign(rank[i], rank[j])
             actual += direction * w
+            incident[i][0] += abs(w) + direction * w
+            incident[i][1] += abs(w) - direction * w
             if i > j:
                 ka += 1 + av * direction
                 kb += 1 + bv * direction
@@ -107,6 +110,8 @@ def analyze(a, b, y):
             w = weight(i, j)
             if not w:
                 continue
+            incident[j][0] += 2 * abs(w)
+            incident[j][1] += 2 * abs(w)
             r = rank[j]
             replace[j][0] += min(pmin[r] + w, smin[r + 1] - w) - lo - abs(w)
             replace[j][1] += max(pmax[r] + w, smax[r + 1] - w) - hi + abs(w)
@@ -151,6 +156,7 @@ def analyze(a, b, y):
 
     result = {
         "observations": len(known),
+        "incident": incident,
         "eligible": n,
         "pairs": comb(len(known), 2),
         "all_pairs": comb(n, 2),

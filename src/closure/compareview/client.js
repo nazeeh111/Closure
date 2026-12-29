@@ -195,7 +195,7 @@
       receipt = options.receipt || null;
       doc = newDoc;
       report = result;
-      choice = 0;
+      choice = options.scenario ?? 0;
       mode = options.view || "overview";
       where = "all";
       filter = "";
@@ -336,7 +336,10 @@
     const stress = q.stress,
       weak = stress.rows[value(q.observed) < 0 ? 1 : 0] ?? stress.rows.find((i) => i !== null);
     const changed = stress.decision !== q.decision;
-    const warning = `<section class="panel">
+    const warning =
+      q.breakdown || (q.favorable && q.favorable.some((n) => n > 0))
+        ? sensitivity()
+        : `<section class="panel">
   <div class="heading"><h2>One unreliable reading</h2>${muted("Stress test")}</div>
   <div class="important">${q.seen ? (changed ? marked(stress.decision) : "Same conclusion") : "No measurements"}</div>
   <p class="dim">${q.scheduled ? `Allow any one measured reference to be wrong, alongside the existing gaps. The possible lead for A runs from <b>${diff(stress.limits[0])}</b> to <b>${diff(stress.limits[1])}</b>.` : "There is no supported score on this schedule."}</p>
@@ -356,6 +359,102 @@
  <p class="source">${esc(cases[active].source)} ${action("Method &amp; data credits", "guide", "plain")}</p>`;
     if (!currentGroup && q.groups.length) scope = q.groups[0].group;
     charts();
+  }
+
+  function sensitivity() {
+    const [a, b] = names(),
+      q = report,
+      c = q.breakdown;
+    if (c) {
+      const exact = c.minimum === c.sufficient;
+      const countLabel = exact ? count(c.minimum) : count(c.minimum) + "–" + count(c.sufficient);
+      const detail =
+        c.minimum === 1
+          ? "A single measured value could erase the lead."
+          : `Any ${count(c.minimum - 1)} changes leave the lead intact. ` +
+            (exact ? "One more can erase it." : `A specific set of ${count(c.sufficient)} can erase it.`);
+      return `<section class="panel">
+        <div class="heading"><h2>How fragile is the result?</h2>${muted(exact ? "Exact minimum" : "Proven range")}</div>
+        <div class="important">${countLabel} ${c.sufficient === 1 ? "reading" : "readings"}</div>
+        <p class="dim">${detail} Existing gaps can take any value. This tests the conclusion without alleging bad data.</p>
+        <div class="actionbuttons flush">${action("Inspect challenge", "challenge")}${action("One wrong reading", "one", "plain")}</div>
+      </section>`;
+    }
+    const [na, nb] = q.favorable;
+    return `<section class="panel">
+       <div class="heading"><h2>What would settle it?</h2>${muted("Best case")}</div>
+       <div class="split">${[a, b].map((v, i) => `<div>${muted("For " + v)}<div class="important">${q.favorable[i] === null ? "Unavailable" : count(q.favorable[i]) + " gaps"}</div></div>`).join("")}</div>
+       <p class="dim">Even the most favorable exact recoveries need this many readings to secure a win. Real answers may need more.</p>
+       <div class="actionbuttons flush">${action("Try recoveries", "recoveries")}${action("One wrong reading", "one", "plain")}</div>
+    </section>`;
+  }
+  function oneBad() {
+    const q = report.stress;
+    const r =
+      report.decision === "a"
+        ? q.rows[0]
+        : report.decision === "b"
+          ? q.rows[1]
+          : (q.rows[0] ?? q.rows[1]);
+    popup(
+      "One unreliable reading",
+      `<div class="lead">${marked(q.decision)}</div>
+      <p>If any one measured reference can be wrong, the possible lead of A runs from <strong>${diff(q.limits[0])}</strong> to <strong>${diff(q.limits[1])}</strong>. Each endpoint can choose a different reading.</p>
+      ${r !== null ? `<div class="buttons">${action("Challenge " + esc(tiny(doc.rows[r][1], 25)), "edit", "primary", `data-n="${r}"`)}</div>` : ""}`,
+    );
+  }
+  function challenge() {
+    const b = report.breakdown,
+      side = report.decision === "a" ? 1 : 0;
+    if (!b) return;
+    const markers = b.rows
+      .slice(0, 50)
+      .map((i) => [esc(doc.rows[i][1]), esc(doc.rows[i][0]), esc(doc.rows[i][4])]);
+    popup(
+      "Challenge the result",
+      `<p>${b.minimum === b.sufficient ? `No smaller set can erase this lead.` : `The smallest such set contains between ${count(b.minimum)} and ${count(b.sufficient)} readings.`} This construction allows ${count(b.sufficient)} measured ${b.sufficient === 1 ? "value" : "values"} to change and favors <strong>${names()[side]}</strong> on every open outcome.</p>
+      <div class="prep">${tabular(["ID", "Group", "Original"], ["", "", "num"], markers)}</div>
+      ${b.rows.length > 50 ? muted("Showing the first 50. The JSON records all row indices.") : ""}
+      <p>The scenario frees these values and finds a consistent alternative. The original measurements stay in memory for Undo.</p>
+      <div class="buttons">${action("Apply challenge", "applyChallenge", "primary")}</div>`,
+    );
+  }
+  function recoveries() {
+    const [a, b] = names();
+    const available = report.actions.filter((x) => x.type === "recover");
+    const withClock = ["offset", "drift", "noise"].some((k) => doc[k] !== "0");
+    popup(
+      "Favorable recoveries",
+      `<p>Recover the most informative missing readings first. For each trial the newly known response is exactly the favored model’s prediction. The remaining gaps can all favor its rival.</p>
+      ${[a, b]
+        .map((name, i) => {
+          const k = report.favorable[i];
+          return `<section class="clip"><h3>${name}</h3>${
+            k === null
+              ? "Even all favorable responses cannot force this win."
+              : `<p>${count(k)} reading${k === 1 ? "" : "s"} at minimum</p><p class="caption">${available
+                  .slice(0, Math.min(6, k))
+                  .map((x) => esc(tiny(doc.rows[x.row][1], 23)))
+                  .join(
+                    " · ",
+                  )}${k > 6 ? " …" : ""}</p>${withClock ? "" : `<div class="buttons">${action("Try " + count(k) + " for " + (i ? "B" : "A"), "applyRecovery", "", `data-n="${i}"`)}</div>`}`
+          }</section>`;
+        })
+        .join("")}
+      <p class="caption">This is a lower limit on the number of favorable answers. No guarantee is made that a missing reading exists or has that value. ${withClock ? "Use zero calibration and reading error for a direct trial of independent exact recoveries." : ""}</p>`,
+    );
+  }
+  function testSet(response) {
+    const copy = clone(doc);
+    const adverse = report.decision === "a" ? 2 : 1;
+    if (response == null) {
+      for (const i of report.breakdown.rows) copy.rows[i][4] = null;
+    } else {
+      const k = report.favorable[response];
+      const choices = report.actions.filter((x) => x.type === "recover").slice(0, k);
+      for (const a of choices) copy.rows[a.row][4] = copy.rows[a.row][2 + response];
+    }
+    return calculate(copy, { remember: true, scenario: response == null ? adverse : 0 });
   }
   function describe(k) {
     if (k.type === "recover") return esc(tiny(doc.rows[k.row][1], 32));
@@ -514,16 +613,26 @@
       draw += `<line class="gridline" x1="${L}" x2="${L + W}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${L - 9}" y="${Y(t) + 4}" text-anchor="end">${short(t)}</text>`;
     }
     const iso = temporal && /^\d{4}-/.test(doc.rows[indices[0]][5]);
-    const nt = w > 530 ? 6 : w > 340 ? 4 : 3;
-    for (let j = 0; j <= (plain ? 0 : nt); j++) {
-      const f = plain ? 0.5 : j / nt,
-        v = ts[0] + span * f;
-      let text;
-      if (iso) {
-        const time = new Date(v / 1000);
-        text = span < 86400e6 ? time.toISOString().slice(11, 16) : time.toISOString().slice(5, 10);
-      } else text = temporal ? short(v) : String(Math.round(v) + 1);
-      draw += `<text x="${L + f * W}" y="${h - 2}" text-anchor="${f === 0 ? "start" : f === 1 ? "end" : "middle"}">${esc(text)}</text>`;
+    // Use actual recorded times for labelled ticks. Never round several
+    // positions to the same row ID when a table is small.
+    const stepN = Math.max(1, Math.ceil((n - 1) / (w > 530 ? 6 : w > 340 ? 4 : 3)));
+    let lastX = -Infinity,
+      lastText = "";
+    for (let j = 0; j < n; j += stepN) {
+      const xpos = X(j),
+        time = ts[j];
+      const label = iso ? new Date(time / 1000).toISOString() : null;
+      let text = iso
+        ? span < 86400e6
+          ? label.slice(11, 16)
+          : label.slice(5, 10)
+        : temporal
+          ? short(time)
+          : String(j + 1);
+      if (text === lastText || xpos - lastX < (text.length + 2) * 6.5) continue;
+      draw += `<text x="${xpos}" y="${h - 2}" text-anchor="${xpos < L + 24 ? "start" : xpos > L + W - 24 ? "end" : "middle"}">${esc(text)}</text>`;
+      lastText = text;
+      lastX = xpos;
     }
     const xs = indices.map((_, j) => X(j));
     function line(seq, color, dash) {
@@ -988,6 +1097,16 @@
         return view("readings");
       case "plan":
         return view("plan");
+      case "challenge":
+        return challenge();
+      case "applyChallenge":
+        return testSet(null);
+      case "recoveries":
+        return recoveries();
+      case "applyRecovery":
+        return testSet(n);
+      case "one":
+        return oneBad();
       case "tune":
         return tune();
       case "guide":

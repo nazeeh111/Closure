@@ -6,7 +6,7 @@ from collections import defaultdict
 from decimal import Decimal
 from fractions import Fraction as F
 
-from . import affine_error, order_analysis
+from . import affine_error, measurement_budget, order_analysis
 from . import comparison_io as io
 
 
@@ -71,6 +71,7 @@ def solve(doc):
     advice = []
     changes = []
     effects = []
+    blocks = []
     examples = [[None] * len(rows) for _ in range(2)]
     for group, idx in groups.items():
         a, b, y = ([io.integer(rows[i][k], unit) for i in idx] for k in (2, 3, 4))
@@ -116,17 +117,19 @@ def solve(doc):
             limits=[ratio(v, den * divisor) for v in (lower, upper)],
         )
         effects.append(summary)
+        blocks.append((idx, a, b, y, q))
     denominator = total * divisor
     # The same single row is eligible for all its pairs, even with missing observations.
-    one_lo, one_hi = lo, hi
+    worst_left, worst_right = F(0), F(0)
     rescues = [None, None]
     for i, left, right in sorted(changes):
-        if lo + left < one_lo:
-            one_lo = lo + left
+        if left < worst_left:
+            worst_left = left
             rescues[0] = i
-        if hi + right > one_hi:
-            one_hi = hi + right
+        if right > worst_right:
+            worst_right = right
             rescues[1] = i
+    one_lo, one_hi = lo + worst_left, hi + worst_right
     advice.sort(key=lambda item: -item[0])
     action_rows = [
         {"type": name, "group": g, "row": i, "position": p, "gain": ratio(v, denominator)}
@@ -135,7 +138,11 @@ def solve(doc):
     ]
     first, second = (sa, sb) if rank else (sb, sa)
     return {
-        "schema": "closure-analysis/1",
+        "schema": "closure-analysis/2",
+        "breakdown": measurement_budget.breakdown(
+            blocks, lo, hi, rank=rank, shared=bool(offset or drift)
+        ),
+        "favorable": measurement_budget.recovery(lo, hi, advice) if not rank and total else None,
         "rows": len(rows),
         "excluded": withheld,
         "eligible": len(rows) - len(withheld),
@@ -212,6 +219,11 @@ def verify(raw, *, issued=None, expected=None, targets=None):
         if any(k is not None for k in (issued, expected, targets)):
             raise ValueError("this is an unsealed comparison")
         computed = package(packet["table"])
+    if packet["analysis"]["schema"] == "closure-analysis/1":
+        # Verify previously saved results against their original fields.
+        computed["analysis"].pop("favorable")
+        computed["analysis"].pop("breakdown")
+        computed["analysis"]["schema"] = "closure-analysis/1"
     if io.canonical(computed) != io.canonical(packet):
         raise ValueError("comparison does not reproduce")
     return computed
@@ -262,6 +274,23 @@ def readable(doc, q):
             lines.append("Either method could win if one reading is wrong.")
         else:
             lines.append("A single wrong reading could turn this into a tie.")
+        if q.get("breakdown"):
+            detail = q["breakdown"]
+            n, m = detail["minimum"], detail["sufficient"]
+            if n == m:
+                lines.append(
+                    f"The smallest challenge to this lead requires {m} reference {'changes' if m != 1 else 'change'}."
+                )
+            else:
+                lines.append(
+                    f"At least {n} reference changes are necessary. A set of {m} suffices."
+                )
+        elif q.get("favorable"):
+            for label, missing in zip((a, b), q["favorable"], strict=True):
+                if missing:
+                    lines.append(
+                        f"Even with favorable values, {label} needs at least {missing} exact gap {'recoveries' if missing != 1 else 'recovery'} for a strict win."
+                    )
         if q["actions"]:
             k = q["actions"][0]
             if k["type"] == "recover":

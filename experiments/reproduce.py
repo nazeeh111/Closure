@@ -14,6 +14,9 @@ from . import (
     clip_pair,
     clip_survey,
     compare_ion,
+    compare_lab,
+    comparison_check,
+    comparison_study,
     completions,
     context,
     contrast_check,
@@ -258,6 +261,10 @@ def replay(args):
         check("count-check", count_check.verify())
         check("time-support", time_support.study())
         check("compare-ion", compare_ion.study())
+    if args.part in ("all", "compare"):
+        compare_lab.run(check=True, page=data.ROOT / "docs/compare.html")
+        check("comparison-study", comparison_study.verify())
+        check("comparison-check", comparison_check.verify())
     if args.part in ("all", "voltage"):
         from . import echo_files
 
@@ -341,6 +348,7 @@ if __name__ == "__main__":
             "envelope",
             "voltage",
             "ion",
+            "compare",
             "circles",
             "gaps",
         ],

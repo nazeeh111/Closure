@@ -25,6 +25,14 @@ The table above is illustrative. [Use an actual storm file](../examples/compare/
 
 A group can be one receiver clock or a stratum of comparable trials. The same missing value participates in all its pairs. If two rows refer to the same physical unknown, first combine them or use a model that explicitly imposes that equality. A gap with no physically defined outcome is a hypothetical completion only.
 
+## How much could one error matter?
+
+Where a winner survives the gaps, **Inspect challenge** names a set of measured references whose replacement could erase the lead. **Apply challenge** opens them as additional unknowns and shows the rival’s most favorable case. Undo restores every original reading. The [minimum-count proof](measurement-budget.md) distinguishes a proved minimum from a range of possible costs.
+
+For an unresolved absolute-error comparison, **Try recoveries** answers the opposite question. It tests how many ideal measurements could settle the result for each rival. A tie never counts as a strict win. Use **Assumptions** to try an error allowance. A numerical calibration guarantee depends on defensible limits for the actual equipment.
+
+If Closure sees competing headers such as `group` and `block`, select the intended column. Recognized measurement unit conflicts such as milliseconds versus seconds stop an absolute comparison. This check is limited to common suffixes. Verify every transformation and quantity before interpretation.
+
 ## Use Python
 
 From an [installed checkout](reproduce.md#install) run these commands with fresh output names.
@@ -67,8 +75,9 @@ The digest is verified **before** the target file is opened. For staged verifica
 See [provider credits and terms](../NOTICE.md). The browser handles up to 100,000 rows in files up to 24 MiB and 6,000 paired rows per rank group. Very dense calibration arrangements are directed to Python. The computation grows with the number of comparisons in a group and the number of active calibration breakpoints. Avoid grouping unrelated trials just to obtain a result.
 
 ```sh
-python -m experiments.compare_lab --check --page docs/compare.html
+python -m experiments.reproduce --part compare --offline
+python -I -S experiments/comparison_check.py
 node tests/compare-numerics.mjs
 ```
 
-The first command rebuilds the four exercises and the complete offline page in memory. The second compares every result field from the two implementations on real and generated cases.
+The first command rebuilds the four exercises and the complete offline page in memory. The second uses only the standard library to check the radar and receiver thresholds. The last compares every result field from the two implementations on real and generated cases.

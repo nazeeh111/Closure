@@ -8,6 +8,16 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
+## Can the missing readings change the winner?
+
+[**Open the comparison lab**](https://nazeeh111.github.io/Closure/compare.html) or [save it offline](https://github.com/nazeeh111/Closure/raw/refs/heads/main/docs/compare.html). Open a measurement table or paste spreadsheet rows. Everything runs locally. Compare two predictions on the same possible readings. See a concrete set of values that changes the answer, check a shared drifting clock, and choose the next reading to recover.
+
+* **May 11** gives the clock correction a 7.546 second advantage on 12 measured half-hours. Press **Favor B** to see how the gaps can erase it. Even four ideal recoveries cannot settle the case for the correction. Five can.
+* **May 10** keeps the same winner across all seven gaps. Six incorrect measured references still cannot erase the advantage. Seven can.
+* [**Oregon radar**](https://nazeeh111.github.io/Closure/compare.html#oregon) has 48,399 possible comparisons. With the pair list fixed, the spectral predictor wins despite all 908 missing responses and any 13 wrong labels. Changing which pairs count can [reverse the result](docs/gaps.md). Press **Inspect challenge** to see a set of 14 that reverses it. Those changes are hypothetical.
+
+[Use your own files](docs/compare.md) · [Check the minimum counts](docs/measurement-budget.md) · [Test calibration error](docs/clock-error.md) · [Run the independent checker](experiments/comparison_check.py)
+
 ## Play the experiment
 
 1. [Find the missing time](https://nazeeh111.github.io/Closure/lab.html#hunt). Listen to a trace as changes in pitch or overlay it on four possible recordings. Lock your answer before the reveal.

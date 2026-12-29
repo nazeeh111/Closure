@@ -1,0 +1,30 @@
+{
+  "oregon": {
+    "adverse_margin2": -26,
+    "all_pairs": 48399,
+    "attained_floor2": 1374,
+    "loss_bound_for_one_less2": 1328,
+    "minimum_changes": 14,
+    "paired_dates": 4041,
+    "positive_slack2": 46,
+    "scored_pairs": 35890
+  },
+  "schema": "closure-comparison-check/1",
+  "storm-10": {
+    "challenged_margin_s": "-11.0708433",
+    "minimum_changes": 7,
+    "previous_margin_s": "5.1291567"
+  },
+  "storm-11": {
+    "a": {
+      "attained_total_s": "14.9947123",
+      "minimum": 5,
+      "one_less_total_s": "-2.5175145"
+    },
+    "b": {
+      "attained_total_s": "7.0138793",
+      "minimum": 18,
+      "one_less_total_s": "-1.9927299"
+    }
+  }
+}

@@ -2,6 +2,12 @@
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## How many incorrect observations would change the answer?
+
+In an [exploratory comparison of Oregon radar predictors](measurement-budget.md), Closure placed all 908 missing west-radar outcomes against the east-radar spectrum. The spectrum still outranked mean intensity on that schedule. Changing 13 measured reference values cannot erase the advantage. Changing 14 can. The result counts pairs within month and UTC. Its support and weighting differ from the [registered radar score](oregon.md).
+
+The May 10 receiver correction withstands any six changed reference lags after accounting for the missing ones, while seven suffice to reverse the order. The May 11 incomplete schedule permits either answer. Even in the most favorable case, the correction requires five precise recoveries for a guaranteed win. The fixed delay would need 18. The error score is the mean absolute error. These are sensitivity bounds within the archive, with no estimate of actual receiver failures. [Run the comparison lab](https://nazeeh111.github.io/Closure/compare.html).
+
 ## What did the independent sounders measure?
 
 For the [Scranton experiment](ion-results.md), we fixed a predictor on nine days and issued 583 forecasts per station in 880 time slots over twenty later days. We verified the [published decisions](https://github.com/nazeeh111/Closure/tree/predictions-012) before acquiring the reference files. At 3.5 MHz, order agreement with the minimum virtual height at Millstone Hill was 56.85%, below the required 58%. Alpena reached 60.33% but failed in the last ten days. Neither timed the maximum over three future blocks better than its strongest comparator.

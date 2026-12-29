@@ -1510,7 +1510,14 @@ const ClosureEngine = (() => {
     return cmp(a * d, c * b);
   }
   function plus([a, b], [c, d]) {
-    return rat(a * d + b * c, b * d);
+    // Both addends arrive in lowest terms. Only a common factor of the
+    // two denominators can divide the new numerator.
+    const g = gcd(b, d),
+      u = d / g,
+      v = b / g,
+      n = a * u + c * v,
+      h = gcd(n, g);
+    return [n / h, v * (d / h)];
   }
   function minus([a, b], [c, d]) {
     return rat(a * d - b * c, b * d);
@@ -1954,6 +1961,7 @@ const ClosureEngine = (() => {
     y.forEach((v, i) => (v === null ? U : K).push(i));
     const m = new Set(K.map((i) => y[i])).size;
     const w = (i, j) => cmp(a[i], a[j]) - cmp(b[i], b[j]);
+    const incident = Array.from({ length: n }, () => [0, 0]);
     const release = Array.from({ length: n }, () => [0, 0]),
       diff = U.map(() => new Int32Array(m + 1)),
       pos = new Map();
@@ -1972,6 +1980,8 @@ const ClosureEngine = (() => {
         if (observe) {
           const sign = cmp(y[i], y[j]);
           real += sign * v;
+          incident[i][0] += Math.abs(v) + sign * v;
+          incident[i][1] += Math.abs(v) - sign * v;
           if (i > j) {
             sa += 1 + x * sign;
             sb += 1 + z * sign;
@@ -2015,6 +2025,8 @@ const ClosureEngine = (() => {
       for (const j of K) {
         const v = w(i, j),
           k = y[j];
+        incident[j][0] += 2 * Math.abs(v);
+        incident[j][1] += 2 * Math.abs(v);
         release[j][0] += Math.min(p[k] + v, s[k + 1] - v) - bottom - Math.abs(v);
         release[j][1] += Math.max(q[k] + v, t[k + 1] - v) - top + Math.abs(v);
       }
@@ -2063,6 +2075,7 @@ const ClosureEngine = (() => {
     return {
       limits: [rat(lo), rat(hi)],
       orders,
+      incident,
       observations: K.length,
       pairs: pairs(K.length),
       all_pairs: pairs(n),
@@ -2320,6 +2333,112 @@ const ClosureEngine = (() => {
               ? "b_or_tie"
               : "either";
   }
+
+  // Two directions of proof. Incident comparisons bound how much arbitrary
+  // edits can hurt. Named substitutions exhibit a feasible challenge.
+  const neg = ([n, d]) => [-n, d];
+  const sorted = (items) => [...items].sort((a, b) => signq(b[0], a[0]) || a[1] - b[1]);
+  function prefix(items, margin, strict = false) {
+    if (margin[0] < 0n || (!strict && !margin[0])) return [];
+    const chosen = [];
+    let sum = zero;
+    for (const [gain, i] of sorted(items)) {
+      if (gain[0] <= 0n) break;
+      sum = plus(sum, gain);
+      chosen.push(i);
+      if (signq(sum, margin) > (strict ? 0 : -1)) return chosen;
+    }
+    return null;
+  }
+  function favorable(lo, hi, advice) {
+    const items = advice.filter((x) => x.type === "recover").map((x) => [x.gain, x.row]);
+    return [neg(lo), hi].map((m) => prefix(items, m, true)?.length ?? null);
+  }
+  function* subsets(rows, n, start = 0) {
+    if (!n) {
+      yield [];
+      return;
+    }
+    for (let j = start; j <= rows.length - n; j++) {
+      for (const rest of subsets(rows, n - 1, j + 1)) yield [rows[j], ...rest];
+    }
+  }
+  function breakdown(blocks, lo, hi, rank, shared) {
+    if (lo[0] <= 0n && hi[0] >= 0n) return null;
+    const side = lo[0] > 0n ? 0 : 1,
+      margin = side ? neg(hi) : lo;
+    const credits = [],
+      gains = [],
+      independent = [],
+      constructive = [];
+    let size = 0;
+    for (const { idx, a, b, q } of blocks) {
+      size += idx.length;
+      const local = [];
+      for (const [i, left, right] of q.replacements) {
+        const actual = side ? minus(right, q.limits[1]) : minus(q.limits[0], left);
+        let cap;
+        if (rank) cap = rat(q.incident[i][side]);
+        else {
+          const [n, d] = q.outcomes[side][i],
+            cost = abs(a[i] - b[i]);
+          const loss = rat(cost * d + (side ? -1n : 1n) * (abs(b[i] * d - n) - abs(a[i] * d - n)), d);
+          constructive.push([loss, idx[i]]);
+          cap = shared ? rat(2n * cost) : actual;
+        }
+        if (actual[0] < 0n || signq(actual, cap) > 0) fail("Inconsistent single-reading limit.");
+        gains.push([actual, idx[i]]);
+        credits.push([cap, idx[i]]);
+        local.push([actual, idx[i]]);
+      }
+      if (local.length) independent.push(sorted(local)[0]);
+    }
+    let lower = prefix(credits, margin).length,
+      best = prefix(independent, margin);
+    if (!best || best.length > 1) lower = Math.max(lower, 2);
+    if (!rank) {
+      const fixed = prefix(constructive, margin);
+      if (!fixed) fail("No complete absolute-error example.");
+      if (!best || fixed.length < best.length) best = fixed;
+    }
+    const ordered = sorted(gains).map((x) => x[1]);
+    if (!best) best = ordered;
+    if (rank && lower < best.length) {
+      function reaches(rows) {
+        const chosen = new Set(rows);
+        let loss = zero;
+        for (const { idx, a, b, y, q } of blocks) {
+          if (!idx.some((i) => chosen.has(i))) continue;
+          const released = y.map((v, j) => (chosen.has(idx[j]) ? null : v));
+          const change = minus(q.limits[side], order(a, b, released).limits[side]);
+          loss = plus(loss, side ? neg(change) : change);
+        }
+        return signq(loss, margin) >= 0;
+      }
+      let l = lower,
+        r = best.length;
+      while (l < r) {
+        const mid = Math.floor((l + r) / 2),
+          test = ordered.slice(0, mid);
+        if (reaches(test)) {
+          best = test;
+          r = mid;
+        } else l = mid + 1;
+      }
+      if (size <= 10) {
+        outer: for (let k = lower; k < best.length; k++) {
+          for (const test of subsets(ordered, k))
+            if (reaches(test)) {
+              best = test;
+              break outer;
+            }
+        }
+        lower = best.length;
+      }
+    }
+    if (lower > best.length) fail("The lower bound conflicts with an available challenge.");
+    return { minimum: lower, sufficient: best.length, rows: best };
+  }
   function solve(doc) {
     const { kind, timeUnit, checked } = validate(doc),
       rows = doc.rows,
@@ -2347,6 +2466,7 @@ const ClosureEngine = (() => {
       sb = 0n,
       lo = zero,
       hi = zero;
+    const blocks = [];
     const advice = [],
       changes = [],
       effects = [],
@@ -2401,30 +2521,32 @@ const ClosureEngine = (() => {
         limits: [lower, upper].map((v) => show(ratio(v, divisor * big(den)))),
       });
       effects.push(summary);
+      blocks.push({ idx, a, b, y, q });
     }
     const denom = big(scheduled) * divisor,
       normal = (v) => show(ratio(v, denom));
-    const bad = [lo, hi],
+    const drop = [zero, zero],
       suspects = [null, null];
     for (const [i, left, right] of changes.sort((a, b) => a[0] - b[0])) {
-      const x = plus(lo, left),
-        z = plus(hi, right);
-      if (signq(x, bad[0]) < 0) {
-        bad[0] = x;
+      if (signq(left, drop[0]) < 0) {
+        drop[0] = left;
         suspects[0] = i;
       }
-      if (signq(z, bad[1]) > 0) {
-        bad[1] = z;
+      if (signq(right, drop[1]) > 0) {
+        drop[1] = right;
         suspects[1] = i;
       }
     }
+    const bad = [plus(lo, drop[0]), plus(hi, drop[1])];
     const actions = advice
       .filter((row) => denom && row.gain[0] > 0n)
       .sort((a, b) => signq(b.gain, a.gain))
       .map((item) => ({ ...item, gain: normal(item.gain) }));
     const score = (x) => show(ratio(rat(x), big(scored) * divisor));
     return {
-      schema: "closure-analysis/1",
+      schema: "closure-analysis/2",
+      favorable: !rank && scheduled ? favorable(lo, hi, advice) : null,
+      breakdown: breakdown(blocks, lo, hi, rank, Boolean(B || R)),
       rows: rows.length,
       excluded,
       eligible: rows.length - excluded.length,
@@ -2446,8 +2568,13 @@ const ClosureEngine = (() => {
   function verify(packet) {
     if (packet.receipt)
       fail("Use closure verify with the original register, digest and target CSV for a staged result.");
-    if (canonical(packet) !== canonical(analyze(packet.table)))
-      fail("The supplied result did not reproduce.");
+    const result = analyze(packet.table);
+    if (packet.analysis?.schema === "closure-analysis/1") {
+      delete result.analysis.favorable;
+      delete result.analysis.breakdown;
+      result.analysis.schema = "closure-analysis/1";
+    }
+    if (canonical(packet) !== canonical(result)) fail("The supplied result did not reproduce.");
     return packet;
   }
   return {
@@ -2673,7 +2800,7 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureEng
       receipt = options.receipt || null;
       doc = newDoc;
       report = result;
-      choice = 0;
+      choice = options.scenario ?? 0;
       mode = options.view || "overview";
       where = "all";
       filter = "";
@@ -2814,7 +2941,10 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureEng
     const stress = q.stress,
       weak = stress.rows[value(q.observed) < 0 ? 1 : 0] ?? stress.rows.find((i) => i !== null);
     const changed = stress.decision !== q.decision;
-    const warning = `<section class="panel">
+    const warning =
+      q.breakdown || (q.favorable && q.favorable.some((n) => n > 0))
+        ? sensitivity()
+        : `<section class="panel">
   <div class="heading"><h2>One unreliable reading</h2>${muted("Stress test")}</div>
   <div class="important">${q.seen ? (changed ? marked(stress.decision) : "Same conclusion") : "No measurements"}</div>
   <p class="dim">${q.scheduled ? `Allow any one measured reference to be wrong, alongside the existing gaps. The possible lead for A runs from <b>${diff(stress.limits[0])}</b> to <b>${diff(stress.limits[1])}</b>.` : "There is no supported score on this schedule."}</p>
@@ -2834,6 +2964,102 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureEng
  <p class="source">${esc(cases[active].source)} ${action("Method &amp; data credits", "guide", "plain")}</p>`;
     if (!currentGroup && q.groups.length) scope = q.groups[0].group;
     charts();
+  }
+
+  function sensitivity() {
+    const [a, b] = names(),
+      q = report,
+      c = q.breakdown;
+    if (c) {
+      const exact = c.minimum === c.sufficient;
+      const countLabel = exact ? count(c.minimum) : count(c.minimum) + "–" + count(c.sufficient);
+      const detail =
+        c.minimum === 1
+          ? "A single measured value could erase the lead."
+          : `Any ${count(c.minimum - 1)} changes leave the lead intact. ` +
+            (exact ? "One more can erase it." : `A specific set of ${count(c.sufficient)} can erase it.`);
+      return `<section class="panel">
+        <div class="heading"><h2>How fragile is the result?</h2>${muted(exact ? "Exact minimum" : "Proven range")}</div>
+        <div class="important">${countLabel} ${c.sufficient === 1 ? "reading" : "readings"}</div>
+        <p class="dim">${detail} Existing gaps can take any value. This tests the conclusion without alleging bad data.</p>
+        <div class="actionbuttons flush">${action("Inspect challenge", "challenge")}${action("One wrong reading", "one", "plain")}</div>
+      </section>`;
+    }
+    const [na, nb] = q.favorable;
+    return `<section class="panel">
+       <div class="heading"><h2>What would settle it?</h2>${muted("Best case")}</div>
+       <div class="split">${[a, b].map((v, i) => `<div>${muted("For " + v)}<div class="important">${q.favorable[i] === null ? "Unavailable" : count(q.favorable[i]) + " gaps"}</div></div>`).join("")}</div>
+       <p class="dim">Even the most favorable exact recoveries need this many readings to secure a win. Real answers may need more.</p>
+       <div class="actionbuttons flush">${action("Try recoveries", "recoveries")}${action("One wrong reading", "one", "plain")}</div>
+    </section>`;
+  }
+  function oneBad() {
+    const q = report.stress;
+    const r =
+      report.decision === "a"
+        ? q.rows[0]
+        : report.decision === "b"
+          ? q.rows[1]
+          : (q.rows[0] ?? q.rows[1]);
+    popup(
+      "One unreliable reading",
+      `<div class="lead">${marked(q.decision)}</div>
+      <p>If any one measured reference can be wrong, the possible lead of A runs from <strong>${diff(q.limits[0])}</strong> to <strong>${diff(q.limits[1])}</strong>. Each endpoint can choose a different reading.</p>
+      ${r !== null ? `<div class="buttons">${action("Challenge " + esc(tiny(doc.rows[r][1], 25)), "edit", "primary", `data-n="${r}"`)}</div>` : ""}`,
+    );
+  }
+  function challenge() {
+    const b = report.breakdown,
+      side = report.decision === "a" ? 1 : 0;
+    if (!b) return;
+    const markers = b.rows
+      .slice(0, 50)
+      .map((i) => [esc(doc.rows[i][1]), esc(doc.rows[i][0]), esc(doc.rows[i][4])]);
+    popup(
+      "Challenge the result",
+      `<p>${b.minimum === b.sufficient ? `No smaller set can erase this lead.` : `The smallest such set contains between ${count(b.minimum)} and ${count(b.sufficient)} readings.`} This construction allows ${count(b.sufficient)} measured ${b.sufficient === 1 ? "value" : "values"} to change and favors <strong>${names()[side]}</strong> on every open outcome.</p>
+      <div class="prep">${tabular(["ID", "Group", "Original"], ["", "", "num"], markers)}</div>
+      ${b.rows.length > 50 ? muted("Showing the first 50. The JSON records all row indices.") : ""}
+      <p>The scenario frees these values and finds a consistent alternative. The original measurements stay in memory for Undo.</p>
+      <div class="buttons">${action("Apply challenge", "applyChallenge", "primary")}</div>`,
+    );
+  }
+  function recoveries() {
+    const [a, b] = names();
+    const available = report.actions.filter((x) => x.type === "recover");
+    const withClock = ["offset", "drift", "noise"].some((k) => doc[k] !== "0");
+    popup(
+      "Favorable recoveries",
+      `<p>Recover the most informative missing readings first. For each trial the newly known response is exactly the favored model’s prediction. The remaining gaps can all favor its rival.</p>
+      ${[a, b]
+        .map((name, i) => {
+          const k = report.favorable[i];
+          return `<section class="clip"><h3>${name}</h3>${
+            k === null
+              ? "Even all favorable responses cannot force this win."
+              : `<p>${count(k)} reading${k === 1 ? "" : "s"} at minimum</p><p class="caption">${available
+                  .slice(0, Math.min(6, k))
+                  .map((x) => esc(tiny(doc.rows[x.row][1], 23)))
+                  .join(
+                    " · ",
+                  )}${k > 6 ? " …" : ""}</p>${withClock ? "" : `<div class="buttons">${action("Try " + count(k) + " for " + (i ? "B" : "A"), "applyRecovery", "", `data-n="${i}"`)}</div>`}`
+          }</section>`;
+        })
+        .join("")}
+      <p class="caption">This is a lower limit on the number of favorable answers. No guarantee is made that a missing reading exists or has that value. ${withClock ? "Use zero calibration and reading error for a direct trial of independent exact recoveries." : ""}</p>`,
+    );
+  }
+  function testSet(response) {
+    const copy = clone(doc);
+    const adverse = report.decision === "a" ? 2 : 1;
+    if (response == null) {
+      for (const i of report.breakdown.rows) copy.rows[i][4] = null;
+    } else {
+      const k = report.favorable[response];
+      const choices = report.actions.filter((x) => x.type === "recover").slice(0, k);
+      for (const a of choices) copy.rows[a.row][4] = copy.rows[a.row][2 + response];
+    }
+    return calculate(copy, { remember: true, scenario: response == null ? adverse : 0 });
   }
   function describe(k) {
     if (k.type === "recover") return esc(tiny(doc.rows[k.row][1], 32));
@@ -2992,16 +3218,26 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureEng
       draw += `<line class="gridline" x1="${L}" x2="${L + W}" y1="${Y(t)}" y2="${Y(t)}"/><text x="${L - 9}" y="${Y(t) + 4}" text-anchor="end">${short(t)}</text>`;
     }
     const iso = temporal && /^\d{4}-/.test(doc.rows[indices[0]][5]);
-    const nt = w > 530 ? 6 : w > 340 ? 4 : 3;
-    for (let j = 0; j <= (plain ? 0 : nt); j++) {
-      const f = plain ? 0.5 : j / nt,
-        v = ts[0] + span * f;
-      let text;
-      if (iso) {
-        const time = new Date(v / 1000);
-        text = span < 86400e6 ? time.toISOString().slice(11, 16) : time.toISOString().slice(5, 10);
-      } else text = temporal ? short(v) : String(Math.round(v) + 1);
-      draw += `<text x="${L + f * W}" y="${h - 2}" text-anchor="${f === 0 ? "start" : f === 1 ? "end" : "middle"}">${esc(text)}</text>`;
+    // Use actual recorded times for labelled ticks. Never round several
+    // positions to the same row ID when a table is small.
+    const stepN = Math.max(1, Math.ceil((n - 1) / (w > 530 ? 6 : w > 340 ? 4 : 3)));
+    let lastX = -Infinity,
+      lastText = "";
+    for (let j = 0; j < n; j += stepN) {
+      const xpos = X(j),
+        time = ts[j];
+      const label = iso ? new Date(time / 1000).toISOString() : null;
+      let text = iso
+        ? span < 86400e6
+          ? label.slice(11, 16)
+          : label.slice(5, 10)
+        : temporal
+          ? short(time)
+          : String(j + 1);
+      if (text === lastText || xpos - lastX < (text.length + 2) * 6.5) continue;
+      draw += `<text x="${xpos}" y="${h - 2}" text-anchor="${xpos < L + 24 ? "start" : xpos > L + W - 24 ? "end" : "middle"}">${esc(text)}</text>`;
+      lastText = text;
+      lastX = xpos;
     }
     const xs = indices.map((_, j) => X(j));
     function line(seq, color, dash) {
@@ -3466,6 +3702,16 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureEng
         return view("readings");
       case "plan":
         return view("plan");
+      case "challenge":
+        return challenge();
+      case "applyChallenge":
+        return testSet(null);
+      case "recoveries":
+        return recoveries();
+      case "applyRecovery":
+        return testSet(n);
+      case "one":
+        return oneBad();
       case "tune":
         return tune();
       case "guide":

@@ -32,7 +32,14 @@ const ClosureEngine = (() => {
     return cmp(a * d, c * b);
   }
   function plus([a, b], [c, d]) {
-    return rat(a * d + b * c, b * d);
+    // Both addends arrive in lowest terms. Only a common factor of the
+    // two denominators can divide the new numerator.
+    const g = gcd(b, d),
+      u = d / g,
+      v = b / g,
+      n = a * u + c * v,
+      h = gcd(n, g);
+    return [n / h, v * (d / h)];
   }
   function minus([a, b], [c, d]) {
     return rat(a * d - b * c, b * d);
@@ -476,6 +483,7 @@ const ClosureEngine = (() => {
     y.forEach((v, i) => (v === null ? U : K).push(i));
     const m = new Set(K.map((i) => y[i])).size;
     const w = (i, j) => cmp(a[i], a[j]) - cmp(b[i], b[j]);
+    const incident = Array.from({ length: n }, () => [0, 0]);
     const release = Array.from({ length: n }, () => [0, 0]),
       diff = U.map(() => new Int32Array(m + 1)),
       pos = new Map();
@@ -494,6 +502,8 @@ const ClosureEngine = (() => {
         if (observe) {
           const sign = cmp(y[i], y[j]);
           real += sign * v;
+          incident[i][0] += Math.abs(v) + sign * v;
+          incident[i][1] += Math.abs(v) - sign * v;
           if (i > j) {
             sa += 1 + x * sign;
             sb += 1 + z * sign;
@@ -537,6 +547,8 @@ const ClosureEngine = (() => {
       for (const j of K) {
         const v = w(i, j),
           k = y[j];
+        incident[j][0] += 2 * Math.abs(v);
+        incident[j][1] += 2 * Math.abs(v);
         release[j][0] += Math.min(p[k] + v, s[k + 1] - v) - bottom - Math.abs(v);
         release[j][1] += Math.max(q[k] + v, t[k + 1] - v) - top + Math.abs(v);
       }
@@ -585,6 +597,7 @@ const ClosureEngine = (() => {
     return {
       limits: [rat(lo), rat(hi)],
       orders,
+      incident,
       observations: K.length,
       pairs: pairs(K.length),
       all_pairs: pairs(n),
@@ -842,6 +855,112 @@ const ClosureEngine = (() => {
               ? "b_or_tie"
               : "either";
   }
+
+  // Two directions of proof. Incident comparisons bound how much arbitrary
+  // edits can hurt. Named substitutions exhibit a feasible challenge.
+  const neg = ([n, d]) => [-n, d];
+  const sorted = (items) => [...items].sort((a, b) => signq(b[0], a[0]) || a[1] - b[1]);
+  function prefix(items, margin, strict = false) {
+    if (margin[0] < 0n || (!strict && !margin[0])) return [];
+    const chosen = [];
+    let sum = zero;
+    for (const [gain, i] of sorted(items)) {
+      if (gain[0] <= 0n) break;
+      sum = plus(sum, gain);
+      chosen.push(i);
+      if (signq(sum, margin) > (strict ? 0 : -1)) return chosen;
+    }
+    return null;
+  }
+  function favorable(lo, hi, advice) {
+    const items = advice.filter((x) => x.type === "recover").map((x) => [x.gain, x.row]);
+    return [neg(lo), hi].map((m) => prefix(items, m, true)?.length ?? null);
+  }
+  function* subsets(rows, n, start = 0) {
+    if (!n) {
+      yield [];
+      return;
+    }
+    for (let j = start; j <= rows.length - n; j++) {
+      for (const rest of subsets(rows, n - 1, j + 1)) yield [rows[j], ...rest];
+    }
+  }
+  function breakdown(blocks, lo, hi, rank, shared) {
+    if (lo[0] <= 0n && hi[0] >= 0n) return null;
+    const side = lo[0] > 0n ? 0 : 1,
+      margin = side ? neg(hi) : lo;
+    const credits = [],
+      gains = [],
+      independent = [],
+      constructive = [];
+    let size = 0;
+    for (const { idx, a, b, q } of blocks) {
+      size += idx.length;
+      const local = [];
+      for (const [i, left, right] of q.replacements) {
+        const actual = side ? minus(right, q.limits[1]) : minus(q.limits[0], left);
+        let cap;
+        if (rank) cap = rat(q.incident[i][side]);
+        else {
+          const [n, d] = q.outcomes[side][i],
+            cost = abs(a[i] - b[i]);
+          const loss = rat(cost * d + (side ? -1n : 1n) * (abs(b[i] * d - n) - abs(a[i] * d - n)), d);
+          constructive.push([loss, idx[i]]);
+          cap = shared ? rat(2n * cost) : actual;
+        }
+        if (actual[0] < 0n || signq(actual, cap) > 0) fail("Inconsistent single-reading limit.");
+        gains.push([actual, idx[i]]);
+        credits.push([cap, idx[i]]);
+        local.push([actual, idx[i]]);
+      }
+      if (local.length) independent.push(sorted(local)[0]);
+    }
+    let lower = prefix(credits, margin).length,
+      best = prefix(independent, margin);
+    if (!best || best.length > 1) lower = Math.max(lower, 2);
+    if (!rank) {
+      const fixed = prefix(constructive, margin);
+      if (!fixed) fail("No complete absolute-error example.");
+      if (!best || fixed.length < best.length) best = fixed;
+    }
+    const ordered = sorted(gains).map((x) => x[1]);
+    if (!best) best = ordered;
+    if (rank && lower < best.length) {
+      function reaches(rows) {
+        const chosen = new Set(rows);
+        let loss = zero;
+        for (const { idx, a, b, y, q } of blocks) {
+          if (!idx.some((i) => chosen.has(i))) continue;
+          const released = y.map((v, j) => (chosen.has(idx[j]) ? null : v));
+          const change = minus(q.limits[side], order(a, b, released).limits[side]);
+          loss = plus(loss, side ? neg(change) : change);
+        }
+        return signq(loss, margin) >= 0;
+      }
+      let l = lower,
+        r = best.length;
+      while (l < r) {
+        const mid = Math.floor((l + r) / 2),
+          test = ordered.slice(0, mid);
+        if (reaches(test)) {
+          best = test;
+          r = mid;
+        } else l = mid + 1;
+      }
+      if (size <= 10) {
+        outer: for (let k = lower; k < best.length; k++) {
+          for (const test of subsets(ordered, k))
+            if (reaches(test)) {
+              best = test;
+              break outer;
+            }
+        }
+        lower = best.length;
+      }
+    }
+    if (lower > best.length) fail("The lower bound conflicts with an available challenge.");
+    return { minimum: lower, sufficient: best.length, rows: best };
+  }
   function solve(doc) {
     const { kind, timeUnit, checked } = validate(doc),
       rows = doc.rows,
@@ -869,6 +988,7 @@ const ClosureEngine = (() => {
       sb = 0n,
       lo = zero,
       hi = zero;
+    const blocks = [];
     const advice = [],
       changes = [],
       effects = [],
@@ -923,30 +1043,32 @@ const ClosureEngine = (() => {
         limits: [lower, upper].map((v) => show(ratio(v, divisor * big(den)))),
       });
       effects.push(summary);
+      blocks.push({ idx, a, b, y, q });
     }
     const denom = big(scheduled) * divisor,
       normal = (v) => show(ratio(v, denom));
-    const bad = [lo, hi],
+    const drop = [zero, zero],
       suspects = [null, null];
     for (const [i, left, right] of changes.sort((a, b) => a[0] - b[0])) {
-      const x = plus(lo, left),
-        z = plus(hi, right);
-      if (signq(x, bad[0]) < 0) {
-        bad[0] = x;
+      if (signq(left, drop[0]) < 0) {
+        drop[0] = left;
         suspects[0] = i;
       }
-      if (signq(z, bad[1]) > 0) {
-        bad[1] = z;
+      if (signq(right, drop[1]) > 0) {
+        drop[1] = right;
         suspects[1] = i;
       }
     }
+    const bad = [plus(lo, drop[0]), plus(hi, drop[1])];
     const actions = advice
       .filter((row) => denom && row.gain[0] > 0n)
       .sort((a, b) => signq(b.gain, a.gain))
       .map((item) => ({ ...item, gain: normal(item.gain) }));
     const score = (x) => show(ratio(rat(x), big(scored) * divisor));
     return {
-      schema: "closure-analysis/1",
+      schema: "closure-analysis/2",
+      favorable: !rank && scheduled ? favorable(lo, hi, advice) : null,
+      breakdown: breakdown(blocks, lo, hi, rank, Boolean(B || R)),
       rows: rows.length,
       excluded,
       eligible: rows.length - excluded.length,
@@ -968,8 +1090,13 @@ const ClosureEngine = (() => {
   function verify(packet) {
     if (packet.receipt)
       fail("Use closure verify with the original register, digest and target CSV for a staged result.");
-    if (canonical(packet) !== canonical(analyze(packet.table)))
-      fail("The supplied result did not reproduce.");
+    const result = analyze(packet.table);
+    if (packet.analysis?.schema === "closure-analysis/1") {
+      delete result.analysis.favorable;
+      delete result.analysis.breakdown;
+      result.analysis.schema = "closure-analysis/1";
+    }
+    if (canonical(packet) !== canonical(result)) fail("The supplied result did not reproduce.");
     return packet;
   }
   return {
