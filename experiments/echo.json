@@ -1,0 +1,1298 @@
+{
+  "2024-04-08_AU930_AustinTX_Ionosonde_ManualScaled.csv": {
+    "blob": "4707f8d7e3f8a564c888c45924bce721419c59f4",
+    "bytes": 12267,
+    "path": "data/CSVs/2024-04-08_AU930_AustinTX_Ionosonde_ManualScaled.csv",
+    "phase": "ionosonde",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1407UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "b2528cb58dc1861297322c5289786f9ced92dd1c",
+    "bytes": 2875176,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1407UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1409UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "8bf9e13a7d6d5ce374b6b35aedabee543a8b4e41",
+    "bytes": 2878970,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1409UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1413UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "42550d68b07aacd0291f41c0339eff57d282ad54",
+    "bytes": 2925384,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1413UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1413UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "3142ed74532dfbd8878fe17cd18c68c833882078",
+    "bytes": 2894416,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1413UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1413UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "81f261536c40716702f28249b27f7706bdb19846",
+    "bytes": 4158860,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1413UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1415UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "1304fd455321088a2e59f527780571042baec4b2",
+    "bytes": 2886356,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1415UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1422UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "8e255ac850ad0f1203df0e547178f6df8ef01413",
+    "bytes": 5657900,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1422UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1423UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "7ee3f6c37b20067578b5a2df63db170c5e215eab",
+    "bytes": 2934324,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1423UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1423UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "c9aca215e93104edbebb5ebc01ee63d5f30142e7",
+    "bytes": 3133966,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1423UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1425UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "9aeaf9a1175f7f1c7210934f2653ac25e5bcd084",
+    "bytes": 2398872,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1425UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1432UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "dad6295cec9ebe3ad245fc1f63554c81d223b2cb",
+    "bytes": 5419436,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1432UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1433UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "1a1764c2c5142bab7441d041222fa539fc6d553e",
+    "bytes": 2887994,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1433UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1433UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "06ae27846d36e0fbc2e1f963f49724c600e5125b",
+    "bytes": 3247082,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1433UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1436UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "d35d68a508ebb081f8af3931d908ddbee080fb9f",
+    "bytes": 2881242,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1436UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1442UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "62f1d4a4a0217ed6a51c1ab0c99d65d6ba444013",
+    "bytes": 4564364,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1442UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1443UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "2e35a8f57502b70b57c83c70902c8d138135df17",
+    "bytes": 2905340,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1443UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1443UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "c49039672a402b695bc32626eff57182f957c17b",
+    "bytes": 3080384,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1443UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1446UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "597fb0958d9837b46f34139798a2b39bb50477ae",
+    "bytes": 2893502,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1446UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1452UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "7d7eedcb6c449215bbb6c3f3cd27fc8546c212a3",
+    "bytes": 4213580,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1452UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1453UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "f18b6ed72109f2da695f43b53abb289a1a2bed2b",
+    "bytes": 2903950,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1453UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1454UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "96fdc9c90b3c244e74de496b554b27f3be513fb6",
+    "bytes": 2886620,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1454UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1454UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "fc87325ff778526c14cb09bd647ce3f7de6bf65b",
+    "bytes": 2831528,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1454UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1456UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "be14cd47468612bc0d7d27f6cc2d90a52ccd912e",
+    "bytes": 2893552,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1456UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1502UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "d19387d6fea5a2ec96fb8f9ba320519d14a671f2",
+    "bytes": 3891596,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1502UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1503UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "76c9849f606f8e1f6522d83d7233067874b93b5d",
+    "bytes": 2907466,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1503UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1503UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "b661441607673a97740d12d30d6433d3aa45cc90",
+    "bytes": 2832720,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1503UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1506UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "7b9624840d4a2ed02071aa219c792546137f2317",
+    "bytes": 2876540,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1506UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1512UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "257b19a5b11c5154d946768a728f8721640a3304",
+    "bytes": 4313804,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1512UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1513UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "4eebf1309ae5ddbe7d600e5fdab9696dd84a7732",
+    "bytes": 2924816,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1513UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1513UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "ec6944ddd9fbedeed434409da63ac594f7095706",
+    "bytes": 3060272,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1513UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1516UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "55c70295c50a4846845273baea10a3fb4a2e0828",
+    "bytes": 2884922,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1516UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1522UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "0abf5532b431f8500b54ba2b017e6edf8c2d3cda",
+    "bytes": 4310444,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1522UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1523UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "2a9d0a275c68dce12722b3d75c4fbfa83394984c",
+    "bytes": 2890582,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1523UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1523UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "db621ef0942bab8b2768e2f822948726e3721101",
+    "bytes": 3017278,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1523UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1526UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "88ebcbb384c80bc670b24983d651ae81e1e74b30",
+    "bytes": 2891594,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1526UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1532UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "00cc6823b79dfb6f1514a73058c0b6c014f6a78e",
+    "bytes": 3876716,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1532UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1533UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "d62324f77c4b9b9312a0f5fc1e876073589fa5f7",
+    "bytes": 2924226,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1533UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1536UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "360b38d40848b8a4a983f91135e0e811929aeab0",
+    "bytes": 2894494,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1536UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1542UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "8350acece033ea83501d5eb1b68935e2f2de3912",
+    "bytes": 4283660,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1542UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1543UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "7bcecbc3d758b42f7794b45f1855e549f3b1c5b3",
+    "bytes": 2905184,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1543UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1543UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "0b1c1ec2a7f96b8013eacf89cf5260883fa98446",
+    "bytes": 3042282,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1543UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1546UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "6ec689232764a06841d935cb2a7860d2eafe2a5d",
+    "bytes": 2884802,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1546UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1552UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "cffc043d3d66ace537ae83c5d1b03f5f8c0018c8",
+    "bytes": 9092684,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1552UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1553UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "6a524391bfc3fc89bd6858c49046ec99e7ad7ca1",
+    "bytes": 3132776,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1553UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1554UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "ff8ec86dab21ddffbe65321b81ecdc0069118407",
+    "bytes": 2906436,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1554UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1556UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "4ac3b03d70f83ed4192521f584b6ace33708ba27",
+    "bytes": 2890272,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1556UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1602UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "7ce6ca8a0a6598b3f199959beeb9172f755ad885",
+    "bytes": 4347020,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1602UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1603UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "86bfeb9b535b9cd6bbba44ba7797e2a5c90bf955",
+    "bytes": 2917984,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1603UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1603UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "ccb0f3d4063430898ed400ca061966a8cdcb851b",
+    "bytes": 3105390,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1603UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1606UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "183cf3ed1ac61ecb97295624e1a4721b21778f4d",
+    "bytes": 2900306,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1606UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1612UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "e8f5dfd79d79f0cafeb49fa5c6268eaaeec74f71",
+    "bytes": 4234700,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1612UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1613UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "045846e0236c50ca0d7f3bd5a991bb3c99b47232",
+    "bytes": 2897274,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1613UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1613UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "98362496340cdfcbc75186c2b55ad0a190a1cd8d",
+    "bytes": 2995642,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1613UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1616UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "fc9051ab125479477246fdbefec138f526588715",
+    "bytes": 2890050,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1616UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1622UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "3426c9dca57ce6de7a654349a643a9e52c0f1cdb",
+    "bytes": 4135340,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1622UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1623UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "bb1fa1ae2bb9dba7b5bbaec35ffcbe041d9cd008",
+    "bytes": 2916312,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1623UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1623UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "f08d1add4de90feb19ecef5142ae5b1dbc9e48b2",
+    "bytes": 3038710,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1623UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1626UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "8b611b38580eaca8c1715e6f9cbafa4786d44d68",
+    "bytes": 2917654,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1626UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1632UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "d020d5ea71f804e7ddfe089f11f77acdbc7517cc",
+    "bytes": 4153100,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1632UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1633UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "4c335d0cccb017159f67ddc09dacc4b6ab0fe7bb",
+    "bytes": 2927806,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1633UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1633UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "801241f2e9e382d36cb14879c3455975df36621a",
+    "bytes": 3007174,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1633UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1636UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "1fd6355127b317cdde0874c9dacc9558eb877ac7",
+    "bytes": 2900486,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1636UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1642UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "cfd361f80e23de0f191a03856490873be17c9746",
+    "bytes": 11651660,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1642UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1644UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "ce2d39015b8e7689c089aeca1b28ae568be69299",
+    "bytes": 2937244,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1644UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1644UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "745d9401842ee0566ffebe100480d17446dabb10",
+    "bytes": 3033948,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1644UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1647UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "eb1efbde22d2dcc9222d221d41cb91d498295be1",
+    "bytes": 2953384,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1647UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1652UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "3de7b84fc0d297d109a3b2740b1653584436f072",
+    "bytes": 4159820,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1652UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1653UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "f0afdd2f3708f1ff71e61db95ad3ac9a12691ca1",
+    "bytes": 2913520,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1653UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1656UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "9ae3ff6b723f4d5326a0e30b6392b2326c1f7f9c",
+    "bytes": 2885944,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1656UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1702UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "ffdd15ec9a4e8df592b0b6b3d9fd16fe21d2e79b",
+    "bytes": 3656492,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1702UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1703UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "d9b661445dea0122af0d4eb518dab0286756b8ac",
+    "bytes": 2899556,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1703UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1706UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "a94066d151e371952105485f25f50729a1e3532c",
+    "bytes": 2937598,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1706UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1712UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "0fb9d066898f4ecb4e7e8a8499f9efd38d13d5be",
+    "bytes": 4377644,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1712UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1713UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "dc64848c897e2ed92921d934f4e7bbd248222224",
+    "bytes": 2923482,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1713UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1716UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "5e10028624cf596258e54f58cfd06142d10aa4ec",
+    "bytes": 2911956,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1716UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1722UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "304858de047859bccf3c7b59287ac30f27519639",
+    "bytes": 4885388,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1722UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1723UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "517bdd0669f165fd913f7aa6b3341a7ab9044661",
+    "bytes": 2893944,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1723UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1723UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "47c0fb3b2fa6e3e4775ebb69f29480b9d2a455ba",
+    "bytes": 2963696,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1723UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1726UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "f68f01e4c99704277d2a6995bbbe6b6f15c78acc",
+    "bytes": 2925170,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1726UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1732UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "2e3bec865771e61cf90eecec60f945dabed19c90",
+    "bytes": 5468300,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1732UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1733UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "f2a171ae0bc455f3503dac318dd2139fa78534dd",
+    "bytes": 2904104,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1733UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1733UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "1ef2017ad6fdca90266993d8ffb014814d9c4b05",
+    "bytes": 3048908,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1733UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1736UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "7c726dd64fb499bd991b2018d2d68156cee8c076",
+    "bytes": 2914090,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1736UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1742UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "5e9fa03b16f68a328faba6a669b340ad5ad758cb",
+    "bytes": 4294700,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1742UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1743UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "72fd56e04ccffc73ab583b671ae7b567958c0b5b",
+    "bytes": 2966190,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1743UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1743UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "658cf244a9e625796160c29720ddc1540f5ccde2",
+    "bytes": 3074866,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1743UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1746UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "6b1c452b042852745f13d65112e80eda45925a54",
+    "bytes": 2899076,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1746UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1752UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "5efcf044de8a7bdf542d4597f3cc68f6a82838fb",
+    "bytes": 3688652,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1752UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1753UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "ae6ed67a386b81820cf86595c3390c58518e2c9c",
+    "bytes": 2988830,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1753UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1753UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "1926f6a22e1dd5560ae05a5b5c014bda0c72aa9c",
+    "bytes": 3054190,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1753UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1756UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "13b275c598419521964313b9bd1ae9385914688e",
+    "bytes": 2924264,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1756UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1802UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "a81172a888a4e8f91241c16ccb04d1f416913ade",
+    "bytes": 4271180,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1802UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1803UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "bc3fd94c85ea605366af328f09ef1375393214a5",
+    "bytes": 2904420,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1803UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1803UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "96c1b3100ac90e3ba2d51f978f94ea66a5fe2d18",
+    "bytes": 2726544,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1803UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1806UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "e5c138c5e61bf2e279512d36a1e513c2c94c88df",
+    "bytes": 2924264,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1806UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1812UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "349133ff620b44d48f120598ae57add601f65b92",
+    "bytes": 4463564,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1812UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1813UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "0ba3e94c3c68bdeef168df51931a20de78192074",
+    "bytes": 2912154,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1813UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1813UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "f12b5475f7e16b197995315d220ee0ab17752d44",
+    "bytes": 2872012,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1813UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1816UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "5883114288b386f8fd503f501c8b9844d8de467d",
+    "bytes": 2895632,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1816UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1822UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "aa82bbc31f58b11af7cd5dfa75d98d51261ce81d",
+    "bytes": 4141580,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1822UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1823UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "1f627cc6da70172ee40c5de6cbe608a3350868c6",
+    "bytes": 2940550,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1823UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1824UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "2708d9e1a3da56f18f491a3666d6ea16e50d902f",
+    "bytes": 3004180,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1824UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1825UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "c460a1a1e751e653cbb65e6526be6b3d9cd1e77f",
+    "bytes": 2881226,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1825UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1826UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "9f34169f6941e4a40a4ac6217bd400a7997820b9",
+    "bytes": 2899556,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1826UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1832UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "1bccccded1d16fcc2269a3cccd0d821ef1e127fa",
+    "bytes": 4102700,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1832UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1833UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "edf6264767ebe6dffe7b7eada30de9359c85f380",
+    "bytes": 2924520,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1833UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1833UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "c688a8983c99ff65ec779ba65a17788fec26dae5",
+    "bytes": 2986672,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1833UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1836UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "cbb0ea362a260b40702d438a1a85fd8664184647",
+    "bytes": 2948488,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1836UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1839UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "4a00107bf246cde452b59704ddd7b710be8cb0b2",
+    "bytes": 2575820,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1839UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1840UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "1f832e41c3cf85549ad9e22273486cff4e9e953b",
+    "bytes": 2941476,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1840UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1842UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "cad0d3ba57afbefb923f7b1a3d6b0cd1f80304df",
+    "bytes": 5060492,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1842UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1843UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "8cf3cb69a5bffeaba04763da747554fbbfe896b6",
+    "bytes": 2962296,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1843UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1845UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "9a196a326498b8a2730a20ae4c2e561b0a09d7b4",
+    "bytes": 2888002,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1845UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1845UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "626c3eada651ec5c81fd6704d6026845d18410c1",
+    "bytes": 2624346,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1845UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1846UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "e2f6eccd64c4fde6b13b8afdd1a7e158afdde272",
+    "bytes": 2930690,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1846UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1852UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "1b090160079cce3f026a9c4ba2ba249ef7f1418f",
+    "bytes": 4051436,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1852UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1853UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "c23f4531e5080e6721c9a69b24308e4a34404f8d",
+    "bytes": 2921250,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1853UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1854UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "b275687eb19553a44561f843c0e77c15707dfe84",
+    "bytes": 2896492,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1854UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1854UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "a3731a2003334b9b6e35e08b8b821be20eb018ee",
+    "bytes": 3058952,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1854UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1856UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "a52869b341c91c6b69b560e6d3a3ff227496482f",
+    "bytes": 2940054,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1856UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1901UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "62b366037fac03c0b5665583d2e56e53daeeb168",
+    "bytes": 2893868,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1901UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1901UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "dd0a6ea7bd3d8dfa7692cbcfe21e3658823fe8eb",
+    "bytes": 3711116,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1901UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1902UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "bd0183e8193f43c944cd14574dd41b60df568c76",
+    "bytes": 2904772,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1902UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1902UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "daee7e69cbda872699d9e407d492e11c58c1a2c3",
+    "bytes": 4069676,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1902UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1903UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "9f3c741556b41964f1a3cce1f8f1ba7624836974",
+    "bytes": 2920378,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1903UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1904UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "e2be42f22c5ec2a2568b179d227df8db46671a96",
+    "bytes": 3039902,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1904UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1905UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "c00653f4988b4319ea964e0bcf14ab7b87ed933a",
+    "bytes": 2896840,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1905UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1906UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "33d01d3536adf10bd3b1c07c4d1cf04ca3d81732",
+    "bytes": 2886734,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1906UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1912UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "cd9034c2c1e847d483065043e59b931f3e821b27",
+    "bytes": 4822988,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1912UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1913UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "065cc2b6a2a2579cf1e0f0d63cd18e98d459f3f1",
+    "bytes": 2988468,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1913UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1916UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "c649a7668217b30d2dfafb4fa1c3a9eb3e8955c2",
+    "bytes": 2882068,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1916UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1920UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "1eede8b87c3abfbe4ea5ec7cd27c3c8f7509c60c",
+    "bytes": 2912642,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1920UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1921UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "5734818976a1988c0d3dc53cce84df428066333c",
+    "bytes": 3036330,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1921UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1921UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "87a378f7b9b3d2d0f0cecd3245efb58c10b7354e",
+    "bytes": 3604172,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1921UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1922UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "8e1f43d6f0b2c51e66ba5f11715db2d1eac3c7d7",
+    "bytes": 2887970,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1922UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1923UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "52f31ecf1f7161029df57a82000dd406495d9497",
+    "bytes": 2902116,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1923UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1926UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "28ab9e8055d7a11213eea13aa4171957e72039d9",
+    "bytes": 2901762,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1926UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1926UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "9b6392827c953a7dec3ce984d7b4745c350e941d",
+    "bytes": 2782710,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1926UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1928UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "6835c5b03eec76a4c7287ed7c9ae9ac557c26512",
+    "bytes": 2939494,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1928UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1933UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "1ae18eed8838e49d9b17b1d6a008b19fa11a8e00",
+    "bytes": 4690508,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1933UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1934UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "86cf17c98423a1634cc6eda38d631ad6deb05de6",
+    "bytes": 2895220,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1934UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1934UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "0ed7314ffa4888d8b094d8e7550645b00b2ab693",
+    "bytes": 3099436,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1934UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1935UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "f53892877251560b7afd704082a9ae9e2b80e362",
+    "bytes": 2915076,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1935UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1936UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "9ec5f520f6097da668b907c2f1f95bcdf7e1b3ce",
+    "bytes": 2895598,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1936UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1942UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "e9ea1319814e478105cb79bbae3b343ac4207700",
+    "bytes": 4015436,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1942UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1943UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "1d8f50990884eec4125c45549a3f5a2c0b6f9b56",
+    "bytes": 2917996,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1943UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1943UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "312073fabf511ebf5c44fa96e909b020aeaeaa6c",
+    "bytes": 3000608,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1943UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1946UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "16b4b92402ea0f9540f3fe4e09b2838d6f7a8cba",
+    "bytes": 2896522,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1946UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1952UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "a44d5a4e301100bce42107a27f190e0c800e48db",
+    "bytes": 4368140,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.1952UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1953UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "afa70882a27dcfb08d409c0ee2eaec0cb77af0d4",
+    "bytes": 2916346,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.1953UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1953UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "391cd857a3d1fcff00fdf951459b106b8fb8e78a",
+    "bytes": 3097054,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.1953UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.1956UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "4e6c4f134c7537b041ab2e87a7d7d022ee4d81eb",
+    "bytes": 2998090,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.1956UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2005UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "976e843a64bc1f4b7309abaa35967b4bf800be9a",
+    "bytes": 5446316,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.2005UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2006UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "6b48623fda08cbe9643af866807ebf76e54fe639",
+    "bytes": 2893064,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.2006UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2008UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "6a0d89e513e8996083048143a56ef975e6756ed7",
+    "bytes": 2937508,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.2008UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2012UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav": {
+    "blob": "89275d3ea6fbc4247f74a3cde7ea1f2f78b3e91a",
+    "bytes": 4443884,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m/20240408.2012UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+    "phase": "N6RFM-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2013UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav": {
+    "blob": "686d8ca987f4afb2d9b7e436dab334fc93a1bc65",
+    "bytes": 2902236,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m/20240408.2013UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-40m.wav",
+    "phase": "AB5YO-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2013UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav": {
+    "blob": "8429762bb9aa5e6d5ced91c48cd8571dd978809a",
+    "bytes": 3157780,
+    "path": "data/TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m/20240408.2013UTC-TX_WA5FRF_EL09nn-RX_N5DUP_EM02ch-40m.wav",
+    "phase": "N5DUP-40m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "20240408.2016UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav": {
+    "blob": "2afdf67f76a903e64605c7225f04a4ee0ba51c0b",
+    "bytes": 2920552,
+    "path": "data/TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m/20240408.2016UTC-TX_WA5FRF_EL09nn-RX_AB5YO_EL09mn-60m.wav",
+    "phase": "AB5YO-60m",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "N6RFM_10Hz_per_ms_template.wav": {
+    "blob": "cd9daf6bb47cf5d8d2b5de160e685e03a189e1d4",
+    "bytes": 33162,
+    "path": "data/templates/N6RFM_10Hz_per_ms_template.wav",
+    "phase": "reference",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  },
+  "voicetx1_2024_eclipse_transmit_file.wav": {
+    "blob": "35b5fbe14f71a5a3089f6600e9e5423683801eed",
+    "bytes": 979924,
+    "path": "fig_04/wav/voicetx1_2024_eclipse_transmit_file.wav",
+    "phase": "reference",
+    "ref": "9466da06373a72e7c431eecc7589f47f90f875a8",
+    "repo": "HamSCI/HF-TDOA-Frontiers-2025"
+  }
+}

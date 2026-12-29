@@ -1,0 +1,2022 @@
+{
+  "date": "2024-04-08",
+  "development": "AB5YO-40m",
+  "development_sha256": "94418affb28873a0d1754dd851aac8acfd6689060df3d845e4772c532114c7fb",
+  "forecast": {
+    "austin": {
+      "1420": {
+        "heights_km": {
+          "F_minus_E": 369.389936,
+          "three_minus_one": 132.1882,
+          "two_minus_one": 264.350605
+        },
+        "minutes": 7,
+        "same_us": 1763.450704961,
+        "source": "1413"
+      },
+      "1430": {
+        "heights_km": {
+          "F_minus_E": 364.815387,
+          "three_minus_one": 129.901423,
+          "two_minus_one": 259.776602
+        },
+        "minutes": 7,
+        "same_us": 1732.934437036,
+        "source": "1423"
+      },
+      "1440": {
+        "heights_km": {
+          "F_minus_E": 371.058628,
+          "three_minus_one": 133.022368,
+          "two_minus_one": 266.019102
+        },
+        "minutes": 7,
+        "same_us": 1774.582360937,
+        "source": "1433"
+      },
+      "1450": {
+        "heights_km": {
+          "F_minus_E": 380.937232,
+          "three_minus_one": 137.960659,
+          "two_minus_one": 275.896593
+        },
+        "minutes": 7,
+        "same_us": 1840.481529042,
+        "source": "1443"
+      },
+      "1500": {
+        "heights_km": {
+          "F_minus_E": 381.037298,
+          "three_minus_one": 138.010682,
+          "two_minus_one": 275.996648
+        },
+        "minutes": 6,
+        "same_us": 1841.149059169,
+        "source": "1454"
+      },
+      "1510": {
+        "heights_km": {
+          "F_minus_E": 394.0633,
+          "three_minus_one": 144.522448,
+          "two_minus_one": 289.021283
+        },
+        "minutes": 7,
+        "same_us": 1928.044491378,
+        "source": "1503"
+      },
+      "1520": {
+        "heights_km": {
+          "F_minus_E": 390.827708,
+          "three_minus_one": 142.904949,
+          "two_minus_one": 285.78602
+        },
+        "minutes": 7,
+        "same_us": 1906.460083217,
+        "source": "1513"
+      },
+      "1530": {
+        "heights_km": {
+          "F_minus_E": 383.355829,
+          "three_minus_one": 139.16972,
+          "two_minus_one": 278.314927
+        },
+        "minutes": 7,
+        "same_us": 1856.61577195,
+        "source": "1523"
+      },
+      "1540": {
+        "heights_km": {
+          "F_minus_E": 408.992057,
+          "three_minus_one": 151.985531,
+          "two_minus_one": 303.948598
+        },
+        "minutes": 7,
+        "same_us": 2027.633421514,
+        "source": "1533"
+      },
+      "1550": {
+        "heights_km": {
+          "F_minus_E": 406.642484,
+          "three_minus_one": 150.810941,
+          "two_minus_one": 301.599244
+        },
+        "minutes": 7,
+        "same_us": 2011.959521837,
+        "source": "1543"
+      },
+      "1600": {
+        "heights_km": {
+          "F_minus_E": 414.424214,
+          "three_minus_one": 154.701168,
+          "two_minus_one": 309.380261
+        },
+        "minutes": 6,
+        "same_us": 2063.871138947,
+        "source": "1554"
+      },
+      "1610": {
+        "heights_km": {
+          "F_minus_E": 407.970012,
+          "three_minus_one": 151.474594,
+          "two_minus_one": 302.926648
+        },
+        "minutes": 7,
+        "same_us": 2020.815401766,
+        "source": "1603"
+      },
+      "1620": {
+        "heights_km": {
+          "F_minus_E": 415.67914,
+          "three_minus_one": 155.32853,
+          "two_minus_one": 310.635074
+        },
+        "minutes": 7,
+        "same_us": 2072.242708384,
+        "source": "1613"
+      },
+      "1630": {
+        "heights_km": {
+          "F_minus_E": 408.418208,
+          "three_minus_one": 151.698654,
+          "two_minus_one": 303.374802
+        },
+        "minutes": 7,
+        "same_us": 2023.805297088,
+        "source": "1623"
+      },
+      "1640": {
+        "heights_km": {
+          "F_minus_E": 402.097985,
+          "three_minus_one": 148.539078,
+          "two_minus_one": 297.055176
+        },
+        "minutes": 7,
+        "same_us": 1981.643391035,
+        "source": "1633"
+      },
+      "1650": {
+        "heights_km": {
+          "F_minus_E": 401.123891,
+          "three_minus_one": 148.052116,
+          "two_minus_one": 296.081177
+        },
+        "minutes": 6,
+        "same_us": 1975.145268045,
+        "source": "1644"
+      },
+      "1700": {
+        "heights_km": {
+          "F_minus_E": 397.915085,
+          "three_minus_one": 146.447994,
+          "two_minus_one": 292.872683
+        },
+        "minutes": 7,
+        "same_us": 1953.739502386,
+        "source": "1653"
+      },
+      "1710": {
+        "heights_km": {
+          "F_minus_E": 402.386774,
+          "three_minus_one": 148.683448,
+          "two_minus_one": 297.343937
+        },
+        "minutes": 7,
+        "same_us": 1983.569888541,
+        "source": "1703"
+      },
+      "1720": {
+        "heights_km": {
+          "F_minus_E": 380.301184,
+          "three_minus_one": 137.642698,
+          "two_minus_one": 275.260614
+        },
+        "minutes": 7,
+        "same_us": 1836.238510247,
+        "source": "1713"
+      },
+      "1730": {
+        "heights_km": {
+          "F_minus_E": 393.202541,
+          "three_minus_one": 144.092147,
+          "two_minus_one": 288.16061
+        },
+        "minutes": 7,
+        "same_us": 1922.302424722,
+        "source": "1723"
+      },
+      "1740": {
+        "heights_km": {
+          "F_minus_E": 391.951877,
+          "three_minus_one": 143.46693,
+          "two_minus_one": 286.910074
+        },
+        "minutes": 7,
+        "same_us": 1913.959333906,
+        "source": "1733"
+      },
+      "1750": {
+        "heights_km": {
+          "F_minus_E": 386.653507,
+          "three_minus_one": 140.818241,
+          "two_minus_one": 281.612254
+        },
+        "minutes": 7,
+        "same_us": 1878.614305726,
+        "source": "1743"
+      },
+      "1800": {
+        "heights_km": {
+          "F_minus_E": 397.05271,
+          "three_minus_one": 146.016884,
+          "two_minus_one": 292.010394
+        },
+        "minutes": 7,
+        "same_us": 1947.986656323,
+        "source": "1753"
+      },
+      "1810": {
+        "heights_km": {
+          "F_minus_E": 384.546253,
+          "three_minus_one": 139.764816,
+          "two_minus_one": 279.505224
+        },
+        "minutes": 7,
+        "same_us": 1864.556991938,
+        "source": "1803"
+      },
+      "1820": {
+        "heights_km": {
+          "F_minus_E": 389.121572,
+          "three_minus_one": 142.05204,
+          "two_minus_one": 284.08006
+        },
+        "minutes": 7,
+        "same_us": 1895.078575812,
+        "source": "1813"
+      },
+      "1830": {
+        "heights_km": {
+          "F_minus_E": 380.548034,
+          "three_minus_one": 137.766098,
+          "two_minus_one": 275.507437
+        },
+        "minutes": 5,
+        "same_us": 1837.885223001,
+        "source": "1825"
+      },
+      "1840": {
+        "heights_km": {
+          "F_minus_E": 373.226947,
+          "three_minus_one": 134.1063,
+          "two_minus_one": 268.187171
+        },
+        "minutes": 7,
+        "same_us": 1789.046980704,
+        "source": "1833"
+      },
+      "1850": {
+        "heights_km": {
+          "F_minus_E": 401.104644,
+          "three_minus_one": 148.042494,
+          "two_minus_one": 296.061931
+        },
+        "minutes": 5,
+        "same_us": 1975.016867673,
+        "source": "1845"
+      },
+      "1900": {
+        "heights_km": {
+          "F_minus_E": 406.763975,
+          "three_minus_one": 150.871676,
+          "two_minus_one": 301.720723
+        },
+        "minutes": 6,
+        "same_us": 2012.769980357,
+        "source": "1854"
+      },
+      "1910": {
+        "heights_km": {
+          "F_minus_E": 406.372957,
+          "three_minus_one": 150.6762,
+          "two_minus_one": 301.329742
+        },
+        "minutes": 5,
+        "same_us": 2010.161519792,
+        "source": "1905"
+      },
+      "1920": {
+        "heights_km": {
+          "F_minus_E": 406.570245,
+          "three_minus_one": 150.774827,
+          "two_minus_one": 301.527011
+        },
+        "minutes": 7,
+        "same_us": 2011.47761832,
+        "source": "1913"
+      },
+      "1930": {
+        "heights_km": {
+          "F_minus_E": 400.324915,
+          "three_minus_one": 147.652698,
+          "two_minus_one": 295.282278
+        },
+        "minutes": 4,
+        "same_us": 1969.815340543,
+        "source": "1926"
+      },
+      "1940": {
+        "heights_km": {
+          "F_minus_E": 396.684801,
+          "three_minus_one": 145.832962,
+          "two_minus_one": 291.642521
+        },
+        "minutes": 5,
+        "same_us": 1945.532355857,
+        "source": "1935"
+      },
+      "1950": {
+        "heights_km": {
+          "F_minus_E": 397.750094,
+          "three_minus_one": 146.365514,
+          "two_minus_one": 292.707709
+        },
+        "minutes": 7,
+        "same_us": 1952.638858765,
+        "source": "1943"
+      },
+      "2000": {
+        "heights_km": {
+          "F_minus_E": 396.970948,
+          "three_minus_one": 145.97601,
+          "two_minus_one": 291.92864
+        },
+        "minutes": 7,
+        "same_us": 1947.441228162,
+        "source": "1953"
+      },
+      "2010": null
+    },
+    "fixed_km": 292.359051,
+    "ground_grid": "EL09nn",
+    "radios": {
+      "AB5YO-60m": {
+        "distance_km": 8.059957,
+        "files": {
+          "1409": null,
+          "1415": {
+            "delays_us": {
+              "F_minus_E": 1712.818483,
+              "three_minus_one": 1712.818483,
+              "two_minus_one": 1712.818483
+            },
+            "heights_km": {
+              "F_minus_E": 361.799895,
+              "three_minus_one": 128.394015,
+              "two_minus_one": 256.76148
+            },
+            "minutes": 8,
+            "same_us": 1712.818482528,
+            "source": "1407"
+          },
+          "1425": {
+            "delays_us": {
+              "F_minus_E": 1763.450705,
+              "three_minus_one": 1763.450705,
+              "two_minus_one": 1763.450705
+            },
+            "heights_km": {
+              "F_minus_E": 369.389936,
+              "three_minus_one": 132.1882,
+              "two_minus_one": 264.350605
+            },
+            "minutes": 12,
+            "same_us": 1763.450704961,
+            "source": "1413"
+          },
+          "1436": {
+            "delays_us": {
+              "F_minus_E": 1774.582361,
+              "three_minus_one": 1774.582361,
+              "two_minus_one": 1774.582361
+            },
+            "heights_km": {
+              "F_minus_E": 371.058628,
+              "three_minus_one": 133.022368,
+              "two_minus_one": 266.019102
+            },
+            "minutes": 3,
+            "same_us": 1774.582360937,
+            "source": "1433"
+          },
+          "1446": {
+            "delays_us": {
+              "F_minus_E": 1840.481529,
+              "three_minus_one": 1840.481529,
+              "two_minus_one": 1840.481529
+            },
+            "heights_km": {
+              "F_minus_E": 380.937232,
+              "three_minus_one": 137.960659,
+              "two_minus_one": 275.896593
+            },
+            "minutes": 3,
+            "same_us": 1840.481529042,
+            "source": "1443"
+          },
+          "1456": {
+            "delays_us": {
+              "F_minus_E": 1865.26286,
+              "three_minus_one": 1865.26286,
+              "two_minus_one": 1865.26286
+            },
+            "heights_km": {
+              "F_minus_E": 384.652066,
+              "three_minus_one": 139.817713,
+              "two_minus_one": 279.611025
+            },
+            "minutes": 3,
+            "same_us": 1865.262859857,
+            "source": "1453"
+          },
+          "1506": {
+            "delays_us": {
+              "F_minus_E": 1928.044491,
+              "three_minus_one": 1928.044491,
+              "two_minus_one": 1928.044491
+            },
+            "heights_km": {
+              "F_minus_E": 394.0633,
+              "three_minus_one": 144.522448,
+              "two_minus_one": 289.021283
+            },
+            "minutes": 3,
+            "same_us": 1928.044491378,
+            "source": "1503"
+          },
+          "1516": {
+            "delays_us": {
+              "F_minus_E": 1906.460083,
+              "three_minus_one": 1906.460083,
+              "two_minus_one": 1906.460083
+            },
+            "heights_km": {
+              "F_minus_E": 390.827708,
+              "three_minus_one": 142.904949,
+              "two_minus_one": 285.78602
+            },
+            "minutes": 3,
+            "same_us": 1906.460083217,
+            "source": "1513"
+          },
+          "1526": {
+            "delays_us": {
+              "F_minus_E": 1856.615772,
+              "three_minus_one": 1856.615772,
+              "two_minus_one": 1856.615772
+            },
+            "heights_km": {
+              "F_minus_E": 383.355829,
+              "three_minus_one": 139.16972,
+              "two_minus_one": 278.314927
+            },
+            "minutes": 3,
+            "same_us": 1856.61577195,
+            "source": "1523"
+          },
+          "1536": {
+            "delays_us": {
+              "F_minus_E": 2027.633422,
+              "three_minus_one": 2027.633422,
+              "two_minus_one": 2027.633422
+            },
+            "heights_km": {
+              "F_minus_E": 408.992057,
+              "three_minus_one": 151.985531,
+              "two_minus_one": 303.948598
+            },
+            "minutes": 3,
+            "same_us": 2027.633421514,
+            "source": "1533"
+          },
+          "1546": {
+            "delays_us": {
+              "F_minus_E": 2011.959522,
+              "three_minus_one": 2011.959522,
+              "two_minus_one": 2011.959522
+            },
+            "heights_km": {
+              "F_minus_E": 406.642484,
+              "three_minus_one": 150.810941,
+              "two_minus_one": 301.599244
+            },
+            "minutes": 3,
+            "same_us": 2011.959521837,
+            "source": "1543"
+          },
+          "1556": {
+            "delays_us": {
+              "F_minus_E": 2011.959522,
+              "three_minus_one": 2011.959522,
+              "two_minus_one": 2011.959522
+            },
+            "heights_km": {
+              "F_minus_E": 406.642484,
+              "three_minus_one": 150.810941,
+              "two_minus_one": 301.599244
+            },
+            "minutes": 13,
+            "same_us": 2011.959521837,
+            "source": "1543"
+          },
+          "1606": {
+            "delays_us": {
+              "F_minus_E": 2020.815402,
+              "three_minus_one": 2020.815402,
+              "two_minus_one": 2020.815402
+            },
+            "heights_km": {
+              "F_minus_E": 407.970012,
+              "three_minus_one": 151.474594,
+              "two_minus_one": 302.926648
+            },
+            "minutes": 3,
+            "same_us": 2020.815401766,
+            "source": "1603"
+          },
+          "1616": {
+            "delays_us": {
+              "F_minus_E": 2072.242708,
+              "three_minus_one": 2072.242708,
+              "two_minus_one": 2072.242708
+            },
+            "heights_km": {
+              "F_minus_E": 415.67914,
+              "three_minus_one": 155.32853,
+              "two_minus_one": 310.635074
+            },
+            "minutes": 3,
+            "same_us": 2072.242708384,
+            "source": "1613"
+          },
+          "1626": {
+            "delays_us": {
+              "F_minus_E": 2023.805297,
+              "three_minus_one": 2023.805297,
+              "two_minus_one": 2023.805297
+            },
+            "heights_km": {
+              "F_minus_E": 408.418208,
+              "three_minus_one": 151.698654,
+              "two_minus_one": 303.374802
+            },
+            "minutes": 3,
+            "same_us": 2023.805297088,
+            "source": "1623"
+          },
+          "1636": {
+            "delays_us": {
+              "F_minus_E": 1981.643391,
+              "three_minus_one": 1981.643391,
+              "two_minus_one": 1981.643391
+            },
+            "heights_km": {
+              "F_minus_E": 402.097985,
+              "three_minus_one": 148.539078,
+              "two_minus_one": 297.055176
+            },
+            "minutes": 3,
+            "same_us": 1981.643391035,
+            "source": "1633"
+          },
+          "1647": {
+            "delays_us": {
+              "F_minus_E": 1975.145268,
+              "three_minus_one": 1975.145268,
+              "two_minus_one": 1975.145268
+            },
+            "heights_km": {
+              "F_minus_E": 401.123891,
+              "three_minus_one": 148.052116,
+              "two_minus_one": 296.081177
+            },
+            "minutes": 3,
+            "same_us": 1975.145268045,
+            "source": "1644"
+          },
+          "1656": {
+            "delays_us": {
+              "F_minus_E": 1953.739502,
+              "three_minus_one": 1953.739502,
+              "two_minus_one": 1953.739502
+            },
+            "heights_km": {
+              "F_minus_E": 397.915085,
+              "three_minus_one": 146.447994,
+              "two_minus_one": 292.872683
+            },
+            "minutes": 3,
+            "same_us": 1953.739502386,
+            "source": "1653"
+          },
+          "1706": {
+            "delays_us": {
+              "F_minus_E": 1983.569889,
+              "three_minus_one": 1983.569889,
+              "two_minus_one": 1983.569889
+            },
+            "heights_km": {
+              "F_minus_E": 402.386774,
+              "three_minus_one": 148.683448,
+              "two_minus_one": 297.343937
+            },
+            "minutes": 3,
+            "same_us": 1983.569888541,
+            "source": "1703"
+          },
+          "1716": {
+            "delays_us": {
+              "F_minus_E": 1836.23851,
+              "three_minus_one": 1836.23851,
+              "two_minus_one": 1836.23851
+            },
+            "heights_km": {
+              "F_minus_E": 380.301184,
+              "three_minus_one": 137.642698,
+              "two_minus_one": 275.260614
+            },
+            "minutes": 3,
+            "same_us": 1836.238510247,
+            "source": "1713"
+          },
+          "1726": {
+            "delays_us": {
+              "F_minus_E": 1922.302425,
+              "three_minus_one": 1922.302425,
+              "two_minus_one": 1922.302425
+            },
+            "heights_km": {
+              "F_minus_E": 393.202541,
+              "three_minus_one": 144.092147,
+              "two_minus_one": 288.16061
+            },
+            "minutes": 3,
+            "same_us": 1922.302424722,
+            "source": "1723"
+          },
+          "1736": {
+            "delays_us": {
+              "F_minus_E": 1913.959334,
+              "three_minus_one": 1913.959334,
+              "two_minus_one": 1913.959334
+            },
+            "heights_km": {
+              "F_minus_E": 391.951877,
+              "three_minus_one": 143.46693,
+              "two_minus_one": 286.910074
+            },
+            "minutes": 3,
+            "same_us": 1913.959333906,
+            "source": "1733"
+          },
+          "1746": {
+            "delays_us": {
+              "F_minus_E": 1878.614306,
+              "three_minus_one": 1878.614306,
+              "two_minus_one": 1878.614306
+            },
+            "heights_km": {
+              "F_minus_E": 386.653507,
+              "three_minus_one": 140.818241,
+              "two_minus_one": 281.612254
+            },
+            "minutes": 3,
+            "same_us": 1878.614305726,
+            "source": "1743"
+          },
+          "1756": {
+            "delays_us": {
+              "F_minus_E": 1947.986656,
+              "three_minus_one": 1947.986656,
+              "two_minus_one": 1947.986656
+            },
+            "heights_km": {
+              "F_minus_E": 397.05271,
+              "three_minus_one": 146.016884,
+              "two_minus_one": 292.010394
+            },
+            "minutes": 3,
+            "same_us": 1947.986656323,
+            "source": "1753"
+          },
+          "1806": {
+            "delays_us": {
+              "F_minus_E": 1864.556992,
+              "three_minus_one": 1864.556992,
+              "two_minus_one": 1864.556992
+            },
+            "heights_km": {
+              "F_minus_E": 384.546253,
+              "three_minus_one": 139.764816,
+              "two_minus_one": 279.505224
+            },
+            "minutes": 3,
+            "same_us": 1864.556991938,
+            "source": "1803"
+          },
+          "1816": {
+            "delays_us": {
+              "F_minus_E": 1895.078576,
+              "three_minus_one": 1895.078576,
+              "two_minus_one": 1895.078576
+            },
+            "heights_km": {
+              "F_minus_E": 389.121572,
+              "three_minus_one": 142.05204,
+              "two_minus_one": 284.08006
+            },
+            "minutes": 3,
+            "same_us": 1895.078575812,
+            "source": "1813"
+          },
+          "1826": {
+            "delays_us": {
+              "F_minus_E": 1833.89256,
+              "three_minus_one": 1833.89256,
+              "two_minus_one": 1833.89256
+            },
+            "heights_km": {
+              "F_minus_E": 379.949515,
+              "three_minus_one": 137.466899,
+              "two_minus_one": 274.908984
+            },
+            "minutes": 3,
+            "same_us": 1833.892559849,
+            "source": "1823"
+          },
+          "1836": {
+            "delays_us": {
+              "F_minus_E": 1789.046981,
+              "three_minus_one": 1789.046981,
+              "two_minus_one": 1789.046981
+            },
+            "heights_km": {
+              "F_minus_E": 373.226947,
+              "three_minus_one": 134.1063,
+              "two_minus_one": 268.187171
+            },
+            "minutes": 3,
+            "same_us": 1789.046980704,
+            "source": "1833"
+          },
+          "1846": {
+            "delays_us": {
+              "F_minus_E": 1962.043903,
+              "three_minus_one": 1962.043903,
+              "two_minus_one": 1962.043903
+            },
+            "heights_km": {
+              "F_minus_E": 399.159946,
+              "three_minus_one": 147.070315,
+              "two_minus_one": 294.117423
+            },
+            "minutes": 3,
+            "same_us": 1962.043902665,
+            "source": "1843"
+          },
+          "1856": {
+            "delays_us": {
+              "F_minus_E": 2000.171639,
+              "three_minus_one": 2000.171639,
+              "two_minus_one": 2000.171639
+            },
+            "heights_km": {
+              "F_minus_E": 404.875438,
+              "three_minus_one": 149.927567,
+              "two_minus_one": 299.832364
+            },
+            "minutes": 3,
+            "same_us": 2000.171638908,
+            "source": "1853"
+          },
+          "1906": {
+            "delays_us": {
+              "F_minus_E": 1995.228946,
+              "three_minus_one": 1995.228946,
+              "two_minus_one": 1995.228946
+            },
+            "heights_km": {
+              "F_minus_E": 404.13451,
+              "three_minus_one": 149.557166,
+              "two_minus_one": 299.091506
+            },
+            "minutes": 3,
+            "same_us": 1995.228946391,
+            "source": "1903"
+          },
+          "1916": {
+            "delays_us": {
+              "F_minus_E": 2011.477618,
+              "three_minus_one": 2011.477618,
+              "two_minus_one": 2011.477618
+            },
+            "heights_km": {
+              "F_minus_E": 406.570245,
+              "three_minus_one": 150.774827,
+              "two_minus_one": 301.527011
+            },
+            "minutes": 3,
+            "same_us": 2011.47761832,
+            "source": "1913"
+          },
+          "1923": {
+            "delays_us": {
+              "F_minus_E": 2009.817183,
+              "three_minus_one": 2009.817183,
+              "two_minus_one": 2009.817183
+            },
+            "heights_km": {
+              "F_minus_E": 406.32134,
+              "three_minus_one": 150.650396,
+              "two_minus_one": 301.278129
+            },
+            "minutes": 3,
+            "same_us": 2009.817183081,
+            "source": "1920"
+          },
+          "1928": {
+            "delays_us": {
+              "F_minus_E": 2009.877035,
+              "three_minus_one": 2009.877035,
+              "two_minus_one": 2009.877035
+            },
+            "heights_km": {
+              "F_minus_E": 406.330312,
+              "three_minus_one": 150.654881,
+              "two_minus_one": 301.2871
+            },
+            "minutes": 6,
+            "same_us": 2009.877034588,
+            "source": "1922"
+          },
+          "1936": {
+            "delays_us": {
+              "F_minus_E": 1969.815341,
+              "three_minus_one": 1969.815341,
+              "two_minus_one": 1969.815341
+            },
+            "heights_km": {
+              "F_minus_E": 400.324915,
+              "three_minus_one": 147.652698,
+              "two_minus_one": 295.282278
+            },
+            "minutes": 10,
+            "same_us": 1969.815340543,
+            "source": "1926"
+          },
+          "1946": {
+            "delays_us": {
+              "F_minus_E": 1952.638859,
+              "three_minus_one": 1952.638859,
+              "two_minus_one": 1952.638859
+            },
+            "heights_km": {
+              "F_minus_E": 397.750094,
+              "three_minus_one": 146.365514,
+              "two_minus_one": 292.707709
+            },
+            "minutes": 3,
+            "same_us": 1952.638858765,
+            "source": "1943"
+          },
+          "1956": {
+            "delays_us": {
+              "F_minus_E": 1947.441228,
+              "three_minus_one": 1947.441228,
+              "two_minus_one": 1947.441228
+            },
+            "heights_km": {
+              "F_minus_E": 396.970948,
+              "three_minus_one": 145.97601,
+              "two_minus_one": 291.92864
+            },
+            "minutes": 3,
+            "same_us": 1947.441228162,
+            "source": "1953"
+          },
+          "2008": {
+            "delays_us": {
+              "F_minus_E": 1947.441228,
+              "three_minus_one": 1947.441228,
+              "two_minus_one": 1947.441228
+            },
+            "heights_km": {
+              "F_minus_E": 396.970948,
+              "three_minus_one": 145.97601,
+              "two_minus_one": 291.92864
+            },
+            "minutes": 15,
+            "same_us": 1947.441228162,
+            "source": "1953"
+          },
+          "2016": {
+            "delays_us": {
+              "F_minus_E": 1839.443158,
+              "three_minus_one": 1839.443158,
+              "two_minus_one": 1839.443158
+            },
+            "heights_km": {
+              "F_minus_E": 380.781575,
+              "three_minus_one": 137.882846,
+              "two_minus_one": 275.740953
+            },
+            "minutes": 3,
+            "same_us": 1839.44315832,
+            "source": "2013"
+          }
+        },
+        "fixed_us": 1950.312758
+      },
+      "N5DUP-40m": {
+        "distance_km": 318.034276,
+        "files": {
+          "1413": {
+            "delays_us": {
+              "F_minus_E": 1370.091725,
+              "three_minus_one": 1412.348972,
+              "two_minus_one": 1566.628874
+            },
+            "heights_km": {
+              "F_minus_E": 361.799895,
+              "three_minus_one": 128.394015,
+              "two_minus_one": 256.76148
+            },
+            "minutes": 6,
+            "same_us": 1712.818482528,
+            "source": "1407"
+          },
+          "1423": {
+            "delays_us": {
+              "F_minus_E": 1416.565177,
+              "three_minus_one": 1466.51558,
+              "two_minus_one": 1620.188081
+            },
+            "heights_km": {
+              "F_minus_E": 369.389936,
+              "three_minus_one": 132.1882,
+              "two_minus_one": 264.350605
+            },
+            "minutes": 10,
+            "same_us": 1763.450704961,
+            "source": "1413"
+          },
+          "1433": {
+            "delays_us": {
+              "F_minus_E": 1388.53729,
+              "three_minus_one": 1433.867191,
+              "two_minus_one": 1587.919293
+            },
+            "heights_km": {
+              "F_minus_E": 364.815387,
+              "three_minus_one": 129.901423,
+              "two_minus_one": 259.776602
+            },
+            "minutes": 10,
+            "same_us": 1732.934437036,
+            "source": "1423"
+          },
+          "1443": {
+            "delays_us": {
+              "F_minus_E": 1426.802532,
+              "three_minus_one": 1478.426012,
+              "two_minus_one": 1631.95035
+            },
+            "heights_km": {
+              "F_minus_E": 371.058628,
+              "three_minus_one": 133.022368,
+              "two_minus_one": 266.019102
+            },
+            "minutes": 10,
+            "same_us": 1774.582360937,
+            "source": "1433"
+          },
+          "1454": {
+            "delays_us": {
+              "F_minus_E": 1487.548971,
+              "three_minus_one": 1548.939209,
+              "two_minus_one": 1701.489545
+            },
+            "heights_km": {
+              "F_minus_E": 380.937232,
+              "three_minus_one": 137.960659,
+              "two_minus_one": 275.896593
+            },
+            "minutes": 11,
+            "same_us": 1840.481529042,
+            "source": "1443"
+          },
+          "1503": {
+            "delays_us": {
+              "F_minus_E": 1488.165513,
+              "three_minus_one": 1549.653466,
+              "two_minus_one": 1702.193143
+            },
+            "heights_km": {
+              "F_minus_E": 381.037298,
+              "three_minus_one": 138.010682,
+              "two_minus_one": 275.996648
+            },
+            "minutes": 9,
+            "same_us": 1841.149059169,
+            "source": "1454"
+          },
+          "1513": {
+            "delays_us": {
+              "F_minus_E": 1568.619921,
+              "three_minus_one": 1642.616366,
+              "two_minus_one": 1793.650047
+            },
+            "heights_km": {
+              "F_minus_E": 394.0633,
+              "three_minus_one": 144.522448,
+              "two_minus_one": 289.021283
+            },
+            "minutes": 10,
+            "same_us": 1928.044491378,
+            "source": "1503"
+          },
+          "1523": {
+            "delays_us": {
+              "F_minus_E": 1548.599841,
+              "three_minus_one": 1619.528577,
+              "two_minus_one": 1770.95701
+            },
+            "heights_km": {
+              "F_minus_E": 390.827708,
+              "three_minus_one": 142.904949,
+              "two_minus_one": 285.78602
+            },
+            "minutes": 10,
+            "same_us": 1906.460083217,
+            "source": "1513"
+          },
+          "1543": {
+            "delays_us": {
+              "F_minus_E": 1661.277884,
+              "three_minus_one": 1749.089877,
+              "two_minus_one": 1898.153467
+            },
+            "heights_km": {
+              "F_minus_E": 408.992057,
+              "three_minus_one": 151.985531,
+              "two_minus_one": 303.948598
+            },
+            "minutes": 10,
+            "same_us": 2027.633421514,
+            "source": "1533"
+          },
+          "1553": {
+            "delays_us": {
+              "F_minus_E": 1646.664617,
+              "three_minus_one": 1732.339164,
+              "two_minus_one": 1881.72744
+            },
+            "heights_km": {
+              "F_minus_E": 406.642484,
+              "three_minus_one": 150.810941,
+              "two_minus_one": 301.599244
+            },
+            "minutes": 10,
+            "same_us": 2011.959521837,
+            "source": "1543"
+          },
+          "1603": {
+            "delays_us": {
+              "F_minus_E": 1695.104801,
+              "three_minus_one": 1787.805825,
+              "two_minus_one": 1936.100531
+            },
+            "heights_km": {
+              "F_minus_E": 414.424214,
+              "three_minus_one": 154.701168,
+              "two_minus_one": 309.380261
+            },
+            "minutes": 9,
+            "same_us": 2063.871138947,
+            "source": "1554"
+          },
+          "1613": {
+            "delays_us": {
+              "F_minus_E": 1654.919885,
+              "three_minus_one": 1741.8038,
+              "two_minus_one": 1891.009236
+            },
+            "heights_km": {
+              "F_minus_E": 407.970012,
+              "three_minus_one": 151.474594,
+              "two_minus_one": 302.926648
+            },
+            "minutes": 10,
+            "same_us": 2020.815401766,
+            "source": "1603"
+          },
+          "1623": {
+            "delays_us": {
+              "F_minus_E": 1702.927488,
+              "three_minus_one": 1796.747525,
+              "two_minus_one": 1944.861209
+            },
+            "heights_km": {
+              "F_minus_E": 415.67914,
+              "three_minus_one": 155.32853,
+              "two_minus_one": 310.635074
+            },
+            "minutes": 10,
+            "same_us": 2072.242708384,
+            "source": "1613"
+          },
+          "1633": {
+            "delays_us": {
+              "F_minus_E": 1657.707794,
+              "three_minus_one": 1744.999018,
+              "two_minus_one": 1894.142366
+            },
+            "heights_km": {
+              "F_minus_E": 408.418208,
+              "three_minus_one": 151.698654,
+              "two_minus_one": 303.374802
+            },
+            "minutes": 10,
+            "same_us": 2023.805297088,
+            "source": "1623"
+          },
+          "1644": {
+            "delays_us": {
+              "F_minus_E": 1618.431406,
+              "three_minus_one": 1699.932617,
+              "two_minus_one": 1849.934217
+            },
+            "heights_km": {
+              "F_minus_E": 402.097985,
+              "three_minus_one": 148.539078,
+              "two_minus_one": 297.055176
+            },
+            "minutes": 11,
+            "same_us": 1981.643391035,
+            "source": "1633"
+          },
+          "1723": {
+            "delays_us": {
+              "F_minus_E": 1483.630602,
+              "three_minus_one": 1544.399162,
+              "two_minus_one": 1697.016897
+            },
+            "heights_km": {
+              "F_minus_E": 380.301184,
+              "three_minus_one": 137.642698,
+              "two_minus_one": 275.260614
+            },
+            "minutes": 10,
+            "same_us": 1836.238510247,
+            "source": "1713"
+          },
+          "1733": {
+            "delays_us": {
+              "F_minus_E": 1563.291774,
+              "three_minus_one": 1636.47467,
+              "two_minus_one": 1787.614602
+            },
+            "heights_km": {
+              "F_minus_E": 393.202541,
+              "three_minus_one": 144.092147,
+              "two_minus_one": 288.16061
+            },
+            "minutes": 10,
+            "same_us": 1922.302424722,
+            "source": "1723"
+          },
+          "1743": {
+            "delays_us": {
+              "F_minus_E": 1555.552981,
+              "three_minus_one": 1627.550515,
+              "two_minus_one": 1778.843242
+            },
+            "heights_km": {
+              "F_minus_E": 391.951877,
+              "three_minus_one": 143.46693,
+              "two_minus_one": 286.910074
+            },
+            "minutes": 10,
+            "same_us": 1913.959333906,
+            "source": "1733"
+          },
+          "1753": {
+            "delays_us": {
+              "F_minus_E": 1522.806505,
+              "three_minus_one": 1589.739137,
+              "two_minus_one": 1741.65735
+            },
+            "heights_km": {
+              "F_minus_E": 386.653507,
+              "three_minus_one": 140.818241,
+              "two_minus_one": 281.612254
+            },
+            "minutes": 10,
+            "same_us": 1878.614305726,
+            "source": "1743"
+          },
+          "1803": {
+            "delays_us": {
+              "F_minus_E": 1587.136964,
+              "three_minus_one": 1663.944498,
+              "two_minus_one": 1814.602473
+            },
+            "heights_km": {
+              "F_minus_E": 397.05271,
+              "three_minus_one": 146.016884,
+              "two_minus_one": 292.010394
+            },
+            "minutes": 10,
+            "same_us": 1947.986656323,
+            "source": "1753"
+          },
+          "1813": {
+            "delays_us": {
+              "F_minus_E": 1509.800317,
+              "three_minus_one": 1574.699187,
+              "two_minus_one": 1726.855816
+            },
+            "heights_km": {
+              "F_minus_E": 384.546253,
+              "three_minus_one": 139.764816,
+              "two_minus_one": 279.505224
+            },
+            "minutes": 10,
+            "same_us": 1864.556991938,
+            "source": "1803"
+          },
+          "1824": {
+            "delays_us": {
+              "F_minus_E": 1538.052513,
+              "three_minus_one": 1607.353139,
+              "two_minus_one": 1758.984494
+            },
+            "heights_km": {
+              "F_minus_E": 389.121572,
+              "three_minus_one": 142.05204,
+              "two_minus_one": 284.08006
+            },
+            "minutes": 11,
+            "same_us": 1895.078575812,
+            "source": "1813"
+          },
+          "1833": {
+            "delays_us": {
+              "F_minus_E": 1485.151205,
+              "three_minus_one": 1546.161155,
+              "two_minus_one": 1698.752805
+            },
+            "heights_km": {
+              "F_minus_E": 380.548034,
+              "three_minus_one": 137.766098,
+              "two_minus_one": 275.507437
+            },
+            "minutes": 8,
+            "same_us": 1837.885223001,
+            "source": "1825"
+          },
+          "1845": {
+            "delays_us": {
+              "F_minus_E": 1565.260836,
+              "three_minus_one": 1638.74463,
+              "two_minus_one": 1789.845395
+            },
+            "heights_km": {
+              "F_minus_E": 393.520672,
+              "three_minus_one": 144.251183,
+              "two_minus_one": 288.478709
+            },
+            "minutes": 5,
+            "same_us": 1924.424656604,
+            "source": "1840"
+          },
+          "1854": {
+            "delays_us": {
+              "F_minus_E": 1612.265788,
+              "three_minus_one": 1692.847913,
+              "two_minus_one": 1842.980858
+            },
+            "heights_km": {
+              "F_minus_E": 401.104644,
+              "three_minus_one": 148.042494,
+              "two_minus_one": 296.061931
+            },
+            "minutes": 9,
+            "same_us": 1975.016867673,
+            "source": "1845"
+          },
+          "1904": {
+            "delays_us": {
+              "F_minus_E": 1660.305724,
+              "three_minus_one": 1747.975999,
+              "two_minus_one": 1897.061335
+            },
+            "heights_km": {
+              "F_minus_E": 408.835804,
+              "three_minus_one": 151.907418,
+              "two_minus_one": 303.79236
+            },
+            "minutes": 3,
+            "same_us": 2026.591066071,
+            "source": "1901"
+          },
+          "1921": {
+            "delays_us": {
+              "F_minus_E": 1646.215498,
+              "three_minus_one": 1731.824109,
+              "two_minus_one": 1881.222288
+            },
+            "heights_km": {
+              "F_minus_E": 406.570245,
+              "three_minus_one": 150.774827,
+              "two_minus_one": 301.527011
+            },
+            "minutes": 8,
+            "same_us": 2011.47761832,
+            "source": "1913"
+          },
+          "1926": {
+            "delays_us": {
+              "F_minus_E": 1644.723876,
+              "three_minus_one": 1730.113397,
+              "two_minus_one": 1879.544434
+            },
+            "heights_km": {
+              "F_minus_E": 406.330312,
+              "three_minus_one": 150.654881,
+              "two_minus_one": 301.2871
+            },
+            "minutes": 4,
+            "same_us": 2009.877034588,
+            "source": "1922"
+          },
+          "1934": {
+            "delays_us": {
+              "F_minus_E": 1607.427482,
+              "three_minus_one": 1687.286436,
+              "two_minus_one": 1837.521772
+            },
+            "heights_km": {
+              "F_minus_E": 400.324915,
+              "three_minus_one": 147.652698,
+              "two_minus_one": 295.282278
+            },
+            "minutes": 8,
+            "same_us": 1969.815340543,
+            "source": "1926"
+          },
+          "1943": {
+            "delays_us": {
+              "F_minus_E": 1584.857021,
+              "three_minus_one": 1661.319796,
+              "two_minus_one": 1812.024559
+            },
+            "heights_km": {
+              "F_minus_E": 396.684801,
+              "three_minus_one": 145.832962,
+              "two_minus_one": 291.642521
+            },
+            "minutes": 8,
+            "same_us": 1945.532355857,
+            "source": "1935"
+          },
+          "1953": {
+            "delays_us": {
+              "F_minus_E": 1591.459454,
+              "three_minus_one": 1668.919561,
+              "two_minus_one": 1819.488437
+            },
+            "heights_km": {
+              "F_minus_E": 397.750094,
+              "three_minus_one": 146.365514,
+              "two_minus_one": 292.707709
+            },
+            "minutes": 10,
+            "same_us": 1952.638858765,
+            "source": "1943"
+          },
+          "2013": null
+        },
+        "fixed_us": 1817.045545
+      },
+      "N6RFM-40m": {
+        "distance_km": 407.337754,
+        "files": {
+          "1413": {
+            "delays_us": {
+              "F_minus_E": 1250.122373,
+              "three_minus_one": 1295.479232,
+              "two_minus_one": 1492.242262
+            },
+            "heights_km": {
+              "F_minus_E": 361.799895,
+              "three_minus_one": 128.394015,
+              "two_minus_one": 256.76148
+            },
+            "minutes": 6,
+            "same_us": 1712.818482528,
+            "source": "1407"
+          },
+          "1422": {
+            "delays_us": {
+              "F_minus_E": 1294.450445,
+              "three_minus_one": 1348.979838,
+              "two_minus_one": 1546.514373
+            },
+            "heights_km": {
+              "F_minus_E": 369.389936,
+              "three_minus_one": 132.1882,
+              "two_minus_one": 264.350605
+            },
+            "minutes": 9,
+            "same_us": 1763.450704961,
+            "source": "1413"
+          },
+          "1432": {
+            "delays_us": {
+              "F_minus_E": 1267.708176,
+              "three_minus_one": 1316.717839,
+              "two_minus_one": 1513.812598
+            },
+            "heights_km": {
+              "F_minus_E": 364.815387,
+              "three_minus_one": 129.901423,
+              "two_minus_one": 259.776602
+            },
+            "minutes": 9,
+            "same_us": 1732.934437036,
+            "source": "1423"
+          },
+          "1442": {
+            "delays_us": {
+              "F_minus_E": 1304.224352,
+              "three_minus_one": 1360.760316,
+              "two_minus_one": 1558.436865
+            },
+            "heights_km": {
+              "F_minus_E": 371.058628,
+              "three_minus_one": 133.022368,
+              "two_minus_one": 266.019102
+            },
+            "minutes": 9,
+            "same_us": 1774.582360937,
+            "source": "1433"
+          },
+          "1452": {
+            "delays_us": {
+              "F_minus_E": 1362.286106,
+              "three_minus_one": 1430.618238,
+              "two_minus_one": 1628.945607
+            },
+            "heights_km": {
+              "F_minus_E": 380.937232,
+              "three_minus_one": 137.960659,
+              "two_minus_one": 275.896593
+            },
+            "minutes": 9,
+            "same_us": 1840.481529042,
+            "source": "1443"
+          },
+          "1502": {
+            "delays_us": {
+              "F_minus_E": 1362.87596,
+              "three_minus_one": 1431.326817,
+              "two_minus_one": 1629.659187
+            },
+            "heights_km": {
+              "F_minus_E": 381.037298,
+              "three_minus_one": 138.010682,
+              "two_minus_one": 275.996648
+            },
+            "minutes": 8,
+            "same_us": 1841.149059169,
+            "source": "1454"
+          },
+          "1512": {
+            "delays_us": {
+              "F_minus_E": 1439.939867,
+              "three_minus_one": 1523.702452,
+              "two_minus_one": 1722.43611
+            },
+            "heights_km": {
+              "F_minus_E": 394.0633,
+              "three_minus_one": 144.522448,
+              "two_minus_one": 289.021283
+            },
+            "minutes": 9,
+            "same_us": 1928.044491378,
+            "source": "1503"
+          },
+          "1522": {
+            "delays_us": {
+              "F_minus_E": 1420.746715,
+              "three_minus_one": 1500.733351,
+              "two_minus_one": 1699.411872
+            },
+            "heights_km": {
+              "F_minus_E": 390.827708,
+              "three_minus_one": 142.904949,
+              "two_minus_one": 285.78602
+            },
+            "minutes": 9,
+            "same_us": 1906.460083217,
+            "source": "1513"
+          },
+          "1532": {
+            "delays_us": {
+              "F_minus_E": 1376.552284,
+              "three_minus_one": 1447.749483,
+              "two_minus_one": 1646.189204
+            },
+            "heights_km": {
+              "F_minus_E": 383.355829,
+              "three_minus_one": 139.16972,
+              "two_minus_one": 278.314927
+            },
+            "minutes": 9,
+            "same_us": 1856.61577195,
+            "source": "1523"
+          },
+          "1542": {
+            "delays_us": {
+              "F_minus_E": 1528.907433,
+              "three_minus_one": 1629.839367,
+              "two_minus_one": 1828.485367
+            },
+            "heights_km": {
+              "F_minus_E": 408.992057,
+              "three_minus_one": 151.985531,
+              "two_minus_one": 303.948598
+            },
+            "minutes": 9,
+            "same_us": 2027.633421514,
+            "source": "1533"
+          },
+          "1552": {
+            "delays_us": {
+              "F_minus_E": 1514.861696,
+              "three_minus_one": 1613.119895,
+              "two_minus_one": 1811.814698
+            },
+            "heights_km": {
+              "F_minus_E": 406.642484,
+              "three_minus_one": 150.810941,
+              "two_minus_one": 301.599244
+            },
+            "minutes": 9,
+            "same_us": 2011.959521837,
+            "source": "1543"
+          },
+          "1602": {
+            "delays_us": {
+              "F_minus_E": 1561.440635,
+              "three_minus_one": 1668.511962,
+              "two_minus_one": 1866.999016
+            },
+            "heights_km": {
+              "F_minus_E": 414.424214,
+              "three_minus_one": 154.701168,
+              "two_minus_one": 309.380261
+            },
+            "minutes": 8,
+            "same_us": 2063.871138947,
+            "source": "1554"
+          },
+          "1612": {
+            "delays_us": {
+              "F_minus_E": 1522.795708,
+              "three_minus_one": 1622.565931,
+              "two_minus_one": 1821.234678
+            },
+            "heights_km": {
+              "F_minus_E": 407.970012,
+              "three_minus_one": 151.474594,
+              "two_minus_one": 302.926648
+            },
+            "minutes": 9,
+            "same_us": 2020.815401766,
+            "source": "1603"
+          },
+          "1622": {
+            "delays_us": {
+              "F_minus_E": 1568.968052,
+              "three_minus_one": 1677.449193,
+              "two_minus_one": 1875.890704
+            },
+            "heights_km": {
+              "F_minus_E": 415.67914,
+              "three_minus_one": 155.32853,
+              "two_minus_one": 310.635074
+            },
+            "minutes": 9,
+            "same_us": 2072.242708384,
+            "source": "1613"
+          },
+          "1632": {
+            "delays_us": {
+              "F_minus_E": 1525.475506,
+              "three_minus_one": 1625.755427,
+              "two_minus_one": 1824.414485
+            },
+            "heights_km": {
+              "F_minus_E": 408.418208,
+              "three_minus_one": 151.698654,
+              "two_minus_one": 303.374802
+            },
+            "minutes": 9,
+            "same_us": 2023.805297088,
+            "source": "1623"
+          },
+          "1642": {
+            "delays_us": {
+              "F_minus_E": 1487.740095,
+              "three_minus_one": 1580.796148,
+              "two_minus_one": 1779.549429
+            },
+            "heights_km": {
+              "F_minus_E": 402.097985,
+              "three_minus_one": 148.539078,
+              "two_minus_one": 297.055176
+            },
+            "minutes": 9,
+            "same_us": 1981.643391035,
+            "source": "1633"
+          },
+          "1652": {
+            "delays_us": {
+              "F_minus_E": 1481.934611,
+              "three_minus_one": 1573.870423,
+              "two_minus_one": 1772.629878
+            },
+            "heights_km": {
+              "F_minus_E": 401.123891,
+              "three_minus_one": 148.052116,
+              "two_minus_one": 296.081177
+            },
+            "minutes": 8,
+            "same_us": 1975.145268045,
+            "source": "1644"
+          },
+          "1702": {
+            "delays_us": {
+              "F_minus_E": 1462.830581,
+              "three_minus_one": 1551.063434,
+              "two_minus_one": 1749.826792
+            },
+            "heights_km": {
+              "F_minus_E": 397.915085,
+              "three_minus_one": 146.447994,
+              "two_minus_one": 292.872683
+            },
+            "minutes": 9,
+            "same_us": 1953.739502386,
+            "source": "1653"
+          },
+          "1712": {
+            "delays_us": {
+              "F_minus_E": 1489.461787,
+              "three_minus_one": 1582.849609,
+              "two_minus_one": 1781.60062
+            },
+            "heights_km": {
+              "F_minus_E": 402.386774,
+              "three_minus_one": 148.683448,
+              "two_minus_one": 297.343937
+            },
+            "minutes": 9,
+            "same_us": 1983.569888541,
+            "source": "1703"
+          },
+          "1722": {
+            "delays_us": {
+              "F_minus_E": 1358.53761,
+              "three_minus_one": 1426.114718,
+              "two_minus_one": 1624.409577
+            },
+            "heights_km": {
+              "F_minus_E": 380.301184,
+              "three_minus_one": 137.642698,
+              "two_minus_one": 275.260614
+            },
+            "minutes": 9,
+            "same_us": 1836.238510247,
+            "source": "1713"
+          },
+          "1732": {
+            "delays_us": {
+              "F_minus_E": 1434.830741,
+              "three_minus_one": 1517.590649,
+              "two_minus_one": 1716.31238
+            },
+            "heights_km": {
+              "F_minus_E": 393.202541,
+              "three_minus_one": 144.092147,
+              "two_minus_one": 288.16061
+            },
+            "minutes": 9,
+            "same_us": 1922.302424722,
+            "source": "1723"
+          },
+          "1742": {
+            "delays_us": {
+              "F_minus_E": 1427.411424,
+              "three_minus_one": 1508.712091,
+              "two_minus_one": 1707.412967
+            },
+            "heights_km": {
+              "F_minus_E": 391.951877,
+              "three_minus_one": 143.46693,
+              "two_minus_one": 286.910074
+            },
+            "minutes": 9,
+            "same_us": 1913.959333906,
+            "source": "1733"
+          },
+          "1752": {
+            "delays_us": {
+              "F_minus_E": 1396.034952,
+              "three_minus_one": 1471.123052,
+              "two_minus_one": 1669.687898
+            },
+            "heights_km": {
+              "F_minus_E": 386.653507,
+              "three_minus_one": 140.818241,
+              "two_minus_one": 281.612254
+            },
+            "minutes": 9,
+            "same_us": 1878.614305726,
+            "source": "1743"
+          },
+          "1802": {
+            "delays_us": {
+              "F_minus_E": 1457.701637,
+              "three_minus_one": 1544.936021,
+              "two_minus_one": 1743.696042
+            },
+            "heights_km": {
+              "F_minus_E": 397.05271,
+              "three_minus_one": 146.016884,
+              "two_minus_one": 292.010394
+            },
+            "minutes": 9,
+            "same_us": 1947.986656323,
+            "source": "1753"
+          },
+          "1812": {
+            "delays_us": {
+              "F_minus_E": 1383.581186,
+              "three_minus_one": 1456.185049,
+              "two_minus_one": 1654.673622
+            },
+            "heights_km": {
+              "F_minus_E": 384.546253,
+              "three_minus_one": 139.764816,
+              "two_minus_one": 279.505224
+            },
+            "minutes": 9,
+            "same_us": 1864.556991938,
+            "source": "1803"
+          },
+          "1822": {
+            "delays_us": {
+              "F_minus_E": 1410.639436,
+              "three_minus_one": 1488.627529,
+              "two_minus_one": 1687.265491
+            },
+            "heights_km": {
+              "F_minus_E": 389.121572,
+              "three_minus_one": 142.05204,
+              "two_minus_one": 284.08006
+            },
+            "minutes": 9,
+            "same_us": 1895.078575812,
+            "source": "1813"
+          },
+          "1832": {
+            "delays_us": {
+              "F_minus_E": 1359.992237,
+              "three_minus_one": 1427.862446,
+              "two_minus_one": 1626.17007
+            },
+            "heights_km": {
+              "F_minus_E": 380.548034,
+              "three_minus_one": 137.766098,
+              "two_minus_one": 275.507437
+            },
+            "minutes": 7,
+            "same_us": 1837.885223001,
+            "source": "1825"
+          },
+          "1839": {
+            "delays_us": {
+              "F_minus_E": 1316.939545,
+              "three_minus_one": 1376.07708,
+              "two_minus_one": 1573.923915
+            },
+            "heights_km": {
+              "F_minus_E": 373.226947,
+              "three_minus_one": 134.1063,
+              "two_minus_one": 268.187171
+            },
+            "minutes": 6,
+            "same_us": 1789.046980704,
+            "source": "1833"
+          },
+          "1842": {
+            "delays_us": {
+              "F_minus_E": 1316.939545,
+              "three_minus_one": 1376.07708,
+              "two_minus_one": 1573.923915
+            },
+            "heights_km": {
+              "F_minus_E": 373.226947,
+              "three_minus_one": 134.1063,
+              "two_minus_one": 268.187171
+            },
+            "minutes": 9,
+            "same_us": 1789.046980704,
+            "source": "1833"
+          },
+          "1852": {
+            "delays_us": {
+              "F_minus_E": 1481.819926,
+              "three_minus_one": 1573.733583,
+              "two_minus_one": 1772.493138
+            },
+            "heights_km": {
+              "F_minus_E": 401.104644,
+              "three_minus_one": 148.042494,
+              "two_minus_one": 296.061931
+            },
+            "minutes": 7,
+            "same_us": 1975.016867673,
+            "source": "1845"
+          },
+          "1901": {
+            "delays_us": {
+              "F_minus_E": 1515.587578,
+              "three_minus_one": 1613.984296,
+              "two_minus_one": 1812.67688
+            },
+            "heights_km": {
+              "F_minus_E": 406.763975,
+              "three_minus_one": 150.871676,
+              "two_minus_one": 301.720723
+            },
+            "minutes": 7,
+            "same_us": 2012.769980357,
+            "source": "1854"
+          },
+          "1902": {
+            "delays_us": {
+              "F_minus_E": 1515.587578,
+              "three_minus_one": 1613.984296,
+              "two_minus_one": 1812.67688
+            },
+            "heights_km": {
+              "F_minus_E": 406.763975,
+              "three_minus_one": 150.871676,
+              "two_minus_one": 301.720723
+            },
+            "minutes": 8,
+            "same_us": 2012.769980357,
+            "source": "1854"
+          },
+          "1912": {
+            "delays_us": {
+              "F_minus_E": 1513.251479,
+              "three_minus_one": 1611.202269,
+              "two_minus_one": 1809.901875
+            },
+            "heights_km": {
+              "F_minus_E": 406.372957,
+              "three_minus_one": 150.6762,
+              "two_minus_one": 301.329742
+            },
+            "minutes": 7,
+            "same_us": 2010.161519792,
+            "source": "1905"
+          },
+          "1921": {
+            "delays_us": {
+              "F_minus_E": 1514.430102,
+              "three_minus_one": 1612.605923,
+              "two_minus_one": 1811.302029
+            },
+            "heights_km": {
+              "F_minus_E": 406.570245,
+              "three_minus_one": 150.774827,
+              "two_minus_one": 301.527011
+            },
+            "minutes": 8,
+            "same_us": 2011.47761832,
+            "source": "1913"
+          },
+          "1933": {
+            "delays_us": {
+              "F_minus_E": 1477.174913,
+              "three_minus_one": 1568.190525,
+              "two_minus_one": 1766.953327
+            },
+            "heights_km": {
+              "F_minus_E": 400.324915,
+              "three_minus_one": 147.652698,
+              "two_minus_one": 295.282278
+            },
+            "minutes": 7,
+            "same_us": 1969.815340543,
+            "source": "1926"
+          },
+          "1942": {
+            "delays_us": {
+              "F_minus_E": 1455.514198,
+              "three_minus_one": 1542.322191,
+              "two_minus_one": 1741.080212
+            },
+            "heights_km": {
+              "F_minus_E": 396.684801,
+              "three_minus_one": 145.832962,
+              "two_minus_one": 291.642521
+            },
+            "minutes": 7,
+            "same_us": 1945.532355857,
+            "source": "1935"
+          },
+          "1952": {
+            "delays_us": {
+              "F_minus_E": 1461.849128,
+              "three_minus_one": 1549.89106,
+              "two_minus_one": 1748.653925
+            },
+            "heights_km": {
+              "F_minus_E": 397.750094,
+              "three_minus_one": 146.365514,
+              "two_minus_one": 292.707709
+            },
+            "minutes": 9,
+            "same_us": 1952.638858765,
+            "source": "1943"
+          },
+          "2005": {
+            "delays_us": {
+              "F_minus_E": 1457.215479,
+              "three_minus_one": 1544.355126,
+              "two_minus_one": 1743.114732
+            },
+            "heights_km": {
+              "F_minus_E": 396.970948,
+              "three_minus_one": 145.97601,
+              "two_minus_one": 291.92864
+            },
+            "minutes": 12,
+            "same_us": 1947.441228162,
+            "source": "1953"
+          },
+          "2012": null
+        },
+        "fixed_us": 1746.175065
+      }
+    },
+    "reference_E_km": 105.0,
+    "source_distance_km": 8.059957,
+    "source_median_us": 1950.312758
+  },
+  "methods": {
+    "docs/echo-method.md": "f09fe1a1bf97dbe31adbbd6bc38b6d5560834237b9cd8acc775e5f0592aee1be",
+    "experiments/ECHO.md": "851144ec9b6917ed2596e82b7901868e91027193abd5be4682dd8c3649fe149d",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/echo.json": "2e3c8fd036208f9a30be5ddc75168c46c05595d951c1ceb3c8bbc6606b394d0a",
+    "experiments/echo.py": "ec6638fe605e2b7f2350a62a995ec0f30114ba9e32bc42e064f5e99beab0814f",
+    "experiments/echo_files.py": "8d71d9787930457a356a237663446e05732a48cf27c7f65cc3ce38540a0e18de",
+    "experiments/echo_models.py": "8942e6bb34a02b0e3aa39767d096f0f2e9df99ecd8bfef655d2ce9f22dacd097",
+    "experiments/echo_observe.py": "5b26a109c709e1fbc106d16e52cabd2a2e7fdadc5c11c57013edc65dec8bdb9b",
+    "experiments/echo_score.py": "e096cf50aa046cc32a4af1ba20b9ade2854e1cb6de7b615f9182d1478cac5154",
+    "src/closure/echoes.py": "d7cbb557764445d6b10f9729ca7f91a93c5f68c4295d4941db388eb88af2c529",
+    "src/closure/geometry.py": "d0b12da5fb493e45dbd5846c2959b21c295a7fbe75ba3e86529c7a771869e333",
+    "src/closure/sounder.py": "b36da5caa5e11b41b6ab363258d50f8b8b49f42b01581d0e88ebfc1cf0c68ae3",
+    "src/closure/sweeps.py": "17b3960bf482a1f97f280a0f2678138240121a9a49b557de437cba187f941aba"
+  },
+  "predictions": {
+    "austin": "two_minus_one MAE at most 40 km and strictly below static and both rivals",
+    "coupling": "aligned average above 0.25 and 0.20 above the mismatched average for each group",
+    "early": "74 or more paired and half in every group, pooled MAE at most 90% of the group oracle and a strict win in two or more groups",
+    "other_band": "lower MAE than static geometry at AB5YO on 60 m",
+    "shape": "AB5YO 60 m within 0.12 of source centre in median distance and at least 0.05 closer than each other radio",
+    "shape_reference": [
+      -0.509594123,
+      0.182093586
+    ],
+    "spatial": "two_minus_one has strictly smallest MAE against both rivals, direct copy and static geometry on each remote path"
+  },
+  "schema": "closure-echo-forecast/1",
+  "status": "retrospective, known event and published channel study"
+}

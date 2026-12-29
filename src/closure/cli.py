@@ -138,6 +138,25 @@ def parser():
         action="store_true",
         help="trade typical separation against one new receiver failing, for two or three equal-cost sites",
     )
+    early = cmds.add_parser(
+        "echo-predict",
+        help="predict the delay in later calibration sweeps from the first noise burst",
+    )
+    check = cmds.add_parser(
+        "echo-score", help="verify a prediction receipt and measure the later sounder sweeps"
+    )
+    for tool in (early, check):
+        tool.add_argument("recording", type=Path, help="technical HamSCI April 2024 sounder WAV")
+        tool.add_argument(
+            "--reference",
+            type=Path,
+            required=True,
+            help="original voicetx1 2024 transmit reference WAV",
+        )
+        tool.add_argument("--out", type=Path, required=tool is early, help="new JSON file")
+    check.add_argument("prediction", type=Path, help="previously issued prefix prediction")
+    check.add_argument("--sha256", required=True, help="receipt from echo-predict")
+
     rings = cmds.add_parser(
         "rings",
         help="test a coincident peak against spherical fronts and rank transmitter identifications",
@@ -316,6 +335,26 @@ def demo(out):
 def run(args):
     if args.cmd == "demo":
         demo(args.out)
+        return
+    if args.cmd in ("echo-predict", "echo-score"):
+        import hashlib
+
+        from . import echoes, sweeps
+
+        ref = echoes.reference(args.reference)
+        if args.cmd == "echo-predict":
+            record = echoes.predict(args.recording, ref)
+            body = dump(record)
+            save(args.out, body)
+            print(hashlib.sha256(args.out.read_bytes()).hexdigest())
+        else:
+            record = echoes.verify_forecast(args.recording, args.prediction, args.sha256, ref)
+            target = sweeps.measure(args.recording)
+            result = {"receipt": args.sha256, "observed": target, **sweeps.compare(record, target)}
+            if args.out:
+                save(args.out, dump(result))
+            else:
+                print(dump(result), end="")
         return
     if args.cmd == "rings":
         from .ring_plan import plan as ring_plan

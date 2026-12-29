@@ -27,6 +27,12 @@ Try **±8 s** and **±9 s** in the map’s 64-cell table. With favorable shifts 
 
 This [exploratory calculation](docs/rings.md) follows a failed joint prediction. The receivers could also have responded together. The archive does not tell us which transmitter caused each peak. [Read the seven-page study (PDF)](output/pdf/closure-pulse-study.pdf) · [Reproduce the search](docs/reproduce.md#the-1527-pulse) · [Save the one-file replay](docs/pulse.html)
 
+## Can a burst of noise predict the next echo?
+
+[Run the four-megabyte lab](docs/echo-workshop.md) on a public 40 m eclipse recording. Stop at 17.05 seconds, save a prediction and check ten later sweeps. The [method](docs/echo-method.md) compares two halves of known noise and tests how much of the measured phase can be explained by a delay alone.
+
+The [initial register](experiments/ECHO.md) covers 110 additional radio files and 36 possible comparison times at the Austin ionosonde. It includes [three competing interpretations and all abstentions](evidence/echo-issued.csv). The predicted quantity is a separation between radio components. The experiment does not forecast an eclipse or an ionospheric disturbance.
+
 ## Do two radars see the same wave?
 
 In a [ten-winter test](docs/radars.md), radars at Fort Hays agreed on the more active of two days 78.9% of the time. A second pair in Virginia scored 60.2%. In a follow-up using only Fort Hays observations with a measured period and direction at both instruments, the same 3,104 comparisons gave **75.5% for activity, 52.9% for period order and 51.5% for directional matching**. The result concerns what transfers between fields of view. It does not establish a common wave. [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-007) · [Data and checks](docs/radars.md#recheck-or-challenge-the-result)
