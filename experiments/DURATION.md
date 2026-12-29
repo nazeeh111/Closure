@@ -1,0 +1,16 @@
+# Register 011 · Recording duration amendment
+
+**Status at amendment.** We published the [original predictions](https://github.com/nazeeh111/Closure/tree/predictions-011) before acquiring the 110 held recordings. We published [all early decisions and the phase supplement](https://github.com/nazeeh111/Closure/tree/predictions-011a) after downloading those recordings and before measuring the later sweeps. [Local readback](../evidence/echo-prefix-readback.json).
+
+The first scoring run reproduced the full prefix batch. It measured the later sweeps in 86 files before the reader stopped at file 87. The process had access to those signals and the temporary results. It did not write a target measurement table, compute the scores or retrieve the Austin ionosonde file. We saw the file counts and failure. The height comparison and all final scores remained unknown. There is no outside custody.
+
+The recording at **16:42 UTC from N6RFM** has 5,825,808 frames at 48,000 frames/s, or **121.371 s**. The [two-minute limit](ECHO.md#first-burst-procedure) rejected the entire file. It is the only overlength recording in the 110. The early predictor had already abstained after 45 s because it did not find a pilot tone. We confirmed the exception from the WAV header without extracting its sweeps. The [audit](../evidence/echo-duration.json) retains the failure, input identifiers and method hashes.
+
+## Fixed before rerunning the sweep measurement
+
+1. Keep the original duration rule. The overlength file remains scheduled. It has no sweep measurement or paired forecast, counts against coverage, and retains its original prefix result. Report it explicitly as **unsupported by duration**. All other records use the original reader. Fail if any other input has the wrong duration or if the exceptional recording's header or digest differs.
+2. Recheck both commitments, the supplementary phase rule, this amendment and every prefix. Finish the entire batch of prefix checks before extracting any later sweeps. Preserve the original minimum coverage, guard interval, thresholds, denominators and scoring code. The two seconds refer to the gap between the last forecast sample boundary and the earliest estimated train start.
+3. As sensitivity tests, process the first 120 s and the last 120 s of this file separately with the same filter and picker. For the second window restore the original time offset. Each sensitivity result includes at most one additional train. Never select the better window. Report whether either changes any decision, with each original comparison shown alongside. Neither window supplies a missing early prediction.
+4. The target time table and unit definitions are unchanged. The protocol runs on one known event and these exact recordings. This amendment does not extend the default CLI duration limit. The old tags and the command that produced the failure remain available.
+
+The revised entry point is [echo_duration.py](echo_duration.py). Use `python -m experiments.echo_duration check --offline` to verify the released results from previously fetched inputs. For the original error use the `score` action in [echo.py](echo.py) with the two issued receipts. That earlier command stops rather than returning a partial answer.

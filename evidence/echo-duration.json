@@ -1,0 +1,40 @@
+{
+  "alternative_windows_s": [
+    [
+      0,
+      120
+    ],
+    [
+      1.371,
+      121.371
+    ]
+  ],
+  "duration_s": 121.371,
+  "file": "20240408.1642UTC-TX_WA5FRF_EL09nn-RX_N6RFM_EM12jw-40m.wav",
+  "first_attempt": {
+    "austin_present": false,
+    "completed_file_calls_before_exception": 86,
+    "computed_scores": false,
+    "exception": "ValueError",
+    "local_log_sha256": "ec89927e7a8d1e1a66223ffe6413c97e6e9c382ba555ed16c6bd842c0e016141",
+    "prompt": "python -m experiments.echo score --gh --forecast-sha 21d147d550a2b26bab4dfbca6e73a751392f52fe7f1914bdef32c0126c9daaf1 --prefix-sha 0eab77e03d045e131a5614e420e4a86671430ae80f1a29b8a39439e308366b10",
+    "reason": "expected a nonempty recording of at most two minutes",
+    "stopped_at": 87,
+    "stored_target_labels": false
+  },
+  "forecast_sha256": "21d147d550a2b26bab4dfbca6e73a751392f52fe7f1914bdef32c0126c9daaf1",
+  "frames": 5825808,
+  "limit_s": 120,
+  "prefix": "no_pilot",
+  "prefix_sha256": "0eab77e03d045e131a5614e420e4a86671430ae80f1a29b8a39439e308366b10",
+  "rate_hz": 48000,
+  "rules": {
+    "evidence/echo-prefix-readback.json": "1fc8b10148b60896a99e540a6c688d2ebd483e71f42a82da3f67412a56779c77",
+    "experiments/DURATION.md": "7af7f108ac4ec545271e72f3b90bac40b6509fd091998bb9d85b675bd17d76a3",
+    "experiments/echo_duration.py": "371a7d3a9a44751dbd19b29bc92d06d770f3d20989f4d8ef9245f50fe1d1bf29"
+  },
+  "scheduled": 110,
+  "schema": "closure-echo-duration/1",
+  "sha256": "c96c338e02d626cc6442da2799b8a9c58c548d9d653905ec42f81d7ff8bde21d",
+  "side_sha256": "3705bbe07b8a073a647234e25c95d75caf9aba9e6654cd0872e908b9642e0f7f"
+}

@@ -1,0 +1,19 @@
+{
+  "absent_from_tag": [
+    "evidence/echo-scores.json",
+    "evidence/echo-labels.json",
+    "evidence/echo-austin.json"
+  ],
+  "caveat": "Local check at this stage. No third-party custody or claim of exclusive access.",
+  "commit": "fe5f5d6853a803e8f08499ac118c3f6c1597cf53",
+  "delivery": "GitHub API annotated tag, public commit and tree, prediction and training blobs, method object identities, and receipts",
+  "forecast_sha256": "21d147d550a2b26bab4dfbca6e73a751392f52fe7f1914bdef32c0126c9daaf1",
+  "locally_absent_roles": [
+    "ionosonde"
+  ],
+  "prefix_sha256": "0eab77e03d045e131a5614e420e4a86671430ae80f1a29b8a39439e308366b10",
+  "supplement_sha256": "3705bbe07b8a073a647234e25c95d75caf9aba9e6654cd0872e908b9642e0f7f",
+  "tag": "predictions-011a",
+  "tag_object": "9486200800ed731638a458d89f7cd7a21e4fb61c",
+  "verified_utc": "2026-12-29T08:16:04+00:00"
+}
