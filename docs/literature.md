@@ -16,6 +16,12 @@ The Chum work is a preprint. Its [linked replication archive](https://doi.org/10
 
 An amplifier driven by two tones can create outer intermodulation products. [Two-tone circuit characterization](https://catalogimages.wiley.com/images/db/pdf/9781394248124.excerpt.pdf#page=23) also discusses asymmetries in those products. The [gain test](gain.md) uses a restricted mathematical model with a common real sinusoidal modulation. Unknown filtering, frequency choices, time-varying components and actual receiver settings all matter. The radio archive cannot localize a nonlinear element.
 
+## Which frequencies deserve a calibration measurement?
+
+[NASA’s work on spurious VLBI calibration signals](https://ntrs.nasa.gov/citations/20240006860) describes tones compromised by interference and phase breaks. Robust selection of experiments also has a long history. [Dette and colleagues](https://arxiv.org/abs/1309.4652) study robust criteria for discriminating regression models, and [work on missing observations](https://www.sciencedirect.com/science/article/pii/S0022519304000293) studies how missing data affect the efficiency of a design.
+
+The [specific design question here](calibration.md) uses nine fixed all-pass responses, unknown affine phase, arbitrary bounded circular error and known missing bins. A weighted triple gives a lower bound on discrimination. An explicit pair of indistinguishable recordings in phase space gives the matching upper bound. The result is scoped to that finite problem. It makes no priority claim about phase closure, clock cancellation or optimal experimental design.
+
 ## What could the January 2022 crest be?
 
 The eruption is known in advance. The [US multilayer observations](https://doi.org/10.1029/2023AV000870) and [secondary-wave simulations and comparisons](https://doi.org/10.1029/2023JA031408) motivate more than one explanation. A prescribed circular front, a change in solar illumination and several secondary waves need not predict the same crest. The [HamSCI sunrise comparison](https://hamsci.org/sites/default/files/pages/hamsci_workshop_2025/posters/HamSCI_2025_P05_Griffiths_Sunrise_V1%20-%20HamSCI.pdf) also motivates mode and sidescatter alternatives. We retained the solar and simultaneous predictions and explicitly scored whether each event still lay in the future at issue. We did not use eruption time as proof of a source.

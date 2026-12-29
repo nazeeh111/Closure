@@ -1,0 +1,5367 @@
+{
+  "sample_rate_hz": 8000,
+  "scenarios": {
+    "10/0": {
+      "0.54/1": {
+        "energy": 460935020300,
+        "forced": null,
+        "hz": [
+          0.196872,
+          -12.530359
+        ],
+        "lag": 1,
+        "possible": 355179573,
+        "spacing_us": 1272.7231,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 470797823454,
+        "forced": null,
+        "hz": [
+          0.469336,
+          -12.323807
+        ],
+        "lag": 2,
+        "possible": 2098263737,
+        "spacing_us": 1279.3143,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 457816536914,
+        "forced": null,
+        "hz": [
+          1.059056,
+          -11.963698
+        ],
+        "lag": 4,
+        "possible": 12131114760,
+        "spacing_us": 1302.2754,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 462310717731,
+        "forced": 5048336895,
+        "hz": [
+          0.009057,
+          -13.983004
+        ],
+        "lag": 6,
+        "possible": 53821309361,
+        "spacing_us": 1399.2061,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 465812041185,
+        "forced": null,
+        "hz": [
+          -0.065224,
+          -12.756393
+        ],
+        "lag": 0,
+        "possible": 87864295,
+        "spacing_us": 1269.117,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 466153321350,
+        "forced": null,
+        "hz": [
+          0.732271,
+          -11.981731
+        ],
+        "lag": 1,
+        "possible": 251546283,
+        "spacing_us": 1271.4002,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 463377482301,
+        "forced": null,
+        "hz": [
+          0.284235,
+          -12.467377
+        ],
+        "lag": 1,
+        "possible": 985565119,
+        "spacing_us": 1275.1612,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 460371295065,
+        "forced": null,
+        "hz": [
+          0.657454,
+          -12.212507
+        ],
+        "lag": 2,
+        "possible": 6297332902,
+        "spacing_us": 1286.9961,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 456758671063,
+        "forced": 4568896333,
+        "hz": [
+          0.257811,
+          -13.033066
+        ],
+        "lag": 3,
+        "possible": 26232282546,
+        "spacing_us": 1329.0877,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 465805965274,
+        "forced": null,
+        "hz": [
+          -0.065222,
+          -12.756389
+        ],
+        "lag": 0,
+        "possible": 87844893,
+        "spacing_us": 1269.1168,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 465812861160,
+        "forced": null,
+        "hz": [
+          -0.065224,
+          -12.756385
+        ],
+        "lag": 0,
+        "possible": 87850081,
+        "spacing_us": 1269.1161,
+        "status": "feasible"
+      }
+    },
+    "10/1": {
+      "0.54/1": {
+        "energy": 467238126874,
+        "forced": null,
+        "hz": [
+          0.484071,
+          -12.243382
+        ],
+        "lag": 1,
+        "possible": 364982807,
+        "spacing_us": 1272.7453,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 470938515216,
+        "forced": null,
+        "hz": [
+          0.756757,
+          -12.03657
+        ],
+        "lag": 2,
+        "possible": 2123399995,
+        "spacing_us": 1279.3326,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 466105407288,
+        "forced": null,
+        "hz": [
+          0.093282,
+          -12.931217
+        ],
+        "lag": 3,
+        "possible": 12654374524,
+        "spacing_us": 1302.4499,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 460197838503,
+        "forced": 4667442083,
+        "hz": [
+          0.297546,
+          -13.694265
+        ],
+        "lag": 6,
+        "possible": 50124286851,
+        "spacing_us": 1399.181,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 461706303694,
+        "forced": null,
+        "hz": [
+          0.221728,
+          -12.469641
+        ],
+        "lag": 0,
+        "possible": 76366146,
+        "spacing_us": 1269.1369,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 463574110464,
+        "forced": null,
+        "hz": [
+          -0.230829,
+          -12.945672
+        ],
+        "lag": 0,
+        "possible": 245865667,
+        "spacing_us": 1271.4842,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 461110637614,
+        "forced": null,
+        "hz": [
+          0.571438,
+          -12.180334
+        ],
+        "lag": 1,
+        "possible": 1010827749,
+        "spacing_us": 1275.1772,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 458531668648,
+        "forced": null,
+        "hz": [
+          0.945033,
+          -11.925166
+        ],
+        "lag": 2,
+        "possible": 6227164788,
+        "spacing_us": 1287.0198,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 464376842198,
+        "forced": 4649942379,
+        "hz": [
+          0.545665,
+          -12.744965
+        ],
+        "lag": 3,
+        "possible": 26923060502,
+        "spacing_us": 1329.063,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 461717370419,
+        "forced": null,
+        "hz": [
+          0.221729,
+          -12.469641
+        ],
+        "lag": 0,
+        "possible": 76385482,
+        "spacing_us": 1269.137,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 461713544540,
+        "forced": null,
+        "hz": [
+          0.221727,
+          -12.469634
+        ],
+        "lag": 0,
+        "possible": 76364602,
+        "spacing_us": 1269.1361,
+        "status": "feasible"
+      }
+    },
+    "10/2": {
+      "0.54/1": {
+        "energy": 470020942379,
+        "forced": null,
+        "hz": [
+          0.562601,
+          -12.164365
+        ],
+        "lag": 1,
+        "possible": 412260787,
+        "spacing_us": 1272.6967,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 470142416394,
+        "forced": null,
+        "hz": [
+          0.83533,
+          -11.957452
+        ],
+        "lag": 2,
+        "possible": 2069748280,
+        "spacing_us": 1279.2783,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 465340268763,
+        "forced": null,
+        "hz": [
+          0.172146,
+          -12.851931
+        ],
+        "lag": 3,
+        "possible": 12683120300,
+        "spacing_us": 1302.4076,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 458480121337,
+        "forced": 5180856680,
+        "hz": [
+          -0.879895,
+          -14.876641
+        ],
+        "lag": 5,
+        "possible": 50197289862,
+        "spacing_us": 1399.6746,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 457779024757,
+        "forced": null,
+        "hz": [
+          0.300167,
+          -12.390648
+        ],
+        "lag": 0,
+        "possible": 87699675,
+        "spacing_us": 1269.0815,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 462525139986,
+        "forced": null,
+        "hz": [
+          -0.152381,
+          -12.866676
+        ],
+        "lag": 0,
+        "possible": 236447181,
+        "spacing_us": 1271.4295,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 459803765519,
+        "forced": null,
+        "hz": [
+          0.649939,
+          -12.101317
+        ],
+        "lag": 1,
+        "possible": 1096128157,
+        "spacing_us": 1275.1256,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 458616382177,
+        "forced": null,
+        "hz": [
+          1.023769,
+          -11.846031
+        ],
+        "lag": 2,
+        "possible": 6688652599,
+        "spacing_us": 1286.98,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 467023229764,
+        "forced": 4672881183,
+        "hz": [
+          0.624222,
+          -12.665645
+        ],
+        "lag": 3,
+        "possible": 26003096206,
+        "spacing_us": 1328.9867,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 457770837521,
+        "forced": null,
+        "hz": [
+          0.300172,
+          -12.390651
+        ],
+        "lag": 0,
+        "possible": 87705353,
+        "spacing_us": 1269.0823,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 457773454401,
+        "forced": null,
+        "hz": [
+          0.300169,
+          -12.390648
+        ],
+        "lag": 0,
+        "possible": 87709868,
+        "spacing_us": 1269.0817,
+        "status": "feasible"
+      }
+    },
+    "10/3": {
+      "0.54/1": {
+        "energy": 469498561253,
+        "forced": null,
+        "hz": [
+          0.849386,
+          -11.877888
+        ],
+        "lag": 1,
+        "possible": 352933560,
+        "spacing_us": 1272.7274,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 464627901071,
+        "forced": null,
+        "hz": [
+          -0.129326,
+          -12.923233
+        ],
+        "lag": 1,
+        "possible": 2247522578,
+        "spacing_us": 1279.3907,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 462950015174,
+        "forced": null,
+        "hz": [
+          0.459733,
+          -12.564496
+        ],
+        "lag": 3,
+        "possible": 13793840886,
+        "spacing_us": 1302.4229,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 458210338750,
+        "forced": 4845532733,
+        "hz": [
+          -0.591455,
+          -14.587537
+        ],
+        "lag": 5,
+        "possible": 51200158920,
+        "spacing_us": 1399.6082,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 463184825728,
+        "forced": null,
+        "hz": [
+          0.58674,
+          -12.104471
+        ],
+        "lag": 0,
+        "possible": 69220185,
+        "spacing_us": 1269.1211,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 464338896281,
+        "forced": null,
+        "hz": [
+          0.134326,
+          -12.580349
+        ],
+        "lag": 0,
+        "possible": 297475970,
+        "spacing_us": 1271.4675,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 469866942966,
+        "forced": null,
+        "hz": [
+          0.936888,
+          -11.814794
+        ],
+        "lag": 1,
+        "possible": 1327822490,
+        "spacing_us": 1275.1682,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 467403978130,
+        "forced": null,
+        "hz": [
+          0.058857,
+          -12.812295
+        ],
+        "lag": 1,
+        "possible": 6573610565,
+        "spacing_us": 1287.1152,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 463184129410,
+        "forced": null,
+        "hz": [
+          0.911975,
+          -12.378178
+        ],
+        "lag": 3,
+        "possible": 25983675770,
+        "spacing_us": 1329.0152,
+        "status": "open"
+      },
+      "0.8/restored": {
+        "energy": 463190757903,
+        "forced": null,
+        "hz": [
+          0.586743,
+          -12.104475
+        ],
+        "lag": 0,
+        "possible": 69217293,
+        "spacing_us": 1269.1218,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 463178879128,
+        "forced": null,
+        "hz": [
+          0.586741,
+          -12.104475
+        ],
+        "lag": 0,
+        "possible": 69209716,
+        "spacing_us": 1269.1216,
+        "status": "feasible"
+      }
+    },
+    "10/4": {
+      "0.54/1": {
+        "energy": 471775865979,
+        "forced": null,
+        "hz": [
+          0.719725,
+          -12.007565
+        ],
+        "lag": 1,
+        "possible": 379172494,
+        "spacing_us": 1272.729,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 464648673008,
+        "forced": null,
+        "hz": [
+          0.992639,
+          -11.800501
+        ],
+        "lag": 2,
+        "possible": 2239618592,
+        "spacing_us": 1279.314,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 465390251352,
+        "forced": null,
+        "hz": [
+          0.32961,
+          -12.694554
+        ],
+        "lag": 3,
+        "possible": 12608844830,
+        "spacing_us": 1302.4165,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 458474848192,
+        "forced": 4697562103,
+        "hz": [
+          -0.721639,
+          -14.717853
+        ],
+        "lag": 5,
+        "possible": 53858569917,
+        "spacing_us": 1399.6213,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 460926509495,
+        "forced": null,
+        "hz": [
+          0.457159,
+          -12.234046
+        ],
+        "lag": 0,
+        "possible": 86225449,
+        "spacing_us": 1269.1205,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 462379389206,
+        "forced": null,
+        "hz": [
+          0.00475,
+          -12.709942
+        ],
+        "lag": 0,
+        "possible": 336409940,
+        "spacing_us": 1271.4692,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 464682734627,
+        "forced": null,
+        "hz": [
+          0.807172,
+          -11.944451
+        ],
+        "lag": 1,
+        "possible": 1200026026,
+        "spacing_us": 1275.1623,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 464716450633,
+        "forced": null,
+        "hz": [
+          -0.071058,
+          -12.942129
+        ],
+        "lag": 1,
+        "possible": 6557585104,
+        "spacing_us": 1287.1071,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 465853085998,
+        "forced": null,
+        "hz": [
+          0.78205,
+          -12.507938
+        ],
+        "lag": 3,
+        "possible": 24541975878,
+        "spacing_us": 1328.9988,
+        "status": "open"
+      },
+      "0.8/restored": {
+        "energy": 460922291247,
+        "forced": null,
+        "hz": [
+          0.457163,
+          -12.234043
+        ],
+        "lag": 0,
+        "possible": 86225952,
+        "spacing_us": 1269.1207,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 460929141009,
+        "forced": null,
+        "hz": [
+          0.45716,
+          -12.234039
+        ],
+        "lag": 0,
+        "possible": 86231274,
+        "spacing_us": 1269.12,
+        "status": "feasible"
+      }
+    },
+    "10/5": {
+      "0.54/1": {
+        "energy": 469885901654,
+        "forced": null,
+        "hz": [
+          0.627476,
+          -12.099894
+        ],
+        "lag": 1,
+        "possible": 446344590,
+        "spacing_us": 1272.737,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 467258664554,
+        "forced": null,
+        "hz": [
+          0.900281,
+          -11.892951
+        ],
+        "lag": 2,
+        "possible": 2328464922,
+        "spacing_us": 1279.3232,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 467012675716,
+        "forced": null,
+        "hz": [
+          0.23728,
+          -12.787114
+        ],
+        "lag": 3,
+        "possible": 12900589716,
+        "spacing_us": 1302.4393,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 458239861370,
+        "forced": 5180007799,
+        "hz": [
+          -0.814527,
+          -14.811095
+        ],
+        "lag": 5,
+        "possible": 51295528115,
+        "spacing_us": 1399.6568,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 460326361776,
+        "forced": null,
+        "hz": [
+          0.365073,
+          -12.326314
+        ],
+        "lag": 0,
+        "possible": 51364560,
+        "spacing_us": 1269.1388,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 462500320941,
+        "forced": null,
+        "hz": [
+          -0.087428,
+          -12.802274
+        ],
+        "lag": 0,
+        "possible": 268324896,
+        "spacing_us": 1271.4846,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 461108206444,
+        "forced": null,
+        "hz": [
+          0.714997,
+          -12.036826
+        ],
+        "lag": 1,
+        "possible": 1165216104,
+        "spacing_us": 1275.1823,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 460712982476,
+        "forced": null,
+        "hz": [
+          1.088658,
+          -11.781376
+        ],
+        "lag": 2,
+        "possible": 6567581663,
+        "spacing_us": 1287.0034,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 466612373135,
+        "forced": 4667828202,
+        "hz": [
+          0.689493,
+          -12.600989
+        ],
+        "lag": 3,
+        "possible": 25235920877,
+        "spacing_us": 1329.0483,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 460304958811,
+        "forced": null,
+        "hz": [
+          0.36507,
+          -12.326303
+        ],
+        "lag": 0,
+        "possible": 51355303,
+        "spacing_us": 1269.1373,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 460325171529,
+        "forced": null,
+        "hz": [
+          0.365073,
+          -12.32631
+        ],
+        "lag": 0,
+        "possible": 51362478,
+        "spacing_us": 1269.1383,
+        "status": "feasible"
+      }
+    },
+    "10/6": {
+      "0.54/1": {
+        "energy": 466164347420,
+        "forced": null,
+        "hz": [
+          0.914361,
+          -11.812658
+        ],
+        "lag": 1,
+        "possible": 338226737,
+        "spacing_us": 1272.7019,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 463667792353,
+        "forced": null,
+        "hz": [
+          -0.064212,
+          -12.857911
+        ],
+        "lag": 1,
+        "possible": 2194829820,
+        "spacing_us": 1279.3699,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 459750079704,
+        "forced": null,
+        "hz": [
+          0.524817,
+          -12.49887
+        ],
+        "lag": 3,
+        "possible": 13932365855,
+        "spacing_us": 1302.3686,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 459269250553,
+        "forced": 4880323654,
+        "hz": [
+          -0.52622,
+          -14.520973
+        ],
+        "lag": 5,
+        "possible": 52488702578,
+        "spacing_us": 1399.4753,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 464434924007,
+        "forced": null,
+        "hz": [
+          0.651665,
+          -12.039344
+        ],
+        "lag": 0,
+        "possible": 94399971,
+        "spacing_us": 1269.1008,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 468820040653,
+        "forced": null,
+        "hz": [
+          0.199349,
+          -12.515134
+        ],
+        "lag": 0,
+        "possible": 230712485,
+        "spacing_us": 1271.4482,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 469665905231,
+        "forced": null,
+        "hz": [
+          1.001913,
+          -11.7495
+        ],
+        "lag": 1,
+        "possible": 1268061079,
+        "spacing_us": 1275.1413,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 464162352078,
+        "forced": null,
+        "hz": [
+          0.123681,
+          -12.746861
+        ],
+        "lag": 1,
+        "possible": 6582618702,
+        "spacing_us": 1287.0543,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 459809064521,
+        "forced": 4598809769,
+        "hz": [
+          0.977157,
+          -12.312142
+        ],
+        "lag": 3,
+        "possible": 25633529370,
+        "spacing_us": 1328.9299,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 464436287489,
+        "forced": null,
+        "hz": [
+          0.651663,
+          -12.039346
+        ],
+        "lag": 0,
+        "possible": 94399105,
+        "spacing_us": 1269.1009,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 464434826035,
+        "forced": null,
+        "hz": [
+          0.651661,
+          -12.039347
+        ],
+        "lag": 0,
+        "possible": 94399510,
+        "spacing_us": 1269.1008,
+        "status": "feasible"
+      }
+    },
+    "10/7": {
+      "0.54/1": {
+        "energy": 465823554079,
+        "forced": null,
+        "hz": [
+          -0.258562,
+          -12.986417
+        ],
+        "lag": 1,
+        "possible": 326774722,
+        "spacing_us": 1272.7855,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 462267139327,
+        "forced": null,
+        "hz": [
+          0.013485,
+          -12.780325
+        ],
+        "lag": 2,
+        "possible": 1943921464,
+        "spacing_us": 1279.381,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 460093547517,
+        "forced": null,
+        "hz": [
+          0.602308,
+          -12.421409
+        ],
+        "lag": 4,
+        "possible": 14185852821,
+        "spacing_us": 1302.3717,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 462046447432,
+        "forced": 4837210262,
+        "hz": [
+          -0.448712,
+          -14.443618
+        ],
+        "lag": 6,
+        "possible": 52468840518,
+        "spacing_us": 1399.4906,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 468244369915,
+        "forced": null,
+        "hz": [
+          0.729279,
+          -11.961836
+        ],
+        "lag": 1,
+        "possible": 89462756,
+        "spacing_us": 1269.1115,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 470356114022,
+        "forced": null,
+        "hz": [
+          0.276983,
+          -12.437594
+        ],
+        "lag": 1,
+        "possible": 269851979,
+        "spacing_us": 1271.4576,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 470211503616,
+        "forced": null,
+        "hz": [
+          -0.171369,
+          -12.923541
+        ],
+        "lag": 1,
+        "possible": 1232308514,
+        "spacing_us": 1275.2172,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 463576444319,
+        "forced": null,
+        "hz": [
+          0.201521,
+          -12.669348
+        ],
+        "lag": 2,
+        "possible": 6353188483,
+        "spacing_us": 1287.0869,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 461065619266,
+        "forced": 4612184629,
+        "hz": [
+          -0.198962,
+          -13.491331
+        ],
+        "lag": 3,
+        "possible": 26973502054,
+        "spacing_us": 1329.237,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 468240621555,
+        "forced": null,
+        "hz": [
+          0.729279,
+          -11.961833
+        ],
+        "lag": 1,
+        "possible": 89458528,
+        "spacing_us": 1269.1112,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 468241753687,
+        "forced": null,
+        "hz": [
+          0.729279,
+          -11.96184
+        ],
+        "lag": 1,
+        "possible": 89461531,
+        "spacing_us": 1269.1118,
+        "status": "feasible"
+      }
+    },
+    "10/8": {
+      "0.54/1": {
+        "energy": 460647080228,
+        "forced": null,
+        "hz": [
+          0.027316,
+          -12.700524
+        ],
+        "lag": 1,
+        "possible": 318394135,
+        "spacing_us": 1272.7839,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 468330124423,
+        "forced": null,
+        "hz": [
+          0.299613,
+          -12.494139
+        ],
+        "lag": 2,
+        "possible": 2173773364,
+        "spacing_us": 1279.3752,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 457656373278,
+        "forced": null,
+        "hz": [
+          0.888936,
+          -12.13469
+        ],
+        "lag": 4,
+        "possible": 13186330281,
+        "spacing_us": 1302.3626,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 463729700822,
+        "forced": 4764725584,
+        "hz": [
+          -0.161465,
+          -14.155373
+        ],
+        "lag": 6,
+        "possible": 55583845635,
+        "spacing_us": 1399.3908,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 470070697514,
+        "forced": null,
+        "hz": [
+          -0.234637,
+          -12.926354
+        ],
+        "lag": 0,
+        "possible": 75332845,
+        "spacing_us": 1269.1717,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 471820322604,
+        "forced": null,
+        "hz": [
+          0.562736,
+          -12.151794
+        ],
+        "lag": 1,
+        "possible": 210968880,
+        "spacing_us": 1271.4531,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 467196001133,
+        "forced": null,
+        "hz": [
+          0.114507,
+          -12.63758
+        ],
+        "lag": 1,
+        "possible": 1049189977,
+        "spacing_us": 1275.2087,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 463595820148,
+        "forced": null,
+        "hz": [
+          0.487829,
+          -12.383033
+        ],
+        "lag": 2,
+        "possible": 6343676763,
+        "spacing_us": 1287.0861,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 456568980102,
+        "forced": 4567813804,
+        "hz": [
+          0.087693,
+          -13.204095
+        ],
+        "lag": 3,
+        "possible": 26433472076,
+        "spacing_us": 1329.1788,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 470070114834,
+        "forced": null,
+        "hz": [
+          -0.234639,
+          -12.926348
+        ],
+        "lag": 0,
+        "possible": 75322209,
+        "spacing_us": 1269.1709,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 470065499317,
+        "forced": null,
+        "hz": [
+          -0.234639,
+          -12.926352
+        ],
+        "lag": 0,
+        "possible": 75332316,
+        "spacing_us": 1269.1714,
+        "status": "feasible"
+      }
+    },
+    "10/9": {
+      "0.54/1": {
+        "energy": 449759529006,
+        "forced": null,
+        "hz": [
+          -0.102744,
+          -12.83808
+        ],
+        "lag": 1,
+        "possible": 294438754,
+        "spacing_us": 1273.5335,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 460174041483,
+        "forced": null,
+        "hz": [
+          0.168166,
+          -12.6344
+        ],
+        "lag": 2,
+        "possible": 1992580553,
+        "spacing_us": 1280.2566,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 455795226605,
+        "forced": null,
+        "hz": [
+          0.755022,
+          -12.280943
+        ],
+        "lag": 4,
+        "possible": 13084279058,
+        "spacing_us": 1303.5965,
+        "status": "open"
+      },
+      "0.54/8": {
+        "energy": 463495801213,
+        "forced": 5196504213,
+        "hz": [
+          -0.300812,
+          -14.320243
+        ],
+        "lag": 6,
+        "possible": 53266063808,
+        "spacing_us": 1401.9431,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 455629454833,
+        "forced": null,
+        "hz": [
+          0.886305,
+          -11.811355
+        ],
+        "lag": 1,
+        "possible": 65428722,
+        "spacing_us": 1269.766,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 458855186841,
+        "forced": null,
+        "hz": [
+          0.433338,
+          -12.288392
+        ],
+        "lag": 1,
+        "possible": 249345813,
+        "spacing_us": 1272.173,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 427361860492,
+        "forced": null,
+        "hz": [
+          -0.015579,
+          -12.77564
+        ],
+        "lag": 1,
+        "possible": 1166872486,
+        "spacing_us": 1276.0061,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 461538835487,
+        "forced": null,
+        "hz": [
+          0.355882,
+          -12.524252
+        ],
+        "lag": 2,
+        "possible": 6477301154,
+        "spacing_us": 1288.0134,
+        "status": "open"
+      },
+      "0.8/8": {
+        "energy": 455318550769,
+        "forced": 4554697507,
+        "hz": [
+          -0.04688,
+          -13.353645
+        ],
+        "lag": 3,
+        "possible": 26706983261,
+        "spacing_us": 1330.6766,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 455630561757,
+        "forced": null,
+        "hz": [
+          0.886299,
+          -11.811357
+        ],
+        "lag": 1,
+        "possible": 65412157,
+        "spacing_us": 1269.7657,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 455631803480,
+        "forced": null,
+        "hz": [
+          0.886302,
+          -11.811357
+        ],
+        "lag": 1,
+        "possible": 65404099,
+        "spacing_us": 1269.7659,
+        "status": "feasible"
+      }
+    },
+    "14/0": {
+      "0.54/1": {
+        "energy": 496641686075,
+        "forced": null,
+        "hz": [
+          0.161288,
+          -17.329834
+        ],
+        "lag": 1,
+        "possible": 658204619,
+        "spacing_us": 1749.1121,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 502323747112,
+        "forced": null,
+        "hz": [
+          0.432103,
+          -17.056863
+        ],
+        "lag": 2,
+        "possible": 5476068889,
+        "spacing_us": 1748.8966,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 499521069206,
+        "forced": 5152870740,
+        "hz": [
+          -0.255505,
+          -17.658888
+        ],
+        "lag": 3,
+        "possible": 33028954999,
+        "spacing_us": 1740.3383,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 497852679522,
+        "forced": 6491665984,
+        "hz": [
+          -1.413568,
+          -18.231808
+        ],
+        "lag": 5,
+        "possible": 97780892555,
+        "spacing_us": 1681.824,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 498036369125,
+        "forced": null,
+        "hz": [
+          -0.107554,
+          -17.584914
+        ],
+        "lag": 0,
+        "possible": 62490689,
+        "spacing_us": 1747.736,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 504853262665,
+        "forced": null,
+        "hz": [
+          0.69605,
+          -16.793513
+        ],
+        "lag": 1,
+        "possible": 592242822,
+        "spacing_us": 1748.9563,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 502245000504,
+        "forced": null,
+        "hz": [
+          0.249942,
+          -17.245863
+        ],
+        "lag": 1,
+        "possible": 3429033808,
+        "spacing_us": 1749.5804,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 496600432260,
+        "forced": 4966074490,
+        "hz": [
+          0.618097,
+          -16.856679
+        ],
+        "lag": 2,
+        "possible": 20334553987,
+        "spacing_us": 1747.4776,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 496594841133,
+        "forced": 5776837595,
+        "hz": [
+          0.188571,
+          -16.945154
+        ],
+        "lag": 3,
+        "possible": 68250084895,
+        "spacing_us": 1713.3725,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 498032978169,
+        "forced": null,
+        "hz": [
+          -0.107555,
+          -17.584918
+        ],
+        "lag": 0,
+        "possible": 62487199,
+        "spacing_us": 1747.7363,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 498042261453,
+        "forced": null,
+        "hz": [
+          -0.107553,
+          -17.58492
+        ],
+        "lag": 0,
+        "possible": 62489994,
+        "spacing_us": 1747.7367,
+        "status": "feasible"
+      }
+    },
+    "14/1": {
+      "0.54/1": {
+        "energy": 499803796141,
+        "forced": null,
+        "hz": [
+          0.448653,
+          -17.042702
+        ],
+        "lag": 1,
+        "possible": 627237777,
+        "spacing_us": 1749.1354,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 492096091611,
+        "forced": null,
+        "hz": [
+          0.719734,
+          -16.76942
+        ],
+        "lag": 2,
+        "possible": 3933978095,
+        "spacing_us": 1748.9154,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 491305204865,
+        "forced": 4919992307,
+        "hz": [
+          0.032513,
+          -17.37124
+        ],
+        "lag": 3,
+        "possible": 32852897909,
+        "spacing_us": 1740.3753,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 494165289843,
+        "forced": 7039180317,
+        "hz": [
+          -1.125166,
+          -17.94525
+        ],
+        "lag": 5,
+        "possible": 94396364334,
+        "spacing_us": 1682.0084,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 490743370453,
+        "forced": null,
+        "hz": [
+          0.179534,
+          -17.29815
+        ],
+        "lag": 0,
+        "possible": 94987895,
+        "spacing_us": 1747.7684,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 496985361125,
+        "forced": null,
+        "hz": [
+          -0.26707,
+          -17.757375
+        ],
+        "lag": 0,
+        "possible": 677085653,
+        "spacing_us": 1749.0305,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 493621487922,
+        "forced": null,
+        "hz": [
+          0.537356,
+          -16.958692
+        ],
+        "lag": 1,
+        "possible": 3569783660,
+        "spacing_us": 1749.6048,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 495484003922,
+        "forced": 4961402501,
+        "hz": [
+          0.905868,
+          -16.568839
+        ],
+        "lag": 2,
+        "possible": 19351169545,
+        "spacing_us": 1747.4707,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 487821721583,
+        "forced": 5561506305,
+        "hz": [
+          0.476752,
+          -16.657902
+        ],
+        "lag": 3,
+        "possible": 66950341293,
+        "spacing_us": 1713.4653,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 490759110914,
+        "forced": null,
+        "hz": [
+          0.179533,
+          -17.29815
+        ],
+        "lag": 0,
+        "possible": 95003422,
+        "spacing_us": 1747.7683,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 490748510426,
+        "forced": null,
+        "hz": [
+          0.179534,
+          -17.298146
+        ],
+        "lag": 0,
+        "possible": 94998077,
+        "spacing_us": 1747.7679,
+        "status": "feasible"
+      }
+    },
+    "14/2": {
+      "0.54/1": {
+        "energy": 495605371985,
+        "forced": null,
+        "hz": [
+          0.52695,
+          -16.964657
+        ],
+        "lag": 1,
+        "possible": 729048029,
+        "spacing_us": 1749.1607,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 491809157888,
+        "forced": null,
+        "hz": [
+          0.79809,
+          -16.69139
+        ],
+        "lag": 2,
+        "possible": 4258562853,
+        "spacing_us": 1748.948,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 490056320629,
+        "forced": 5087981548,
+        "hz": [
+          0.110807,
+          -17.292688
+        ],
+        "lag": 3,
+        "possible": 30347538200,
+        "spacing_us": 1740.3495,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 491597273921,
+        "forced": 5135968009,
+        "hz": [
+          -1.046097,
+          -17.866527
+        ],
+        "lag": 5,
+        "possible": 95077332903,
+        "spacing_us": 1682.043,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 493432374847,
+        "forced": null,
+        "hz": [
+          0.257715,
+          -17.220168
+        ],
+        "lag": 0,
+        "possible": 82891542,
+        "spacing_us": 1747.7882,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 499759818931,
+        "forced": null,
+        "hz": [
+          -0.188835,
+          -17.679438
+        ],
+        "lag": 0,
+        "possible": 659725028,
+        "spacing_us": 1749.0604,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 495311370428,
+        "forced": null,
+        "hz": [
+          0.615542,
+          -16.88092
+        ],
+        "lag": 1,
+        "possible": 3434320811,
+        "spacing_us": 1749.6461,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 492250909549,
+        "forced": 4958955780,
+        "hz": [
+          -0.267985,
+          -17.744268
+        ],
+        "lag": 1,
+        "possible": 20615054191,
+        "spacing_us": 1747.6284,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 486233548688,
+        "forced": 4931061874,
+        "hz": [
+          -0.698799,
+          -17.832508
+        ],
+        "lag": 2,
+        "possible": 67945601510,
+        "spacing_us": 1713.3709,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 493441339367,
+        "forced": null,
+        "hz": [
+          0.257714,
+          -17.220173
+        ],
+        "lag": 0,
+        "possible": 82903742,
+        "spacing_us": 1747.7887,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 493437360554,
+        "forced": null,
+        "hz": [
+          0.257715,
+          -17.22017
+        ],
+        "lag": 0,
+        "possible": 82896338,
+        "spacing_us": 1747.7885,
+        "status": "feasible"
+      }
+    },
+    "14/3": {
+      "0.54/1": {
+        "energy": 494642502244,
+        "forced": null,
+        "hz": [
+          -0.436806,
+          -17.928141
+        ],
+        "lag": 0,
+        "possible": 795375843,
+        "spacing_us": 1749.1334,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 500741396113,
+        "forced": null,
+        "hz": [
+          -0.166547,
+          -17.655987
+        ],
+        "lag": 1,
+        "possible": 5216583071,
+        "spacing_us": 1748.944,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 501822574133,
+        "forced": 5052758373,
+        "hz": [
+          0.398567,
+          -17.00386
+        ],
+        "lag": 3,
+        "possible": 31891785549,
+        "spacing_us": 1740.2427,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 499799045722,
+        "forced": 5408370132,
+        "hz": [
+          -0.757636,
+          -17.580276
+        ],
+        "lag": 5,
+        "possible": 95766752525,
+        "spacing_us": 1682.2639,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 493424927778,
+        "forced": null,
+        "hz": [
+          0.544507,
+          -16.932687
+        ],
+        "lag": 0,
+        "possible": 67705797,
+        "spacing_us": 1747.7195,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 499606856904,
+        "forced": null,
+        "hz": [
+          0.098089,
+          -17.391803
+        ],
+        "lag": 0,
+        "possible": 494156944,
+        "spacing_us": 1748.9892,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 493135764406,
+        "forced": null,
+        "hz": [
+          -0.348446,
+          -17.844705
+        ],
+        "lag": 0,
+        "possible": 2945026088,
+        "spacing_us": 1749.6258,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 488928168068,
+        "forced": 4890272045,
+        "hz": [
+          0.01943,
+          -17.455852
+        ],
+        "lag": 1,
+        "possible": 19423040629,
+        "spacing_us": 1747.5282,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 485902517382,
+        "forced": 5416085122,
+        "hz": [
+          -0.411121,
+          -17.544163
+        ],
+        "lag": 2,
+        "possible": 69597808795,
+        "spacing_us": 1713.3042,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 493405285749,
+        "forced": null,
+        "hz": [
+          0.544508,
+          -16.932685
+        ],
+        "lag": 0,
+        "possible": 67706796,
+        "spacing_us": 1747.7193,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 493412506381,
+        "forced": null,
+        "hz": [
+          0.544511,
+          -16.932685
+        ],
+        "lag": 0,
+        "possible": 67721389,
+        "spacing_us": 1747.7197,
+        "status": "feasible"
+      }
+    },
+    "14/4": {
+      "0.54/1": {
+        "energy": 494256562750,
+        "forced": null,
+        "hz": [
+          0.684327,
+          -16.806599
+        ],
+        "lag": 1,
+        "possible": 885055246,
+        "spacing_us": 1749.0926,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 501905736498,
+        "forced": null,
+        "hz": [
+          -0.29626,
+          -17.785638
+        ],
+        "lag": 1,
+        "possible": 4707516275,
+        "spacing_us": 1748.9378,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 497841899160,
+        "forced": 4987697774,
+        "hz": [
+          0.268817,
+          -17.134136
+        ],
+        "lag": 3,
+        "possible": 30415807080,
+        "spacing_us": 1740.2953,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 494394624813,
+        "forced": 6528554397,
+        "hz": [
+          -0.888285,
+          -17.709556
+        ],
+        "lag": 5,
+        "possible": 95641566136,
+        "spacing_us": 1682.127,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 498340282474,
+        "forced": null,
+        "hz": [
+          0.414988,
+          -17.062323
+        ],
+        "lag": 0,
+        "possible": 72595993,
+        "spacing_us": 1747.7311,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 502280707433,
+        "forced": null,
+        "hz": [
+          -0.031462,
+          -17.521347
+        ],
+        "lag": 0,
+        "possible": 605047644,
+        "spacing_us": 1748.9885,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 492562605686,
+        "forced": null,
+        "hz": [
+          0.773112,
+          -16.722421
+        ],
+        "lag": 1,
+        "possible": 3376384059,
+        "spacing_us": 1749.5533,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 489945483938,
+        "forced": 4921125567,
+        "hz": [
+          -0.110563,
+          -17.585936
+        ],
+        "lag": 1,
+        "possible": 19964732067,
+        "spacing_us": 1747.5373,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 487818637902,
+        "forced": 6645845762,
+        "hz": [
+          -0.54096,
+          -17.673523
+        ],
+        "lag": 2,
+        "possible": 68275296171,
+        "spacing_us": 1713.2563,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 498326786592,
+        "forced": null,
+        "hz": [
+          0.414988,
+          -17.062319
+        ],
+        "lag": 0,
+        "possible": 72583071,
+        "spacing_us": 1747.7308,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 498327874332,
+        "forced": null,
+        "hz": [
+          0.414989,
+          -17.062323
+        ],
+        "lag": 0,
+        "possible": 72583820,
+        "spacing_us": 1747.7313,
+        "status": "feasible"
+      }
+    },
+    "14/5": {
+      "0.54/1": {
+        "energy": 496381737952,
+        "forced": null,
+        "hz": [
+          0.592014,
+          -16.899131
+        ],
+        "lag": 1,
+        "possible": 765456286,
+        "spacing_us": 1749.1145,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 493674761639,
+        "forced": null,
+        "hz": [
+          -0.388745,
+          -17.87856
+        ],
+        "lag": 1,
+        "possible": 4308345156,
+        "spacing_us": 1748.9814,
+        "status": "feasible"
+      },
+      "0.54/4": {
+        "energy": 494126418795,
+        "forced": 5132261722,
+        "hz": [
+          0.176128,
+          -17.226788
+        ],
+        "lag": 3,
+        "possible": 30453361460,
+        "spacing_us": 1740.2916,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 492256773242,
+        "forced": 5557826055,
+        "hz": [
+          -0.980774,
+          -17.802506
+        ],
+        "lag": 5,
+        "possible": 95775143103,
+        "spacing_us": 1682.1731,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 499364268014,
+        "forced": null,
+        "hz": [
+          0.322779,
+          -17.154647
+        ],
+        "lag": 0,
+        "possible": 55992608,
+        "spacing_us": 1747.7426,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 504268409493,
+        "forced": null,
+        "hz": [
+          -0.123812,
+          -17.61392
+        ],
+        "lag": 0,
+        "possible": 674171627,
+        "spacing_us": 1749.0108,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 492956241079,
+        "forced": null,
+        "hz": [
+          0.680712,
+          -16.815027
+        ],
+        "lag": 1,
+        "possible": 3156047552,
+        "spacing_us": 1749.5739,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 491815653148,
+        "forced": 4920642046,
+        "hz": [
+          -0.202843,
+          -17.678619
+        ],
+        "lag": 1,
+        "possible": 20265401209,
+        "spacing_us": 1747.5775,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 485782638980,
+        "forced": 5056099756,
+        "hz": [
+          -0.633898,
+          -17.766876
+        ],
+        "lag": 2,
+        "possible": 68157616743,
+        "spacing_us": 1713.2978,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 499361685360,
+        "forced": null,
+        "hz": [
+          0.322781,
+          -17.154649
+        ],
+        "lag": 0,
+        "possible": 56003848,
+        "spacing_us": 1747.7429,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 499353402042,
+        "forced": null,
+        "hz": [
+          0.322779,
+          -17.154654
+        ],
+        "lag": 0,
+        "possible": 56002453,
+        "spacing_us": 1747.7433,
+        "status": "feasible"
+      }
+    },
+    "14/6": {
+      "0.54/1": {
+        "energy": 494060439879,
+        "forced": null,
+        "hz": [
+          -0.371859,
+          -17.86312
+        ],
+        "lag": 0,
+        "possible": 811424760,
+        "spacing_us": 1749.1261,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 502547783441,
+        "forced": null,
+        "hz": [
+          -0.101535,
+          -17.590741
+        ],
+        "lag": 1,
+        "possible": 5510503575,
+        "spacing_us": 1748.9206,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 503447569577,
+        "forced": 5111742104,
+        "hz": [
+          0.463883,
+          -16.938463
+        ],
+        "lag": 3,
+        "possible": 33066626301,
+        "spacing_us": 1740.2346,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 500302090389,
+        "forced": 5725968660,
+        "hz": [
+          -0.692525,
+          -17.515117
+        ],
+        "lag": 5,
+        "possible": 97309684846,
+        "spacing_us": 1682.2592,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 496340760018,
+        "forced": null,
+        "hz": [
+          0.609465,
+          -16.867707
+        ],
+        "lag": 0,
+        "possible": 52231342,
+        "spacing_us": 1747.7173,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 497756951067,
+        "forced": null,
+        "hz": [
+          0.163075,
+          -17.32662
+        ],
+        "lag": 0,
+        "possible": 497575573,
+        "spacing_us": 1748.9695,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 490768723820,
+        "forced": null,
+        "hz": [
+          -0.283346,
+          -17.779342
+        ],
+        "lag": 0,
+        "possible": 2880008204,
+        "spacing_us": 1749.5996,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 488664544444,
+        "forced": 4898336768,
+        "hz": [
+          0.084399,
+          -17.390887
+        ],
+        "lag": 1,
+        "possible": 18533201166,
+        "spacing_us": 1747.5287,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 486232945183,
+        "forced": 5031209608,
+        "hz": [
+          -0.346056,
+          -17.478547
+        ],
+        "lag": 2,
+        "possible": 68739370143,
+        "spacing_us": 1713.2491,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 496335401144,
+        "forced": null,
+        "hz": [
+          0.609463,
+          -16.867707
+        ],
+        "lag": 0,
+        "possible": 52228775,
+        "spacing_us": 1747.7169,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 496340938881,
+        "forced": null,
+        "hz": [
+          0.609465,
+          -16.867706
+        ],
+        "lag": 0,
+        "possible": 52228971,
+        "spacing_us": 1747.7171,
+        "status": "feasible"
+      }
+    },
+    "14/7": {
+      "0.54/1": {
+        "energy": 496034680986,
+        "forced": null,
+        "hz": [
+          -0.294282,
+          -17.785692
+        ],
+        "lag": 1,
+        "possible": 889363539,
+        "spacing_us": 1749.1409,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 499397185893,
+        "forced": null,
+        "hz": [
+          -0.023868,
+          -17.513274
+        ],
+        "lag": 2,
+        "possible": 5132959467,
+        "spacing_us": 1748.9406,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 498963179328,
+        "forced": 5200622499,
+        "hz": [
+          0.541525,
+          -16.861578
+        ],
+        "lag": 4,
+        "possible": 33719665681,
+        "spacing_us": 1740.3103,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 497205302672,
+        "forced": 5613438615,
+        "hz": [
+          -0.615218,
+          -17.438273
+        ],
+        "lag": 6,
+        "possible": 95302978597,
+        "spacing_us": 1682.3055,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 495045688391,
+        "forced": null,
+        "hz": [
+          -0.562721,
+          -18.040309
+        ],
+        "lag": 0,
+        "possible": 90500674,
+        "spacing_us": 1747.7588,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 493043228163,
+        "forced": null,
+        "hz": [
+          0.240623,
+          -17.249269
+        ],
+        "lag": 1,
+        "possible": 290866895,
+        "spacing_us": 1748.9892,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 491212204883,
+        "forced": null,
+        "hz": [
+          -0.205793,
+          -17.702082
+        ],
+        "lag": 1,
+        "possible": 2972068566,
+        "spacing_us": 1749.6289,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 490555099507,
+        "forced": 4910933800,
+        "hz": [
+          0.16196,
+          -17.313349
+        ],
+        "lag": 2,
+        "possible": 18919996928,
+        "spacing_us": 1747.5309,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 485974443588,
+        "forced": 5876852235,
+        "hz": [
+          -0.268199,
+          -17.401809
+        ],
+        "lag": 3,
+        "possible": 69193316088,
+        "spacing_us": 1713.3609,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 495065588644,
+        "forced": null,
+        "hz": [
+          -0.562721,
+          -18.040307
+        ],
+        "lag": 0,
+        "possible": 90497535,
+        "spacing_us": 1747.7585,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 495058797940,
+        "forced": null,
+        "hz": [
+          -0.562719,
+          -18.040306
+        ],
+        "lag": 0,
+        "possible": 90504652,
+        "spacing_us": 1747.7587,
+        "status": "feasible"
+      }
+    },
+    "14/8": {
+      "0.54/1": {
+        "energy": 499065179549,
+        "forced": null,
+        "hz": [
+          -0.008398,
+          -17.499253
+        ],
+        "lag": 1,
+        "possible": 692515779,
+        "spacing_us": 1749.0854,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 504040292842,
+        "forced": null,
+        "hz": [
+          0.26229,
+          -17.226496
+        ],
+        "lag": 2,
+        "possible": 5569126001,
+        "spacing_us": 1748.8786,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 498872335123,
+        "forced": 5306986836,
+        "hz": [
+          0.828105,
+          -16.573902
+        ],
+        "lag": 4,
+        "possible": 32989319061,
+        "spacing_us": 1740.2007,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 492349756172,
+        "forced": 7289005801,
+        "hz": [
+          -1.583885,
+          -18.400325
+        ],
+        "lag": 5,
+        "possible": 95021335657,
+        "spacing_us": 1681.6439,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 500281671874,
+        "forced": null,
+        "hz": [
+          -0.27713,
+          -17.754228
+        ],
+        "lag": 0,
+        "possible": 70162006,
+        "spacing_us": 1747.7098,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 501480090456,
+        "forced": null,
+        "hz": [
+          0.526399,
+          -16.962975
+        ],
+        "lag": 1,
+        "possible": 496554874,
+        "spacing_us": 1748.9374,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 499298068307,
+        "forced": null,
+        "hz": [
+          0.080126,
+          -17.415611
+        ],
+        "lag": 1,
+        "possible": 3510129200,
+        "spacing_us": 1749.5737,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 500073330350,
+        "forced": 5004760240,
+        "hz": [
+          0.448338,
+          -17.026139
+        ],
+        "lag": 2,
+        "possible": 21339356737,
+        "spacing_us": 1747.4477,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 494801236014,
+        "forced": 5949155055,
+        "hz": [
+          0.018601,
+          -17.114775
+        ],
+        "lag": 3,
+        "possible": 69676182145,
+        "spacing_us": 1713.3377,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 500290245918,
+        "forced": null,
+        "hz": [
+          -0.277129,
+          -17.754236
+        ],
+        "lag": 0,
+        "possible": 70157765,
+        "spacing_us": 1747.7107,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 500287610272,
+        "forced": null,
+        "hz": [
+          -0.277125,
+          -17.754224
+        ],
+        "lag": 0,
+        "possible": 70162870,
+        "spacing_us": 1747.7099,
+        "status": "feasible"
+      }
+    },
+    "14/9": {
+      "0.54/1": {
+        "energy": 500657951604,
+        "forced": null,
+        "hz": [
+          -0.135181,
+          -17.649506
+        ],
+        "lag": 1,
+        "possible": 835329401,
+        "spacing_us": 1751.4324,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 497586287709,
+        "forced": null,
+        "hz": [
+          0.1345,
+          -17.378615
+        ],
+        "lag": 2,
+        "possible": 5612265554,
+        "spacing_us": 1751.3116,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 493663600642,
+        "forced": 4974294248,
+        "hz": [
+          0.698654,
+          -16.729596
+        ],
+        "lag": 4,
+        "possible": 33276125001,
+        "spacing_us": 1742.825,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 489976473869,
+        "forced": 5798501119,
+        "hz": [
+          -1.717033,
+          -18.558439
+        ],
+        "lag": 5,
+        "possible": 94573999609,
+        "spacing_us": 1684.1406,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 495023530280,
+        "forced": null,
+        "hz": [
+          -0.402896,
+          -17.902876
+        ],
+        "lag": 0,
+        "possible": 133767077,
+        "spacing_us": 1749.998,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 491874844145,
+        "forced": null,
+        "hz": [
+          0.400014,
+          -17.112725
+        ],
+        "lag": 1,
+        "possible": 442206210,
+        "spacing_us": 1751.2739,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 494749094300,
+        "forced": null,
+        "hz": [
+          -0.046734,
+          -17.566175
+        ],
+        "lag": 1,
+        "possible": 3127703454,
+        "spacing_us": 1751.9441,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 491101665596,
+        "forced": 4918385317,
+        "hz": [
+          0.32043,
+          -17.179424
+        ],
+        "lag": 2,
+        "possible": 20569972366,
+        "spacing_us": 1749.9854,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 487739246286,
+        "forced": 5040656285,
+        "hz": [
+          -0.111464,
+          -17.273829
+        ],
+        "lag": 3,
+        "possible": 69453270954,
+        "spacing_us": 1716.2365,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 495009902112,
+        "forced": null,
+        "hz": [
+          -0.402896,
+          -17.902867
+        ],
+        "lag": 0,
+        "possible": 133727112,
+        "spacing_us": 1749.9971,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 495021622094,
+        "forced": null,
+        "hz": [
+          -0.402897,
+          -17.902867
+        ],
+        "lag": 0,
+        "possible": 133763115,
+        "spacing_us": 1749.997,
+        "status": "feasible"
+      }
+    },
+    "18/0": {
+      "0.54/1": {
+        "energy": 484709910617,
+        "forced": null,
+        "hz": [
+          0.169054,
+          -22.344776
+        ],
+        "lag": 1,
+        "possible": 988916380,
+        "spacing_us": 2251.383,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 482961996362,
+        "forced": null,
+        "hz": [
+          0.445157,
+          -22.074766
+        ],
+        "lag": 2,
+        "possible": 6571363632,
+        "spacing_us": 2251.9923,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 484740386893,
+        "forced": 5254868312,
+        "hz": [
+          1.0202,
+          -21.512259
+        ],
+        "lag": 4,
+        "possible": 36132077635,
+        "spacing_us": 2253.246,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 482664073996,
+        "forced": 4848413705,
+        "hz": [
+          -1.390388,
+          -24.14022
+        ],
+        "lag": 5,
+        "possible": 75497689808,
+        "spacing_us": 2274.9831,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 486676992282,
+        "forced": null,
+        "hz": [
+          -0.104449,
+          -22.608556
+        ],
+        "lag": 0,
+        "possible": 41884345,
+        "spacing_us": 2250.4107,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 495600574731,
+        "forced": null,
+        "hz": [
+          0.703041,
+          -21.805779
+        ],
+        "lag": 1,
+        "possible": 528388701,
+        "spacing_us": 2250.882,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 480449954883,
+        "forced": null,
+        "hz": [
+          0.260804,
+          -22.249137
+        ],
+        "lag": 1,
+        "possible": 4143960673,
+        "spacing_us": 2250.9941,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 478316609579,
+        "forced": 5107723503,
+        "hz": [
+          0.635029,
+          -21.866917
+        ],
+        "lag": 2,
+        "possible": 26093099582,
+        "spacing_us": 2250.1946,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 465289903264,
+        "forced": 4699605429,
+        "hz": [
+          0.210945,
+          -22.304887
+        ],
+        "lag": 3,
+        "possible": 59140596880,
+        "spacing_us": 2251.5832,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 486664983834,
+        "forced": null,
+        "hz": [
+          -0.104453,
+          -22.608564
+        ],
+        "lag": 0,
+        "possible": 41876871,
+        "spacing_us": 2250.4111,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 486659924171,
+        "forced": null,
+        "hz": [
+          -0.104448,
+          -22.60856
+        ],
+        "lag": 0,
+        "possible": 41885848,
+        "spacing_us": 2250.4113,
+        "status": "feasible"
+      }
+    },
+    "18/1": {
+      "0.54/1": {
+        "energy": 484541204063,
+        "forced": null,
+        "hz": [
+          0.45623,
+          -22.057714
+        ],
+        "lag": 1,
+        "possible": 1114713182,
+        "spacing_us": 2251.3944,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 487786846255,
+        "forced": null,
+        "hz": [
+          0.732596,
+          -21.787521
+        ],
+        "lag": 2,
+        "possible": 7317870388,
+        "spacing_us": 2252.0117,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 485685710128,
+        "forced": 4927124533,
+        "hz": [
+          0.054219,
+          -22.47804
+        ],
+        "lag": 3,
+        "possible": 36870676383,
+        "spacing_us": 2253.2259,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 478588750231,
+        "forced": 5235936321,
+        "hz": [
+          -1.101665,
+          -23.85243
+        ],
+        "lag": 5,
+        "possible": 74990215483,
+        "spacing_us": 2275.0765,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 486594618864,
+        "forced": null,
+        "hz": [
+          0.182455,
+          -22.321739
+        ],
+        "lag": 0,
+        "possible": 31542824,
+        "spacing_us": 2250.4194,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 495967907753,
+        "forced": null,
+        "hz": [
+          -0.260149,
+          -22.769466
+        ],
+        "lag": 0,
+        "possible": 750491837,
+        "spacing_us": 2250.9316,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 482743124562,
+        "forced": null,
+        "hz": [
+          0.548022,
+          -21.962071
+        ],
+        "lag": 1,
+        "possible": 4374108962,
+        "spacing_us": 2251.0094,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 476083027987,
+        "forced": 4802898883,
+        "hz": [
+          0.922662,
+          -21.579657
+        ],
+        "lag": 2,
+        "possible": 27144553648,
+        "spacing_us": 2250.2319,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 462687441689,
+        "forced": 6159303614,
+        "hz": [
+          0.498973,
+          -22.01772
+        ],
+        "lag": 3,
+        "possible": 58588889409,
+        "spacing_us": 2251.6693,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 486586236638,
+        "forced": null,
+        "hz": [
+          0.182459,
+          -22.321739
+        ],
+        "lag": 0,
+        "possible": 31551810,
+        "spacing_us": 2250.4198,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 486592764532,
+        "forced": null,
+        "hz": [
+          0.182454,
+          -22.321734
+        ],
+        "lag": 0,
+        "possible": 31540720,
+        "spacing_us": 2250.4188,
+        "status": "feasible"
+      }
+    },
+    "18/2": {
+      "0.54/1": {
+        "energy": 482850674160,
+        "forced": null,
+        "hz": [
+          0.534812,
+          -21.979195
+        ],
+        "lag": 1,
+        "possible": 1039984410,
+        "spacing_us": 2251.4007,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 487260591630,
+        "forced": null,
+        "hz": [
+          0.811225,
+          -21.708893
+        ],
+        "lag": 2,
+        "possible": 6714594122,
+        "spacing_us": 2252.0118,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 483434851715,
+        "forced": 5257579663,
+        "hz": [
+          0.132836,
+          -22.399271
+        ],
+        "lag": 3,
+        "possible": 36507076009,
+        "spacing_us": 2253.2108,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 479132612875,
+        "forced": 5679289227,
+        "hz": [
+          -1.0226,
+          -23.773532
+        ],
+        "lag": 5,
+        "possible": 77084436341,
+        "spacing_us": 2275.0932,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 485371010871,
+        "forced": null,
+        "hz": [
+          0.260953,
+          -22.243345
+        ],
+        "lag": 0,
+        "possible": 71216591,
+        "spacing_us": 2250.4298,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 496302123908,
+        "forced": null,
+        "hz": [
+          -0.181628,
+          -22.691031
+        ],
+        "lag": 0,
+        "possible": 851612955,
+        "spacing_us": 2250.9403,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 484821476885,
+        "forced": null,
+        "hz": [
+          0.626501,
+          -21.883649
+        ],
+        "lag": 1,
+        "possible": 4294854288,
+        "spacing_us": 2251.015,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473755651576,
+        "forced": 5185321735,
+        "hz": [
+          1.001435,
+          -21.500952
+        ],
+        "lag": 2,
+        "possible": 26473631558,
+        "spacing_us": 2250.2388,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 460763136465,
+        "forced": 5535910149,
+        "hz": [
+          0.577636,
+          -21.938964
+        ],
+        "lag": 3,
+        "possible": 58634312767,
+        "spacing_us": 2251.66,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 485360065186,
+        "forced": null,
+        "hz": [
+          0.260956,
+          -22.243349
+        ],
+        "lag": 0,
+        "possible": 71225907,
+        "spacing_us": 2250.4305,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 485380588368,
+        "forced": null,
+        "hz": [
+          0.260953,
+          -22.243351
+        ],
+        "lag": 0,
+        "possible": 71222955,
+        "spacing_us": 2250.4304,
+        "status": "feasible"
+      }
+    },
+    "18/3": {
+      "0.54/1": {
+        "energy": 482716125472,
+        "forced": null,
+        "hz": [
+          0.821637,
+          -21.692763
+        ],
+        "lag": 1,
+        "possible": 815192094,
+        "spacing_us": 2251.44,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 486588102637,
+        "forced": null,
+        "hz": [
+          -0.153493,
+          -22.67426
+        ],
+        "lag": 1,
+        "possible": 6008407606,
+        "spacing_us": 2252.0766,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 487400332570,
+        "forced": 4973821337,
+        "hz": [
+          0.420542,
+          -22.112375
+        ],
+        "lag": 3,
+        "possible": 34014793169,
+        "spacing_us": 2253.2917,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 489204928254,
+        "forced": 5096445059,
+        "hz": [
+          -0.734135,
+          -23.486154
+        ],
+        "lag": 5,
+        "possible": 76509011872,
+        "spacing_us": 2275.2019,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 480546400930,
+        "forced": null,
+        "hz": [
+          0.547538,
+          -21.957121
+        ],
+        "lag": 0,
+        "possible": 33329947,
+        "spacing_us": 2250.466,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 485692309188,
+        "forced": null,
+        "hz": [
+          0.105089,
+          -22.404696
+        ],
+        "lag": 0,
+        "possible": 822042263,
+        "spacing_us": 2250.9785,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 490405068590,
+        "forced": null,
+        "hz": [
+          0.913464,
+          -21.597134
+        ],
+        "lag": 1,
+        "possible": 5601679444,
+        "spacing_us": 2251.0599,
+        "status": "open"
+      },
+      "0.8/4": {
+        "energy": 469066885306,
+        "forced": 5017315795,
+        "hz": [
+          0.036339,
+          -22.466376
+        ],
+        "lag": 1,
+        "possible": 26228488715,
+        "spacing_us": 2250.2715,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 456942281829,
+        "forced": 5909692858,
+        "hz": [
+          -0.388916,
+          -22.904259
+        ],
+        "lag": 2,
+        "possible": 58467100914,
+        "spacing_us": 2251.5343,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 480538808961,
+        "forced": null,
+        "hz": [
+          0.547545,
+          -21.957121
+        ],
+        "lag": 0,
+        "possible": 33322960,
+        "spacing_us": 2250.4666,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 480543438972,
+        "forced": null,
+        "hz": [
+          0.547543,
+          -21.957113
+        ],
+        "lag": 0,
+        "possible": 33321263,
+        "spacing_us": 2250.4655,
+        "status": "feasible"
+      }
+    },
+    "18/4": {
+      "0.54/1": {
+        "energy": 482659147184,
+        "forced": null,
+        "hz": [
+          0.691889,
+          -21.822091
+        ],
+        "lag": 1,
+        "possible": 943634825,
+        "spacing_us": 2251.398,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 486643193084,
+        "forced": null,
+        "hz": [
+          -0.283288,
+          -22.80367
+        ],
+        "lag": 1,
+        "possible": 5803732520,
+        "spacing_us": 2252.0382,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 491844676053,
+        "forced": 4989927429,
+        "hz": [
+          0.29057,
+          -22.241955
+        ],
+        "lag": 3,
+        "possible": 36776777456,
+        "spacing_us": 2253.2525,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 487582354209,
+        "forced": 5675580530,
+        "hz": [
+          -0.864761,
+          -23.61612
+        ],
+        "lag": 5,
+        "possible": 77145511552,
+        "spacing_us": 2275.1359,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 482119573743,
+        "forced": null,
+        "hz": [
+          0.417901,
+          -22.086335
+        ],
+        "lag": 0,
+        "possible": 33883534,
+        "spacing_us": 2250.4237,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 492083835067,
+        "forced": null,
+        "hz": [
+          -0.024566,
+          -22.533902
+        ],
+        "lag": 0,
+        "possible": 1021451896,
+        "spacing_us": 2250.9335,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 489576328330,
+        "forced": null,
+        "hz": [
+          0.783764,
+          -21.726368
+        ],
+        "lag": 1,
+        "possible": 4940399411,
+        "spacing_us": 2251.0132,
+        "status": "open"
+      },
+      "0.8/4": {
+        "energy": 469922083618,
+        "forced": 4746164806,
+        "hz": [
+          -0.093673,
+          -22.595893
+        ],
+        "lag": 1,
+        "possible": 25480305494,
+        "spacing_us": 2250.2221,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 458370787646,
+        "forced": 6151377886,
+        "hz": [
+          0.735379,
+          -21.781894
+        ],
+        "lag": 3,
+        "possible": 58927542722,
+        "spacing_us": 2251.7273,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 482143650516,
+        "forced": null,
+        "hz": [
+          0.417898,
+          -22.086336
+        ],
+        "lag": 0,
+        "possible": 33892455,
+        "spacing_us": 2250.4234,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 482135921344,
+        "forced": null,
+        "hz": [
+          0.417897,
+          -22.086335
+        ],
+        "lag": 0,
+        "possible": 33887890,
+        "spacing_us": 2250.4232,
+        "status": "feasible"
+      }
+    },
+    "18/5": {
+      "0.54/1": {
+        "energy": 482101484499,
+        "forced": null,
+        "hz": [
+          0.599669,
+          -21.91423
+        ],
+        "lag": 1,
+        "possible": 984627960,
+        "spacing_us": 2251.3899,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 486464793485,
+        "forced": null,
+        "hz": [
+          0.876058,
+          -21.643952
+        ],
+        "lag": 2,
+        "possible": 6658759352,
+        "spacing_us": 2252.001,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 485207291785,
+        "forced": 5089698993,
+        "hz": [
+          0.198008,
+          -22.334284
+        ],
+        "lag": 3,
+        "possible": 36378868209,
+        "spacing_us": 2253.2292,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 481899898105,
+        "forced": 5540543551,
+        "hz": [
+          -0.957515,
+          -23.7084
+        ],
+        "lag": 5,
+        "possible": 78081572779,
+        "spacing_us": 2275.0885,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 483987620450,
+        "forced": null,
+        "hz": [
+          0.325809,
+          -22.178356
+        ],
+        "lag": 0,
+        "possible": 30279883,
+        "spacing_us": 2250.4164,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 493629351827,
+        "forced": null,
+        "hz": [
+          -0.116802,
+          -22.626121
+        ],
+        "lag": 0,
+        "possible": 863913892,
+        "spacing_us": 2250.9319,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 485839699507,
+        "forced": null,
+        "hz": [
+          0.691493,
+          -21.818592
+        ],
+        "lag": 1,
+        "possible": 4454297293,
+        "spacing_us": 2251.0085,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473130173660,
+        "forced": 4816068573,
+        "hz": [
+          1.066343,
+          -21.435993
+        ],
+        "lag": 2,
+        "possible": 26570523635,
+        "spacing_us": 2250.2336,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 460092908923,
+        "forced": 5835370358,
+        "hz": [
+          0.642506,
+          -21.873947
+        ],
+        "lag": 3,
+        "possible": 58700919707,
+        "spacing_us": 2251.6453,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 483992352649,
+        "forced": null,
+        "hz": [
+          0.325807,
+          -22.178359
+        ],
+        "lag": 0,
+        "possible": 30279470,
+        "spacing_us": 2250.4167,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 483981603198,
+        "forced": null,
+        "hz": [
+          0.325807,
+          -22.17836
+        ],
+        "lag": 0,
+        "possible": 30274411,
+        "spacing_us": 2250.4167,
+        "status": "feasible"
+      }
+    },
+    "18/6": {
+      "0.54/1": {
+        "energy": 486423697739,
+        "forced": null,
+        "hz": [
+          -0.364143,
+          -22.878485
+        ],
+        "lag": 0,
+        "possible": 689218659,
+        "spacing_us": 2251.4342,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 489668131437,
+        "forced": null,
+        "hz": [
+          -0.088521,
+          -22.608932
+        ],
+        "lag": 1,
+        "possible": 5989945699,
+        "spacing_us": 2252.0411,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 487184165834,
+        "forced": 4975160377,
+        "hz": [
+          0.485681,
+          -22.047017
+        ],
+        "lag": 3,
+        "possible": 34344756765,
+        "spacing_us": 2253.2699,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 488015345270,
+        "forced": 5471654866,
+        "hz": [
+          -0.669199,
+          -23.421018
+        ],
+        "lag": 5,
+        "possible": 76775033095,
+        "spacing_us": 2275.1819,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 481791506670,
+        "forced": null,
+        "hz": [
+          0.612415,
+          -21.891798
+        ],
+        "lag": 0,
+        "possible": 38006581,
+        "spacing_us": 2250.4213,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 485533031237,
+        "forced": null,
+        "hz": [
+          0.170018,
+          -22.339332
+        ],
+        "lag": 0,
+        "possible": 809935473,
+        "spacing_us": 2250.935,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 489251488184,
+        "forced": null,
+        "hz": [
+          -0.272519,
+          -22.782967
+        ],
+        "lag": 0,
+        "possible": 5379844252,
+        "spacing_us": 2251.0448,
+        "status": "open"
+      },
+      "0.8/4": {
+        "energy": 469828395540,
+        "forced": 4721203805,
+        "hz": [
+          0.101213,
+          -22.401087
+        ],
+        "lag": 1,
+        "possible": 26563542310,
+        "spacing_us": 2250.23,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 457503028882,
+        "forced": 4754386182,
+        "hz": [
+          -0.323783,
+          -22.83912
+        ],
+        "lag": 2,
+        "possible": 57584558736,
+        "spacing_us": 2251.5336,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 481798420543,
+        "forced": null,
+        "hz": [
+          0.612417,
+          -21.891805
+        ],
+        "lag": 0,
+        "possible": 38006796,
+        "spacing_us": 2250.4223,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 481794203781,
+        "forced": null,
+        "hz": [
+          0.612417,
+          -21.891813
+        ],
+        "lag": 0,
+        "possible": 38003897,
+        "spacing_us": 2250.423,
+        "status": "feasible"
+      }
+    },
+    "18/7": {
+      "0.54/1": {
+        "energy": 485596592923,
+        "forced": null,
+        "hz": [
+          -0.286488,
+          -22.800581
+        ],
+        "lag": 1,
+        "possible": 775892885,
+        "spacing_us": 2251.4093,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 489479229451,
+        "forced": null,
+        "hz": [
+          -0.010813,
+          -22.530951
+        ],
+        "lag": 2,
+        "possible": 5571826147,
+        "spacing_us": 2252.0138,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 487925862366,
+        "forced": 4966342026,
+        "hz": [
+          0.56334,
+          -21.968993
+        ],
+        "lag": 4,
+        "possible": 34410934076,
+        "spacing_us": 2253.2333,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 485472652224,
+        "forced": 5187139158,
+        "hz": [
+          -0.591513,
+          -23.342856
+        ],
+        "lag": 6,
+        "possible": 79847562391,
+        "spacing_us": 2275.1343,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 485037903049,
+        "forced": null,
+        "hz": [
+          0.689982,
+          -21.814012
+        ],
+        "lag": 1,
+        "possible": 32676671,
+        "spacing_us": 2250.3994,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 484016581677,
+        "forced": null,
+        "hz": [
+          0.247644,
+          -22.261446
+        ],
+        "lag": 1,
+        "possible": 726038061,
+        "spacing_us": 2250.909,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 490540035729,
+        "forced": null,
+        "hz": [
+          -0.194906,
+          -22.705088
+        ],
+        "lag": 1,
+        "possible": 5425215386,
+        "spacing_us": 2251.0182,
+        "status": "open"
+      },
+      "0.8/4": {
+        "energy": 469401477678,
+        "forced": 4795431097,
+        "hz": [
+          0.178925,
+          -22.323141
+        ],
+        "lag": 2,
+        "possible": 27433007728,
+        "spacing_us": 2250.2067,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 458307707322,
+        "forced": 5172410919,
+        "hz": [
+          -0.245968,
+          -22.761221
+        ],
+        "lag": 3,
+        "possible": 58412559406,
+        "spacing_us": 2251.5253,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 485033993190,
+        "forced": null,
+        "hz": [
+          0.689983,
+          -21.814005
+        ],
+        "lag": 1,
+        "possible": 32681010,
+        "spacing_us": 2250.3988,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 485044702843,
+        "forced": null,
+        "hz": [
+          0.689981,
+          -21.814009
+        ],
+        "lag": 1,
+        "possible": 32678656,
+        "spacing_us": 2250.399,
+        "status": "feasible"
+      }
+    },
+    "18/8": {
+      "0.54/1": {
+        "energy": 486738211747,
+        "forced": null,
+        "hz": [
+          -0.000625,
+          -22.51488
+        ],
+        "lag": 1,
+        "possible": 963889231,
+        "spacing_us": 2251.4256,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 486863459024,
+        "forced": null,
+        "hz": [
+          0.275315,
+          -22.245038
+        ],
+        "lag": 2,
+        "possible": 6782915394,
+        "spacing_us": 2252.0352,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 487323831400,
+        "forced": 5117081823,
+        "hz": [
+          0.849897,
+          -21.682768
+        ],
+        "lag": 4,
+        "possible": 36302649597,
+        "spacing_us": 2253.2665,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 482215528556,
+        "forced": 5116169509,
+        "hz": [
+          -1.560765,
+          -24.31091
+        ],
+        "lag": 5,
+        "possible": 79612760539,
+        "spacing_us": 2275.0145,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 488099657418,
+        "forced": null,
+        "hz": [
+          -0.273991,
+          -22.778491
+        ],
+        "lag": 0,
+        "possible": 47653202,
+        "spacing_us": 2250.45,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 491981478606,
+        "forced": null,
+        "hz": [
+          0.533403,
+          -21.975859
+        ],
+        "lag": 1,
+        "possible": 716007353,
+        "spacing_us": 2250.9261,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 483304593404,
+        "forced": null,
+        "hz": [
+          0.090986,
+          -22.419396
+        ],
+        "lag": 1,
+        "possible": 4540445578,
+        "spacing_us": 2251.0382,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473740722546,
+        "forced": 4880671875,
+        "hz": [
+          0.46524,
+          -22.037169
+        ],
+        "lag": 2,
+        "possible": 25773567252,
+        "spacing_us": 2250.241,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 462007117257,
+        "forced": 5015848606,
+        "hz": [
+          0.040768,
+          -22.475201
+        ],
+        "lag": 3,
+        "possible": 59627558937,
+        "spacing_us": 2251.597,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 488068398887,
+        "forced": null,
+        "hz": [
+          -0.273991,
+          -22.77849
+        ],
+        "lag": 0,
+        "possible": 47659968,
+        "spacing_us": 2250.4498,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 488085967925,
+        "forced": null,
+        "hz": [
+          -0.27399,
+          -22.778497
+        ],
+        "lag": 0,
+        "possible": 47653092,
+        "spacing_us": 2250.4507,
+        "status": "feasible"
+      }
+    },
+    "18/9": {
+      "0.54/1": {
+        "energy": 491419829813,
+        "forced": null,
+        "hz": [
+          -0.132315,
+          -22.6493
+        ],
+        "lag": 1,
+        "possible": 1105469262,
+        "spacing_us": 2251.6985,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 493565656543,
+        "forced": null,
+        "hz": [
+          0.143093,
+          -22.378884
+        ],
+        "lag": 2,
+        "possible": 6679026792,
+        "spacing_us": 2252.1977,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 491289692825,
+        "forced": 5026493415,
+        "hz": [
+          0.716887,
+          -21.815289
+        ],
+        "lag": 4,
+        "possible": 35534256714,
+        "spacing_us": 2253.2176,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 484472967473,
+        "forced": 5331076949,
+        "hz": [
+          -0.439307,
+          -23.185618
+        ],
+        "lag": 6,
+        "possible": 81419523135,
+        "spacing_us": 2274.6311,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 492071620419,
+        "forced": null,
+        "hz": [
+          -0.405122,
+          -22.913499
+        ],
+        "lag": 0,
+        "possible": 261180236,
+        "spacing_us": 2250.8377,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 487566124880,
+        "forced": null,
+        "hz": [
+          0.401919,
+          -22.110596
+        ],
+        "lag": 1,
+        "possible": 770571200,
+        "spacing_us": 2251.2516,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 487616719631,
+        "forced": null,
+        "hz": [
+          -0.040698,
+          -22.553674
+        ],
+        "lag": 1,
+        "possible": 5368093129,
+        "spacing_us": 2251.2976,
+        "status": "open"
+      },
+      "0.8/4": {
+        "energy": 472855513260,
+        "forced": 4780681598,
+        "hz": [
+          0.332894,
+          -22.170817
+        ],
+        "lag": 2,
+        "possible": 26284216786,
+        "spacing_us": 2250.3712,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 460837896724,
+        "forced": 5185521697,
+        "hz": [
+          -0.092754,
+          -22.607407
+        ],
+        "lag": 3,
+        "possible": 59530803876,
+        "spacing_us": 2251.4653,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 492072093215,
+        "forced": null,
+        "hz": [
+          -0.405125,
+          -22.913498
+        ],
+        "lag": 0,
+        "possible": 261193084,
+        "spacing_us": 2250.8373,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 492061947359,
+        "forced": null,
+        "hz": [
+          -0.405126,
+          -22.913497
+        ],
+        "lag": 0,
+        "possible": 261178123,
+        "spacing_us": 2250.8371,
+        "status": "feasible"
+      }
+    },
+    "22/0": {
+      "0.54/1": {
+        "energy": 476885730794,
+        "forced": null,
+        "hz": [
+          0.160344,
+          -27.334686
+        ],
+        "lag": 1,
+        "possible": 531010738,
+        "spacing_us": 2749.5029,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 476613018651,
+        "forced": null,
+        "hz": [
+          0.435419,
+          -27.08822
+        ],
+        "lag": 2,
+        "possible": 4781864744,
+        "spacing_us": 2752.3638,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 466509658269,
+        "forced": 4732006873,
+        "hz": [
+          -0.242062,
+          -27.836654
+        ],
+        "lag": 3,
+        "possible": 26267374327,
+        "spacing_us": 2759.4592,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 473242742470,
+        "forced": 5730029350,
+        "hz": [
+          -1.391922,
+          -29.159804
+        ],
+        "lag": 5,
+        "possible": 74961822545,
+        "spacing_us": 2776.7882,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 471231588456,
+        "forced": null,
+        "hz": [
+          -0.110618,
+          -27.580964
+        ],
+        "lag": 0,
+        "possible": 39115199,
+        "spacing_us": 2747.0345,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 469557002581,
+        "forced": null,
+        "hz": [
+          0.695177,
+          -26.790241
+        ],
+        "lag": 1,
+        "possible": 603801629,
+        "spacing_us": 2748.5418,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 474355709849,
+        "forced": null,
+        "hz": [
+          0.252165,
+          -27.250068
+        ],
+        "lag": 1,
+        "possible": 3395722633,
+        "spacing_us": 2750.2233,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 470346488099,
+        "forced": 4712757139,
+        "hz": [
+          0.626525,
+          -26.916322
+        ],
+        "lag": 2,
+        "possible": 21903273228,
+        "spacing_us": 2754.2847,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 454818514688,
+        "forced": 4820564089,
+        "hz": [
+          0.203434,
+          -27.469485
+        ],
+        "lag": 3,
+        "possible": 45241876673,
+        "spacing_us": 2767.2919,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 471224584620,
+        "forced": null,
+        "hz": [
+          -0.110615,
+          -27.58097
+        ],
+        "lag": 0,
+        "possible": 39120966,
+        "spacing_us": 2747.0354,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 471228222429,
+        "forced": null,
+        "hz": [
+          -0.110616,
+          -27.580968
+        ],
+        "lag": 0,
+        "possible": 39117969,
+        "spacing_us": 2747.0352,
+        "status": "feasible"
+      }
+    },
+    "22/1": {
+      "0.54/1": {
+        "energy": 471295977538,
+        "forced": null,
+        "hz": [
+          0.447485,
+          -27.047609
+        ],
+        "lag": 1,
+        "possible": 766188216,
+        "spacing_us": 2749.5094,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 477176733263,
+        "forced": null,
+        "hz": [
+          0.722789,
+          -26.80089
+        ],
+        "lag": 2,
+        "possible": 5392525554,
+        "spacing_us": 2752.3679,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 470736184542,
+        "forced": 4786979173,
+        "hz": [
+          0.045675,
+          -27.54881
+        ],
+        "lag": 3,
+        "possible": 25893418025,
+        "spacing_us": 2759.4485,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 469497383832,
+        "forced": 5134141505,
+        "hz": [
+          -1.103436,
+          -28.870893
+        ],
+        "lag": 5,
+        "possible": 70150335227,
+        "spacing_us": 2776.7457,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 471830256159,
+        "forced": null,
+        "hz": [
+          0.176284,
+          -27.294127
+        ],
+        "lag": 0,
+        "possible": 38812421,
+        "spacing_us": 2747.0411,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 469412612787,
+        "forced": null,
+        "hz": [
+          -0.268111,
+          -27.753584
+        ],
+        "lag": 0,
+        "possible": 471555188,
+        "spacing_us": 2748.5474,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 476982037381,
+        "forced": null,
+        "hz": [
+          0.539325,
+          -26.962943
+        ],
+        "lag": 1,
+        "possible": 3420763901,
+        "spacing_us": 2750.2268,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 472412116053,
+        "forced": 4740235399,
+        "hz": [
+          0.914078,
+          -26.629025
+        ],
+        "lag": 2,
+        "possible": 19658802988,
+        "spacing_us": 2754.3103,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 448426502881,
+        "forced": 5173940065,
+        "hz": [
+          0.491335,
+          -27.181555
+        ],
+        "lag": 3,
+        "possible": 43527386716,
+        "spacing_us": 2767.289,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 471836277843,
+        "forced": null,
+        "hz": [
+          0.176283,
+          -27.294138
+        ],
+        "lag": 0,
+        "possible": 38820556,
+        "spacing_us": 2747.0421,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 471837671103,
+        "forced": null,
+        "hz": [
+          0.176282,
+          -27.294136
+        ],
+        "lag": 0,
+        "possible": 38811547,
+        "spacing_us": 2747.0417,
+        "status": "feasible"
+      }
+    },
+    "22/2": {
+      "0.54/1": {
+        "energy": 469310875651,
+        "forced": null,
+        "hz": [
+          0.52595,
+          -26.969015
+        ],
+        "lag": 1,
+        "possible": 845015566,
+        "spacing_us": 2749.4965,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 479632912422,
+        "forced": null,
+        "hz": [
+          -0.450408,
+          -27.97382
+        ],
+        "lag": 1,
+        "possible": 5595577220,
+        "spacing_us": 2752.3412,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 475494091510,
+        "forced": 5406955888,
+        "hz": [
+          0.124187,
+          -27.469985
+        ],
+        "lag": 3,
+        "possible": 26344845682,
+        "spacing_us": 2759.4172,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 468614825178,
+        "forced": 5032418034,
+        "hz": [
+          -1.024279,
+          -28.791072
+        ],
+        "lag": 5,
+        "possible": 69449566250,
+        "spacing_us": 2776.6793,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 476107709742,
+        "forced": null,
+        "hz": [
+          0.254633,
+          -27.21563
+        ],
+        "lag": 0,
+        "possible": 63665513,
+        "spacing_us": 2747.0262,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 468373472589,
+        "forced": null,
+        "hz": [
+          -0.18972,
+          -27.675037
+        ],
+        "lag": 0,
+        "possible": 482038242,
+        "spacing_us": 2748.5316,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 474937951246,
+        "forced": null,
+        "hz": [
+          0.617669,
+          -26.884414
+        ],
+        "lag": 1,
+        "possible": 3645592549,
+        "spacing_us": 2750.2082,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 470228614486,
+        "forced": 4950710076,
+        "hz": [
+          -0.259454,
+          -27.802162
+        ],
+        "lag": 1,
+        "possible": 19819063369,
+        "spacing_us": 2754.2709,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 446434442135,
+        "forced": 4541877750,
+        "hz": [
+          0.570012,
+          -27.102937
+        ],
+        "lag": 3,
+        "possible": 43093306019,
+        "spacing_us": 2767.2949,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 476115407096,
+        "forced": null,
+        "hz": [
+          0.254632,
+          -27.21564
+        ],
+        "lag": 0,
+        "possible": 63672155,
+        "spacing_us": 2747.0272,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 476111826365,
+        "forced": null,
+        "hz": [
+          0.254633,
+          -27.215638
+        ],
+        "lag": 0,
+        "possible": 63668684,
+        "spacing_us": 2747.0271,
+        "status": "feasible"
+      }
+    },
+    "22/3": {
+      "0.54/1": {
+        "energy": 471260988842,
+        "forced": null,
+        "hz": [
+          -0.437849,
+          -27.932462
+        ],
+        "lag": 0,
+        "possible": 739490175,
+        "spacing_us": 2749.4613,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 469370748373,
+        "forced": null,
+        "hz": [
+          -0.16332,
+          -27.686339
+        ],
+        "lag": 1,
+        "possible": 5585489022,
+        "spacing_us": 2752.3019,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 472166287405,
+        "forced": 4777171352,
+        "hz": [
+          0.411879,
+          -27.182024
+        ],
+        "lag": 3,
+        "possible": 26055112453,
+        "spacing_us": 2759.3903,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 468908706754,
+        "forced": 4697984767,
+        "hz": [
+          -0.735965,
+          -28.501418
+        ],
+        "lag": 5,
+        "possible": 66916249521,
+        "spacing_us": 2776.5453,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 467931696099,
+        "forced": null,
+        "hz": [
+          0.541347,
+          -26.928648
+        ],
+        "lag": 0,
+        "possible": 37652999,
+        "spacing_us": 2746.9994,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 473708470897,
+        "forced": null,
+        "hz": [
+          0.097087,
+          -27.3879
+        ],
+        "lag": 0,
+        "possible": 767553337,
+        "spacing_us": 2748.4987,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 472323262483,
+        "forced": null,
+        "hz": [
+          -0.34631,
+          -27.847998
+        ],
+        "lag": 0,
+        "possible": 3724922495,
+        "spacing_us": 2750.1689,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473650667386,
+        "forced": 4746085996,
+        "hz": [
+          0.0278,
+          -27.514511
+        ],
+        "lag": 1,
+        "possible": 21391147171,
+        "spacing_us": 2754.2311,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 444599707433,
+        "forced": 4566965552,
+        "hz": [
+          -0.396477,
+          -28.068709
+        ],
+        "lag": 2,
+        "possible": 43151574279,
+        "spacing_us": 2767.2233,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 467928126324,
+        "forced": null,
+        "hz": [
+          0.54135,
+          -26.928635
+        ],
+        "lag": 0,
+        "possible": 37648889,
+        "spacing_us": 2746.9985,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 467938870889,
+        "forced": null,
+        "hz": [
+          0.541344,
+          -26.928642
+        ],
+        "lag": 0,
+        "possible": 37645277,
+        "spacing_us": 2746.9986,
+        "status": "feasible"
+      }
+    },
+    "22/4": {
+      "0.54/1": {
+        "energy": 468354140887,
+        "forced": null,
+        "hz": [
+          0.683108,
+          -26.811539
+        ],
+        "lag": 1,
+        "possible": 612525536,
+        "spacing_us": 2749.4647,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 471948752535,
+        "forced": null,
+        "hz": [
+          -0.293131,
+          -27.816252
+        ],
+        "lag": 1,
+        "possible": 5598806140,
+        "spacing_us": 2752.3122,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 472634110260,
+        "forced": 5568341371,
+        "hz": [
+          0.281917,
+          -27.312174
+        ],
+        "lag": 3,
+        "possible": 26716273660,
+        "spacing_us": 2759.4092,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 465532707129,
+        "forced": 5697156429,
+        "hz": [
+          -0.86675,
+          -28.632856
+        ],
+        "lag": 5,
+        "possible": 68504360448,
+        "spacing_us": 2776.6106,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 472937598512,
+        "forced": null,
+        "hz": [
+          0.411698,
+          -27.058248
+        ],
+        "lag": 0,
+        "possible": 16183654,
+        "spacing_us": 2746.9947,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 470808393622,
+        "forced": null,
+        "hz": [
+          -0.032558,
+          -27.517579
+        ],
+        "lag": 0,
+        "possible": 633637421,
+        "spacing_us": 2748.5021,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 472245939078,
+        "forced": null,
+        "hz": [
+          0.775025,
+          -26.726825
+        ],
+        "lag": 1,
+        "possible": 3308627767,
+        "spacing_us": 2750.185,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473991809324,
+        "forced": 4770066323,
+        "hz": [
+          -0.102265,
+          -27.644571
+        ],
+        "lag": 1,
+        "possible": 20797375970,
+        "spacing_us": 2754.2306,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 443141287209,
+        "forced": 4870716811,
+        "hz": [
+          -0.526381,
+          -28.198885
+        ],
+        "lag": 2,
+        "possible": 44031895180,
+        "spacing_us": 2767.2505,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 472963870902,
+        "forced": null,
+        "hz": [
+          0.411703,
+          -27.058252
+        ],
+        "lag": 0,
+        "possible": 16181826,
+        "spacing_us": 2746.9955,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 472956209416,
+        "forced": null,
+        "hz": [
+          0.411703,
+          -27.058245
+        ],
+        "lag": 0,
+        "possible": 16182435,
+        "spacing_us": 2746.9947,
+        "status": "feasible"
+      }
+    },
+    "22/5": {
+      "0.54/1": {
+        "energy": 469029794642,
+        "forced": null,
+        "hz": [
+          0.590991,
+          -26.903961
+        ],
+        "lag": 1,
+        "possible": 626324617,
+        "spacing_us": 2749.4951,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 479030975923,
+        "forced": null,
+        "hz": [
+          -0.385412,
+          -27.908721
+        ],
+        "lag": 1,
+        "possible": 5813532958,
+        "spacing_us": 2752.3309,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 475616445727,
+        "forced": 4917261224,
+        "hz": [
+          0.189531,
+          -27.404847
+        ],
+        "lag": 3,
+        "possible": 25663053831,
+        "spacing_us": 2759.4378,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 467847545798,
+        "forced": 4770231089,
+        "hz": [
+          -0.959074,
+          -28.725502
+        ],
+        "lag": 5,
+        "possible": 68804028102,
+        "spacing_us": 2776.6428,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 477604714348,
+        "forced": null,
+        "hz": [
+          0.31969,
+          -27.150618
+        ],
+        "lag": 0,
+        "possible": 16577020,
+        "spacing_us": 2747.0308,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 468967071073,
+        "forced": null,
+        "hz": [
+          -0.124728,
+          -27.610017
+        ],
+        "lag": 0,
+        "possible": 521776739,
+        "spacing_us": 2748.5289,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 472657133561,
+        "forced": null,
+        "hz": [
+          0.682841,
+          -26.819302
+        ],
+        "lag": 1,
+        "possible": 3819181612,
+        "spacing_us": 2750.2142,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 469648378804,
+        "forced": 4729325073,
+        "hz": [
+          -0.194359,
+          -27.736954
+        ],
+        "lag": 1,
+        "possible": 20071208008,
+        "spacing_us": 2754.2595,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 445982224567,
+        "forced": 4813439977,
+        "hz": [
+          0.634948,
+          -27.037314
+        ],
+        "lag": 3,
+        "possible": 43571829084,
+        "spacing_us": 2767.2263,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 477623056515,
+        "forced": null,
+        "hz": [
+          0.319695,
+          -27.150619
+        ],
+        "lag": 0,
+        "possible": 16577174,
+        "spacing_us": 2747.0314,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 477621844332,
+        "forced": null,
+        "hz": [
+          0.31969,
+          -27.150619
+        ],
+        "lag": 0,
+        "possible": 16569107,
+        "spacing_us": 2747.0309,
+        "status": "feasible"
+      }
+    },
+    "22/6": {
+      "0.54/1": {
+        "energy": 473794490526,
+        "forced": null,
+        "hz": [
+          -0.37292,
+          -27.867717
+        ],
+        "lag": 0,
+        "possible": 668391641,
+        "spacing_us": 2749.4797,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 470450713967,
+        "forced": null,
+        "hz": [
+          -0.098297,
+          -27.621623
+        ],
+        "lag": 1,
+        "possible": 5787432819,
+        "spacing_us": 2752.3326,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 474916661465,
+        "forced": 4779408021,
+        "hz": [
+          0.477146,
+          -27.117337
+        ],
+        "lag": 3,
+        "possible": 25834918742,
+        "spacing_us": 2759.4483,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 468924331301,
+        "forced": 4780165318,
+        "hz": [
+          -1.927333,
+          -29.695128
+        ],
+        "lag": 4,
+        "possible": 69576801478,
+        "spacing_us": 2776.7795,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 467728387169,
+        "forced": null,
+        "hz": [
+          -0.643388,
+          -28.113621
+        ],
+        "lag": -1,
+        "possible": 20694083,
+        "spacing_us": 2747.0233,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 473843548406,
+        "forced": null,
+        "hz": [
+          0.162077,
+          -27.323156
+        ],
+        "lag": 0,
+        "possible": 783020778,
+        "spacing_us": 2748.5233,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 469829893973,
+        "forced": null,
+        "hz": [
+          -0.281204,
+          -27.7832
+        ],
+        "lag": 0,
+        "possible": 3873396215,
+        "spacing_us": 2750.1996,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 473965463331,
+        "forced": 4942570619,
+        "hz": [
+          0.092762,
+          -27.449757
+        ],
+        "lag": 1,
+        "possible": 21510101898,
+        "spacing_us": 2754.2519,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 444614102755,
+        "forced": 4715791940,
+        "hz": [
+          -0.331263,
+          -28.003723
+        ],
+        "lag": 2,
+        "possible": 43603868899,
+        "spacing_us": 2767.246,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 467736612897,
+        "forced": null,
+        "hz": [
+          -0.643383,
+          -28.113616
+        ],
+        "lag": -1,
+        "possible": 20681496,
+        "spacing_us": 2747.0234,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 467736093424,
+        "forced": null,
+        "hz": [
+          -0.643382,
+          -28.113621
+        ],
+        "lag": -1,
+        "possible": 20687530,
+        "spacing_us": 2747.0239,
+        "status": "feasible"
+      }
+    },
+    "22/7": {
+      "0.54/1": {
+        "energy": 477689210971,
+        "forced": null,
+        "hz": [
+          -0.295328,
+          -27.790209
+        ],
+        "lag": 1,
+        "possible": 621004315,
+        "spacing_us": 2749.4881,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 475734238744,
+        "forced": null,
+        "hz": [
+          -0.020648,
+          -27.544043
+        ],
+        "lag": 2,
+        "possible": 6077564632,
+        "spacing_us": 2752.3394,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 474209812942,
+        "forced": 4772243081,
+        "hz": [
+          0.55472,
+          -27.039637
+        ],
+        "lag": 4,
+        "possible": 26797311614,
+        "spacing_us": 2759.4357,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 473699014291,
+        "forced": 4927750400,
+        "hz": [
+          -1.849893,
+          -29.618472
+        ],
+        "lag": 5,
+        "possible": 73239446969,
+        "spacing_us": 2776.8579,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 466936588266,
+        "forced": null,
+        "hz": [
+          -0.565909,
+          -28.036176
+        ],
+        "lag": 0,
+        "possible": 21580785,
+        "spacing_us": 2747.0268,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 474512068971,
+        "forced": null,
+        "hz": [
+          0.239635,
+          -27.245642
+        ],
+        "lag": 1,
+        "possible": 671914968,
+        "spacing_us": 2748.5277,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 469998499238,
+        "forced": null,
+        "hz": [
+          -0.203668,
+          -27.705685
+        ],
+        "lag": 1,
+        "possible": 3371400128,
+        "spacing_us": 2750.2017,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 475937986087,
+        "forced": 4760593230,
+        "hz": [
+          0.170343,
+          -27.372388
+        ],
+        "lag": 2,
+        "possible": 21624020543,
+        "spacing_us": 2754.2731,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 445791292725,
+        "forced": 4898526128,
+        "hz": [
+          -0.253527,
+          -27.926412
+        ],
+        "lag": 3,
+        "possible": 42555601076,
+        "spacing_us": 2767.2886,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 466917378970,
+        "forced": null,
+        "hz": [
+          -0.565911,
+          -28.036176
+        ],
+        "lag": 0,
+        "possible": 21574119,
+        "spacing_us": 2747.0264,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 466932599346,
+        "forced": null,
+        "hz": [
+          -0.56591,
+          -28.036185
+        ],
+        "lag": 0,
+        "possible": 21572342,
+        "spacing_us": 2747.0275,
+        "status": "feasible"
+      }
+    },
+    "22/8": {
+      "0.54/1": {
+        "energy": 468236201751,
+        "forced": null,
+        "hz": [
+          -0.009366,
+          -27.503687
+        ],
+        "lag": 1,
+        "possible": 650969306,
+        "spacing_us": 2749.4321,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 469063479583,
+        "forced": null,
+        "hz": [
+          0.265562,
+          -27.257254
+        ],
+        "lag": 2,
+        "possible": 4789721669,
+        "spacing_us": 2752.2816,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 466962032551,
+        "forced": 4767665248,
+        "hz": [
+          0.84134,
+          -26.752259
+        ],
+        "lag": 4,
+        "possible": 24287109892,
+        "spacing_us": 2759.3599,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 476319612240,
+        "forced": 4953540688,
+        "hz": [
+          -1.562275,
+          -29.328813
+        ],
+        "lag": 5,
+        "possible": 72235198631,
+        "spacing_us": 2776.6538,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 466029885102,
+        "forced": null,
+        "hz": [
+          -0.280215,
+          -27.749921
+        ],
+        "lag": 0,
+        "possible": 22319046,
+        "spacing_us": 2746.9707,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 476277578450,
+        "forced": null,
+        "hz": [
+          0.525488,
+          -26.959218
+        ],
+        "lag": 1,
+        "possible": 959539286,
+        "spacing_us": 2748.4705,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 473129924279,
+        "forced": null,
+        "hz": [
+          0.082302,
+          -27.41912
+        ],
+        "lag": 1,
+        "possible": 3520286910,
+        "spacing_us": 2750.1422,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 474426157544,
+        "forced": 5263364318,
+        "hz": [
+          0.456759,
+          -27.085406
+        ],
+        "lag": 2,
+        "possible": 22460419901,
+        "spacing_us": 2754.2165,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 451458777868,
+        "forced": 5525631095,
+        "hz": [
+          0.033295,
+          -27.638932
+        ],
+        "lag": 3,
+        "possible": 44423152824,
+        "spacing_us": 2767.2227,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 466025407264,
+        "forced": null,
+        "hz": [
+          -0.280214,
+          -27.749914
+        ],
+        "lag": 0,
+        "possible": 22307894,
+        "spacing_us": 2746.97,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 466031360233,
+        "forced": null,
+        "hz": [
+          -0.280217,
+          -27.749919
+        ],
+        "lag": 0,
+        "possible": 22318916,
+        "spacing_us": 2746.9701,
+        "status": "feasible"
+      }
+    },
+    "22/9": {
+      "0.54/1": {
+        "energy": 472680864830,
+        "forced": null,
+        "hz": [
+          -0.145817,
+          -27.620668
+        ],
+        "lag": 1,
+        "possible": 852389730,
+        "spacing_us": 2747.485,
+        "status": "feasible"
+      },
+      "0.54/2": {
+        "energy": 469316540327,
+        "forced": null,
+        "hz": [
+          0.128001,
+          -27.374479
+        ],
+        "lag": 2,
+        "possible": 5258500733,
+        "spacing_us": 2750.248,
+        "status": "open"
+      },
+      "0.54/4": {
+        "energy": 468220679814,
+        "forced": 4736270245,
+        "hz": [
+          0.701906,
+          -26.869911
+        ],
+        "lag": 4,
+        "possible": 25767868599,
+        "spacing_us": 2757.1818,
+        "status": "excluded"
+      },
+      "0.54/8": {
+        "energy": 471008638202,
+        "forced": 4793905367,
+        "hz": [
+          -1.70665,
+          -29.445444
+        ],
+        "lag": 5,
+        "possible": 70989927271,
+        "spacing_us": 2773.8794,
+        "status": "excluded"
+      },
+      "0.54/restored": {
+        "energy": 466183527546,
+        "forced": null,
+        "hz": [
+          -0.415593,
+          -27.866636
+        ],
+        "lag": 0,
+        "possible": 171091964,
+        "spacing_us": 2745.1043,
+        "status": "feasible"
+      },
+      "0.8/1": {
+        "energy": 477884838754,
+        "forced": null,
+        "hz": [
+          0.389429,
+          -27.076097
+        ],
+        "lag": 1,
+        "possible": 861109455,
+        "spacing_us": 2746.5526,
+        "status": "feasible"
+      },
+      "0.8/2": {
+        "energy": 470223742025,
+        "forced": null,
+        "hz": [
+          -0.054237,
+          -27.536115
+        ],
+        "lag": 1,
+        "possible": 3477705041,
+        "spacing_us": 2748.1878,
+        "status": "feasible"
+      },
+      "0.8/4": {
+        "energy": 479421333896,
+        "forced": 5322856611,
+        "hz": [
+          0.318974,
+          -27.20251
+        ],
+        "lag": 2,
+        "possible": 21947699065,
+        "spacing_us": 2752.1483,
+        "status": "excluded"
+      },
+      "0.8/8": {
+        "energy": 446874862554,
+        "forced": 4912005685,
+        "hz": [
+          -0.107164,
+          -27.75582
+        ],
+        "lag": 3,
+        "possible": 43879997946,
+        "spacing_us": 2764.8656,
+        "status": "excluded"
+      },
+      "0.8/restored": {
+        "energy": 466157111389,
+        "forced": null,
+        "hz": [
+          -0.415589,
+          -27.866635
+        ],
+        "lag": 0,
+        "possible": 171078133,
+        "spacing_us": 2745.1046,
+        "status": "feasible"
+      },
+      "input": {
+        "energy": 466170696742,
+        "forced": null,
+        "hz": [
+          -0.415588,
+          -27.866635
+        ],
+        "lag": 0,
+        "possible": 171079208,
+        "spacing_us": 2745.1046,
+        "status": "feasible"
+      }
+    }
+  },
+  "scope": "Constructed digital mixtures. Filter coefficients supplied for the inverse.",
+  "source": "voicetx1_2024_eclipse_transmit_file.wav"
+}

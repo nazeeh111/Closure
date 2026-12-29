@@ -326,9 +326,7 @@ function renderTrial() {
           (t.guess_us > r.observed ? " too high." : " too low.");
       v +=
         r.pair === "paired"
-          ? " The published phase estimate missed by " +
-            value(outcome(r, r.curves[0]).error, "µs") +
-            "."
+          ? " The published phase error was " + value(outcome(r, r.curves[0]).error, "µs") + "."
           : " The registered rule abstained.";
     }
     text("verdict", v);
@@ -766,10 +764,203 @@ function radio() {
   chooseCase();
 }
 
+let bins = new Set(),
+  planMetrics;
+function planPreset() {
+  const c = calibration.certificates[by("loss").value];
+  bins = new Set(c.chosen_hz);
+  by("triple-mode").value = "any";
+  by("epsilon").value =
+    Math.ceil(((deg * c.radius_upper_units) / calibration.units_per_radian) * 100) / 100;
+  recalculate();
+}
+function recalculate() {
+  const ordered = grid.filter((f) => bins.has(f));
+  planMetrics = selectionScore(ordered, number("loss"), by("triple-mode").value === "even");
+  [...by("bins").children].forEach((b, i) => {
+    b.setAttribute("aria-pressed", bins.has(grid[i]));
+    b.dataset.off = String(planMetrics.erased.includes(grid[i]));
+  });
+  drawPlan();
+}
+function drawPlan() {
+  const ctx = canvas("separation-bars");
+  if (!ctx || !planMetrics) return;
+  const { g, w } = ctx,
+    ds = number("loss"),
+    m = planMetrics;
+  const c = calibration.certificates[ds];
+  const top = (deg * c.radius_lower_units) / calibration.units_per_radian;
+  const ordered = grid.filter((f) => bins.has(f));
+  const safe = (x) => fmt(Math.floor(x * 10000) / 10000, 4);
+  const equal = by("triple-mode").value === "even";
+  const reached = m.radius >= top - 1e-9;
+  const missing = m.erased.length ? m.erased.join(", ") + " Hz" : "None";
+  text("chosen-count", ordered.length + " of 19");
+  text(
+    "plan-help",
+    ds === 0
+      ? "The bars show the same radius for every selected frequency. No loss is assumed."
+      : ds === 1
+        ? "Each bar shows how much phase error the plan can withstand if that frequency disappears."
+        : "Each bar also allows the worst second loss. The shortest bar sets the guarantee.",
+  );
+  text("radius", m.radius > 1e-9 ? safe(m.radius) : "—");
+  text("bad-loss", missing);
+  text("upper-limit", fmt(top, 5) + "°");
+  text("min-bins", c.chosen_hz.length + " bins");
+  const msg =
+    m.radius < 1e-9
+      ? "No positive error guarantee remains with these choices. Select more frequencies or change the spacing rule."
+      : reached
+        ? "This selection matches the full grid’s sharp limit. " +
+          (ordered.length === c.chosen_hz.length
+            ? "Removing one more frequency would reduce the guarantee."
+            : "The proven set reaches it with fewer frequencies.")
+        : "This comparison protects " +
+          fmt((m.radius / top) * 100, 1) +
+          "% of the full-grid limit. An untested decoder could do better on this selection.";
+  text("meaning", msg);
+  text(
+    "critical",
+    m.limiter && m.radius > 1e-9
+      ? "A limiting triple uses " +
+          m.limiter.join(", ") +
+          " Hz. " +
+          (equal
+            ? "Only equal spacing is in use."
+            : "Integer weights cancel arbitrary phase and delay.")
+      : "A complete triple must survive the allowed losses, and each pair of models must differ on a surviving triple.",
+  );
+  text("restore-plan", "Use the proven " + c.chosen_hz.length + " frequencies");
+  const box = layout(ctx, -0.6, 18.6, 0, 1.7, 36);
+  for (const v of [0, 0.5, 1, 1.5]) box.horizontal(v, fmt(v, 1) + "°");
+  const width = (box.R - box.L) / 19.2;
+  for (let j = 0; j < 19; j++) {
+    const v = m.byBin[j],
+      x = box.X(j);
+    if (!finite(v)) dot(g, x, box.B - 2, 2, "#48515e");
+    else {
+      const height = Math.max(3, box.B - box.Y(v));
+      g.fillStyle = m.erased.includes(grid[j]) ? colors.gold : colors.green;
+      g.fillRect(x - width * 0.34, box.B - height, width * 0.68, height);
+    }
+    if (j % (w < 550 ? 6 : 3) === 0) label(g, grid[j], x, box.B + 15, colors.muted, "center", 11);
+  }
+  segment(g, box.L, box.Y(top), box.R, box.Y(top), colors.ink, 1.2, [5, 5]);
+  description(
+    "separation-bars",
+    ordered.length +
+      " chosen frequencies. " +
+      msg +
+      " Worst loss " +
+      missing +
+      ". Full limit " +
+      fmt(top, 5) +
+      " degrees.",
+  );
+  drawCollision();
+}
+function drawCollision() {
+  const ctx = canvas("collision");
+  if (!ctx) return;
+  const { g, w } = ctx;
+  const witness = upperExample(number("loss")),
+    e = number("epsilon");
+  const { a, b, omit, errors } = witness;
+  text(
+    "pair-story",
+    "Filter settings " +
+      modelName(a) +
+      " and " +
+      modelName(b) +
+      ". " +
+      (omit.length ? "Remove " + omit.join(" and ") + " Hz." : "Keep every bin."),
+  );
+  text("test-epsilon", fmt(e, 2) + "°");
+  by("epsilon").setAttribute("aria-valuetext", fmt(e, 2) + " degrees");
+  const box = layout(ctx, -0.6, 18.6, -2.1, 2.1, 35);
+  g.fillStyle = "#91bfff22";
+  g.fillRect(box.L, box.Y(e), box.R - box.L, box.Y(-e) - box.Y(e));
+  for (const d of [-2, -1, 0, 1, 2]) box.horizontal(d, fmt(d, 0) + "°");
+  for (let k = 0; k < 19; k += w < 500 ? 6 : 3) box.vertical(k, String(grid[k]));
+  segment(g, box.L, box.Y(0), box.R, box.Y(0), colors.muted, 1.1);
+  for (const f of omit)
+    segment(
+      g,
+      box.X(grid.indexOf(f)),
+      box.T,
+      box.X(grid.indexOf(f)),
+      box.B,
+      colors.muted,
+      1,
+      [2, 4],
+    );
+  const count = errors.filter((v) => finite(v) && Math.abs(v) > e).length;
+  for (const [s, col] of [
+    [1, colors.green],
+    [-1, colors.gold],
+  ]) {
+    series(
+      g,
+      errors.map((v) => (finite(v) ? v * s : null)),
+      box.X,
+      box.Y,
+      col,
+      1.6,
+    );
+    errors.forEach((v, k) => {
+      if (finite(v))
+        dot(
+          g,
+          box.X(k),
+          box.Y(v * s),
+          w > 480 ? 4 : 3,
+          col,
+          Math.abs(v) > e ? colors.ink : colors.dark,
+          1,
+        );
+    });
+  }
+  text(
+    "collision-out",
+    !count
+      ? "All retained frequencies can agree on the same midpoint. These two distinct filters can give identical phase readings at this allowance."
+      : count +
+          " of " +
+          (19 - omit.length) +
+          " remaining frequencies are outside the band. This particular midpoint cannot explain both responses.",
+  );
+  description("collision", by("pair-story").textContent + " " + by("collision-out").textContent);
+}
+function setupPlan() {
+  by("bins").replaceChildren(
+    ...grid.map((f) => {
+      const b = document.createElement("button");
+      b.textContent = f;
+      b.setAttribute("aria-label", f + " Hz");
+      b.addEventListener("click", () => {
+        if (bins.has(f)) bins.delete(f);
+        else bins.add(f);
+        recalculate();
+      });
+      return b;
+    }),
+  );
+  listen("all-bins", () => {
+    bins = new Set(grid);
+    recalculate();
+  });
+  listen("restore-plan", planPreset);
+  listen("triple-mode", recalculate, "change");
+  listen("loss", planPreset, "change");
+  listen("epsilon", drawCollision, "input");
+  planPreset();
+}
 function route() {
   const next = location.hash.slice(1);
-  active = ["predict", "paths", "receiver"].includes(next) ? next : "predict";
-  for (const k of ["predict", "paths", "receiver"]) {
+  active = ["predict", "paths", "receiver", "calibrate"].includes(next) ? next : "predict";
+  for (const k of ["predict", "paths", "receiver", "calibrate"]) {
     by(k).hidden = active !== k;
     const a = document.querySelector('nav a[href="#' + k + '"]');
     if (active === k) a.setAttribute("aria-current", "page");
@@ -781,9 +972,11 @@ function route() {
 function redraw() {
   if (active === "paths") pathChart();
   else if (active === "receiver") renderGain();
+  else if (active === "calibrate") drawPlan();
   else drawScope();
 }
 function runLab() {
+  setupPlan();
   const groups = roles.map((role) => [role, nameOf(role)]);
   options("station", groups);
   options("radio", groups);

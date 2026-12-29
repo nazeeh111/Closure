@@ -19,6 +19,14 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 The [offline lab](docs/lab.html) contains all six activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
 
+## Six measurements can match nineteen
+
+[Choose calibration frequencies and drop one](https://nazeeh111.github.io/Closure/echo.html#calibrate). A filter can leave the power spectrum unchanged and still make two waves fail a [direct voltage test](docs/voltage.md). Measuring phase helps distinguish the possibilities.
+
+For nine specified filters, six frequencies achieve the same worst-case error limit as all 19 after losing any one. Five cannot. The exact recovery limit is **1.40388° per frequency**, rounded, under an unknown common phase and time delay. The [proof](docs/calibration.md) constructs two different filters that give identical observations at the limit. The [checker](experiments/phase_certificate.py) uses only Python's standard library.
+
+[Run the stereo exercise](docs/calibration-bench.md). All 405 combinations of simulated filter, plan and missing measurements identified the imposed filter on the archived reference waveform. Actual radio hardware can fall outside this model family.
+
 ## Could one wave reach eight paths in the same minute?
 
 [Replay the 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) on 15 radios alongside GOES-17. [Switch just one transmitter](https://nazeeh111.github.io/Closure/pulse.html#wave) and the answer changes. Under a 60-second timing allowance, a 1 km/s speed limit and sampling in the middle 20% of each path, **16 of 64** transmitter assignments fit a circular wave. Each needs Colorado at node 29 and Hawaii at node 34. The [latest possible start](docs/launch.md) is about **14:37 UTC**, over 50 minutes before the peak. Expand the allowed path range to 25–75% and all 64 fit. The latest start still comes before 14:49.

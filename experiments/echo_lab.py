@@ -127,6 +127,7 @@ def dataset():
         "series": series,
         "heights": heights,
         "static": forecast["fixed_km"],
+        "calibration": load("phase-certificate"),
         "signs": load("phase-selection")["sensitivity"],
         "sha": {
             s: digest(EVIDENCE / (s + ".json"))

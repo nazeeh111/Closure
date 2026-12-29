@@ -157,6 +157,44 @@ def parser():
     check.add_argument("prediction", type=Path, help="previously issued prefix prediction")
     check.add_argument("--sha256", required=True, help="receipt from echo-predict")
 
+    cal = cmds.add_parser(
+        "echo-calibrate",
+        help="choose phase measurements or compare a stereo reference and response",
+    )
+    cal.add_argument(
+        "recording",
+        type=Path,
+        nargs="?",
+        help="aligned 16-bit stereo WAV with reference on the left",
+    )
+    cal.add_argument(
+        "--start", type=float, default=0.0, help="start of common calibration segment in seconds"
+    )
+    cal.add_argument(
+        "--losses",
+        type=int,
+        choices=[0, 1, 2],
+        default=1,
+        help="number of missing frequencies to tolerate",
+    )
+    cal.add_argument(
+        "--omit",
+        type=int,
+        action="append",
+        default=[],
+        help="omit a chosen frequency in Hz, once per loss",
+    )
+    cal.add_argument("--out", type=Path, help="new JSON report")
+
+    volts = cmds.add_parser(
+        "echo-voltage", help="test two chirps and unknown nonnegative gain on raw voltage signs"
+    )
+    volts.add_argument("recording", type=Path, help="16-bit technical sounder WAV")
+    volts.add_argument(
+        "--percent", type=int, default=10, help="relative waveform error in whole percent"
+    )
+    volts.add_argument("--out", type=Path, help="new JSON report with each decision and bound")
+
     env = cmds.add_parser(
         "echo-envelope",
         help="check two complex chirps with shared gain, allowing for image leakage in real WAV data",
@@ -374,6 +412,22 @@ def run(args):
                 save(args.out, dump(result))
             else:
                 print(dump(result), end="")
+        return
+    if args.cmd == "echo-calibrate":
+        from .calibration import report as calibration_report
+
+        result = calibration_report(args.recording, args.start, args.omit, args.losses)
+        if args.out:
+            save(args.out, dump(result))
+        print(dump(result), end="")
+        return
+    if args.cmd == "echo-voltage":
+        from .voltage import report as check_voltage
+
+        v = check_voltage(args.recording, args.percent)
+        if args.out:
+            save(args.out, dump(v))
+        print(dump({k: x for k, x in v.items() if k != "sweeps"}), end="")
         return
     if args.cmd == "echo-envelope":
         from .envelope import report as envelope_report

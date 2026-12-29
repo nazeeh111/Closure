@@ -86,6 +86,8 @@ Two further checks matter for interpretation. [Direct fits to the original sampl
 
 A [broader gain test](envelope.md) uses twelve measured correlations. Two complex components with an arbitrary shared real gain still require over 5% relative correlation error on 99 of 576 sweeps after allowing movement in frequency and sweep rate. This is a different error metric. The [real-voltage counterexample](envelope.md#a-counterexample-on-real-voltage) illustrates why the budget must include the negative-frequency image. The archive does not establish that budget.
 
+[A direct voltage test](voltage.md) excludes two ideal chirps with a shared nonnegative gain on 982 of 1,019 strong pairs at a 10% relative waveform allowance. A known phase-only filter causes exclusions on a two-wave control. The [calibration design](calibration.md) gives the smallest sets of frequencies that distinguish nine digital examples under a bounded phase-error model. These results are exploratory on the opened data and do not change the original forecast.
+
 The next useful check is to split the same antenna feed into two receivers, swap their gain settings midway, and retain synchronized voltage samples and an independent reference. If the phase follows the gain setting, a propagation-only account loses support. If it follows the shared input, distinguish a transmitter effect from a propagation effect with a local reference. Use receive-only equipment and a qualified installation. The archive cannot perform this intervention.
 
 ## Check it yourself

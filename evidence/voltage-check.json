@@ -1,0 +1,10 @@
+{
+  "both_scores": 640,
+  "controlled_transitions": 80,
+  "excluded_files": 144,
+  "four_excluded": 549,
+  "four_per_file": 576,
+  "scope": "Coverage and arithmetic on released tables. Voltage inequalities over samples require WAV replay.",
+  "strong": 1019,
+  "strong_excluded": 982
+}

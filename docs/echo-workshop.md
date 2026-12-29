@@ -68,6 +68,14 @@ python -m experiments.image_leakage
 
 The first command refits all ten strong pairs from the WAV and tests a shared real gain on a table of complex correlations. At 5% total correlation error the measured example excludes six pairs, even with the two frequency and sweep-rate allowances. The other four are unresolved. This test uses a different quantity and different selection from `echo-gain`. The second command demonstrates how real-voltage mixing can exceed that budget in a noiseless example. [Check the assumptions](envelope.md) before comparing radios.
 
+## Test the actual voltage signs
+
+```sh
+closure echo-voltage "$RX" --percent 10 --out voltage.json
+```
+
+The direct test keeps the original real samples. A nonnegative gain can change a magnitude, but it cannot reverse a sign. On this file nine sweeps require more than 10% relative voltage error in the ideal two-chirp model. One stays unresolved. The [known filter controls](voltage.md) show how electronics can cause that outcome. Then try the [calibration exercise](calibration-bench.md) with a known answer and a missing frequency.
+
 ## Try to break it
 
 1. Copy `early.json` and change one number. With the original receipt the command must refuse the file. Even with a replacement receipt the recomputation must still agree with the prediction.

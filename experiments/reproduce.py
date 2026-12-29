@@ -8,6 +8,7 @@ import math
 
 from . import (
     bands,
+    calibration_study,
     circles,
     clip_lab,
     clip_pair,
@@ -16,6 +17,7 @@ from . import (
     context,
     data,
     design,
+    dispersion,
     echo_cut,
     echo_duration,
     echo_export,
@@ -34,7 +36,11 @@ from . import (
     launch_sensitivity,
     launches,
     matching,
+    optimal_calibration,
     oregon,
+    pcm_pair,
+    phase_certificate,
+    phase_design,
     phase_selection,
     polarimeter,
     power,
@@ -55,6 +61,8 @@ from . import (
     verify_donors,
     verify_tokyo,
     view,
+    voltage_check,
+    voltage_study,
 )
 from .data import EVIDENCE, RAW, digest, source
 from .paired import streams
@@ -231,6 +239,24 @@ def replay(args):
         check("envelope-filter", envelope_study.controls(cascade=True))
         check("envelope", envelope_study.study())
         check("envelope-audit", envelope_check.audit())
+    if args.part in ("all", "voltage"):
+        from . import echo_files
+
+        if args.part != "all":
+            echo_files.prepare(
+                ["reference", echo_files.SOURCE, *echo_files.RESERVED],
+                offline=args.offline,
+                gh=args.gh,
+            )
+        check("phase-design", phase_design.study())
+        check("phase-certificate", phase_certificate.verify())
+        check("optimal-calibration", optimal_calibration.checks())
+        check("calibration", calibration_study.study())
+        check("voltage-controls", voltage_study.controls())
+        check("dispersion", dispersion.study())
+        check("pcm-pair", pcm_pair.study())
+        check("voltage", voltage_study.study())
+        check("voltage-check", voltage_check.verify())
     if args.part in ("all", "circles"):
         check("circles", circles.study())
         check("circle-check", ring_check.validate())
@@ -294,6 +320,7 @@ if __name__ == "__main__":
             "flash",
             "echo",
             "envelope",
+            "voltage",
             "circles",
             "gaps",
         ],

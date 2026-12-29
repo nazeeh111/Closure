@@ -1,0 +1,139 @@
+{
+  "certificates": {
+    "0": {
+      "adversarial_full_grid_loss_hz": [],
+      "binding_hz": [
+        625,
+        1625,
+        2750
+      ],
+      "chosen_hz": [
+        500,
+        625,
+        1625,
+        2750
+      ],
+      "direct_binding_comparisons": 1,
+      "loss_pair_checks": 36,
+      "pole_hundredths_and_sections": [
+        [
+          54,
+          1
+        ],
+        [
+          80,
+          1
+        ]
+      ],
+      "radius_lower_units": 2677514071737476,
+      "radius_upper_units": 2677514071745669,
+      "smaller_designs_blocked": 969,
+      "weights": [
+        9,
+        -17,
+        8
+      ]
+    },
+    "1": {
+      "adversarial_full_grid_loss_hz": [
+        2750
+      ],
+      "binding_hz": [
+        625,
+        1500,
+        2625
+      ],
+      "chosen_hz": [
+        500,
+        625,
+        1375,
+        1500,
+        2625,
+        2750
+      ],
+      "direct_binding_comparisons": 3,
+      "loss_pair_checks": 216,
+      "pole_hundredths_and_sections": [
+        [
+          54,
+          1
+        ],
+        [
+          80,
+          1
+        ]
+      ],
+      "radius_lower_units": 2450235577988154,
+      "radius_upper_units": 2450235577996347,
+      "smaller_designs_blocked": 11628,
+      "weights": [
+        9,
+        -16,
+        7
+      ]
+    },
+    "2": {
+      "adversarial_full_grid_loss_hz": [
+        500,
+        625
+      ],
+      "binding_hz": [
+        750,
+        1250,
+        2750
+      ],
+      "chosen_hz": [
+        500,
+        625,
+        750,
+        1250,
+        1375,
+        2250,
+        2375,
+        2750
+      ],
+      "direct_binding_comparisons": 10,
+      "loss_pair_checks": 1008,
+      "pole_hundredths_and_sections": [
+        [
+          54,
+          1
+        ],
+        [
+          80,
+          2
+        ]
+      ],
+      "radius_lower_units": 1658313862500346,
+      "radius_upper_units": 1658313862508539,
+      "smaller_designs_blocked": 50388,
+      "weights": [
+        3,
+        -4,
+        1
+      ]
+    }
+  },
+  "grid_hz": [
+    500,
+    625,
+    750,
+    875,
+    1000,
+    1125,
+    1250,
+    1375,
+    1500,
+    1625,
+    1750,
+    1875,
+    2000,
+    2125,
+    2250,
+    2375,
+    2500,
+    2625,
+    2750
+  ],
+  "units_per_radian": 100000000000000000
+}

@@ -36,8 +36,8 @@
           >Closure</a
         >
         <nav aria-label="Experiments">
-          <a href="#predict">Predict a delay</a><a href="#paths">Compare paths</a
-          ><a href="#receiver">Test the receiver</a>
+          <a href="#predict">Predict</a><a href="#paths">Paths</a><a href="#receiver">Receiver</a
+          ><a href="#calibrate">Calibration</a>
         </nav>
         <span class="spacer"></span>
         <a href="https://nazeeh111.github.io/Closure/lab.html">Field lab ↗</a>
@@ -121,7 +121,7 @@
             </div>
             <div id="answer" hidden>
               <div class="bar">
-                <h2>Sweep result</h2>
+                <h2>Median delay</h2>
                 <span id="hit" class="source"></span>
               </div>
               <div class="readout"><span id="observed"></span> <span id="ms-label">ms</span></div>
@@ -337,7 +337,7 @@
             <p class="small" id="line-help"></p>
             <div class="fine-rule"></div>
             <div class="bar">
-              <h3>Whole archive · 576 selected sweeps</h3>
+              <h3>576 four-line sweeps</h3>
               <span class="micro" id="all-bound"></span>
             </div>
             <div class="meter" id="meter"><span></span><span></span><span></span></div>
@@ -416,6 +416,122 @@
             </p>
             <a href="https://github.com/nazeeh111/Closure/blob/main/docs/envelope.md"
               >Check the receiver model ↗</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="calibrate" aria-labelledby="cal-title" hidden>
+        <div class="intro">
+          <div>
+            <p class="kicker">Experimental design <span>·</span> Nine digital filters</p>
+            <h1 id="cal-title">How few frequencies will do?</h1>
+            <p>
+              Protect a phase measurement against missing frequencies. Try to distinguish nine
+              simulated filters.
+            </p>
+          </div>
+          <div class="controls">
+            <label
+              >Missing frequencies<select id="loss">
+                <option value="0">None</option>
+                <option value="1" selected>Up to one</option>
+                <option value="2">Up to two</option>
+              </select></label
+            >
+            <label
+              >Phase comparisons<select id="triple-mode">
+                <option value="any">All triples</option>
+                <option value="even">Equal spacing only</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <div class="experiment">
+          <div class="scope">
+            <div class="bar">
+              <h2>Guaranteed separation</h2>
+              <span class="source" id="chosen-count"></span>
+            </div>
+            <p class="small" id="plan-help"></p>
+            <canvas
+              id="separation-bars"
+              class="big"
+              role="img"
+              aria-label="Guaranteed phase error limit after losing each frequency"
+            ></canvas>
+            <div class="bar">
+              <h3>Choose frequencies in Hz</h3>
+              <button id="all-bins" class="plain">Use all 19</button>
+            </div>
+            <div
+              class="bins"
+              id="bins"
+              role="group"
+              aria-label="Calibration frequencies in hertz"
+            ></div>
+          </div>
+          <aside class="side">
+            <h2>Safe below</h2>
+            <div class="readout"><span id="radius" class="green"></span> <span>°</span></div>
+            <p id="meaning" role="status"></p>
+            <div class="values">
+              <div><span>Worst loss</span><strong id="bad-loss"></strong></div>
+              <div><span>Full-grid limit</span><strong id="upper-limit"></strong></div>
+              <div><span>Minimum to reach it</span><strong id="min-bins"></strong></div>
+            </div>
+            <p id="critical" class="small"></p>
+            <button class="primary" id="restore-plan">Use the proven set</button>
+            <a
+              id="download-plan"
+              href="https://github.com/nazeeh111/Closure/blob/main/docs/calibration-bench.md"
+              >Run a stereo calibration ↗</a
+            >
+          </aside>
+        </div>
+        <div class="context sections">
+          <div>
+            <div class="bar">
+              <h2>Two filters, one possible reading</h2>
+              <span class="source" id="test-epsilon"></span>
+            </div>
+            <p id="pair-story"></p>
+            <canvas
+              id="collision"
+              class="big"
+              role="img"
+              aria-label="How far each response lies from a common midpoint after aligning delay and phase"
+            ></canvas>
+            <label class="label"
+              >Allowed phase error per frequency<input
+                id="epsilon"
+                type="range"
+                min="0"
+                max="2"
+                step="0.01"
+                value="1.41"
+            /></label>
+            <div class="bar micro"><span>0°</span><span>2°</span></div>
+          </div>
+          <div>
+            <h2>Why the guarantee ends here</h2>
+            <p id="collision-out" aria-live="polite"></p>
+            <p>
+              The plot uses the whole grid and the most damaging missing frequencies for this loss
+              budget. It subtracts an allowed phase and delay, then measures both responses from
+              their midpoint. The shaded band is your error allowance.
+            </p>
+            <p>
+              Below the limit, at least one weighted phase comparison separates every pair on the
+              proven layout. At the limit, even a perfect algorithm can receive the same data from
+              two filters.
+            </p>
+            <p>
+              The nine filters are controlled examples. A real receiver can fall outside this
+              family, and its phase errors need an independent measurement.
+            </p>
+            <a href="https://github.com/nazeeh111/Closure/blob/main/docs/calibration.md"
+              >Read the proof and check all three layouts ↗</a
             >
           </div>
         </div>

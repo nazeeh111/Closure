@@ -131,3 +131,105 @@ function trialCsv(trials) {
     "\n"
   );
 }
+
+// Receiver phase design. A score is a sufficient radius, in degrees.
+// Sharpness is proved separately for the three supplied optimal layouts.
+const calibration = data.calibration;
+const grid = calibration.grid_hz;
+const deg = 180 / Math.PI;
+const filters = [[0, 0], ...[0.54, 0.8].flatMap((a) => [1, 2, 4, 8].map((n) => [a, n]))];
+const modelName = (i) => (i ? filters[i].join(" / ") : "Flat");
+function combinations(a, n) {
+  if (n === 0) return [[]];
+  if (n > a.length) return [];
+  return a.flatMap((item, i) => combinations(a.slice(i + 1), n - 1).map((q) => [item, ...q]));
+}
+const filterPairs = combinations(
+  filters.map((_, j) => j),
+  2,
+);
+const phaseCurves = filters.map(([a, n]) =>
+  grid.map((f) => {
+    const w = (2 * Math.PI * f) / 8000;
+    return -2 * n * Math.atan2(a * Math.sin(w), 1 - a * Math.cos(w));
+  }),
+);
+function gcd(a, b) {
+  return b ? gcd(b, a % b) : a;
+}
+function phaseGap(idx, pair) {
+  const [i, j, k] = idx;
+  const weights = [k - j, i - k, j - i].map((w) => w / gcd(k - j, j - i));
+  const [a, b] = pair;
+  const phi = sum(weights.map((w, v) => w * (phaseCurves[a][idx[v]] - phaseCurves[b][idx[v]])));
+  return (
+    (Math.abs(Math.atan2(Math.sin(phi), Math.cos(phi))) * deg) / (2 * sum(weights.map(Math.abs)))
+  );
+}
+const instruments = grid.map((_, i) => i);
+const triples = combinations(instruments, 3).map((idx) => ({
+  idx,
+  mask: sum(idx.map((i) => 1 << i)),
+  equal: idx[0] + idx[2] === 2 * idx[1],
+  separations: filterPairs.map((pair) => phaseGap(idx, pair)),
+}));
+function selectionScore(bins, losses, equal = false) {
+  const indices = bins.map((f) => grid.indexOf(f));
+  const retained = sum(indices.map((i) => 1 << i));
+  const tests = triples.filter((t) => (!equal || t.equal) && (t.mask & retained) === t.mask);
+  const lossesByBin = new Map(bins.map((f) => [f, Infinity]));
+  let worst = Infinity,
+    pair = null,
+    erased = [],
+    limiter = null;
+  for (const lost of combinations(indices, Math.min(losses, bins.length))) {
+    const off = sum(lost.map((i) => 1 << i));
+    const maxima = new Float64Array(filterPairs.length);
+    const winning = [];
+    for (const t of tests) {
+      if (t.mask & off) continue;
+      for (let j = 0; j < maxima.length; j++) {
+        const d = t.separations[j];
+        if (d > maxima[j]) {
+          maxima[j] = d;
+          winning[j] = t;
+        }
+      }
+    }
+    const gap = Math.min(...maxima),
+      p = maxima.indexOf(gap);
+    if (gap < worst - 1e-10) {
+      worst = gap;
+      pair = filterPairs[p];
+      erased = lost.map((i) => grid[i]);
+      limiter = winning[p]?.idx.map((i) => grid[i]) ?? null;
+    }
+    for (const i of losses ? lost : indices)
+      lossesByBin.set(grid[i], Math.min(lossesByBin.get(grid[i]), gap));
+  }
+  return {
+    radius: worst,
+    pair,
+    erased,
+    limiter,
+    byBin: grid.map((f) => lossesByBin.get(f) ?? null),
+  };
+}
+function upperExample(losses) {
+  const entry = calibration.certificates[String(losses)];
+  const omit = entry.adversarial_full_grid_loss_hz;
+  const [a, b] = entry.pole_hundredths_and_sections.map(([pole, n]) =>
+    filters.findIndex(([p, m]) => Math.round(p * 100) === pole && m === n),
+  );
+  const [i, , k] = entry.binding_hz.map((f) => grid.indexOf(f));
+  const diff = grid.map((_, q) => phaseCurves[a][q] - phaseCurves[b][q]);
+  const delta = diff.map((x, j) => x - diff[i] - ((diff[k] - diff[i]) * (j - i)) / (k - i));
+  const used = delta.filter((_, j) => !omit.includes(grid[j]));
+  const centre = (Math.min(...used) + Math.max(...used)) / 2;
+  return {
+    a,
+    b,
+    omit,
+    errors: delta.map((x, j) => (omit.includes(grid[j]) ? null : ((x - centre) * deg) / 2)),
+  };
+}

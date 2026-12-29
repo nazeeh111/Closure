@@ -10,7 +10,7 @@ const code = page.split("<script>")[1].split("</script>")[0];
 const file = (name) => JSON.parse(read("evidence/" + name + ".json"));
 const ctx = runInNewContext(
   code.slice(0, code.indexOf("function canvas(")) +
-    "\n({data,roles,held,trained,allRows,chosen,median,decode,scores,compare,pathValues,outcome,totals,signSummary,trialCsv,grade,methods,modeKeys,classify})",
+    "\n({calibration,selectionScore,upperExample,data,roles,held,trained,allRows,chosen,median,decode,scores,compare,pathValues,outcome,totals,signSummary,trialCsv,grade,methods,modeKeys,classify})",
   {
     document: {
       getElementById: (id) => {
@@ -152,4 +152,39 @@ assert.equal(grade(trials).hits, 1);
 assert.equal(trialCsv(trials).split("\n").length, 5);
 console.log(
   "PASS 159 files, 1,580 spectra, 64 forecast pairs, Austin, three paths and four receiver tests",
+);
+
+const full = ctx.calibration.grid_hz;
+for (const loss of [0, 1, 2]) {
+  const spec = ctx.calibration.certificates[String(loss)];
+  const raw = ctx.selectionScore(spec.chosen_hz, loss);
+  const limit = (spec.radius_lower_units / ctx.calibration.units_per_radian) * (180 / Math.PI);
+  close(raw.radius, limit);
+  close(ctx.selectionScore(full, loss).radius, limit);
+  const witness = ctx.upperExample(loss);
+  close(Math.max(...witness.errors.filter(Number.isFinite).map(Math.abs)), limit);
+  for (const k of spec.chosen_hz)
+    assert.ok(
+      ctx.selectionScore(
+        spec.chosen_hz.filter((f) => f !== k),
+        loss,
+      ).radius <
+        limit - 0.0001,
+    );
+  assert.equal(ctx.selectionScore([], loss).radius, 0);
+  assert.equal(ctx.selectionScore([500, 625], loss).radius, 0);
+}
+const equal = file("phase-design").losses;
+for (const k of [0, 1, 2]) {
+  for (const j of [3, 4, 5, 6, 7, 8, 9, 19]) {
+    const rec = equal[k][j];
+    if (!rec.optimal_hz) continue;
+    close(
+      ctx.selectionScore(rec.optimal_hz, k, true).radius,
+      (rec.max_margin_rad * 180) / Math.PI / 8,
+    );
+  }
+}
+console.log(
+  "PASS weighted triples, full grid, all three erasure plans and indistinguishable midpoint examples",
 );

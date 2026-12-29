@@ -61,6 +61,15 @@ The calculation reopens the source WAVs, checks decisions recovered from recordi
 
 The [after-reveal receiver study](envelope.md) uses `python -m experiments.reproduce --part envelope` to refit the original voltage samples using the frozen peak choices. It also checks the injected calibration controls, alternative gain models, and [missing-sign calculations](phase-selection.md). `python -m experiments.image_leakage` runs a fast synthetic counterexample. `python -I -S experiments/envelope_check.py` independently tests the nominal lower limits on the printed correlations.
 
+### Real voltage and phase calibration
+
+```sh
+python -I -S experiments/phase_certificate.py
+python -m experiments.reproduce --part voltage
+```
+
+The first command verifies the [finite design proof](calibration.md) with only the Python standard library. The second reopens the reference and radio files and compares all [voltage decisions](voltage.md), the equal-spacing baseline, weighted phase design, known-filter tests and two treatments of the inverse filter. [Try a single digital loopback](calibration-bench.md) before repeating the archive. These checks use the original peak selections. Run `--part echo` to regenerate them.
+
 ### Offline echo lab
 
 ```sh
@@ -81,7 +90,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part echo`, `--part envelope`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part echo`, `--part envelope`, `--part voltage`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.

@@ -1,0 +1,266 @@
+{
+  "meaning": "Known digital filters on a common technical reference burst with 16-bit quantization",
+  "responses": {
+    "0.54/1": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000635711,
+        "min_competing_residual": 0.052945685,
+        "minimum_coherence": 0.999974446,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.00167388
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000606138,
+        "min_competing_residual": 0.048742891,
+        "minimum_coherence": 0.999974446,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.00167388
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001761433,
+        "min_competing_residual": 0.03215241,
+        "minimum_coherence": 0.999974446,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.001946356
+      }
+    },
+    "0.54/2": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001257349,
+        "min_competing_residual": 0.103948984,
+        "minimum_coherence": 0.999897453,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.003275742
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001196644,
+        "min_competing_residual": 0.056548536,
+        "minimum_coherence": 0.999897453,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.003275742
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.003500674,
+        "min_competing_residual": 0.064300464,
+        "minimum_coherence": 0.999897453,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.003920779
+      }
+    },
+    "0.54/4": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.002526413,
+        "min_competing_residual": 0.207910929,
+        "minimum_coherence": 0.999588895,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.006545371
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.002406187,
+        "min_competing_residual": 0.057451759,
+        "minimum_coherence": 0.999588895,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.006545371
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.007007853,
+        "min_competing_residual": 0.110712615,
+        "minimum_coherence": 0.999588895,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.007864188
+      }
+    },
+    "0.54/8": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.004959495,
+        "min_competing_residual": 0.069732293,
+        "minimum_coherence": 0.998361061,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.012894519
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.004715685,
+        "min_competing_residual": 0.070823453,
+        "minimum_coherence": 0.998361061,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.012894519
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.014005975,
+        "min_competing_residual": 0.141458719,
+        "minimum_coherence": 0.998361061,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.015885281
+      }
+    },
+    "0.8/1": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000401468,
+        "min_competing_residual": 0.053943697,
+        "minimum_coherence": 0.999980239,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.001218562
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000386921,
+        "min_competing_residual": 0.049264223,
+        "minimum_coherence": 0.999980239,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.001218562
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001208446,
+        "min_competing_residual": 0.033425669,
+        "minimum_coherence": 0.999980239,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.001275519
+      }
+    },
+    "0.8/2": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000822586,
+        "min_competing_residual": 0.082971116,
+        "minimum_coherence": 0.99992197,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.002430988
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.000791417,
+        "min_competing_residual": 0.056677927,
+        "minimum_coherence": 0.99992197,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.002430988
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.002425088,
+        "min_competing_residual": 0.034387706,
+        "minimum_coherence": 0.99992197,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.002568755
+      }
+    },
+    "0.8/4": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001740155,
+        "min_competing_residual": 0.166008252,
+        "minimum_coherence": 0.999687643,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.004943885
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.001676511,
+        "min_competing_residual": 0.070051378,
+        "minimum_coherence": 0.999687643,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.004943885
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.004864945,
+        "min_competing_residual": 0.068753142,
+        "minimum_coherence": 0.999687643,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.005096604
+      }
+    },
+    "0.8/8": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.003431922,
+        "min_competing_residual": 0.332020176,
+        "minimum_coherence": 0.998748496,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.009712928
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.003299992,
+        "min_competing_residual": 0.070339335,
+        "minimum_coherence": 0.998748496,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.009712928
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.009652631,
+        "min_competing_residual": 0.095902864,
+        "minimum_coherence": 0.998748496,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.01020765
+      }
+    },
+    "flat": {
+      "0": {
+        "inside_bound": true,
+        "max_matching_residual": 0.0,
+        "min_competing_residual": 0.067285294,
+        "minimum_coherence": 1.0,
+        "misclassified": [],
+        "trials": 1,
+        "worst_phase_error_rad": 0.0
+      },
+      "1": {
+        "inside_bound": true,
+        "max_matching_residual": 0.0,
+        "min_competing_residual": 0.056847831,
+        "minimum_coherence": 1.0,
+        "misclassified": [],
+        "trials": 7,
+        "worst_phase_error_rad": 0.0
+      },
+      "2": {
+        "inside_bound": true,
+        "max_matching_residual": 0.0,
+        "min_competing_residual": 0.076627218,
+        "minimum_coherence": 1.0,
+        "misclassified": [],
+        "trials": 37,
+        "worst_phase_error_rad": 0.0
+      }
+    }
+  }
+}

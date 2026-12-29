@@ -991,3 +991,130 @@ footer a {
     padding-inline: 12px;
   }
 }
+
+#plan-help {
+  font-size: 14px;
+  margin: 7px 0 10px;
+}
+#separation-bars {
+  height: 245px;
+}
+.bins {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 7px;
+  margin: 8px 0 3px;
+}
+.bins button {
+  padding: 7px 3px;
+  font-size: 14px;
+}
+.bins button[aria-pressed="true"] {
+  color: var(--mint);
+  background: #16332f;
+  border-color: #46736a;
+}
+.bins button[aria-pressed="true"][data-off="true"] {
+  border-color: #ae7936;
+  background: #362915;
+  color: var(--gold);
+}
+.bins button:hover {
+  border-color: var(--ink);
+}
+#restore-plan {
+  margin-top: auto;
+}
+#download-plan {
+  font-size: 14px;
+  text-align: center;
+}
+#radius {
+  font-size: clamp(38px, 4.2vw, 57px);
+}
+#collision {
+  height: 215px;
+}
+#test-epsilon,
+#all-bound {
+  white-space: nowrap;
+}
+#all-bound {
+  font-weight: 500;
+}
+#calibrate .controls label {
+  min-width: 0;
+}
+@media (max-width: 1130px) {
+  .bins {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+  .notes {
+    display: none;
+  }
+  nav {
+    gap: 18px;
+  }
+}
+@media (max-width: 875px) {
+  nav {
+    gap: 14px;
+  }
+  .banner {
+    gap: 10px;
+  }
+  .banner a {
+    font-size: 13px;
+  }
+  .banner .brand {
+    font-size: 19px;
+  }
+}
+@media (max-width: 730px) {
+  nav {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    max-width: none;
+    gap: 6px;
+  }
+  .banner nav a {
+    font-size: 13px;
+  }
+  .bins {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .bins button {
+    font-size: 13px;
+  }
+  #separation-bars {
+    height: 185px;
+  }
+  #all-bound {
+    display: none;
+  }
+  #calibrate .controls label:last-child {
+    flex: 1.16;
+  }
+}
+@media (max-width: 375px) {
+  .banner nav a {
+    font-size: 12px;
+  }
+  .bins {
+    gap: 5px;
+  }
+  .bars p {
+    font-size: 12px;
+  }
+  #calibrate .controls {
+    flex-wrap: wrap;
+  }
+  .banner .brand {
+    font-size: 18px;
+  }
+}
+@media (max-width: 340px) {
+  .banner nav a {
+    font-size: 11px;
+  }
+}

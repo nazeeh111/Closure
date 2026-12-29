@@ -1,0 +1,3066 @@
+{
+  "fast_gain": {
+    "energy": 1750504064641,
+    "excluded": false,
+    "feasible": true,
+    "leaves": 8,
+    "minimum_wrong_energy": null,
+    "nodes": 10,
+    "witness": [
+      1000000,
+      -1144,
+      550002,
+      -1113
+    ],
+    "witness_error_energy": 5945
+  },
+  "known_direction": [
+    100,
+    0,
+    55,
+    0
+  ],
+  "known_error_energy": 806,
+  "sweeps": {
+    "filter/10/0": {
+      "energy": 560002172272,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.064063,
+        -12.793156
+      ],
+      "leaves": 128,
+      "minimum_wrong_energy": null,
+      "nodes": 150,
+      "witness": [
+        1000000,
+        394266,
+        -483418,
+        -307363
+      ],
+      "witness_error_energy": 1148350485
+    },
+    "filter/10/1": {
+      "energy": 561332497467,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.222851,
+        -12.5064
+      ],
+      "leaves": 88,
+      "minimum_wrong_energy": null,
+      "nodes": 104,
+      "witness": [
+        1000000,
+        480433,
+        -475585,
+        -350863
+      ],
+      "witness_error_energy": 1082042696
+    },
+    "filter/10/2": {
+      "energy": 561364437351,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.301307,
+        -12.427511
+      ],
+      "leaves": 88,
+      "minimum_wrong_energy": null,
+      "nodes": 104,
+      "witness": [
+        1000000,
+        505033,
+        -473610,
+        -363183
+      ],
+      "witness_error_energy": 1190105553
+    },
+    "filter/10/3": {
+      "energy": 556102881750,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.587891,
+        -12.141216
+      ],
+      "leaves": 474,
+      "minimum_wrong_energy": null,
+      "nodes": 545,
+      "witness": [
+        1000000,
+        599487,
+        -464838,
+        -411223
+      ],
+      "witness_error_energy": 1364250803
+    },
+    "filter/10/4": {
+      "energy": 558036512134,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.458305,
+        -12.270778
+      ],
+      "leaves": 164,
+      "minimum_wrong_energy": null,
+      "nodes": 191,
+      "witness": [
+        1000000,
+        555830,
+        -468908,
+        -389074
+      ],
+      "witness_error_energy": 1208406415
+    },
+    "filter/10/5": {
+      "energy": 560145441068,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.366206,
+        -12.363029
+      ],
+      "leaves": 189,
+      "minimum_wrong_energy": null,
+      "nodes": 219,
+      "witness": [
+        1000000,
+        526035,
+        -471451,
+        -373908
+      ],
+      "witness_error_energy": 1041008545
+    },
+    "filter/10/6": {
+      "energy": 555425490402,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.652753,
+        -12.076005
+      ],
+      "leaves": 301,
+      "minimum_wrong_energy": null,
+      "nodes": 347,
+      "witness": [
+        1000000,
+        622050,
+        -462974,
+        -422793
+      ],
+      "witness_error_energy": 1318808678
+    },
+    "filter/10/7": {
+      "energy": 555519848971,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.519117,
+        -13.248909
+      ],
+      "leaves": 135,
+      "minimum_wrong_energy": null,
+      "nodes": 158,
+      "witness": [
+        1000000,
+        266658,
+        -494496,
+        -242898
+      ],
+      "witness_error_energy": 1010444141
+    },
+    "filter/10/8": {
+      "energy": 565330036815,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.233537,
+        -12.963241
+      ],
+      "leaves": 132,
+      "minimum_wrong_energy": null,
+      "nodes": 155,
+      "witness": [
+        1000000,
+        345646,
+        -487462,
+        -283017
+      ],
+      "witness_error_energy": 1243641905
+    },
+    "filter/10/9": {
+      "energy": 560967794891,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.363681,
+        -13.099824
+      ],
+      "leaves": 251,
+      "minimum_wrong_energy": null,
+      "nodes": 291,
+      "witness": [
+        1000000,
+        308584,
+        -488466,
+        -264442
+      ],
+      "witness_error_energy": 1229169030
+    },
+    "filter/14/0": {
+      "energy": 578168243824,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.107405,
+        -17.583903
+      ],
+      "leaves": 76,
+      "minimum_wrong_energy": null,
+      "nodes": 90,
+      "witness": [
+        1000000,
+        435367,
+        -389466,
+        483120
+      ],
+      "witness_error_energy": 866749200
+    },
+    "filter/14/1": {
+      "energy": 573912450353,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.179636,
+        -17.29722
+      ],
+      "leaves": 186,
+      "minimum_wrong_energy": null,
+      "nodes": 216,
+      "witness": [
+        1000000,
+        524398,
+        -437103,
+        470805
+      ],
+      "witness_error_energy": 874323197
+    },
+    "filter/14/2": {
+      "energy": 574987940915,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.257777,
+        -17.219081
+      ],
+      "leaves": 120,
+      "minimum_wrong_energy": null,
+      "nodes": 140,
+      "witness": [
+        1000000,
+        550458,
+        -451201,
+        467232
+      ],
+      "witness_error_energy": 928267188
+    },
+    "filter/14/3": {
+      "energy": 576693574934,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.544577,
+        -16.931711
+      ],
+      "leaves": 385,
+      "minimum_wrong_energy": null,
+      "nodes": 443,
+      "witness": [
+        1000000,
+        648780,
+        -503996,
+        454424
+      ],
+      "witness_error_energy": 1041612750
+    },
+    "filter/14/4": {
+      "energy": 574081831159,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.415119,
+        -17.061397
+      ],
+      "leaves": 231,
+      "minimum_wrong_energy": null,
+      "nodes": 267,
+      "witness": [
+        1000000,
+        602998,
+        -479354,
+        460299
+      ],
+      "witness_error_energy": 980312454
+    },
+    "filter/14/5": {
+      "energy": 574805404552,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.322903,
+        -17.153622
+      ],
+      "leaves": 92,
+      "minimum_wrong_energy": null,
+      "nodes": 108,
+      "witness": [
+        1000000,
+        572053,
+        -462662,
+        464500
+      ],
+      "witness_error_energy": 874904087
+    },
+    "filter/14/6": {
+      "energy": 575682511288,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.609547,
+        -16.866703
+      ],
+      "leaves": 279,
+      "minimum_wrong_energy": null,
+      "nodes": 323,
+      "witness": [
+        1000000,
+        672269,
+        -516642,
+        451296
+      ],
+      "witness_error_energy": 855133815
+    },
+    "filter/14/7": {
+      "energy": 580363746577,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.562602,
+        -18.039297
+      ],
+      "leaves": 137,
+      "minimum_wrong_energy": null,
+      "nodes": 160,
+      "witness": [
+        1000000,
+        305068,
+        -320477,
+        501044
+      ],
+      "witness_error_energy": 943734734
+    },
+    "filter/14/8": {
+      "energy": 575367403116,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.276991,
+        -17.753153
+      ],
+      "leaves": 83,
+      "minimum_wrong_energy": null,
+      "nodes": 98,
+      "witness": [
+        1000000,
+        385536,
+        -362810,
+        490126
+      ],
+      "witness_error_energy": 1146010456
+    },
+    "filter/14/9": {
+      "energy": 568397374373,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.401355,
+        -17.905564
+      ],
+      "leaves": 145,
+      "minimum_wrong_energy": null,
+      "nodes": 169,
+      "witness": [
+        1000000,
+        344518,
+        -348546,
+        491827
+      ],
+      "witness_error_energy": 898753558
+    },
+    "filter/18/0": {
+      "energy": 549274597450,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.104261,
+        -22.61108
+      ],
+      "leaves": 55,
+      "minimum_wrong_energy": null,
+      "nodes": 65,
+      "witness": [
+        1000000,
+        376206,
+        167434,
+        582222
+      ],
+      "witness_error_energy": 993570425
+    },
+    "filter/18/1": {
+      "energy": 549442350932,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.182601,
+        -22.32419
+      ],
+      "leaves": 111,
+      "minimum_wrong_energy": null,
+      "nodes": 129,
+      "witness": [
+        1000000,
+        461115,
+        131328,
+        610565
+      ],
+      "witness_error_energy": 804402951
+    },
+    "filter/18/2": {
+      "energy": 544617801045,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.261128,
+        -22.245905
+      ],
+      "leaves": 426,
+      "minimum_wrong_energy": null,
+      "nodes": 490,
+      "witness": [
+        1000000,
+        485353,
+        120767,
+        618694
+      ],
+      "witness_error_energy": 892046021
+    },
+    "filter/18/3": {
+      "energy": 541351823723,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.547662,
+        -21.959609
+      ],
+      "leaves": 331,
+      "minimum_wrong_energy": null,
+      "nodes": 381,
+      "witness": [
+        1000000,
+        578528,
+        80743,
+        650174
+      ],
+      "witness_error_energy": 716047030
+    },
+    "filter/18/4": {
+      "energy": 541952986239,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.418072,
+        -22.088784
+      ],
+      "leaves": 279,
+      "minimum_wrong_energy": null,
+      "nodes": 322,
+      "witness": [
+        1000000,
+        535537,
+        99453,
+        635629
+      ],
+      "witness_error_energy": 648987246
+    },
+    "filter/18/5": {
+      "energy": 545618335435,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.325953,
+        -22.18079
+      ],
+      "leaves": 280,
+      "minimum_wrong_energy": null,
+      "nodes": 323,
+      "witness": [
+        1000000,
+        506122,
+        112021,
+        625701
+      ],
+      "witness_error_energy": 852721365
+    },
+    "filter/18/6": {
+      "energy": 541049369341,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.612633,
+        -21.894202
+      ],
+      "leaves": 243,
+      "minimum_wrong_energy": null,
+      "nodes": 281,
+      "witness": [
+        1000000,
+        600647,
+        71578,
+        657655
+      ],
+      "witness_error_energy": 852111859
+    },
+    "filter/18/7": {
+      "energy": 538329027008,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.559469,
+        -23.066469
+      ],
+      "leaves": 52,
+      "minimum_wrong_energy": null,
+      "nodes": 62,
+      "witness": [
+        1000000,
+        250455,
+        221503,
+        540773
+      ],
+      "witness_error_energy": 758197294
+    },
+    "filter/18/8": {
+      "energy": 541506324944,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.273853,
+        -22.780981
+      ],
+      "leaves": 68,
+      "minimum_wrong_energy": null,
+      "nodes": 80,
+      "witness": [
+        1000000,
+        328391,
+        187747,
+        566515
+      ],
+      "witness_error_energy": 682695513
+    },
+    "filter/18/9": {
+      "energy": 542521645713,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.406067,
+        -22.915561
+      ],
+      "leaves": 82,
+      "minimum_wrong_energy": null,
+      "nodes": 96,
+      "witness": [
+        1000000,
+        292922,
+        202585,
+        555634
+      ],
+      "witness_error_energy": 1181325958
+    },
+    "filter/22/0": {
+      "energy": 515192887550,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.110425,
+        -27.577276
+      ],
+      "leaves": 80,
+      "minimum_wrong_energy": null,
+      "nodes": 94,
+      "witness": [
+        1000000,
+        417735,
+        573634,
+        -7989
+      ],
+      "witness_error_energy": 1032718239
+    },
+    "filter/22/1": {
+      "energy": 512496075324,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.176478,
+        -27.290355
+      ],
+      "leaves": 217,
+      "minimum_wrong_energy": null,
+      "nodes": 251,
+      "witness": [
+        1000000,
+        505789,
+        592452,
+        31833
+      ],
+      "witness_error_energy": 829732792
+    },
+    "filter/22/2": {
+      "energy": 511937932416,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.254878,
+        -27.211838
+      ],
+      "leaves": 179,
+      "minimum_wrong_energy": null,
+      "nodes": 208,
+      "witness": [
+        1000000,
+        531258,
+        598045,
+        43171
+      ],
+      "witness_error_energy": 939958934
+    },
+    "filter/22/3": {
+      "energy": 511033782500,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.541514,
+        -26.924859
+      ],
+      "leaves": 404,
+      "minimum_wrong_energy": null,
+      "nodes": 465,
+      "witness": [
+        1000000,
+        628162,
+        619324,
+        86563
+      ],
+      "witness_error_energy": 900757856
+    },
+    "filter/22/4": {
+      "energy": 512417249479,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.411864,
+        -27.054429
+      ],
+      "leaves": 502,
+      "minimum_wrong_energy": null,
+      "nodes": 576,
+      "witness": [
+        1000000,
+        583365,
+        609498,
+        66451
+      ],
+      "witness_error_energy": 684390352
+    },
+    "filter/22/5": {
+      "energy": 513454404705,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.319903,
+        -27.146863
+      ],
+      "leaves": 158,
+      "minimum_wrong_energy": null,
+      "nodes": 183,
+      "witness": [
+        1000000,
+        552619,
+        602736,
+        52945
+      ],
+      "witness_error_energy": 818233909
+    },
+    "filter/22/6": {
+      "energy": 510187201859,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.60653,
+        -26.860055
+      ],
+      "leaves": 269,
+      "minimum_wrong_energy": null,
+      "nodes": 310,
+      "witness": [
+        1000000,
+        651102,
+        624504,
+        97107
+      ],
+      "witness_error_energy": 597461309
+    },
+    "filter/22/7": {
+      "energy": 516363705896,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.565691,
+        -28.032397
+      ],
+      "leaves": 189,
+      "minimum_wrong_energy": null,
+      "nodes": 219,
+      "witness": [
+        1000000,
+        288829,
+        547271,
+        -66443
+      ],
+      "witness_error_energy": 758288476
+    },
+    "filter/22/8": {
+      "energy": 519164483854,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.280028,
+        -27.746164
+      ],
+      "leaves": 109,
+      "minimum_wrong_energy": null,
+      "nodes": 127,
+      "witness": [
+        1000000,
+        368433,
+        563186,
+        -30674
+      ],
+      "witness_error_energy": 976461905
+    },
+    "filter/22/9": {
+      "energy": 516454166627,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.414471,
+        -27.859218
+      ],
+      "leaves": 128,
+      "minimum_wrong_energy": null,
+      "nodes": 149,
+      "witness": [
+        1000000,
+        333339,
+        556369,
+        -52335
+      ],
+      "witness_error_energy": 1221064561
+    },
+    "pair/10/0": {
+      "energy": 465812861160,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.065224,
+        -12.756385
+      ],
+      "leaves": 98,
+      "minimum_wrong_energy": null,
+      "nodes": 115,
+      "witness": [
+        1000000,
+        387873,
+        -480462,
+        -290605
+      ],
+      "witness_error_energy": 87850081
+    },
+    "pair/10/1": {
+      "energy": 461713544540,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.221727,
+        -12.469634
+      ],
+      "leaves": 117,
+      "minimum_wrong_energy": null,
+      "nodes": 137,
+      "witness": [
+        1000000,
+        473609,
+        -473595,
+        -333403
+      ],
+      "witness_error_energy": 76364602
+    },
+    "pair/10/2": {
+      "energy": 457773454401,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.300169,
+        -12.390648
+      ],
+      "leaves": 96,
+      "minimum_wrong_energy": null,
+      "nodes": 113,
+      "witness": [
+        1000000,
+        498126,
+        -471982,
+        -345458
+      ],
+      "witness_error_energy": 87709868
+    },
+    "pair/10/3": {
+      "energy": 463178879128,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.586741,
+        -12.104475
+      ],
+      "leaves": 112,
+      "minimum_wrong_energy": null,
+      "nodes": 131,
+      "witness": [
+        1000000,
+        592132,
+        -464269,
+        -392587
+      ],
+      "witness_error_energy": 69209716
+    },
+    "pair/10/4": {
+      "energy": 460929141009,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.45716,
+        -12.234039
+      ],
+      "leaves": 100,
+      "minimum_wrong_energy": null,
+      "nodes": 118,
+      "witness": [
+        1000000,
+        548695,
+        -467821,
+        -370904
+      ],
+      "witness_error_energy": 86231274
+    },
+    "pair/10/5": {
+      "energy": 460325171529,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.365073,
+        -12.32631
+      ],
+      "leaves": 109,
+      "minimum_wrong_energy": null,
+      "nodes": 128,
+      "witness": [
+        1000000,
+        519017,
+        -470027,
+        -356036
+      ],
+      "witness_error_energy": 51362478
+    },
+    "pair/10/6": {
+      "energy": 464434826035,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.651661,
+        -12.039347
+      ],
+      "leaves": 139,
+      "minimum_wrong_energy": null,
+      "nodes": 162,
+      "witness": [
+        1000000,
+        614499,
+        -462626,
+        -403924
+      ],
+      "witness_error_energy": 94399510
+    },
+    "pair/10/7": {
+      "energy": 468131596288,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.520233,
+        -13.211984
+      ],
+      "leaves": 95,
+      "minimum_wrong_energy": null,
+      "nodes": 112,
+      "witness": [
+        1000000,
+        260850,
+        -490312,
+        -227199
+      ],
+      "witness_error_energy": 89461531
+    },
+    "pair/10/8": {
+      "energy": 470065499317,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.234639,
+        -12.926352
+      ],
+      "leaves": 141,
+      "minimum_wrong_energy": null,
+      "nodes": 165,
+      "witness": [
+        1000000,
+        339429,
+        -484048,
+        -266632
+      ],
+      "witness_error_energy": 75332316
+    },
+    "pair/10/9": {
+      "energy": 455513660280,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.363214,
+        -13.061494
+      ],
+      "leaves": 94,
+      "minimum_wrong_energy": null,
+      "nodes": 111,
+      "witness": [
+        1000000,
+        301798,
+        -484564,
+        -247928
+      ],
+      "witness_error_energy": 65404099
+    },
+    "pair/14/0": {
+      "energy": 498042261453,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.107553,
+        -17.58492
+      ],
+      "leaves": 82,
+      "minimum_wrong_energy": null,
+      "nodes": 97,
+      "witness": [
+        1000000,
+        441696,
+        -408436,
+        481561
+      ],
+      "witness_error_energy": 62489994
+    },
+    "pair/14/1": {
+      "energy": 490748510426,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.179534,
+        -17.298146
+      ],
+      "leaves": 116,
+      "minimum_wrong_energy": null,
+      "nodes": 136,
+      "witness": [
+        1000000,
+        531183,
+        -456787,
+        468037
+      ],
+      "witness_error_energy": 94998077
+    },
+    "pair/14/2": {
+      "energy": 493437360554,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.257715,
+        -17.22017
+      ],
+      "leaves": 231,
+      "minimum_wrong_energy": null,
+      "nodes": 267,
+      "witness": [
+        1000000,
+        557357,
+        -471152,
+        464013
+      ],
+      "witness_error_energy": 82896338
+    },
+    "pair/14/3": {
+      "energy": 493412506381,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.544511,
+        -16.932685
+      ],
+      "leaves": 112,
+      "minimum_wrong_energy": null,
+      "nodes": 131,
+      "witness": [
+        1000000,
+        656358,
+        -524859,
+        449909
+      ],
+      "witness_error_energy": 67721389
+    },
+    "pair/14/4": {
+      "energy": 498327874332,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.414989,
+        -17.062323
+      ],
+      "leaves": 153,
+      "minimum_wrong_energy": null,
+      "nodes": 178,
+      "witness": [
+        1000000,
+        610336,
+        -499763,
+        456438
+      ],
+      "witness_error_energy": 72583820
+    },
+    "pair/14/5": {
+      "energy": 499353402042,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.322779,
+        -17.154654
+      ],
+      "leaves": 144,
+      "minimum_wrong_energy": null,
+      "nodes": 168,
+      "witness": [
+        1000000,
+        579151,
+        -482805,
+        461045
+      ],
+      "witness_error_energy": 56002453
+    },
+    "pair/14/6": {
+      "energy": 496340938881,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.609465,
+        -16.867706
+      ],
+      "leaves": 126,
+      "minimum_wrong_energy": null,
+      "nodes": 147,
+      "witness": [
+        1000000,
+        680038,
+        -537731,
+        446434
+      ],
+      "witness_error_energy": 52228971
+    },
+    "pair/14/7": {
+      "energy": 495058797940,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.562719,
+        -18.040306
+      ],
+      "leaves": 72,
+      "minimum_wrong_energy": null,
+      "nodes": 85,
+      "witness": [
+        1000000,
+        310899,
+        -338552,
+        501140
+      ],
+      "witness_error_energy": 90504652
+    },
+    "pair/14/8": {
+      "energy": 500287610272,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.277125,
+        -17.754224
+      ],
+      "leaves": 65,
+      "minimum_wrong_energy": null,
+      "nodes": 77,
+      "witness": [
+        1000000,
+        391601,
+        -381439,
+        489179
+      ],
+      "witness_error_energy": 70162870
+    },
+    "pair/14/9": {
+      "energy": 495021622094,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.402897,
+        -17.902867
+      ],
+      "leaves": 51,
+      "minimum_wrong_energy": null,
+      "nodes": 61,
+      "witness": [
+        1000000,
+        351218,
+        -365913,
+        491557
+      ],
+      "witness_error_energy": 133763115
+    },
+    "pair/18/0": {
+      "energy": 486659924171,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.104448,
+        -22.60856
+      ],
+      "leaves": 59,
+      "minimum_wrong_energy": null,
+      "nodes": 70,
+      "witness": [
+        1000000,
+        382237,
+        180531,
+        585434
+      ],
+      "witness_error_energy": 41885848
+    },
+    "pair/18/1": {
+      "energy": 486592764532,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.182454,
+        -22.321734
+      ],
+      "leaves": 94,
+      "minimum_wrong_energy": null,
+      "nodes": 110,
+      "witness": [
+        1000000,
+        467578,
+        144668,
+        614966
+      ],
+      "witness_error_energy": 31540720
+    },
+    "pair/18/2": {
+      "energy": 485380588368,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.260953,
+        -22.243351
+      ],
+      "leaves": 82,
+      "minimum_wrong_energy": null,
+      "nodes": 96,
+      "witness": [
+        1000000,
+        492014,
+        134243,
+        623429
+      ],
+      "witness_error_energy": 71222955
+    },
+    "pair/18/3": {
+      "energy": 480543438972,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.547543,
+        -21.957113
+      ],
+      "leaves": 108,
+      "minimum_wrong_energy": null,
+      "nodes": 126,
+      "witness": [
+        1000000,
+        585635,
+        94399,
+        656144
+      ],
+      "witness_error_energy": 33321263
+    },
+    "pair/18/4": {
+      "energy": 482135921344,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.417897,
+        -22.086335
+      ],
+      "leaves": 61,
+      "minimum_wrong_energy": null,
+      "nodes": 72,
+      "witness": [
+        1000000,
+        542413,
+        112985,
+        640989
+      ],
+      "witness_error_energy": 33887890
+    },
+    "pair/18/5": {
+      "energy": 483981603198,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.325807,
+        -22.17836
+      ],
+      "leaves": 96,
+      "minimum_wrong_energy": null,
+      "nodes": 112,
+      "witness": [
+        1000000,
+        512836,
+        125502,
+        630673
+      ],
+      "witness_error_energy": 30274411
+    },
+    "pair/18/6": {
+      "energy": 481794203781,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.612417,
+        -21.891813
+      ],
+      "leaves": 91,
+      "minimum_wrong_energy": null,
+      "nodes": 106,
+      "witness": [
+        1000000,
+        607946,
+        85222,
+        663935
+      ],
+      "witness_error_energy": 38003897
+    },
+    "pair/18/7": {
+      "energy": 485471152747,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.559585,
+        -23.063924
+      ],
+      "leaves": 73,
+      "minimum_wrong_energy": null,
+      "nodes": 86,
+      "witness": [
+        1000000,
+        255933,
+        234075,
+        542143
+      ],
+      "witness_error_energy": 33575465
+    },
+    "pair/18/8": {
+      "energy": 488085967925,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.27399,
+        -22.778497
+      ],
+      "leaves": 66,
+      "minimum_wrong_energy": null,
+      "nodes": 78,
+      "witness": [
+        1000000,
+        334121,
+        200649,
+        569067
+      ],
+      "witness_error_energy": 47653092
+    },
+    "pair/18/9": {
+      "energy": 492061947359,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.405126,
+        -22.913497
+      ],
+      "leaves": 91,
+      "minimum_wrong_energy": null,
+      "nodes": 107,
+      "witness": [
+        1000000,
+        297974,
+        215604,
+        558542
+      ],
+      "witness_error_energy": 261178123
+    },
+    "pair/22/0": {
+      "energy": 471228222429,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.110616,
+        -27.580968
+      ],
+      "leaves": 87,
+      "minimum_wrong_energy": null,
+      "nodes": 102,
+      "witness": [
+        1000000,
+        415985,
+        572568,
+        -7537
+      ],
+      "witness_error_energy": 39117969
+    },
+    "pair/22/1": {
+      "energy": 471837671103,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.176282,
+        -27.294136
+      ],
+      "leaves": 87,
+      "minimum_wrong_energy": null,
+      "nodes": 102,
+      "witness": [
+        1000000,
+        503974,
+        591287,
+        32241
+      ],
+      "witness_error_energy": 38811547
+    },
+    "pair/22/2": {
+      "energy": 476111826365,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.254633,
+        -27.215638
+      ],
+      "leaves": 95,
+      "minimum_wrong_energy": null,
+      "nodes": 111,
+      "witness": [
+        1000000,
+        529443,
+        596868,
+        43593
+      ],
+      "witness_error_energy": 63668684
+    },
+    "pair/22/3": {
+      "energy": 467938870889,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.541344,
+        -26.928642
+      ],
+      "leaves": 90,
+      "minimum_wrong_energy": null,
+      "nodes": 106,
+      "witness": [
+        1000000,
+        626081,
+        617945,
+        86812
+      ],
+      "witness_error_energy": 37645277
+    },
+    "pair/22/4": {
+      "energy": 472956209416,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.411703,
+        -27.058245
+      ],
+      "leaves": 144,
+      "minimum_wrong_energy": null,
+      "nodes": 167,
+      "witness": [
+        1000000,
+        581385,
+        608201,
+        66804
+      ],
+      "witness_error_energy": 16182435
+    },
+    "pair/22/5": {
+      "energy": 477621844332,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.31969,
+        -27.150619
+      ],
+      "leaves": 72,
+      "minimum_wrong_energy": null,
+      "nodes": 85,
+      "witness": [
+        1000000,
+        550742,
+        601500,
+        53302
+      ],
+      "witness_error_energy": 16569107
+    },
+    "pair/22/6": {
+      "energy": 467409273281,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.606287,
+        -26.863886
+      ],
+      "leaves": 260,
+      "minimum_wrong_energy": null,
+      "nodes": 300,
+      "witness": [
+        1000000,
+        649049,
+        623056,
+        97312
+      ],
+      "witness_error_energy": 19781226
+    },
+    "pair/22/7": {
+      "energy": 466932599346,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.56591,
+        -28.036185
+      ],
+      "leaves": 101,
+      "minimum_wrong_energy": null,
+      "nodes": 118,
+      "witness": [
+        1000000,
+        287030,
+        546346,
+        -66005
+      ],
+      "witness_error_energy": 21572342
+    },
+    "pair/22/8": {
+      "energy": 466031360233,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.280217,
+        -27.749919
+      ],
+      "leaves": 114,
+      "minimum_wrong_energy": null,
+      "nodes": 133,
+      "witness": [
+        1000000,
+        366653,
+        562162,
+        -30202
+      ],
+      "witness_error_energy": 22318916
+    },
+    "pair/22/9": {
+      "energy": 466170696742,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.415588,
+        -27.866635
+      ],
+      "leaves": 94,
+      "minimum_wrong_energy": null,
+      "nodes": 110,
+      "witness": [
+        1000000,
+        332013,
+        555551,
+        -50891
+      ],
+      "witness_error_energy": 171079208
+    },
+    "real_gain/10/0": {
+      "energy": 357319936117,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.014029,
+        -12.956752
+      ],
+      "leaves": 84,
+      "minimum_wrong_energy": null,
+      "nodes": 99,
+      "witness": [
+        1000000,
+        281986,
+        -229676,
+        -306216
+      ],
+      "witness_error_energy": 1420852659
+    },
+    "real_gain/10/1": {
+      "energy": 363723627618,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.272896,
+        -12.670314
+      ],
+      "leaves": 64,
+      "minimum_wrong_energy": null,
+      "nodes": 76,
+      "witness": [
+        1000000,
+        362184,
+        -213099,
+        -328400
+      ],
+      "witness_error_energy": 1239133653
+    },
+    "real_gain/10/2": {
+      "energy": 362566086540,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.351285,
+        -12.591254
+      ],
+      "leaves": 95,
+      "minimum_wrong_energy": null,
+      "nodes": 112,
+      "witness": [
+        1000000,
+        384936,
+        -208789,
+        -334625
+      ],
+      "witness_error_energy": 1035004971
+    },
+    "real_gain/10/3": {
+      "energy": 359897715246,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.637849,
+        -12.30578
+      ],
+      "leaves": 64,
+      "minimum_wrong_energy": null,
+      "nodes": 76,
+      "witness": [
+        1000000,
+        470985,
+        -190604,
+        -358518
+      ],
+      "witness_error_energy": 1211303169
+    },
+    "real_gain/10/4": {
+      "energy": 363717803257,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.50842,
+        -12.434845
+      ],
+      "leaves": 51,
+      "minimum_wrong_energy": null,
+      "nodes": 61,
+      "witness": [
+        1000000,
+        431256,
+        -199020,
+        -347570
+      ],
+      "witness_error_energy": 1074022035
+    },
+    "real_gain/10/5": {
+      "energy": 360775469278,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.416239,
+        -12.527388
+      ],
+      "leaves": 74,
+      "minimum_wrong_energy": null,
+      "nodes": 88,
+      "witness": [
+        1000000,
+        404158,
+        -204389,
+        -340012
+      ],
+      "witness_error_energy": 1142671687
+    },
+    "real_gain/10/6": {
+      "energy": 361133865119,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.702899,
+        -12.240455
+      ],
+      "leaves": 65,
+      "minimum_wrong_energy": null,
+      "nodes": 77,
+      "witness": [
+        1000000,
+        491029,
+        -186566,
+        -364240
+      ],
+      "witness_error_energy": 1122230874
+    },
+    "real_gain/10/7": {
+      "energy": 358275092637,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.46918,
+        -13.411808
+      ],
+      "leaves": 203,
+      "minimum_wrong_energy": null,
+      "nodes": 236,
+      "witness": [
+        1000000,
+        160976,
+        -254620,
+        -272438
+      ],
+      "witness_error_energy": 1162639672
+    },
+    "real_gain/10/8": {
+      "energy": 354281391717,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.183548,
+        -13.12612
+      ],
+      "leaves": 127,
+      "minimum_wrong_energy": null,
+      "nodes": 149,
+      "witness": [
+        1000000,
+        236207,
+        -239059,
+        -293519
+      ],
+      "witness_error_energy": 1246714816
+    },
+    "real_gain/10/9": {
+      "energy": 352458812564,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.312357,
+        -13.258599
+      ],
+      "leaves": 123,
+      "minimum_wrong_energy": null,
+      "nodes": 145,
+      "witness": [
+        1000000,
+        200360,
+        -244367,
+        -281558
+      ],
+      "witness_error_energy": 1271110734
+    },
+    "real_gain/14/0": {
+      "energy": 337161133273,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.116144,
+        -17.542657
+      ],
+      "leaves": 92,
+      "minimum_wrong_energy": null,
+      "nodes": 108,
+      "witness": [
+        1000000,
+        554182,
+        -199223,
+        538357
+      ],
+      "witness_error_energy": 548596276
+    },
+    "real_gain/14/1": {
+      "energy": 336826901984,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.170847,
+        -17.256189
+      ],
+      "leaves": 133,
+      "minimum_wrong_energy": null,
+      "nodes": 155,
+      "witness": [
+        1000000,
+        653071,
+        -246817,
+        547256
+      ],
+      "witness_error_energy": 601954936
+    },
+    "real_gain/14/2": {
+      "energy": 333189535292,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.249119,
+        -17.177891
+      ],
+      "leaves": 80,
+      "minimum_wrong_energy": null,
+      "nodes": 94,
+      "witness": [
+        1000000,
+        682108,
+        -260893,
+        549896
+      ],
+      "witness_error_energy": 538875563
+    },
+    "real_gain/14/3": {
+      "energy": 326145092923,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.535792,
+        -16.890609
+      ],
+      "leaves": 125,
+      "minimum_wrong_energy": null,
+      "nodes": 146,
+      "witness": [
+        1000000,
+        794404,
+        -314897,
+        560744
+      ],
+      "witness_error_energy": 629044101
+    },
+    "real_gain/14/4": {
+      "energy": 331590814254,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.406313,
+        -17.01996
+      ],
+      "leaves": 156,
+      "minimum_wrong_energy": null,
+      "nodes": 181,
+      "witness": [
+        1000000,
+        741853,
+        -289431,
+        555638
+      ],
+      "witness_error_energy": 596114186
+    },
+    "real_gain/14/5": {
+      "energy": 334516465520,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.314186,
+        -17.112381
+      ],
+      "leaves": 99,
+      "minimum_wrong_energy": null,
+      "nodes": 116,
+      "witness": [
+        1000000,
+        706585,
+        -272449,
+        552363
+      ],
+      "witness_error_energy": 492653187
+    },
+    "real_gain/14/6": {
+      "energy": 325361002420,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.600814,
+        -16.825161
+      ],
+      "leaves": 133,
+      "minimum_wrong_energy": null,
+      "nodes": 155,
+      "witness": [
+        1000000,
+        821466,
+        -327806,
+        563341
+      ],
+      "witness_error_energy": 713087337
+    },
+    "real_gain/14/7": {
+      "energy": 329297650064,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.571322,
+        -17.99817
+      ],
+      "leaves": 105,
+      "minimum_wrong_energy": null,
+      "nodes": 123,
+      "witness": [
+        1000000,
+        412384,
+        -131850,
+        525751
+      ],
+      "witness_error_energy": 656255168
+    },
+    "real_gain/14/8": {
+      "energy": 329665401200,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.285761,
+        -17.711926
+      ],
+      "leaves": 112,
+      "minimum_wrong_energy": null,
+      "nodes": 131,
+      "witness": [
+        1000000,
+        499628,
+        -173037,
+        533529
+      ],
+      "witness_error_energy": 505180420
+    },
+    "real_gain/14/9": {
+      "energy": 326312382176,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.410179,
+        -17.868415
+      ],
+      "leaves": 84,
+      "minimum_wrong_energy": null,
+      "nodes": 99,
+      "witness": [
+        1000000,
+        455111,
+        -160855,
+        528723
+      ],
+      "witness_error_energy": 564421882
+    },
+    "real_gain/18/0": {
+      "energy": 247426687115,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.110791,
+        -22.591174
+      ],
+      "leaves": 60,
+      "minimum_wrong_energy": null,
+      "nodes": 71,
+      "witness": [
+        1000000,
+        514536,
+        414403,
+        580074
+      ],
+      "witness_error_energy": 114222946
+    },
+    "real_gain/18/1": {
+      "energy": 252760051467,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.176074,
+        -22.304563
+      ],
+      "leaves": 78,
+      "minimum_wrong_energy": null,
+      "nodes": 92,
+      "witness": [
+        1000000,
+        609544,
+        389042,
+        632890
+      ],
+      "witness_error_energy": 113382854
+    },
+    "real_gain/18/2": {
+      "energy": 252900204580,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.254638,
+        -22.226001
+      ],
+      "leaves": 127,
+      "minimum_wrong_energy": null,
+      "nodes": 148,
+      "witness": [
+        1000000,
+        636996,
+        381692,
+        648142
+      ],
+      "witness_error_energy": 151534389
+    },
+    "real_gain/18/3": {
+      "energy": 257613455660,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.541214,
+        -21.939784
+      ],
+      "leaves": 62,
+      "minimum_wrong_energy": null,
+      "nodes": 73,
+      "witness": [
+        1000000,
+        743937,
+        352792,
+        707898
+      ],
+      "witness_error_energy": 120447736
+    },
+    "real_gain/18/4": {
+      "energy": 253537198599,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.411518,
+        -22.069047
+      ],
+      "leaves": 59,
+      "minimum_wrong_energy": null,
+      "nodes": 70,
+      "witness": [
+        1000000,
+        694362,
+        366386,
+        680045
+      ],
+      "witness_error_energy": 138665144
+    },
+    "real_gain/18/5": {
+      "energy": 251949118775,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.319514,
+        -22.160979
+      ],
+      "leaves": 61,
+      "minimum_wrong_energy": null,
+      "nodes": 72,
+      "witness": [
+        1000000,
+        660545,
+        375475,
+        661190
+      ],
+      "witness_error_energy": 128822569
+    },
+    "real_gain/18/6": {
+      "energy": 255824729323,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.606033,
+        -21.874637
+      ],
+      "leaves": 137,
+      "minimum_wrong_energy": null,
+      "nodes": 159,
+      "witness": [
+        1000000,
+        769866,
+        346096,
+        722246
+      ],
+      "witness_error_energy": 113712676
+    },
+    "real_gain/18/7": {
+      "energy": 254056719529,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.56594,
+        -23.046423
+      ],
+      "leaves": 73,
+      "minimum_wrong_energy": null,
+      "nodes": 86,
+      "witness": [
+        1000000,
+        377446,
+        451288,
+        504322
+      ],
+      "witness_error_energy": 119638049
+    },
+    "real_gain/18/8": {
+      "energy": 250524209044,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.280412,
+        -22.761176
+      ],
+      "leaves": 53,
+      "minimum_wrong_energy": null,
+      "nodes": 63,
+      "witness": [
+        1000000,
+        461948,
+        428295,
+        551229
+      ],
+      "witness_error_energy": 160475497
+    },
+    "real_gain/18/9": {
+      "energy": 255679875715,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.411122,
+        -22.893313
+      ],
+      "leaves": 57,
+      "minimum_wrong_energy": null,
+      "nodes": 68,
+      "witness": [
+        1000000,
+        422463,
+        439922,
+        531043
+      ],
+      "witness_error_energy": 259699995
+    },
+    "real_gain/22/0": {
+      "energy": 274198534332,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.109482,
+        -27.589246
+      ],
+      "leaves": 113,
+      "minimum_wrong_energy": null,
+      "nodes": 132,
+      "witness": [
+        1000000,
+        416201,
+        714300,
+        -6369
+      ],
+      "witness_error_energy": 53805090
+    },
+    "real_gain/22/1": {
+      "energy": 270839932846,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.177414,
+        -27.302469
+      ],
+      "leaves": 68,
+      "minimum_wrong_energy": null,
+      "nodes": 80,
+      "witness": [
+        1000000,
+        503611,
+        737200,
+        44390
+      ],
+      "witness_error_energy": 53434300
+    },
+    "real_gain/22/2": {
+      "energy": 272388667185,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.255764,
+        -27.223888
+      ],
+      "leaves": 93,
+      "minimum_wrong_energy": null,
+      "nodes": 109,
+      "witness": [
+        1000000,
+        528955,
+        743899,
+        58808
+      ],
+      "witness_error_energy": 82149817
+    },
+    "real_gain/22/3": {
+      "energy": 277516978709,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.542532,
+        -26.937108
+      ],
+      "leaves": 63,
+      "minimum_wrong_energy": null,
+      "nodes": 75,
+      "witness": [
+        1000000,
+        624816,
+        769329,
+        114120
+      ],
+      "witness_error_energy": 43389643
+    },
+    "real_gain/22/4": {
+      "energy": 277432926489,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.412841,
+        -27.06669
+      ],
+      "leaves": 90,
+      "minimum_wrong_energy": null,
+      "nodes": 105,
+      "witness": [
+        1000000,
+        580504,
+        757591,
+        88535
+      ],
+      "witness_error_energy": 47167289
+    },
+    "real_gain/22/5": {
+      "energy": 274535534217,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.320822,
+        -27.158962
+      ],
+      "leaves": 73,
+      "minimum_wrong_energy": null,
+      "nodes": 86,
+      "witness": [
+        1000000,
+        550102,
+        749516,
+        71211
+      ],
+      "witness_error_energy": 37902984
+    },
+    "real_gain/22/6": {
+      "energy": 278183411014,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.607462,
+        -26.872337
+      ],
+      "leaves": 92,
+      "minimum_wrong_energy": null,
+      "nodes": 108,
+      "witness": [
+        1000000,
+        647621,
+        775482,
+        127464
+      ],
+      "witness_error_energy": 55294624
+    },
+    "real_gain/22/7": {
+      "energy": 277369980840,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.564812,
+        -28.044329
+      ],
+      "leaves": 55,
+      "minimum_wrong_energy": null,
+      "nodes": 65,
+      "witness": [
+        1000000,
+        288092,
+        681713,
+        -80950
+      ],
+      "witness_error_energy": 37697983
+    },
+    "real_gain/22/8": {
+      "energy": 278611560611,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.279065,
+        -27.758146
+      ],
+      "leaves": 126,
+      "minimum_wrong_energy": null,
+      "nodes": 147,
+      "witness": [
+        1000000,
+        367147,
+        701532,
+        -35247
+      ],
+      "witness_error_energy": 74964611
+    },
+    "real_gain/22/9": {
+      "energy": 280622221501,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.414274,
+        -27.878477
+      ],
+      "leaves": 56,
+      "minimum_wrong_energy": null,
+      "nodes": 66,
+      "witness": [
+        1000000,
+        332572,
+        693580,
+        -60134
+      ],
+      "witness_error_energy": 81018401
+    },
+    "third/10/0": {
+      "energy": 369388078943,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.066321,
+        -12.72351
+      ],
+      "leaves": 100,
+      "minimum_wrong_energy": null,
+      "nodes": 118,
+      "witness": [
+        1000000,
+        382022,
+        -475613,
+        -275519
+      ],
+      "witness_error_energy": 524259871
+    },
+    "third/10/1": {
+      "energy": 363380781683,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.220667,
+        -12.436757
+      ],
+      "leaves": 168,
+      "minimum_wrong_energy": null,
+      "nodes": 195,
+      "witness": [
+        1000000,
+        467342,
+        -469575,
+        -317525
+      ],
+      "witness_error_energy": 485933092
+    },
+    "third/10/2": {
+      "energy": 360663209350,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.299093,
+        -12.357761
+      ],
+      "leaves": 165,
+      "minimum_wrong_energy": null,
+      "nodes": 192,
+      "witness": [
+        1000000,
+        491767,
+        -468216,
+        -329306
+      ],
+      "witness_error_energy": 509216570
+    },
+    "third/10/3": {
+      "energy": 365694632084,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.58566,
+        -12.071672
+      ],
+      "leaves": 151,
+      "minimum_wrong_energy": null,
+      "nodes": 176,
+      "witness": [
+        1000000,
+        585297,
+        -461411,
+        -375435
+      ],
+      "witness_error_energy": 474379034
+    },
+    "third/10/4": {
+      "energy": 363183416870,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.456085,
+        -12.201198
+      ],
+      "leaves": 137,
+      "minimum_wrong_energy": null,
+      "nodes": 160,
+      "witness": [
+        1000000,
+        542136,
+        -464538,
+        -354264
+      ],
+      "witness_error_energy": 403072320
+    },
+    "third/10/5": {
+      "energy": 362104226672,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.364002,
+        -12.293464
+      ],
+      "leaves": 152,
+      "minimum_wrong_energy": null,
+      "nodes": 177,
+      "witness": [
+        1000000,
+        512589,
+        -466484,
+        -339718
+      ],
+      "witness_error_energy": 482879658
+    },
+    "third/10/6": {
+      "energy": 366919300004,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.650632,
+        -12.00656
+      ],
+      "leaves": 558,
+      "minimum_wrong_energy": null,
+      "nodes": 639,
+      "witness": [
+        1000000,
+        607547,
+        -459950,
+        -386523
+      ],
+      "witness_error_energy": 443143693
+    },
+    "third/10/7": {
+      "energy": 370593747062,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.521285,
+        -13.178971
+      ],
+      "leaves": 75,
+      "minimum_wrong_energy": null,
+      "nodes": 89,
+      "witness": [
+        1000000,
+        255499,
+        -484437,
+        -213248
+      ],
+      "witness_error_energy": 477521964
+    },
+    "third/10/8": {
+      "energy": 372025328113,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.23568,
+        -12.893377
+      ],
+      "leaves": 102,
+      "minimum_wrong_energy": null,
+      "nodes": 120,
+      "witness": [
+        1000000,
+        333750,
+        -478768,
+        -251947
+      ],
+      "witness_error_energy": 502668053
+    },
+    "third/10/9": {
+      "energy": 361245690892,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.362774,
+        -13.027138
+      ],
+      "leaves": 128,
+      "minimum_wrong_energy": null,
+      "nodes": 151,
+      "witness": [
+        1000000,
+        295537,
+        -478811,
+        -233194
+      ],
+      "witness_error_energy": 496534755
+    },
+    "third/14/0": {
+      "energy": 392562416066,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.107693,
+        -17.585886
+      ],
+      "leaves": 75,
+      "minimum_wrong_energy": null,
+      "nodes": 88,
+      "witness": [
+        1000000,
+        447675,
+        -426399,
+        480039
+      ],
+      "witness_error_energy": 621453746
+    },
+    "third/14/1": {
+      "energy": 387088841733,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.179435,
+        -17.299032
+      ],
+      "leaves": 156,
+      "minimum_wrong_energy": null,
+      "nodes": 181,
+      "witness": [
+        1000000,
+        537614,
+        -475429,
+        465384
+      ],
+      "witness_error_energy": 538333543
+    },
+    "third/14/2": {
+      "energy": 390588084542,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.257662,
+        -17.221205
+      ],
+      "leaves": 413,
+      "minimum_wrong_energy": null,
+      "nodes": 475,
+      "witness": [
+        1000000,
+        563889,
+        -490028,
+        460919
+      ],
+      "witness_error_energy": 398859459
+    },
+    "third/14/3": {
+      "energy": 387758625662,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.544448,
+        -16.933609
+      ],
+      "leaves": 164,
+      "minimum_wrong_energy": null,
+      "nodes": 191,
+      "witness": [
+        1000000,
+        663550,
+        -544616,
+        445594
+      ],
+      "witness_error_energy": 671394490
+    },
+    "third/14/4": {
+      "energy": 391394251553,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.414868,
+        -17.063204
+      ],
+      "leaves": 255,
+      "minimum_wrong_energy": null,
+      "nodes": 295,
+      "witness": [
+        1000000,
+        617291,
+        -519103,
+        452752
+      ],
+      "witness_error_energy": 565409212
+    },
+    "third/14/5": {
+      "energy": 392400050936,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.322661,
+        -17.155623
+      ],
+      "leaves": 293,
+      "minimum_wrong_energy": null,
+      "nodes": 338,
+      "witness": [
+        1000000,
+        585892,
+        -501881,
+        457720
+      ],
+      "witness_error_energy": 420535167
+    },
+    "third/14/6": {
+      "energy": 390036912151,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.609385,
+        -16.868659
+      ],
+      "leaves": 192,
+      "minimum_wrong_energy": null,
+      "nodes": 222,
+      "witness": [
+        1000000,
+        687406,
+        -557741,
+        441798
+      ],
+      "witness_error_energy": 585013063
+    },
+    "third/14/7": {
+      "energy": 390215672651,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.562834,
+        -18.041274
+      ],
+      "leaves": 51,
+      "minimum_wrong_energy": null,
+      "nodes": 62,
+      "witness": [
+        1000000,
+        316405,
+        -355662,
+        501208
+      ],
+      "witness_error_energy": 471997297
+    },
+    "third/14/8": {
+      "energy": 398574007903,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.277254,
+        -17.755244
+      ],
+      "leaves": 57,
+      "minimum_wrong_energy": null,
+      "nodes": 68,
+      "witness": [
+        1000000,
+        397355,
+        -399077,
+        488269
+      ],
+      "witness_error_energy": 616859888
+    },
+    "third/14/9": {
+      "energy": 392669217284,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.404341,
+        -17.900282
+      ],
+      "leaves": 112,
+      "minimum_wrong_energy": null,
+      "nodes": 131,
+      "witness": [
+        1000000,
+        357565,
+        -382334,
+        491397
+      ],
+      "witness_error_energy": 589567381
+    },
+    "third/18/0": {
+      "energy": 387626387073,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.104618,
+        -22.606175
+      ],
+      "leaves": 89,
+      "minimum_wrong_energy": null,
+      "nodes": 104,
+      "witness": [
+        1000000,
+        387890,
+        192846,
+        588386
+      ],
+      "witness_error_energy": 714074397
+    },
+    "third/18/1": {
+      "energy": 386967471444,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.182324,
+        -22.319424
+      ],
+      "leaves": 229,
+      "minimum_wrong_energy": null,
+      "nodes": 265,
+      "witness": [
+        1000000,
+        473670,
+        157242,
+        619056
+      ],
+      "witness_error_energy": 461812202
+    },
+    "third/18/2": {
+      "energy": 383282673369,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.260794,
+        -22.240932
+      ],
+      "leaves": 167,
+      "minimum_wrong_energy": null,
+      "nodes": 193,
+      "witness": [
+        1000000,
+        498277,
+        146942,
+        627813
+      ],
+      "witness_error_energy": 546399871
+    },
+    "third/18/3": {
+      "energy": 384403294176,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.547433,
+        -21.95477
+      ],
+      "leaves": 321,
+      "minimum_wrong_energy": null,
+      "nodes": 371,
+      "witness": [
+        1000000,
+        592305,
+        107255,
+        661676
+      ],
+      "witness_error_energy": 470500450
+    },
+    "third/18/4": {
+      "energy": 381643164151,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.417736,
+        -22.084022
+      ],
+      "leaves": 103,
+      "minimum_wrong_energy": null,
+      "nodes": 120,
+      "witness": [
+        1000000,
+        548895,
+        125738,
+        646001
+      ],
+      "witness_error_energy": 518384027
+    },
+    "third/18/5": {
+      "energy": 382124658695,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.32567,
+        -22.17606
+      ],
+      "leaves": 136,
+      "minimum_wrong_energy": null,
+      "nodes": 158,
+      "witness": [
+        1000000,
+        519147,
+        138199,
+        635303
+      ],
+      "witness_error_energy": 522574335
+    },
+    "third/18/6": {
+      "energy": 387193868623,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.612213,
+        -21.889545
+      ],
+      "leaves": 241,
+      "minimum_wrong_energy": null,
+      "nodes": 279,
+      "witness": [
+        1000000,
+        614826,
+        98078,
+        669788
+      ],
+      "witness_error_energy": 497784345
+    },
+    "third/18/7": {
+      "energy": 392220680108,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.559691,
+        -23.061528
+      ],
+      "leaves": 108,
+      "minimum_wrong_energy": null,
+      "nodes": 126,
+      "witness": [
+        1000000,
+        261080,
+        245888,
+        543360
+      ],
+      "witness_error_energy": 605711565
+    },
+    "third/18/8": {
+      "energy": 384823979461,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.274116,
+        -22.776145
+      ],
+      "leaves": 88,
+      "minimum_wrong_energy": null,
+      "nodes": 103,
+      "witness": [
+        1000000,
+        339523,
+        212753,
+        571417
+      ],
+      "witness_error_energy": 602824748
+    },
+    "third/18/9": {
+      "energy": 392235359355,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.404231,
+        -22.911565
+      ],
+      "leaves": 74,
+      "minimum_wrong_energy": null,
+      "nodes": 87,
+      "witness": [
+        1000000,
+        302732,
+        227842,
+        561232
+      ],
+      "witness_error_energy": 654527386
+    },
+    "third/22/0": {
+      "energy": 368031260175,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.110793,
+        -27.584438
+      ],
+      "leaves": 89,
+      "minimum_wrong_energy": null,
+      "nodes": 104,
+      "witness": [
+        1000000,
+        414315,
+        571488,
+        -7162
+      ],
+      "witness_error_energy": 518903131
+    },
+    "third/22/1": {
+      "energy": 371870148268,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.176093,
+        -27.297683
+      ],
+      "leaves": 217,
+      "minimum_wrong_energy": null,
+      "nodes": 250,
+      "witness": [
+        1000000,
+        502260,
+        590146,
+        32586
+      ],
+      "witness_error_energy": 381344181
+    },
+    "third/22/2": {
+      "energy": 373073466511,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.254401,
+        -27.219214
+      ],
+      "leaves": 300,
+      "minimum_wrong_energy": null,
+      "nodes": 346,
+      "witness": [
+        1000000,
+        527746,
+        595681,
+        43944
+      ],
+      "witness_error_energy": 407676707
+    },
+    "third/22/3": {
+      "energy": 367743468139,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.541191,
+        -26.932201
+      ],
+      "leaves": 219,
+      "minimum_wrong_energy": null,
+      "nodes": 253,
+      "witness": [
+        1000000,
+        624109,
+        616565,
+        86990
+      ],
+      "witness_error_energy": 508647735
+    },
+    "third/22/4": {
+      "energy": 366970030920,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.411549,
+        -27.061828
+      ],
+      "leaves": 405,
+      "minimum_wrong_energy": null,
+      "nodes": 465,
+      "witness": [
+        1000000,
+        579508,
+        606917,
+        67075
+      ],
+      "witness_error_energy": 353826610
+    },
+    "third/22/5": {
+      "energy": 370087920061,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.319494,
+        -27.15415
+      ],
+      "leaves": 266,
+      "minimum_wrong_energy": null,
+      "nodes": 307,
+      "witness": [
+        1000000,
+        548962,
+        600276,
+        53581
+      ],
+      "witness_error_energy": 335586525
+    },
+    "third/22/6": {
+      "energy": 368826084809,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        0.606054,
+        -26.867486
+      ],
+      "leaves": 160,
+      "minimum_wrong_energy": null,
+      "nodes": 186,
+      "witness": [
+        1000000,
+        647115,
+        621624,
+        97446
+      ],
+      "witness_error_energy": 437873833
+    },
+    "third/22/7": {
+      "energy": 370287136349,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.566113,
+        -28.039731
+      ],
+      "leaves": 101,
+      "minimum_wrong_energy": null,
+      "nodes": 118,
+      "witness": [
+        1000000,
+        285324,
+        545404,
+        -65601
+      ],
+      "witness_error_energy": 276245767
+    },
+    "third/22/8": {
+      "energy": 368477265571,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.280394,
+        -27.753457
+      ],
+      "leaves": 75,
+      "minimum_wrong_energy": null,
+      "nodes": 88,
+      "witness": [
+        1000000,
+        364951,
+        561143,
+        -29789
+      ],
+      "witness_error_energy": 415736540
+    },
+    "third/22/9": {
+      "energy": 368288555999,
+      "excluded": false,
+      "feasible": true,
+      "hz": [
+        -0.416637,
+        -27.873616
+      ],
+      "leaves": 121,
+      "minimum_wrong_energy": null,
+      "nodes": 141,
+      "witness": [
+        1000000,
+        330750,
+        554648,
+        -49574
+      ],
+      "witness_error_energy": 483849205
+    }
+  }
+}
