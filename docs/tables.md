@@ -1,6 +1,6 @@
 # Reading Closure’s tables
 
-[Release 0.3.0 with all 14 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.3.0) · [Release 0.2.0 with 13 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.2.0) · [Earlier five-table archive from v0.1.0](https://github.com/nazeeh111/Closure/raw/refs/heads/main/downloads/v0.1.0/Closure-0.1.0-observations.zip) · The current source has 19 tables, including five from the eclipse sounder.
+[Release 0.4.0 with 19 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.4.0) · [Release 0.3.0 with 14 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.3.0) · [Release 0.2.0 with 13 tables](https://github.com/nazeeh111/Closure/releases/tag/v0.2.0) · [Earlier five-table archive from v0.1.0](https://github.com/nazeeh111/Closure/raw/refs/heads/main/downloads/v0.1.0/Closure-0.1.0-observations.zip) · The current source has 19 tables, including five from the eclipse sounder.
 
 These UTF-8 CSVs are derived measurements and model comparisons. A blank means no value was available. A zero is a value. Times are in UTC. In indicator columns 1 means yes and 0 means no. The recordings stay with their providers. See the [full evidence](https://github.com/nazeeh111/Closure/tree/main/evidence), [attributions](https://github.com/nazeeh111/Closure/blob/main/NOTICE.md) and [interpretation](https://github.com/nazeeh111/Closure/blob/main/docs/results.md).
 

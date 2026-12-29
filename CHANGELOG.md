@@ -1,5 +1,14 @@
 # Release history
 
+## 0.4.0
+
+[Echo lab](https://nazeeh111.github.io/Closure/echo.html) lets you predict a delay before revealing the sweeps, compare the Austin ionosonde, test receiver gain and choose a calibration that survives missing frequencies. It uses 159 HamSCI eclipse recordings with 1,580 measured sweep spectra. The offline copy contains the answers and can record your practice results locally.
+
+- [Register 011](docs/echo-results.md) scored 64 of 110 held radio files against a minimum of 74. The early phase error averaged 150.26 microseconds, against 112.99 for per-group medians fitted to the answers. The fixed Austin height had smaller mean error than the dynamic estimate. Both treatments of the [overlength recording](experiments/DURATION.md) left all verdicts unchanged.
+- [Check the receiver](docs/voltage.md) with `closure echo-predict`, `echo-score`, `echo-gain`, `echo-envelope` and `echo-voltage`. The voltage model excludes 982 of 1,019 strong pairs under the stated assumptions. A controlled phase-only filter also causes exclusions with just two inputs.
+- [Choose calibration frequencies](docs/calibration.md) with `closure echo-calibrate`. For nine specified digital responses the smallest sets matching all 19 frequencies contain four, six or eight bins for zero, one or two losses. A [finite proof checker](experiments/phase_certificate.py) and [stereo exercise](docs/calibration-bench.md) are included. The exercise uses simulated filter responses on a real archived waveform.
+- The [eight-page study](output/pdf/closure-echo-study.pdf) accompanies the source, installable wheel, five standalone pages, four studies and 19 tables. The full replay uses 378 pinned inputs. A real dual-polarization field test and the independent prospective replication remain open.
+
 ## 0.3.0
 
 [The 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) lets a class compare 15 radios with the GOES-17 satellite. Follow the same UTC cursor through a frequency change, a loss of signal and the solar X-ray rise. All 64 possible transmitter assignments can be tested on the globe.
