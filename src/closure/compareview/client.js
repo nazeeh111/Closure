@@ -130,7 +130,7 @@
         pending.reject(new Error("Superseded"));
         pending = null;
       }
-      if (doc0.rows.length < 180 && doc0.drift === "0") {
+      if (!doc0.pairs && doc0.rows.length < 180 && doc0.drift === "0") {
         try {
           resolve(engine.solve(doc0));
         } catch (e) {
@@ -257,7 +257,7 @@
     $("title").textContent = doc.title;
     const hidden = report.eligible - report.seen,
       total = report.rows;
-    const label = rank() ? "Order agreement" : "Mean absolute error";
+    const label = doc.pairs ? "Selected pairs" : rank() ? "Order agreement" : "Mean absolute error";
     $("subtitle").textContent =
       label +
       (doc.unit && !rank() ? " in " + doc.unit : "") +
@@ -295,7 +295,7 @@
         : `<b>${m > 0 ? a : b}</b> leads by <b>${format(Math.abs(m) * (rank() ? 100 : 1), rank() ? 2 : 3)}${unit()}</b> on ${count(scored)} ${rank() ? "pairs" : "readings"}.`;
     }
     const goal = rank()
-      ? `${count(q.scored)} of ${count(q.scheduled)} within-group pairs scored.`
+      ? `${count(q.scored)} of ${count(q.scheduled)} ${doc.pairs ? "specified" : "within-group"} pairs scored.`
       : `${count(q.seen)} of ${count(q.eligible)} paired forecasts have a reading.`;
     const lead = `<section class="panel result">
    <div class="heading"><h2>Full schedule</h2><span class="small">${rank() ? "Higher score wins" : "Lower error wins"}</span></div>
@@ -303,7 +303,7 @@
    <div id="scale" class="scale" role="img" aria-label="Full schedule advantage from ${diff(q.limits[0])} to ${diff(q.limits[1])}"></div>
    <div class="details bordered"><div class="heading"><h3>Measured subset</h3>${action("How to read this", "guide", "plain small")}</div>
    ${[a, b].map((label, i) => `<div class="line"><span>${label}</span><b>${score(q.scores[i])}</b></div>`).join("")}</div>
-   <p class="caption">${goal}</p>
+   <p class="caption">${goal} ${cases[active].matching ? action("Pairing rules", "rules", "plain small") : doc.pairs ? action("Inspect pairs", "pairs", "plain small") : ""}</p>
  </section>`;
     const currentGroup = q.groups.find((x) => x.group === scope);
     const label = rank()
@@ -372,7 +372,9 @@
         c.minimum === 1
           ? "A single measured value could erase the lead."
           : `Any ${count(c.minimum - 1)} changes leave the lead intact. ` +
-            (exact ? "One more can erase it." : `A specific set of ${count(c.sufficient)} can erase it.`);
+            (exact
+              ? "One more can erase it."
+              : `A specific set of ${count(c.sufficient)} can erase it.`);
       return `<section class="panel">
         <div class="heading"><h2>How fragile is the result?</h2>${muted(exact ? "Exact minimum" : "Proven range")}</div>
         <div class="important">${countLabel} ${c.sufficient === 1 ? "reading" : "readings"}</div>
@@ -475,7 +477,7 @@
       return explain;
     }
     if (rank())
-      return "The chart ranks the readings in this group. The full result pools pairs across groups. A higher rank means a larger value.";
+      return "The chart ranks the readings in this group. The full result pools eligible pairs across groups. A higher rank means a larger value.";
     const settings = doc.offset !== "0" || doc.drift !== "0" || doc.noise !== "0";
     return (
       (n
@@ -551,7 +553,8 @@
       .map((r, i) => (r[0] === scope && r[2] !== null && r[3] !== null ? i : null))
       .filter((i) => i !== null);
     if (!indices.length) {
-      node.innerHTML = '<div class="clip">No paired estimates. Check the missing forecast columns.</div>';
+      node.innerHTML =
+        '<div class="clip">No paired estimates. Check the missing forecast columns.</div>';
       $("chartExplain").textContent = "";
       return;
     }
@@ -571,7 +574,9 @@
       ? [2, 3, 4].map((k) => engine.rankColumn(indices.map((i) => doc.rows[i][k])))
       : vals;
     if (rank() && choice) y = y.map((v, j) => (v === null ? null : examples[j]));
-    const z = examples.map((v, i) => (choice && (y[i] == null || Math.abs(y[i] - v) > 1e-12) ? v : null));
+    const z = examples.map((v, i) =>
+      choice && (y[i] == null || Math.abs(y[i] - v) > 1e-12) ? v : null,
+    );
     const all = [...a, ...b, ...y, ...z].filter((x) => x !== null && Number.isFinite(x));
     let min = Infinity,
       max = -Infinity;
@@ -763,7 +768,8 @@
   function readRows() {
     const ids = [];
     doc.rows.forEach((r, i) => {
-      const status = r[2] === null || r[3] === null ? "excluded" : r[4] === null ? "missing" : "measured";
+      const status =
+        r[2] === null || r[3] === null ? "excluded" : r[4] === null ? "missing" : "measured";
       if (
         (where === "all" || where === status) &&
         (r[0] + " " + r[1]).toLowerCase().includes(filter.trim().toLowerCase())
@@ -842,7 +848,7 @@
       `<div id="clockFields" ${table.mode === "rank" ? "hidden" : ""}>
  <div class="fields three">${param("offset", "Start offset ±" + u)}${param("drift", "Net drift ±" + u)}${param("noise", "Each reading ±" + u)}</div>
  <p class="caption" style="margin-top:10px">Each group shares one starting correction and a linear change across its paired time span. Each reading may also vary independently. Set unknown effects to a defensible bound. Zero assumes no error of that kind.</p></div>
- <p id="rankFields" class="caption" ${table.mode !== "rank" ? "hidden" : ""}>Higher predictions mean a higher observed value. Each within-group pair has equal weight. A tie on either side earns half. Use comparable times or stations for each group.</p>`
+ <p id="rankFields" class="caption" ${table.mode !== "rank" ? "hidden" : ""}>Higher predictions mean a higher observed value. Each selected pair has equal weight. Without a pair file, all within-group pairs count. A tie on either side earns half. Use comparable times or stations for each group.</p>`
     );
   }
   function readMode() {
@@ -852,7 +858,109 @@
       out[name] = mode === "rank" ? "0" : engine.decimal($(name).value);
     return out;
   }
+  function inspectPairs() {
+    const rows = doc.pairs
+      .slice(0, 12)
+      .map(([i, j]) => [esc(doc.rows[i][0]), esc(doc.rows[i][1]), esc(doc.rows[j][1])]);
+    popup(
+      "Specified pairs",
+      `<p>${count(doc.pairs.length)} pairs count equally. Each reading has just one possible value across all of its pairs. The list stays fixed while you try values or challenge readings.</p>
+      <p class="caption">Showing ${rows.length} pairs. The saved JSON includes the full list by row number.</p>
+      ${tabular(["Group", "First ID", "Second ID"], ["", "", ""], rows)}
+      <div class="buttons">${action("Save evidence", "pairSave", "primary")}</div>`,
+    );
+  }
+  function matchingKey(mask, plan) {
+    return (
+      (["days", "east", "west"].filter((x, j) => mask & (1 << j)).join("+") || "all") +
+      (plan ? "-" + plan : "")
+    );
+  }
+  function matchingTitle(mask, plan) {
+    if (!mask) return cases[active].table.title;
+    const flags = [];
+    if (mask & 1) flags.push("spacing");
+    if (mask & 2) flags.push("east");
+    if (plan) flags.push("hypothetical west " + (plan === "low" ? "A" : "B"));
+    return "Oregon · " + flags.join(" + ");
+  }
+  function selectedRule() {
+    const plan = str("westGate");
+    return [Number(str("daysGate")) + Number(str("eastGate")) + (plan ? 4 : 0), plan];
+  }
+  function previewRule() {
+    const [mask, plan] = selectedRule();
+    const reference = cases[active].matching.summary[matchingKey(mask, plan)];
+    const limits = (v) => v.map(diff).join(" to ");
+    $("ruleInfo").innerHTML = `<h3>Original measurements</h3>
+    <p>${count(reference.scored)} of ${count(reference.pairs)} selected pairs measured. The other outcomes can take any value.</p>
+    <div class="line"><span>Each pair counts equally</span><b>${limits(reference.pooled)}</b></div>
+    <div class="line"><span>Each winter counts equally</span><b>${limits(reference.equal_winters)}</b></div>
+    <p class="caption">A lead above zero favors east activity. The main chart uses equal pairs and will recalculate your current trial. These two reference ranges use the archived readings before any edits.</p>`;
+  }
+  function rules() {
+    let activeMask = 0,
+      activePlan = "";
+    for (let mask = 0; mask < 8; mask++)
+      for (const plan of mask & 4 ? ["low", "high"] : [""])
+        if (doc.title === matchingTitle(mask, plan)) {
+          activeMask = mask;
+          activePlan = plan;
+        }
+    popup(
+      "Which dates count as a pair?",
+      `<p>Compare dates in the same calendar month, year and UTC slot. Keep both predictions and all recorded powers fixed.</p>
+     <div class="fields">
+     ${field(
+       "Date spacing",
+       select(
+         "daysGate",
+         [
+           [0, "Any two dates"],
+           [1, "2 to 28 days apart"],
+         ],
+         activeMask & 1,
+       ),
+     )}
+     ${field(
+       "Eastern coverage",
+       select(
+         "eastGate",
+         [
+           [0, "Any coverage"],
+           [2, "Within 10 points"],
+         ],
+         activeMask & 2,
+       ),
+     )}</div>
+     ${field(
+       "Western coverage",
+       select(
+         "westGate",
+         [
+           ["", "Any coverage"],
+           ["low", "Within 10 points · hypothetical A"],
+           ["high", "Within 10 points · hypothetical B"],
+         ],
+         activePlan,
+       ),
+     )}
+     <p class="caption">Coverage is the fraction of radar cells with an echo. A and B borrow coverage from two earlier sensitivity tests, only where the west radar has no accepted reading. No missing powers are supplied. Try both with the first two filters on.</p>
+     <div class="clip" id="ruleInfo" aria-live="polite"></div>
+     <div class="buttons">${doc.pairs ? action("Inspect current pairs", "pairs") : ""}${action("Apply pairing rules", "useRules", "primary")}</div>`,
+    );
+    previewRule();
+  }
+  function applyRules() {
+    const [mask, plan] = selectedRule();
+    const title = matchingTitle(mask, plan);
+    if (title === doc.title) return close();
+    const result = engine.radarPairs(doc, cases[active].matching.coverage, mask, plan);
+    return calculate({ ...result, title }, { remember: true });
+  }
   function tune() {
+    if (cases[active].matching) return rules();
+    if (doc.pairs) return inspectPairs();
     const zoom = report.groups.length === 1 ? report.groups[0] : null;
     const calibration = zoom && !rank() && (doc.offset !== "0" || doc.drift !== "0");
     const threshold = calibration ? zoom.scale : null;
@@ -930,7 +1038,7 @@
       `<p>The JSON contains the normalized input, assumptions, exact fractions, counterexamples and observation priorities. Keep it private if your data are sensitive.</p>
  <p class="clip">${receipt ? "This result is linked to an issued forecast. Retain both original files and the independently published digest for verification." : tasks.length ? "This export describes a local test scenario. Use Reset to return to the original." : "Reopen the JSON here or verify it with the Closure command line."}</p>
  <div class="buttons">${action("Table CSV", "csv")}${action("Save result JSON", "json", "primary")}</div>
- <p class="caption">CSV contains the active data, without hypothetical completions or analysis settings. Use JSON for exact replay. CSV prefixes formula-like labels with an apostrophe for safety.</p>`,
+ <p class="caption">CSV contains the active readings without a pair list, hypothetical completions or analysis settings. Use JSON for exact replay. CSV prefixes formula-like labels with an apostrophe for safety.</p>`,
     );
   }
   const fileInput = (id, accept) => `<input id="${id}" type="file" accept="${accept}">`;
@@ -991,6 +1099,10 @@
  <details><summary>Preview the first rows</summary><div class="prep">${preview}</div></details>
  <div class="fields">${role("a", "Forecast A")}${role("b", "Forecast B")}${role("y", freezing ? "Blank outcome, if present" : "Observed outcome", freezing)}${role("id", "Reading ID", !freezing)}${role("group", "Group", true)}${role("time", "Time for drift", true)}</div>
  <p class="caption">Use one group per independent comparison, such as the same UTC and month. Blank forecasts are excluded and counted. A blank reference remains in the test.</p>
+ <details><summary>Use a list of matched pairs</summary>
+ <p class="caption">Optional for order comparisons. Choose a reading ID above. Include one pair per row, with headers left,right. Add group if the same ID occurs in multiple groups. Give each ID both forecasts. A pair can have missing reference values.</p>
+ ${field("Pair list", fileInput("pairList", ".csv,.tsv,.txt"))}
+ ${field("Or paste pairs", '<textarea id="pairText" spellcheck="false" placeholder="left,right"></textarea>')}</details>
  <details ${["issue", "target", "last"].some((k) => auto[k]) ? "open" : ""}><summary>Check for future inputs</summary>
  <div class="fields three">${role("last", "Last input", true)}${role("issue", "Issued at", true)}${role("target", "Target starts", true)}</div>
  <p class="caption">Use all three ISO time columns or none. Last input must be available by issue. The reference window must start later.</p></details>
@@ -1019,13 +1131,20 @@
   }
   async function finishImport() {
     const columns = Object.fromEntries(engine.columns.map((k) => [k, str("col-" + k) || null]));
-    const t = engine.parse(source, {
+    let t = engine.parse(source, {
       columns,
       freezing: source.freezing,
       title: source.title,
       unit: str("measureUnit"),
       ...readMode(),
     });
+    const pairFile = $("pairList").files[0],
+      pairText = str("pairText");
+    if (pairFile || pairText) {
+      if (pairFile && pairText) fail("Choose one pair file or paste rows.");
+      if (!columns.id) fail("Choose a stable reading ID column for the pair list.");
+      t = engine.match(t, engine.read(pairText || (await readFile(pairFile))));
+    }
     if (!source.freezing) return runLocal(t, "Local table. No measurements have been uploaded.");
     const q = engine.issue(t, {
       key: str("expectedID"),
@@ -1107,6 +1226,14 @@
         return testSet(n);
       case "one":
         return oneBad();
+      case "rules":
+        return rules();
+      case "useRules":
+        return applyRules();
+      case "pairs":
+        return inspectPairs();
+      case "pairSave":
+        return save();
       case "tune":
         return tune();
       case "guide":
@@ -1211,6 +1338,7 @@
   });
   document.addEventListener("change", (e) => {
     const el = e.target;
+    if (["daysGate", "eastGate", "westGate"].includes(el.id)) return previewRule();
     if (el.id === "group") {
       scope = el.value;
       focusRow = doc.rows.findIndex((r) => r[0] === scope && r[2] !== null && r[3] !== null);

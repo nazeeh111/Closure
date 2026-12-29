@@ -38,6 +38,11 @@ def register(commands):
             )
             for k, help_text in HELP.items():
                 p.add_argument("--" + k, metavar="COLUMN", help=help_text)
+            p.add_argument(
+                "--pairs",
+                type=Path,
+                help="fixed rank comparisons, CSV of left,right IDs with optional group",
+            )
             p.add_argument("--unit", default="", help="unit of absolute error")
             p.add_argument("--title", help="label displayed on the local report")
             p.add_argument(
@@ -101,7 +106,7 @@ def run(args):
         raise ValueError("choose distinct, unused output paths")
     if args.cmd in ("compare", "freeze"):
         columns = {key: getattr(args, key) for key in HELP if getattr(args, key) is not None}
-        doc, _ = comparison_io.parse(
+        doc, mapping = comparison_io.parse(
             args.file.read_bytes(),
             columns=columns,
             title=args.title or args.file.stem,
@@ -112,6 +117,10 @@ def run(args):
             noise=args.noise,
             freezing=args.cmd == "freeze",
         )
+        if args.pairs:
+            if not mapping["id"]:
+                raise ValueError("supply a stable reading ID column when using --pairs")
+            doc = comparison_io.match(doc, args.pairs.read_bytes())
         if args.cmd == "freeze":
             raw = comparison_io.canonical(
                 comparison.issue(

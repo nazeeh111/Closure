@@ -1,0 +1,27 @@
+{
+  "best_across_designs": {
+    "any": {
+      "considered": 908,
+      "gain": "19/32190",
+      "states": [
+        "1"
+      ],
+      "utc": [
+        "2013-11-11T16:00:00Z"
+      ]
+    },
+    "outside_terminator": {
+      "considered": 258,
+      "gain": "3/5365",
+      "states": [
+        "2"
+      ],
+      "utc": [
+        "2014-02-28T18:00:00Z"
+      ]
+    }
+  },
+  "calendars": 12,
+  "candidate_designs": 21792,
+  "weightings": 2
+}

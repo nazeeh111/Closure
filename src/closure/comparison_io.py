@@ -314,11 +314,60 @@ def parse(
     return doc, cfg
 
 
+def match(doc, raw):
+    """Bind a CSV of fixed, undirected pairs to the original schedule by key."""
+    validate(doc)
+    if doc["mode"] != "rank" or "pairs" in doc:
+        raise ValueError("supply one pair list in rank mode")
+    header, data = read(raw)
+    header = [k.lower() for k in header]
+    grouped = "group" in header
+    if set(header) != ({"left", "right", "group"} if grouped else {"left", "right"}):
+        raise ValueError("provide left,right or group,left,right as the pair file header")
+    index = {(g if grouped else None, name): i for i, (g, name, *_) in enumerate(doc["rows"])}
+    if len(index) != len(doc["rows"]):
+        raise ValueError("include group in the pair file when IDs repeat across groups")
+    pairs = []
+    for k, values in enumerate(data, 2):
+        r = dict(zip(header, values, strict=True))
+        try:
+            i, j = (index[r.get("group"), r[side]] for side in ("left", "right"))
+        except KeyError as exc:
+            raise ValueError(f"unrecognized reading ID or group in pair record {k}") from exc
+        pairs.append([min(i, j), max(i, j)])
+    result = {**doc, "schema": "closure-matched-table/1", "pairs": sorted(pairs)}
+    validate(result)
+    return result
+
+
+def _validate_pairs(doc):
+    rows, pairs = doc["rows"], doc["pairs"]
+    if doc["mode"] != "rank" or not isinstance(pairs, list) or not 1 <= len(pairs) <= MAX_ROWS:
+        raise ValueError("pair lists require rank mode and 1 to 100,000 specified pairs")
+    previous = None
+    for pair in pairs:
+        if (
+            not isinstance(pair, list)
+            or len(pair) != 2
+            or any(type(i) is not int for i in pair)
+            or not 0 <= pair[0] < pair[1] < len(rows)
+            or (previous is not None and previous >= pair)
+        ):
+            raise ValueError("expected unique, sorted pairs of different reading IDs")
+        left, right = (rows[i] for i in pair)
+        if left[0] != right[0]:
+            raise ValueError("a specified pair crosses groups")
+        if None in left[2:4] or None in right[2:4]:
+            raise ValueError("a specified pair includes a forecast abstention")
+        previous = pair
+
+
 def validate(doc):
-    if (
-        set(doc) != {"schema", "title", "unit", "names", "mode", "offset", "drift", "noise", "rows"}
-        or doc.get("schema") != "closure-table/1"
-    ):
+    expected = {"schema", "title", "unit", "names", "mode", "offset", "drift", "noise", "rows"}
+    matched = doc.get("schema") == "closure-matched-table/1"
+    if matched:
+        expected.add("pairs")
+    if set(doc) != expected or (not matched and doc.get("schema") != "closure-table/1"):
         raise ValueError("unknown input table schema")
     if (
         doc["mode"] not in ("error", "rank")
@@ -378,6 +427,8 @@ def validate(doc):
             raise ValueError(f"record {i}: {exc}") from exc
     if len(types) != 1 or timed not in (0, len(keys)):
         raise ValueError("inconsistent time or chronology columns")
+    if matched:
+        _validate_pairs(doc)
     kind = types.pop()
     if kind == "absent" and doc["drift"] != "0":
         raise ValueError("net drift requires an explicit time column")

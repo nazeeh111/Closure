@@ -25,6 +25,10 @@ The table above is illustrative. [Use an actual storm file](../examples/compare/
 
 A group can be one receiver clock or a stratum of comparable trials. The same missing value participates in all its pairs. If two rows refer to the same physical unknown, first combine them or use a model that explicitly imposes that equality. A gap with no physically defined outcome is a hypothetical completion only.
 
+## What if only specific observations are comparable?
+
+With **Oregon · Radar** choose **Pairing rules** to see all [twelve calendars with two weighting choices](pair-rules.md). The chart recomputes pooled pair scores. To supply your own calendar, open or paste a measurement table and choose **Use a list of matched pairs** on the column screen. Pick a second CSV or paste pairs of stable IDs, one per line, with the header `left,right` or `group,left,right`. The [four-reading example](matched-orders.md) takes about a minute. The selected pair list stays fixed when you try recoveries or freeze predictions. Reopen the result JSON to preserve the list.
+
 ## How much could one error matter?
 
 Where a winner survives the gaps, **Inspect challenge** names a set of measured references whose replacement could erase the lead. **Apply challenge** opens them as additional unknowns and shows the rival’s most favorable case. Undo restores every original reading. The [minimum-count proof](measurement-budget.md) distinguishes a proved minimum from a range of possible costs.

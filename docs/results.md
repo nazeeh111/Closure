@@ -8,6 +8,12 @@ In an [exploratory comparison of Oregon radar predictors](measurement-budget.md)
 
 The May 10 receiver correction withstands any six changed reference lags after accounting for the missing ones, while seven suffice to reverse the order. The May 11 incomplete schedule permits either answer. Even in the most favorable case, the correction requires five precise recoveries for a guaranteed win. The fixed delay would need 18. The error score is the mean absolute error. These are sensitivity bounds within the archive, with no estimate of actual receiver failures. [Run the comparison lab](https://nazeeh111.github.io/Closure/compare.html).
 
+## Which missing radar observation would be worth finding?
+
+Across [twelve Oregon calendars and two ways of weighting them](pair-rules.md), the best single recovery for narrowing the range of possible score differences is 11 November 2013 at 16:00 UTC. The day–night filter rejected it. The best choice outside that category is 28 February 2014 at 18:00 UTC. It retains exactly 18/19 of the guarantee. Either improvement is less than 0.06 percentage points. Both require a usable power measurement at fixed coverage. No missing reading has been recovered.
+
+Keeping the rule independent of western coverage gives positive lower limits in all eight such analyses. Requiring similar western coverage can admit a reversal, even with all accepted readings fixed. The coverage assignments used for missing observations are hypothetical. These are [exact order bounds](matched-orders.md) for a fixed list of comparisons, after the original experiment.
+
 ## What did the independent sounders measure?
 
 For the [Scranton experiment](ion-results.md), we fixed a predictor on nine days and issued 583 forecasts per station in 880 time slots over twenty later days. We verified the [published decisions](https://github.com/nazeeh111/Closure/tree/predictions-012) before acquiring the reference files. At 3.5 MHz, order agreement with the minimum virtual height at Millstone Hill was 56.85%, below the required 58%. Alpena reached 60.33% but failed in the last ten days. Neither timed the maximum over three future blocks better than its strongest comparator.

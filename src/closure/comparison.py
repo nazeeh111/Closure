@@ -6,7 +6,7 @@ from collections import defaultdict
 from decimal import Decimal
 from fractions import Fraction as F
 
-from . import affine_error, measurement_budget, order_analysis
+from . import affine_error, matched_orders, measurement_budget, order_analysis
 from . import comparison_io as io
 
 
@@ -57,6 +57,12 @@ def solve(doc):
         else:
             groups[row[0]].append(i)
 
+    paired = defaultdict(list)
+    if "pairs" in doc:
+        positions = {i: j for idx in groups.values() for j, i in enumerate(idx)}
+        for i, j in doc["pairs"]:
+            paired[rows[i][0]].append((positions[i], positions[j]))
+
     def when(i):
         token = rows[i][5]
         if time_kind == "absent":
@@ -77,7 +83,11 @@ def solve(doc):
         a, b, y = ([io.integer(rows[i][k], unit) for i in idx] for k in (2, 3, 4))
         summary = {"group": group, "n": len(idx)}
         if rank:
-            q = order_analysis.analyze(a, b, y)
+            q = (
+                matched_orders.challenges(a, b, y, paired[group])
+                if "pairs" in doc
+                else order_analysis.analyze(a, b, y)
+            )
             known, den = q["pairs"], q["all_pairs"]
             values = q["orders"]
         else:
@@ -262,7 +272,8 @@ def readable(doc, q):
     ]
     if q["scheduled"]:
         if rank:
-            lines.append(f"Scored {q['scored']} of {q['scheduled']} within-group pairs.")
+            kind = "specified" if "pairs" in doc else "within-group"
+            lines.append(f"Scored {q['scored']} of {q['scheduled']} {kind} pairs.")
         if q["observed"] is not None:
             lines.append(f"{a} advantage on measured data {show(q['observed'])}{suffix}.")
         limits = q["limits"]

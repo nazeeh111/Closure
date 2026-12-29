@@ -10,7 +10,7 @@ from __future__ import annotations
 from fractions import Fraction as F
 from itertools import combinations
 
-from . import order_analysis
+from . import matched_orders, order_analysis
 
 
 def _ordered(items):
@@ -48,7 +48,11 @@ def _rank_loss(group, chosen, side):
     if chosen.isdisjoint(idx):
         return 0
     released = [None if j in chosen else v for j, v in zip(idx, y, strict=True)]
-    changed = order_analysis.analyze(a, b, released)["limits"][side]
+    changed = (
+        matched_orders.analyze(a, b, released, q["matched"], design=False)
+        if "matched" in q
+        else order_analysis.analyze(a, b, released)
+    )["limits"][side]
     return (1 - 2 * side) * (q["limits"][side] - changed)
 
 

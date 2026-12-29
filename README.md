@@ -4,7 +4,7 @@
 
 Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[**Try the echo lab**](https://nazeeh111.github.io/Closure/echo.html) · [**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.4.0](https://github.com/nazeeh111/Closure/releases/tag/v0.4.0)
+[**Compare forecasts**](https://nazeeh111.github.io/Closure/compare.html) · [**Try the echo lab**](https://nazeeh111.github.io/Closure/echo.html) · [**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.4.0](https://github.com/nazeeh111/Closure/releases/tag/v0.4.0)
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
@@ -15,6 +15,8 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 * **May 11** gives the clock correction a 7.546 second advantage on 12 measured half-hours. Press **Favor B** to see how the gaps can erase it. Even four ideal recoveries cannot settle the case for the correction. Five can.
 * **May 10** keeps the same winner across all seven gaps. Six incorrect measured references still cannot erase the advantage. Seven can.
 * [**Oregon radar**](https://nazeeh111.github.io/Closure/compare.html#oregon) has 48,399 possible comparisons. With the pair list fixed, the spectral predictor wins despite all 908 missing responses and any 13 wrong labels. Changing which pairs count can [reverse the result](docs/gaps.md). Press **Inspect challenge** to see a set of 14 that reverses it. Those changes are hypothetical.
+
+**Which dates count?** Choose **Pairing rules** in Oregon. With date spacing and eastern coverage matched, the spectrum leads by at least 3.37 points. Match western coverage as well, using hypothetical plan A for the gaps, and intensity can win. Try B and change the weighting. [Check all 24 versions](docs/pair-rules.md) or [give Closure your own list of comparable pairs](docs/matched-orders.md).
 
 [Use your own files](docs/compare.md) · [Check the minimum counts](docs/measurement-budget.md) · [Test calibration error](docs/clock-error.md) · [Run the independent checker](experiments/comparison_check.py)
 

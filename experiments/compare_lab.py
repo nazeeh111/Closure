@@ -5,11 +5,12 @@ from __future__ import annotations
 import argparse
 import csv
 import io
+import json
 from pathlib import Path
 
 from closure import comparison, comparison_io
 
-from . import data, tables
+from . import data, matched_study, pair_rules, tables
 
 FOLDER = data.ROOT / "examples" / "compare"
 
@@ -75,7 +76,7 @@ def cases():
         "oregon",
         "Oregon · Radar",
         "Christmas Valley · Ten winters",
-        "SuperDARN, Frissell, CC BY 4.0. Compare East spectral activity and echo intensity against West spectral activity. Pool pairs within calendar month and UTC. This sensitivity check uses all forecast pairs in each block, without the original coverage matching or equal winter weighting.",
+        "SuperDARN, Frissell, CC BY 4.0. Compare East spectral activity and echo intensity against West spectral activity. Pool pairs within calendar month and UTC. Pairing rules can restrict dates and coverage. West A and B supply hypothetical coverage only. All results here pool pairs unless explicitly labeled.",
         ["East activity", "East intensity", "West activity"],
         "",
         "rank",
@@ -92,6 +93,21 @@ def example(key, raw, title, labels, unit, mode):
     return table, result
 
 
+def matching(table):
+    """Integer coverage ticks. Only A and B's coverage columns are hypothetical."""
+    info = {}
+    for block, rows in pair_rules.blocks().items():
+        for r in rows:
+            key = matched_study.day(block, r) + "T" + block[2]
+            frac = [r[1], r[4][1][0], r[4][2][0]]
+            info[key] = [r[0], *(int(v * 100_000_000) for v in frac)]
+    values = [info.get(r[5]) for r in table["rows"]]
+    if sum(row is not None for row in values) != len(info):
+        raise ValueError("coverage rows do not match")
+    reference = json.loads((data.EVIDENCE / "matched-study.json").read_bytes())
+    return {"coverage": values, "summary": reference["results"]}
+
+
 def build():
     for key, label, title, source_text, labels, unit, mode, rows in cases():
         buf = io.StringIO(newline="")
@@ -101,6 +117,8 @@ def build():
         raw = buf.getvalue().encode()
         table, stats = example(key, raw, title, labels, unit, mode)
         case = {"key": key, "table": table, "label": label, "source": source_text}
+        if key == "oregon":
+            case["matching"] = matching(table)
         yield case, stats, raw
 
 

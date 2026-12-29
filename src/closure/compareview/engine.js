@@ -81,7 +81,17 @@ const ClosureEngine = (() => {
     group: ["group", "block", "stratum", "cohort"],
     a: ["a", "model_a", "predictor_a", "prediction", "predicted", "forecast", "estimate", "model_1"],
     b: ["b", "model_b", "predictor_b", "baseline", "rival", "reference_model", "competitor", "model_2"],
-    y: ["y", "value", "truth", "observed", "actual", "observation", "measured", "measurement", "outcome"],
+    y: [
+      "y",
+      "value",
+      "truth",
+      "observed",
+      "actual",
+      "observation",
+      "measured",
+      "measurement",
+      "outcome",
+    ],
     time: ["time", "utc", "timestamp", "elapsed", "epoch", "time_utc", "date_time", "elapsed_s"],
     last: ["last_input", "last_input_utc", "source_end", "available_at"],
     issue: ["issue_utc", "issue", "issued_at", "issued_utc", "forecast_time"],
@@ -99,7 +109,8 @@ const ClosureEngine = (() => {
     const [left, right = ""] = mant.split("."),
       digits = left + right,
       point = left.length + Number(e);
-    const integer = point < 0 ? "0" : digits.slice(0, point).padEnd(point, "0").replace(/^0+/, "") || "0";
+    const integer =
+      point < 0 ? "0" : digits.slice(0, point).padEnd(point, "0").replace(/^0+/, "") || "0";
     const fraction = (point < 0 ? "0".repeat(-point) + digits : digits.slice(point)).replace(/0+$/, "");
     if (integer.length > 30 || fraction.length > 30)
       fail("Keep at most 30 digits on either side of the decimal point.");
@@ -326,7 +337,8 @@ const ClosureEngine = (() => {
       at(i, () => {
         const values = idx.map((j) => (j < 0 ? null : r[j]));
         for (const j of [2, 3, 4]) values[j] = decimal(values[j]);
-        if (info.freezing && values[4] !== null) fail("The reference column must be empty before issue.");
+        if (info.freezing && values[4] !== null)
+          fail("The reference column must be empty before issue.");
         if (!cfg.group) values[0] = "All";
         if (!cfg.id) values[1] = String(i + 1);
         return values;
@@ -346,10 +358,333 @@ const ClosureEngine = (() => {
     validate(doc);
     return doc;
   }
-  function validate(doc) {
+  // Fixed pair lists. Gaps in the measured order are discrete locations.
+  // Edges between unknowns all point forward in the preferred order. See
+  // docs/matched-orders.md for the exact conflict search and recovery proof.
+  function radarPairs(doc, coverage, mask, plan) {
+    const blocks = new Map(),
+      pairs = [];
     if (
-      doc.schema !== "closure-table/1" ||
-      Object.keys(doc).sort().join() !== "drift,mode,names,noise,offset,rows,schema,title,unit"
+      !Number.isInteger(mask) ||
+      mask < 0 ||
+      mask > 7 ||
+      !["low", "high", ""].includes(plan) ||
+      Boolean(mask & 4) !== Boolean(plan)
+    )
+      fail("Invalid coverage rule.");
+    const table = { ...doc, schema: "closure-table/1" };
+    delete table.pairs;
+    validate(table);
+    if (!mask) return table;
+    if (coverage.length !== table.rows.length) fail("Missing coverage calendar.");
+    for (let i = 0; i < table.rows.length; i++) {
+      const [group, , a, b] = table.rows[i];
+      if (a === null || b === null) continue;
+      const row = coverage[i];
+      if (!row || row.length !== 4 || !row.every(Number.isInteger))
+        fail("Incomplete coverage information.");
+      if (!blocks.has(group)) blocks.set(group, []);
+      const previous = blocks.get(group);
+      for (const j of previous) {
+        const r = coverage[j],
+          d = Math.abs(r[0] - row[0]),
+          k = plan === "low" ? 2 : 3;
+        if (mask & 1 && (d < 2 || d > 28)) continue;
+        if (mask & 2 && Math.abs(r[1] - row[1]) > 10000000) continue;
+        if (mask & 4 && Math.abs(r[k] - row[k]) > 10000000) continue;
+        pairs.push([j, i]);
+      }
+      previous.push(i);
+    }
+    const result = { ...table, schema: "closure-matched-table/1", pairs: pairs.sort(pairCmp) };
+    validate(result);
+    return result;
+  }
+  function checkPairs(doc) {
+    if (
+      doc.mode !== "rank" ||
+      !Array.isArray(doc.pairs) ||
+      !doc.pairs.length ||
+      doc.pairs.length > 100000
+    )
+      fail("Supply 1 to 100,000 specified pairs in order mode.");
+    let last = -1;
+    for (const p of doc.pairs) {
+      if (!Array.isArray(p) || p.length !== 2 || !p.every(Number.isInteger))
+        fail("Invalid pair of row indices.");
+      const [i, j] = p,
+        k = i * doc.rows.length + j;
+      if (i < 0 || i >= j || j >= doc.rows.length || k <= last)
+        fail("Choose distinct IDs. Include each pair once and sort by row index.");
+      last = k;
+      const l = doc.rows[i],
+        r = doc.rows[j];
+      if (l[0] !== r[0]) fail("A specified pair crosses groups.");
+      if ([l[2], l[3], r[2], r[3]].includes(null)) fail("A specified pair includes a missing forecast.");
+    }
+  }
+  const pairCmp = ([i, j], [k, l]) => i - k || j - l;
+  function match(doc, input) {
+    validate(doc);
+    if (doc.mode !== "rank" || doc.pairs) fail("Choose order within groups and one pair list.");
+    const fields = input.fields.map((s) => s.toLowerCase()),
+      grouped = fields.includes("group");
+    if (
+      ![...fields]
+        .sort()
+        .join(",")
+        .match(/^(group,)?left,right$/)
+    )
+      fail("The pair list needs left,right or group,left,right in its header.");
+    const map = new Map(doc.rows.map(([g, id], i) => [JSON.stringify([grouped ? g : null, id]), i]));
+    if (map.size !== doc.rows.length) fail("Include group in the pair list for repeated IDs.");
+    const pairs = input.data.map((r, index) => {
+      const key = (k) =>
+        map.get(JSON.stringify([grouped ? r[fields.indexOf("group")] : null, r[fields.indexOf(k)]]));
+      const i = key("left"),
+        j = key("right");
+      if (i === undefined || j === undefined)
+        fail("Unrecognized group or ID in pair record " + (index + 2) + ".");
+      return i < j ? [i, j] : [j, i];
+    });
+    const result = { ...doc, schema: "closure-matched-table/1", pairs: pairs.sort(pairCmp) };
+    validate(result);
+    return result;
+  }
+  // A priority queue ordered by total cost, then insertion order, for a
+  // deterministic choice among equally good feasible examples.
+  function minimum(losses, incoming) {
+    const initial = losses.map(minArr);
+    const queue = [
+      { total: initial.reduce((s, x) => s + x, 0), allowance: initial, waived: new Set(), serial: 1 },
+    ];
+    const seen = new Set();
+    const earlier = (a, b) => a.total < b.total || (a.total === b.total && a.serial < b.serial);
+    function push(total, allowance, waived) {
+      const key = allowance.join(",") + "/" + [...waived].sort((a, b) => a - b).join(",");
+      if (seen.has(key)) return;
+      if (seen.size >= 99999)
+        fail("Pairing search exceeded 100,000 states. No approximate result was used.");
+      seen.add(key);
+      const state = { total, allowance, waived, serial: seen.size + 1 };
+      let i = queue.length;
+      while (i > 0) {
+        const j = Math.floor((i - 1) / 2);
+        if (!earlier(state, queue[j])) break;
+        queue[i] = queue[j];
+        i = j;
+      }
+      queue[i] = state;
+    }
+    while (queue.length) {
+      const { total, allowance, waived } = queue[0];
+      const tail = queue.pop();
+      if (queue.length) {
+        let i = 0;
+        while (2 * i + 1 < queue.length) {
+          let j = 2 * i + 1;
+          if (j + 1 < queue.length && earlier(queue[j + 1], queue[j])) j++;
+          if (!earlier(queue[j], tail)) break;
+          queue[i] = queue[j];
+          i = j;
+        }
+        queue[i] = tail;
+      }
+      const placed = [],
+        chain = [];
+      for (let v = 0; v < losses.length; v++) {
+        let floor = 0,
+          parent = null;
+        for (const edge of incoming[v]) {
+          const [u, id] = edge;
+          if (placed[u] > floor && !waived.has(id)) {
+            floor = placed[u];
+            parent = edge;
+          }
+        }
+        let cut = floor;
+        const row = losses[v];
+        while (cut < row.length && row[cut] > allowance[v]) cut++;
+        chain.push([floor, cut, parent]);
+        if (cut === row.length) break;
+        placed.push(cut);
+      }
+      if (placed.length === losses.length) return [total, placed];
+      let v = placed.length;
+      for (;;) {
+        const [start, stop, parent] = chain[v];
+        if (start < stop) {
+          const pay = minArr(losses[v].slice(start, stop)),
+            other = allowance.slice();
+          other[v] = pay;
+          push(total + pay - allowance[v], other, waived);
+        }
+        if (!parent) break;
+        const [u, id, cost] = parent;
+        push(total + cost, allowance, new Set(waived).add(id));
+        v = u;
+      }
+    }
+    fail("No compatible gap assignment.");
+  }
+  function condition(losses, incoming, fixed, gap) {
+    const adjusted = losses.slice(),
+      edges = incoming.slice();
+    adjusted[fixed] = [losses[fixed][gap]];
+    edges[fixed] = [];
+    for (const [i, , cost] of incoming[fixed])
+      adjusted[i] = losses[i].map((v, k) => v + (k > gap ? cost : 0));
+    for (let i = fixed + 1; i < losses.length; i++) {
+      const edge = incoming[i].find((e) => e[0] === fixed);
+      if (edge) {
+        adjusted[i] = losses[i].map((v, k) => v + (k < gap ? edge[2] : 0));
+        edges[i] = incoming[i].filter((e) => e[0] !== fixed);
+      }
+    }
+    return minimum(adjusted, edges)[0];
+  }
+  function matched(a, b, label, pairs, full = true) {
+    const y = dense(label),
+      n = y.length;
+    const neighbors = Array.from({ length: n }, () => new Map());
+    const incident = Array.from({ length: n }, () => [0, 0]);
+    const unknown = y.flatMap((v, i) => (v === null ? [i] : []));
+    let sa = 0,
+      sb = 0,
+      measured = 0;
+    for (const [i, j] of pairs) {
+      const av = cmp(a[i], a[j]),
+        bv = cmp(b[i], b[j]),
+        w = av - bv;
+      if (y[i] !== null && y[j] !== null) {
+        const d = cmp(y[i], y[j]);
+        measured++;
+        sa += 1 + av * d;
+        sb += 1 + bv * d;
+        for (const v of [i, j]) {
+          incident[v][0] += Math.abs(w) + w * d;
+          incident[v][1] += Math.abs(w) - w * d;
+        }
+      } else if (w) {
+        for (const v of [i, j])
+          if (y[v] !== null) {
+            incident[v][0] += 2 * Math.abs(w);
+            incident[v][1] += 2 * Math.abs(w);
+          }
+        neighbors[i].set(j, w);
+        neighbors[j].set(i, -w);
+      }
+    }
+    const limits = [sa - sb, sa - sb],
+      recoveries = [],
+      remaining = new Set(unknown);
+    const orders = [0, 1].map(() => y.map((r) => (r === null ? 0 : (r + 1) * (n + 1) * (n + 1))));
+    for (const i of unknown) {
+      if (!remaining.delete(i)) continue;
+      const part = [i],
+        anchorSet = new Set();
+      for (const u of part)
+        for (const v of neighbors[u].keys()) {
+          if (remaining.delete(v)) part.push(v);
+          if (y[v] !== null) anchorSet.add(y[v]);
+        }
+      const anchors = [...anchorSet].sort(cmp);
+      const levels = new Map(anchors.map((v, k) => [v, k]));
+      const locations = [0, ...anchors.map((v) => v + 1)];
+      const residual = new Map(part.map((v) => [v, locations.map(() => 0)]));
+      let width = 0;
+      for (const side of [0, 1]) {
+        const direction = 2 * side - 1;
+        const order = part
+          .slice()
+          .sort((i, j) => direction * (cmp(a[i], a[j]) || cmp(b[j], b[i]) || i - j));
+        const where = new Map(order.map((v, k) => [v, k]));
+        let ideal = 0,
+          id = 0;
+        const losses = [],
+          incoming = [];
+        for (const v of order) {
+          const steps = anchors.map(() => 0),
+            prev = [];
+          for (const [u, weight] of neighbors[v]) {
+            const w = direction * weight;
+            if (y[u] !== null) steps[levels.get(y[u])] += w;
+            else if (w > 0) {
+              prev.push([where.get(u), id++, 2 * w]);
+              ideal += w;
+            }
+          }
+          incoming.push(prev.sort((a, b) => a[0] - b[0]));
+          const curve = [-steps.reduce((s, x) => s + x, 0)];
+          for (const d of steps) curve.push(curve[curve.length - 1] + 2 * d);
+          const best = maxArr(curve);
+          ideal += best;
+          losses.push(curve.map((v) => best - v));
+        }
+        const [paid, gaps] = minimum(losses, incoming),
+          opt = ideal - paid;
+        limits[side] += direction * opt;
+        width += opt;
+        if (full)
+          order.forEach((v, k) => {
+            orders[side][v] = (locations[gaps[k]] * (n + 1) + k + 1) * (n + 1) + v;
+            const row = residual.get(v);
+            locations.forEach((g, h) => {
+              row[h] += gaps[k] === h ? opt : ideal - condition(losses, incoming, k, h);
+            });
+          });
+      }
+      if (full)
+        for (const v of part) {
+          const reduction = width - maxArr(residual.get(v));
+          if (reduction < 0 || reduction > width) fail("Inconsistent conditional width.");
+          recoveries.push([v, rat(reduction)]);
+        }
+    }
+    const result = { limits: limits.map((v) => rat(v)) };
+    if (!full) return result;
+    const ranks = orders.map((values) => dense(values).map((v) => v + 1));
+    for (const side of [0, 1]) {
+      let score = 0;
+      for (const [i, j] of pairs)
+        score += (cmp(a[i], a[j]) - cmp(b[i], b[j])) * cmp(ranks[side][i], ranks[side][j]);
+      if (score !== limits[side]) fail("An example did not attain the reported limit.");
+    }
+    const replacements = [];
+    y.forEach((r, i) => {
+      if (r === null) return;
+      let bounds = result.limits;
+      if (incident[i][0] || incident[i][1]) {
+        const trial = y.slice();
+        trial[i] = null;
+        bounds = matched(a, b, trial, pairs, false).limits;
+      }
+      replacements.push([i, ...bounds]);
+    });
+    recoveries.sort((a, b) => signq(b[1], a[1]) || a[0] - b[0]);
+    return {
+      ...result,
+      observations: n - unknown.length,
+      score_a: big(sa),
+      score_b: big(sb),
+      pairs: measured,
+      all_pairs: pairs.length,
+      orders: ranks,
+      recoveries,
+      incident,
+      replacements,
+      matched: pairs,
+    };
+  }
+
+  function validate(doc) {
+    const listed = doc.schema === "closure-matched-table/1";
+    if (
+      (!listed && doc.schema !== "closure-table/1") ||
+      Object.keys(doc).sort().join() !==
+        (listed
+          ? "drift,mode,names,noise,offset,pairs,rows,schema,title,unit"
+          : "drift,mode,names,noise,offset,rows,schema,title,unit")
     )
       fail("Unrecognized table format.");
     if (!Array.isArray(doc.names) || doc.names.length !== 3 || !["error", "rank"].includes(doc.mode))
@@ -398,6 +733,7 @@ const ClosureEngine = (() => {
     );
     if (types.size !== 1 || (checked && checked !== ids.size))
       fail("Do not mix timestamps with numeric times or blanks.");
+    if (listed) checkPairs(doc);
     const kind = [...types][0];
     if (kind === "absent" && doc.drift !== "0") fail("Choose a time column before applying drift.");
     return { kind, timeUnit: scale(elapsed), checked };
@@ -932,7 +1268,8 @@ const ClosureEngine = (() => {
         for (const { idx, a, b, y, q } of blocks) {
           if (!idx.some((i) => chosen.has(i))) continue;
           const released = y.map((v, j) => (chosen.has(idx[j]) ? null : v));
-          const change = minus(q.limits[side], order(a, b, released).limits[side]);
+          const test = q.matched ? matched(a, b, released, q.matched, false) : order(a, b, released);
+          const change = minus(q.limits[side], test.limits[side]);
           loss = plus(loss, side ? neg(change) : change);
         }
         return signq(loss, margin) >= 0;
@@ -978,6 +1315,16 @@ const ClosureEngine = (() => {
       if (!groups.has(r[0])) groups.set(r[0], []);
       groups.get(r[0]).push(i);
     });
+    const pairsByGroup = new Map();
+    if (doc.pairs) {
+      const position = new Map();
+      for (const [g, indices] of groups) {
+        pairsByGroup.set(g, []);
+        indices.forEach((row, k) => position.set(row, k));
+      }
+      for (const [i, j] of doc.pairs)
+        pairsByGroup.get(rows[i][0]).push([position.get(i), position.get(j)]);
+    }
     const divisor = rank ? 2n : unit;
     const when = (i) =>
       kind === "elapsed" ? int(decimal(rows[i][5]), timeUnit) : kind === "utc" ? clock(rows[i][5]) : 0n;
@@ -1002,7 +1349,7 @@ const ClosureEngine = (() => {
       const summary = { group, n: idx.length };
       let q, known, den, values;
       if (rank) {
-        q = order(a, b, y);
+        q = doc.pairs ? matched(a, b, y, pairsByGroup.get(group)) : order(a, b, y);
         known = q.pairs;
         den = q.all_pairs;
         values = q.orders;
@@ -1030,7 +1377,8 @@ const ClosureEngine = (() => {
       scheduled += den;
       for (const side of [0, 1])
         idx.forEach(
-          (row, j) => (examples[side][row] = rank ? values[side][j] : show(ratio(values[side][j], unit))),
+          (row, j) =>
+            (examples[side][row] = rank ? values[side][j] : show(ratio(values[side][j], unit))),
         );
       for (const [j, gain] of q.recoveries)
         advice.push({ type: "recover", group, row: idx[j], position: null, gain });
@@ -1103,6 +1451,8 @@ const ClosureEngine = (() => {
     decimal,
     read,
     parse,
+    match,
+    radarPairs,
     validate,
     infer,
     candidates,

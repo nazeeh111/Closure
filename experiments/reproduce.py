@@ -45,9 +45,12 @@ from . import (
     launch_check,
     launch_sensitivity,
     launches,
+    matched_check,
+    matched_study,
     matching,
     optimal_calibration,
     oregon,
+    pair_rules,
     pcm_pair,
     phase_certificate,
     phase_design,
@@ -265,6 +268,9 @@ def replay(args):
         compare_lab.run(check=True, page=data.ROOT / "docs/compare.html")
         check("comparison-study", comparison_study.verify())
         check("comparison-check", comparison_check.verify())
+        check("pair-rules", pair_rules.study())
+        check("matched-study", matched_study.study())
+        check("matched-audit", matched_check.audit())
     if args.part in ("all", "voltage"):
         from . import echo_files
 

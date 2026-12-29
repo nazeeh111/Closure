@@ -1,0 +1,180 @@
+{
+  "results": {
+    "high": {
+      "all": {
+        "equal_winters": "836118807718141934464180821/3577294485570829842083438800",
+        "gain2": 22990,
+        "pairs": 48399,
+        "pooled": "11495/48399",
+        "winters_above_zero": 10
+      },
+      "days": {
+        "equal_winters": "100577792147049473587844152765/423618544765794934081869154812",
+        "gain2": 21522,
+        "pairs": 44762,
+        "pooled": "10761/44762",
+        "winters_above_zero": 10
+      },
+      "days+east": {
+        "equal_winters": "1300062192998635670816858004041/6600654205365613636843543835100",
+        "gain2": 11044,
+        "pairs": 27236,
+        "pooled": "251/1238",
+        "winters_above_zero": 10
+      },
+      "days+east+west": {
+        "equal_winters": "3329160501125813130410170363/14171549923169887426740923400",
+        "gain2": 8662,
+        "pairs": 18201,
+        "pooled": "4331/18201",
+        "winters_above_zero": 10
+      },
+      "days+west": {
+        "equal_winters": "32509118891767126652559/143754640730966617383500",
+        "gain2": 12136,
+        "pairs": 25872,
+        "pooled": "1517/6468",
+        "winters_above_zero": 10
+      },
+      "east": {
+        "equal_winters": "3657498478333134567105813641/18864311491614314768278320240",
+        "gain2": 11890,
+        "pairs": 29663,
+        "pooled": "5945/29663",
+        "winters_above_zero": 10
+      },
+      "east+west": {
+        "equal_winters": "13598587376799586085418577/59515524133709323916854800",
+        "gain2": 9274,
+        "pairs": 19918,
+        "pooled": "4637/19918",
+        "winters_above_zero": 10
+      },
+      "west": {
+        "equal_winters": "1823903123054695116684311/8273145773813504749347000",
+        "gain2": 12932,
+        "pairs": 28159,
+        "pooled": "6466/28159",
+        "winters_above_zero": 10
+      }
+    },
+    "low": {
+      "all": {
+        "equal_winters": "147170860280342447637998236651/2704434631091547360615079732800",
+        "gain2": 5656,
+        "pairs": 48399,
+        "pooled": "2828/48399",
+        "winters_above_zero": 9
+      },
+      "days": {
+        "equal_winters": "577366103386320643189690565939/10590463619144873352046728870300",
+        "gain2": 5192,
+        "pairs": 44762,
+        "pooled": "1298/22381",
+        "winters_above_zero": 9
+      },
+      "days+east": {
+        "equal_winters": "112550481235504834750685884477/4400436136910409091229029223400",
+        "gain2": 1972,
+        "pairs": 27236,
+        "pooled": "493/13618",
+        "winters_above_zero": 8
+      },
+      "days+east+west": {
+        "equal_winters": "-141376814597722822370261/6781994944706208636045000",
+        "gain2": -212,
+        "pairs": 19381,
+        "pooled": "-106/19381",
+        "winters_above_zero": 2
+      },
+      "days+west": {
+        "equal_winters": "-2495952923121241422942784841/103468905801610294252666144500",
+        "gain2": -834,
+        "pairs": 27720,
+        "pooled": "-139/9240",
+        "winters_above_zero": 3
+      },
+      "east": {
+        "equal_winters": "525994490675934250506880151/18864311491614314768278320240",
+        "gain2": 2296,
+        "pairs": 29663,
+        "pooled": "1148/29663",
+        "winters_above_zero": 8
+      },
+      "east+west": {
+        "equal_winters": "-657703346864339147587429/45203601636786611320882125",
+        "gain2": 12,
+        "pairs": 21183,
+        "pooled": "2/7061",
+        "winters_above_zero": 4
+      },
+      "west": {
+        "equal_winters": "-741399798139018466489036098057/35577675775874551112026398519900",
+        "gain2": -698,
+        "pairs": 30147,
+        "pooled": "-349/30147",
+        "winters_above_zero": 3
+      }
+    },
+    "observed": {
+      "all": {
+        "equal_winters": "231146044889974638264796309/1241111411215510684640590800",
+        "gain2": 13496,
+        "pairs": 35890,
+        "pooled": "3374/17945",
+        "winters_above_zero": 10
+      },
+      "days": {
+        "equal_winters": "18711973996794421978745250422837/99232516928332832317973778131900",
+        "gain2": 12570,
+        "pairs": 33156,
+        "pooled": "2095/11052",
+        "winters_above_zero": 10
+      },
+      "days+east": {
+        "equal_winters": "2913103079697754097871181/20321968363958415347583390",
+        "gain2": 6458,
+        "pairs": 21450,
+        "pooled": "3229/21450",
+        "winters_above_zero": 9
+      },
+      "days+east+west": {
+        "equal_winters": "368810506223255121481/2754337272751722728070",
+        "gain2": 4296,
+        "pairs": 15084,
+        "pooled": "179/1257",
+        "winters_above_zero": 10
+      },
+      "days+west": {
+        "equal_winters": "4574031790704352701333893/35223246550517027164885800",
+        "gain2": 5730,
+        "pairs": 20397,
+        "pooled": "955/6799",
+        "winters_above_zero": 10
+      },
+      "east": {
+        "equal_winters": "38983306070785189688321/273328990881844946630400",
+        "gain2": 7028,
+        "pairs": 23365,
+        "pooled": "3514/23365",
+        "winters_above_zero": 9
+      },
+      "east+west": {
+        "equal_winters": "16445738952647755202007222143/123283160811943282795273185150",
+        "gain2": 4718,
+        "pairs": 16549,
+        "pooled": "2359/16549",
+        "winters_above_zero": 10
+      },
+      "west": {
+        "equal_winters": "12459819242182610089479168031/96912142870883730805649595312",
+        "gain2": 6224,
+        "pairs": 22273,
+        "pooled": "3112/22273",
+        "winters_above_zero": 10
+      }
+    }
+  },
+  "schema": "closure-oregon-rules/1",
+  "status": "after reveal, same paired example under each rule"
+}
