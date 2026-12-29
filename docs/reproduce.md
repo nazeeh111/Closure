@@ -120,12 +120,13 @@ For a complete packet replay, follow [the field instructions](field.md). With th
 
 The [radar note](../output/pdf/closure-radar-study.pdf) draws its figures from the measurement tables and scores. See the [locally recorded public revisions](../evidence/radar-readbacks.json) used before the radar file downloads. The listed cache states and clock times are local observations. Git tags verify the published content. They cannot prove who had already seen a public archive.
 
-The [seven-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The published render used ReportLab 4.4.10.
+The [seven-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The [radar comparison](../output/pdf/closure-radar-study.pdf) and the [pulse study](../output/pdf/closure-pulse-study.pdf) each have their own seven-page paper and build command. The published renders used ReportLab 4.4.10.
 
 ```sh
 python -m pip install 'reportlab==4.4.10'
 python paper/report.py work/research-note.pdf
 python -m paper.transfer work/radar-study.pdf
+python -m paper.pulse work/pulse-study.pdf
 ```
 
 ## Field lab

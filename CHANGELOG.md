@@ -1,5 +1,14 @@
 # Release history
 
+## 0.3.0
+
+[The 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) lets a class compare 15 radios with the GOES-17 satellite. Follow the same UTC cursor through a frequency change, a loss of signal and the solar X-ray rise. All 64 possible transmitter assignments can be tested on the globe.
+
+- Check [register 010](docs/flash.md), the timestamp reversal, a second calculation on all 375 station windows and the [seven-page paper](output/pdf/closure-pulse-study.pdf). Four of six primary paths showed a prompt peak and a later fade. The X-ray timing error was 150 s against a 120 s tolerance. The combined test failed.
+- Run `closure pulse-plan` to test a timing model and place another station. Run `closure rings` to compare transmitter identities on a sphere, then `closure launch` to bound the latest possible source time.
+- Inspect the [eight-path calculation](docs/launch.md). With the stated 40–60% path limits, a circular wave must have started more than 50 minutes before the recorded minute centre. A common response still fits. The analysis was developed after reveal and does not identify an atmospheric source.
+- The replay now checks 216 upstream files. The download contains four offline pages, three papers, 14 tables, the software and checksums. Existing tags, failed predictions and control windows are retained.
+
 ## 0.2.0
 
 [Field Lab](docs/workshop.md) brings the archived receivers into a single offline page. Find a missing timestamp, fit a drift model, place a network, choose a short recording or compare two radars. Use the field notes to export your first timestamp choices. A standalone HTML copy needs no installation.

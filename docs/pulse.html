@@ -1976,7 +1976,7 @@ function paintBoard() {
   const verdict = evaluateFit(which, state.seconds, state.mode);
   text("pickedCase", describeIdentity(state.mask) + " · " + verdictText[verdict]);
   const count = tally(state.span, state.seconds, state.mode);
-  text("mapResult", count.fits + " of 64 fit · " + count.unresolved + " unresolved");
+  text("mapResult", count.fits + " of 64 compatible · " + count.unresolved + " unresolved");
   text(
     "condition",
     fitModes[state.mode] +
