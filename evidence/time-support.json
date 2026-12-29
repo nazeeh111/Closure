@@ -1,0 +1,199 @@
+{
+  "interval_minutes": 90,
+  "results": {
+    "AL945": {
+      "echo_fraction": {
+        "all": {
+          "changed": 3,
+          "nine": 963,
+          "nine_rate": 0.564478312,
+          "pairs": 853,
+          "seen": 128,
+          "six": 964,
+          "six_rate": 0.565064478,
+          "source": 133
+        },
+        "any_attempt": {
+          "changed": 8,
+          "nine": 2286,
+          "nine_rate": 0.542735043,
+          "pairs": 2106,
+          "seen": 284,
+          "six": 2286,
+          "six_rate": 0.542735043,
+          "source": 310
+        },
+        "issued": {
+          "changed": 8,
+          "nine": 2158,
+          "nine_rate": 0.537618336,
+          "pairs": 2007,
+          "seen": 277,
+          "six": 2158,
+          "six_rate": 0.537618336,
+          "source": 300
+        },
+        "past": {
+          "changed": 3,
+          "nine": 963,
+          "nine_rate": 0.557291667,
+          "pairs": 864,
+          "seen": 129,
+          "six": 964,
+          "six_rate": 0.55787037,
+          "source": 134
+        },
+        "same_hours": {
+          "changed": 4,
+          "nine": 1148,
+          "nine_rate": 0.552986513,
+          "pairs": 1038,
+          "seen": 141,
+          "six": 1148,
+          "six_rate": 0.552986513,
+          "source": 146
+        }
+      },
+      "height_km": {
+        "all": {
+          "changed": 4,
+          "nine": 745,
+          "nine_rate": 0.436694021,
+          "pairs": 853,
+          "seen": 128,
+          "six": 745,
+          "six_rate": 0.436694021,
+          "source": 133
+        },
+        "issued": {
+          "changed": 7,
+          "nine": 1766,
+          "nine_rate": 0.43996014,
+          "pairs": 2007,
+          "seen": 277,
+          "six": 1765,
+          "six_rate": 0.439711011,
+          "source": 300
+        },
+        "past": {
+          "changed": 4,
+          "nine": 747,
+          "nine_rate": 0.432291667,
+          "pairs": 864,
+          "seen": 129,
+          "six": 747,
+          "six_rate": 0.432291667,
+          "source": 134
+        },
+        "same_hours": {
+          "changed": 4,
+          "nine": 903,
+          "nine_rate": 0.434971098,
+          "pairs": 1038,
+          "seen": 141,
+          "six": 903,
+          "six_rate": 0.434971098,
+          "source": 146
+        }
+      }
+    },
+    "MHJ45": {
+      "echo_fraction": {
+        "all": {
+          "changed": 4,
+          "nine": 789,
+          "nine_rate": 0.463572268,
+          "pairs": 851,
+          "seen": 128,
+          "six": 791,
+          "six_rate": 0.464747356,
+          "source": 133
+        },
+        "any_attempt": {
+          "changed": 8,
+          "nine": 2175,
+          "nine_rate": 0.487886945,
+          "pairs": 2229,
+          "seen": 292,
+          "six": 2179,
+          "six_rate": 0.488784208,
+          "source": 310
+        },
+        "issued": {
+          "changed": 8,
+          "nine": 2057,
+          "nine_rate": 0.487209853,
+          "pairs": 2111,
+          "seen": 284,
+          "six": 2061,
+          "six_rate": 0.488157271,
+          "source": 300
+        },
+        "past": {
+          "changed": 4,
+          "nine": 797,
+          "nine_rate": 0.461761298,
+          "pairs": 863,
+          "seen": 129,
+          "six": 799,
+          "six_rate": 0.462920046,
+          "source": 134
+        },
+        "same_hours": {
+          "changed": 5,
+          "nine": 977,
+          "nine_rate": 0.471525097,
+          "pairs": 1036,
+          "seen": 141,
+          "six": 980,
+          "six_rate": 0.472972973,
+          "source": 146
+        }
+      },
+      "height_km": {
+        "all": {
+          "changed": 3,
+          "nine": 604,
+          "nine_rate": 0.354876616,
+          "pairs": 851,
+          "seen": 128,
+          "six": 603,
+          "six_rate": 0.354289072,
+          "source": 133
+        },
+        "issued": {
+          "changed": 6,
+          "nine": 1495,
+          "nine_rate": 0.354097584,
+          "pairs": 2111,
+          "seen": 284,
+          "six": 1495,
+          "six_rate": 0.354097584,
+          "source": 300
+        },
+        "past": {
+          "changed": 3,
+          "nine": 610,
+          "nine_rate": 0.353418308,
+          "pairs": 863,
+          "seen": 129,
+          "six": 609,
+          "six_rate": 0.352838934,
+          "source": 134
+        },
+        "same_hours": {
+          "changed": 3,
+          "nine": 757,
+          "nine_rate": 0.36534749,
+          "pairs": 1036,
+          "seen": 141,
+          "six": 756,
+          "six_rate": 0.364864865,
+          "source": 146
+        }
+      }
+    }
+  },
+  "schema": "closure-selection-gates/1",
+  "status": "after review, exploratory"
+}

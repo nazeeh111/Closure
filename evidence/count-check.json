@@ -1,0 +1,41 @@
+{
+  "achieved": {
+    "Alpena": [
+      -172,
+      1
+    ],
+    "Millstone": [
+      2,
+      -71
+    ],
+    "joint": [
+      7,
+      58
+    ]
+  },
+  "minimum_cap": {
+    "Alpena": 5,
+    "Millstone": 5,
+    "joint": 6
+  },
+  "pairs": 1219,
+  "rows": 235,
+  "schema": "closure-count-check/1",
+  "upper_by_count_assignments": {
+    "0": [
+      -352,
+      -288,
+      -640
+    ],
+    "4": [
+      -58,
+      -2,
+      -148
+    ],
+    "5": [
+      21,
+      72,
+      -13
+    ]
+  }
+}

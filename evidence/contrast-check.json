@@ -1,0 +1,49 @@
+{
+  "results": {
+    "AL945": {
+      "critical_frequency": {
+        "registered_rival": {
+          "bounds2": [
+            1610,
+            2054
+          ],
+          "orders_across_slots": 5364
+        },
+        "reversed_rival": {
+          "bounds2": [
+            2,
+            308
+          ],
+          "orders_across_slots": 5364
+        }
+      },
+      "shift_numerators": {
+        "echo_fraction": 60,
+        "height_km": 60
+      }
+    },
+    "MHJ45": {
+      "critical_frequency": {
+        "registered_rival": {
+          "bounds2": [
+            1081,
+            1439
+          ],
+          "orders_across_slots": 57537
+        },
+        "reversed_rival": {
+          "bounds2": [
+            -247,
+            1
+          ],
+          "orders_across_slots": 57537
+        }
+      },
+      "shift_numerators": {
+        "echo_fraction": 60,
+        "height_km": 60
+      }
+    }
+  },
+  "schema": "closure-comparison-check/1"
+}

@@ -59,9 +59,12 @@ shasum -a 256 -c evidence/ion-method.sha256
 shasum -a 256 -c evidence/ion-forecast.sha256
 python -m experiments.reproduce --part ion
 python -I -S experiments/ion_audit.py
+python -S -m experiments.contrast_check
+python -S -m experiments.count_check
+python -S -m experiments.time_support
 ```
 
-The two commit IDs printed together should agree. The [method](../evidence/ion-method-readback.json) and [prediction](../evidence/ion-forecast-readback.json) stages cover nine development dates and twenty held dates for each product. The replay checks a completed report and both public receipts, rebuilds the reference clock, reissues the Scranton decisions, verifies the CSV, then opens the later GIRO files. Add `--offline` to use only the checked local archive. The last command uses only Python's standard library and performs its own reduction and recount. It needs the 58 files already present. [Interpret the results](ion-results.md).
+The two commit IDs printed together should agree. The [method](../evidence/ion-method-readback.json) and [prediction](../evidence/ion-forecast-readback.json) stages cover nine development dates and twenty held dates for each product. The replay checks a completed report and both public receipts, rebuilds the reference clock, reissues the Scranton decisions, verifies the CSV, then opens the later GIRO files. Add `--offline` to use only the checked local archive. The last four commands use only Python’s standard library and the checked local files. They independently reduce the register, enumerate possible [high-band differences](joint-ranks.md), recount the [shift tests and time-selection controls](sounder-lags.md) and validate the [missed-detection thresholds](count-floor.md). [Interpret the results](ion-results.md).
 
 
 ## The eclipse sounder

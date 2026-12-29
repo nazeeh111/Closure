@@ -15,6 +15,9 @@ from . import (
     clip_survey,
     completions,
     context,
+    contrast_check,
+    count_check,
+    count_floor,
     data,
     design,
     dispersion,
@@ -34,6 +37,7 @@ from . import (
     hardware,
     ion,
     ion_audit,
+    ion_contrast,
     launch_check,
     launch_sensitivity,
     launches,
@@ -59,6 +63,7 @@ from . import (
     sensitivity,
     skycheck,
     spectra,
+    time_support,
     tokyo,
     verify_donors,
     verify_tokyo,
@@ -246,6 +251,11 @@ def replay(args):
     if args.part in ("all", "ion"):
         check("ion-scores", ion.replay(offline=args.offline, gh=args.gh))
         check("ion-audit", ion_audit.verify())
+        check("ion-contrast", ion_contrast.study())
+        check("contrast-check", contrast_check.verify())
+        check("count-floor", count_floor.study())
+        check("count-check", count_check.verify())
+        check("time-support", time_support.study())
     if args.part in ("all", "voltage"):
         from . import echo_files
 

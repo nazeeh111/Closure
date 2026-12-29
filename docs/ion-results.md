@@ -109,6 +109,10 @@ At Millstone Hill the first records to seek are the ionograms at **07:37:30, 07:
 
 The high band, 7.000–7.100 MHz, had 357 predictions in 420 slots, with 345 eligible outcomes at Millstone Hill (2,682 pairs) and 343 at Alpena (2,646 pairs). These measurements share profiles. The two stations share the same source. Treat the unexpected frequency result as a lead for a new test.
 
+## What followed the reveal
+
+The frequency comparison motivated three exploratory checks. [Two predictors must share one missing outcome](joint-ranks.md). [Changing one detection can affect several comparisons](count-floor.md). [Reversing the time order](sounder-lags.md) gave stronger high-band agreement when Scranton was later. These tests were selected after observing the original outcomes.
+
 ## How to challenge this reading
 
 [Download the original manifest](../experiments/ion.json) and [run the replay](reproduce.md#the-scranton-sounder). A second [standard-library checker](../experiments/ion_audit.py) independently reduces the files, recomputes the 44-slot clock, checks all 396 fitted and 880 held decisions, and recounts both stations including all 210 one- or two-day deletions at each site. It uses decimal and integer arithmetic for the inputs and an alternative construction for missing ranks. It is a separate implementation in this project. No external replication has been claimed.

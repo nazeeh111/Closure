@@ -25,6 +25,10 @@ The [offline lab](docs/lab.html) contains all six activities in one file. Run th
 
 Millstone Hill scored **56.85%** against a required 58%. Alpena reached 60.33% but fell below 50% in the second half. Both stations passed a narrower comparison of 90-minute changes on the observed subset. [See the scores, timing misses and the missing readings worth recovering first](docs/ion-results.md). [Rules before acquisition](https://github.com/nazeeh111/Closure/tree/methods-012) · [Forecasts before reveal](https://github.com/nazeeh111/Closure/tree/predictions-012) · [Recount from both archives](docs/reproduce.md#the-scranton-sounder)
 
+### The same missing reading has to work twice
+
+[Five versus six](docs/count-floor.md). On the same 1,219 pairs of dates and times, fewer recorded echoes at 7 MHz went with a higher critical frequency at two other instruments. Let up to five failed attempts per scheduled hour hide an echo. You can overturn either result separately. If the two stations have to agree on which attempts changed, you need at least six in some hour. A [concrete example](evidence/count-floor.json) reverses both at six, even with overlapping windows. This is an after-reveal sensitivity test. [Check the proof](experiments/count_check.py) · [Choose the next missing observation](docs/joint-ranks.md) · [Reverse the clock](docs/sounder-lags.md)
+
 ## Six measurements can match nineteen
 
 [Choose calibration frequencies and drop one](https://nazeeh111.github.io/Closure/echo.html#calibrate). A filter can leave the power spectrum unchanged and still make two waves fail a [direct voltage test](docs/voltage.md). Measuring phase helps distinguish the possibilities.
