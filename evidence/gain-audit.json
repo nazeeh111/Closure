@@ -1,0 +1,7 @@
+{
+  "domain": "four printed complex coefficients per sweep",
+  "groups": 4,
+  "precision_denominator": 100000,
+  "squares_checked": 41024,
+  "sweep_certificates": 576
+}

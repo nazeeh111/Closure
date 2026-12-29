@@ -1,0 +1,812 @@
+{
+  "baseline": {
+    "austin": false,
+    "both_stations": null,
+    "by_group": {
+      "AB5YO-60m": {
+        "beats_oracle": true,
+        "coupling": null,
+        "phase": null,
+        "phase_checks": {},
+        "signal_controls": false,
+        "static": true
+      },
+      "N5DUP-40m": {
+        "beats_oracle": null,
+        "coupling": null,
+        "phase": null,
+        "phase_checks": {},
+        "signal_controls": null,
+        "static": null
+      },
+      "N6RFM-40m": {
+        "beats_oracle": false,
+        "coupling": null,
+        "phase": null,
+        "phase_checks": {},
+        "signal_controls": false,
+        "static": false
+      }
+    },
+    "phase_transfer": null,
+    "primary": null,
+    "shape": false,
+    "specific": null
+  },
+  "first": {
+    "coupling": {
+      "aligned": 0.59674425,
+      "files": 15,
+      "passes": null,
+      "sweeps": 83,
+      "unmatched": 0.075128532
+    },
+    "decisions": {
+      "austin": false,
+      "both_stations": null,
+      "by_group": {
+        "AB5YO-60m": {
+          "beats_oracle": true,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": false,
+          "static": true
+        },
+        "N5DUP-40m": {
+          "beats_oracle": null,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": null,
+          "static": null
+        },
+        "N6RFM-40m": {
+          "beats_oracle": false,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": false,
+          "static": false
+        }
+      },
+      "phase_transfer": null,
+      "primary": null,
+      "shape": false,
+      "specific": null
+    },
+    "measurement": {
+      "mad_us": 321.170273553,
+      "matched": 10,
+      "spacing_us": null,
+      "sweeps": [
+        {
+          "score": 0.721336263,
+          "slot": 0,
+          "start_s": 107.401375,
+          "tones": {
+            "first_hz": 0.691467892,
+            "ratio": 0.08424306,
+            "relative": [
+              [
+                -0.042757028,
+                -0.027484492
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.082845222,
+                -0.011457292
+              ],
+              [
+                -0.002244107,
+                -0.002097079
+              ]
+            ],
+            "second_hz": -15.167748643,
+            "spacing_us": 1585.921653567
+          }
+        },
+        {
+          "score": 0.723296039,
+          "slot": 1,
+          "start_s": 108.15125,
+          "tones": {
+            "first_hz": -0.293107229,
+            "ratio": 0.102525208,
+            "relative": [
+              [
+                -0.049128526,
+                -0.003019103
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.084382982,
+                0.060416152
+              ],
+              [
+                -0.006631646,
+                -0.014990383
+              ]
+            ],
+            "second_hz": -16.650374751,
+            "spacing_us": 1635.726752217
+          }
+        },
+        {
+          "score": 0.731799225,
+          "slot": 2,
+          "start_s": 108.90125,
+          "tones": {
+            "first_hz": -0.217756604,
+            "ratio": 0.121428615,
+            "relative": [
+              [
+                -0.042460895,
+                -0.035153018
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.121126447,
+                0.005900204
+              ],
+              [
+                -0.004440932,
+                0.001524135
+              ]
+            ],
+            "second_hz": -16.182074614,
+            "spacing_us": 1596.431800983
+          }
+        },
+        {
+          "score": 0.749828201,
+          "slot": 3,
+          "start_s": 109.65125,
+          "tones": {
+            "first_hz": 0.131347478,
+            "ratio": 0.117709009,
+            "relative": [
+              [
+                0.016064771,
+                -0.058861517
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.042284523,
+                -0.105754971
+              ],
+              [
+                -0.002310869,
+                0.004298628
+              ]
+            ],
+            "second_hz": -14.949946313,
+            "spacing_us": 1508.129379156
+          }
+        },
+        {
+          "score": 0.737506976,
+          "slot": 4,
+          "start_s": 110.40125,
+          "tones": {
+            "first_hz": 0.086211563,
+            "ratio": 0.1348743,
+            "relative": [
+              [
+                0.070526982,
+                -0.014428004
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.048463208,
+                -0.120277106
+              ],
+              [
+                0.009626422,
+                -0.001721115
+              ]
+            ],
+            "second_hz": -14.33725743,
+            "spacing_us": 1442.346899283
+          }
+        },
+        {
+          "score": 0.720682461,
+          "slot": 5,
+          "start_s": 111.51225,
+          "tones": {
+            "first_hz": 0.268211522,
+            "ratio": 0.10816439,
+            "relative": [
+              [
+                0.06232755,
+                0.009528798
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                -0.050801765,
+                -0.090914654
+              ],
+              [
+                0.018470453,
+                0.002302441
+              ]
+            ],
+            "second_hz": -14.254734702,
+            "spacing_us": 1452.294622345
+          }
+        },
+        {
+          "score": 0.669927321,
+          "slot": 6,
+          "start_s": 112.262125,
+          "tones": {
+            "first_hz": -0.349249204,
+            "ratio": 0.148636925,
+            "relative": [
+              [
+                0.035413007,
+                0.024434998
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.082781524,
+                -0.122066488
+              ],
+              [
+                -0.006437855,
+                -0.012464055
+              ]
+            ],
+            "second_hz": -16.022587667,
+            "spacing_us": 1567.333846338
+          }
+        },
+        {
+          "score": 0.540867009,
+          "slot": 7,
+          "start_s": 113.011875,
+          "tones": {
+            "first_hz": -0.133826406,
+            "ratio": 0.162509005,
+            "relative": [
+              [
+                -0.017676641,
+                0.014825379
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.024926709,
+                0.162876247
+              ],
+              [
+                0.035068512,
+                0.126403416
+              ]
+            ],
+            "second_hz": -18.692167945,
+            "spacing_us": 1855.834153877
+          }
+        },
+        {
+          "score": 0.53661886,
+          "slot": 8,
+          "start_s": 113.761625,
+          "tones": {
+            "first_hz": 0.924153789,
+            "ratio": 0.300960981,
+            "relative": [
+              [
+                0.000747803,
+                3.8665e-05
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.08003656,
+                -0.289050137
+              ],
+              [
+                0.122068517,
+                0.0045382
+              ]
+            ],
+            "second_hz": -21.928660482,
+            "spacing_us": 2285.281427093
+          }
+        },
+        {
+          "score": 0.598200364,
+          "slot": 9,
+          "start_s": 114.51225,
+          "tones": {
+            "first_hz": 0.36940252,
+            "ratio": 0.36297722,
+            "relative": [
+              [
+                -0.074466598,
+                0.143646652
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                0.236600779,
+                0.276823436
+              ],
+              [
+                -0.1408426,
+                0.127226288
+              ]
+            ],
+            "second_hz": -16.06000628,
+            "spacing_us": 1642.940879986
+          }
+        }
+      ],
+      "train_start_s": 107.335625,
+      "usable": 2
+    },
+    "offset_frames": 0,
+    "phase": null,
+    "spatial": {
+      "comparisons": {
+        "F_minus_E": {
+          "bias": -379.236026516,
+          "hits": 0,
+          "mae": 379.236026516,
+          "median_ae": 370.979986948
+        },
+        "copy": {
+          "bias": 105.554468487,
+          "hits": 11,
+          "mae": 160.198915571,
+          "median_ae": 147.878477618
+        },
+        "fixed_geometry": {
+          "bias": -49.365082777,
+          "hits": 19,
+          "mae": 102.226461303,
+          "median_ae": 61.828677115
+        },
+        "three_minus_one": {
+          "bias": -300.362029994,
+          "hits": 1,
+          "mae": 300.362029994,
+          "median_ae": 285.807939636
+        },
+        "two_minus_one": {
+          "bias": -101.986481472,
+          "hits": 17,
+          "mae": 120.412013629,
+          "median_ae": 87.045074636
+        }
+      },
+      "improves_on_static_geometry": false,
+      "issued": 38,
+      "paired": 23,
+      "rotation": {
+        "at_least_as_good": 3,
+        "median": 155.084543063,
+        "n": 22
+      },
+      "scheduled": 39
+    },
+    "unchanged": true
+  },
+  "last": {
+    "coupling": {
+      "aligned": 0.59674425,
+      "files": 15,
+      "passes": null,
+      "sweeps": 83,
+      "unmatched": 0.075128532
+    },
+    "decisions": {
+      "austin": false,
+      "both_stations": null,
+      "by_group": {
+        "AB5YO-60m": {
+          "beats_oracle": true,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": false,
+          "static": true
+        },
+        "N5DUP-40m": {
+          "beats_oracle": null,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": null,
+          "static": null
+        },
+        "N6RFM-40m": {
+          "beats_oracle": false,
+          "coupling": null,
+          "phase": null,
+          "phase_checks": {},
+          "signal_controls": false,
+          "static": false
+        }
+      },
+      "phase_transfer": null,
+      "primary": null,
+      "shape": false,
+      "specific": null
+    },
+    "measurement": {
+      "mad_us": 321.170273553,
+      "matched": 10,
+      "spacing_us": null,
+      "sweeps": [
+        {
+          "score": 0.721336263,
+          "slot": 0,
+          "start_s": 107.401375,
+          "tones": {
+            "first_hz": 0.691467892,
+            "ratio": 0.08424306,
+            "relative": [
+              [
+                -0.042757028,
+                -0.027484492
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                0.082845222,
+                -0.011457292
+              ],
+              [
+                -0.002244107,
+                -0.002097079
+              ]
+            ],
+            "second_hz": -15.167748643,
+            "spacing_us": 1585.921653567
+          }
+        },
+        {
+          "score": 0.723296039,
+          "slot": 1,
+          "start_s": 108.15125,
+          "tones": {
+            "first_hz": -0.293107229,
+            "ratio": 0.102525208,
+            "relative": [
+              [
+                -0.049128526,
+                -0.003019103
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.084382982,
+                0.060416152
+              ],
+              [
+                -0.006631646,
+                -0.014990383
+              ]
+            ],
+            "second_hz": -16.650374751,
+            "spacing_us": 1635.726752217
+          }
+        },
+        {
+          "score": 0.731799225,
+          "slot": 2,
+          "start_s": 108.90125,
+          "tones": {
+            "first_hz": -0.217756604,
+            "ratio": 0.121428615,
+            "relative": [
+              [
+                -0.042460895,
+                -0.035153018
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                0.121126447,
+                0.005900204
+              ],
+              [
+                -0.004440932,
+                0.001524135
+              ]
+            ],
+            "second_hz": -16.182074614,
+            "spacing_us": 1596.431800983
+          }
+        },
+        {
+          "score": 0.749828201,
+          "slot": 3,
+          "start_s": 109.65125,
+          "tones": {
+            "first_hz": 0.131347478,
+            "ratio": 0.117709009,
+            "relative": [
+              [
+                0.016064771,
+                -0.058861517
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                0.042284523,
+                -0.105754971
+              ],
+              [
+                -0.002310869,
+                0.004298628
+              ]
+            ],
+            "second_hz": -14.949946313,
+            "spacing_us": 1508.129379156
+          }
+        },
+        {
+          "score": 0.737506976,
+          "slot": 4,
+          "start_s": 110.40125,
+          "tones": {
+            "first_hz": 0.086211563,
+            "ratio": 0.1348743,
+            "relative": [
+              [
+                0.070526982,
+                -0.014428004
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                -0.048463208,
+                -0.120277106
+              ],
+              [
+                0.009626422,
+                -0.001721115
+              ]
+            ],
+            "second_hz": -14.33725743,
+            "spacing_us": 1442.346899283
+          }
+        },
+        {
+          "score": 0.720682461,
+          "slot": 5,
+          "start_s": 111.51225,
+          "tones": {
+            "first_hz": 0.268211522,
+            "ratio": 0.10816439,
+            "relative": [
+              [
+                0.06232755,
+                0.009528798
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                -0.050801765,
+                -0.090914654
+              ],
+              [
+                0.018470453,
+                0.002302441
+              ]
+            ],
+            "second_hz": -14.254734702,
+            "spacing_us": 1452.294622345
+          }
+        },
+        {
+          "score": 0.669927321,
+          "slot": 6,
+          "start_s": 112.262125,
+          "tones": {
+            "first_hz": -0.349249204,
+            "ratio": 0.148636925,
+            "relative": [
+              [
+                0.035413007,
+                0.024434998
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.082781524,
+                -0.122066488
+              ],
+              [
+                -0.006437855,
+                -0.012464055
+              ]
+            ],
+            "second_hz": -16.022587667,
+            "spacing_us": 1567.333846338
+          }
+        },
+        {
+          "score": 0.540867009,
+          "slot": 7,
+          "start_s": 113.011875,
+          "tones": {
+            "first_hz": -0.133826406,
+            "ratio": 0.162509005,
+            "relative": [
+              [
+                -0.017676641,
+                0.014825379
+              ],
+              [
+                1.0,
+                -0.0
+              ],
+              [
+                0.024926709,
+                0.162876247
+              ],
+              [
+                0.035068512,
+                0.126403416
+              ]
+            ],
+            "second_hz": -18.692167945,
+            "spacing_us": 1855.834153877
+          }
+        },
+        {
+          "score": 0.53661886,
+          "slot": 8,
+          "start_s": 113.761625,
+          "tones": {
+            "first_hz": 0.924153789,
+            "ratio": 0.300960981,
+            "relative": [
+              [
+                0.000747803,
+                3.8665e-05
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.08003656,
+                -0.289050137
+              ],
+              [
+                0.122068517,
+                0.0045382
+              ]
+            ],
+            "second_hz": -21.928660482,
+            "spacing_us": 2285.281427093
+          }
+        },
+        {
+          "score": 0.598200364,
+          "slot": 9,
+          "start_s": 114.51225,
+          "tones": {
+            "first_hz": 0.36940252,
+            "ratio": 0.36297722,
+            "relative": [
+              [
+                -0.074466598,
+                0.143646652
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.236600779,
+                0.276823436
+              ],
+              [
+                -0.1408426,
+                0.127226288
+              ]
+            ],
+            "second_hz": -16.06000628,
+            "spacing_us": 1642.940879986
+          }
+        }
+      ],
+      "train_start_s": 107.335625,
+      "usable": 2
+    },
+    "offset_frames": 65808,
+    "phase": null,
+    "spatial": {
+      "comparisons": {
+        "F_minus_E": {
+          "bias": -379.236026516,
+          "hits": 0,
+          "mae": 379.236026516,
+          "median_ae": 370.979986948
+        },
+        "copy": {
+          "bias": 105.554468487,
+          "hits": 11,
+          "mae": 160.198915571,
+          "median_ae": 147.878477618
+        },
+        "fixed_geometry": {
+          "bias": -49.365082777,
+          "hits": 19,
+          "mae": 102.226461303,
+          "median_ae": 61.828677115
+        },
+        "three_minus_one": {
+          "bias": -300.362029994,
+          "hits": 1,
+          "mae": 300.362029994,
+          "median_ae": 285.807939636
+        },
+        "two_minus_one": {
+          "bias": -101.986481472,
+          "hits": 17,
+          "mae": 120.412013629,
+          "median_ae": 87.045074636
+        }
+      },
+      "improves_on_static_geometry": false,
+      "issued": 38,
+      "paired": 23,
+      "rotation": {
+        "at_least_as_good": 3,
+        "median": 155.084543063,
+        "n": 22
+      },
+      "scheduled": 39
+    },
+    "unchanged": true
+  }
+}

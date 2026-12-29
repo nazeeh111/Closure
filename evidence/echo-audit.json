@@ -1,0 +1,13 @@
+{
+  "austin_matches": 35,
+  "forecasts": 142,
+  "groups": 4,
+  "held_primary_pairs": 64,
+  "held_sweeps": 1090,
+  "inversions": 426,
+  "original_verdicts_reproduced": true,
+  "primary": null,
+  "recordings": 159,
+  "same_site_phase": null,
+  "schedules": 146
+}

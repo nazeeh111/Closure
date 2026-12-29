@@ -161,6 +161,39 @@ def lines(labels):
                 )
 
 
+def heights(forecast, scores):
+    """Keep every scheduled Austin epoch including the absent source."""
+    yield (
+        "scheduled_utc",
+        "source_utc",
+        "sounder_utc",
+        "hmF2_km",
+        "two_minus_one_km",
+        "F_minus_E_km",
+        "three_minus_one_km",
+        "static_km",
+    )
+    matches = scores["austin"]["matched"]
+    for key, row in sorted(forecast["austin"].items()):
+        rec = matches.get(key)
+        when = ""
+        if rec:
+            h, rem = divmod(rec["utc_s"], 3600)
+            m, s = divmod(rem, 60)
+            when = f"2024-04-08T{h:02}:{m:02}:{s:02}Z"
+        yield (
+            utc(key),
+            utc(row["source"]) if row else None,
+            when,
+            rec["hmF2_km"] if rec else None,
+            *(
+                row["heights_km"][k] if row else None
+                for k in ("two_minus_one", "F_minus_E", "three_minus_one")
+            ),
+            forecast["fixed_km"],
+        )
+
+
 def encode(rows):
     buf = io.StringIO(newline="")
     writer = csv.writer(buf, lineterminator="\n")
@@ -184,6 +217,13 @@ def stage(name):
         labels = {SOURCE: training["labels"], **json.loads(echo.LABELS.read_bytes())}
         yield "echo-delays", outcomes(prefix, labels)
         yield "echo-lines", lines(labels)
+        yield (
+            "echo-heights",
+            heights(
+                json.loads(echo.FORECAST.read_bytes())["forecast"],
+                json.loads(echo.SCORES.read_bytes()),
+            ),
+        )
     else:
         raise ValueError("unknown echo stage")
 

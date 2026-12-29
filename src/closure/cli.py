@@ -157,6 +157,15 @@ def parser():
     check.add_argument("prediction", type=Path, help="previously issued prefix prediction")
     check.add_argument("--sha256", required=True, help="receipt from echo-predict")
 
+    gain = cmds.add_parser(
+        "echo-gain",
+        help="test two components multiplied by a changing gain against four fitted lines",
+    )
+    gain.add_argument("measurement", type=Path, help="JSON output from echo-score")
+    gain.add_argument(
+        "--allowance", type=float, required=True, help="relative four-component error from 0 to 1"
+    )
+    gain.add_argument("--out", type=Path, help="new report including model examples")
     rings = cmds.add_parser(
         "rings",
         help="test a coincident peak against spherical fronts and rank transmitter identifications",
@@ -355,6 +364,16 @@ def run(args):
                 save(args.out, dump(result))
             else:
                 print(dump(result), end="")
+        return
+    if args.cmd == "echo-gain":
+        from .gain import report as gain_report
+
+        if args.measurement.stat().st_size > 100000:
+            raise ValueError("unexpected sweep report size")
+        summary = gain_report(decode(args.measurement.read_text()), args.allowance)
+        if args.out:
+            save(args.out, dump(summary))
+        print(dump({k: v for k, v in summary.items() if k != "sweeps"}), end="")
         return
     if args.cmd == "rings":
         from .ring_plan import plan as ring_plan

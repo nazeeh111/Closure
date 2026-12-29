@@ -31,7 +31,9 @@ This [exploratory calculation](docs/rings.md) follows a failed joint prediction.
 
 [Run the four-megabyte lab](docs/echo-workshop.md) on a public 40 m eclipse recording. Stop at 17.05 seconds, save a prediction and check ten later sweeps. The [method](docs/echo-method.md) compares two halves of known noise and tests how much of the measured phase can be explained by a delay alone.
 
-The [initial register](experiments/ECHO.md) covers 110 additional radio files and 36 possible comparison times at the Austin ionosonde. It includes [three competing interpretations and all abstentions](evidence/echo-issued.csv). The predicted quantity is a separation between radio components. The experiment does not forecast an eclipse or an ionospheric disturbance.
+[Read the results](docs/echo-results.md). Only **64 of 110** held recordings supported a comparison. Mean error was 150 microseconds against 113 for a constant fitted to each group's answers. At Austin the height inferred from the radio model stayed within 40 km of the independent ionosonde on all 35 matches. A fixed prediction had a smaller mean error.
+
+The same receiver on two bands showed nearly the same phase angle in weak outer lines. Too few recordings qualified to confirm the prediction. [Test an alternative explanation](docs/gain.md) by asking whether a radio hearing two components can generate the other two. [Predictions before acquiring the files](https://github.com/nazeeh111/Closure/tree/predictions-011) · [Predictions before measuring the sweeps](https://github.com/nazeeh111/Closure/tree/predictions-011a) · [Every forecast and abstention](evidence/echo-issued.csv)
 
 ## Do two radars see the same wave?
 

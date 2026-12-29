@@ -1,6 +1,6 @@
 # What the measurements need to rule out
 
-A research map for Closure, checked 28 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
+A research map for Closure, checked 29 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
 
 ## A Doppler peak does not identify a moving layer
 
@@ -9,6 +9,12 @@ A time-standard carrier reaches the antenna through ground, reflected and someti
 [Chum and Podolská (2018)](https://doi.org/10.1029/2018GL079695) use multiple heights to study three-dimensional propagation. In [Chum et al., posted 24 December 2026](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7596/), the authors separate the ordinary and extraordinary components by polarization. Their example on 5 June 2026 reports a 1,660 s lag between systems in Czechia and Spain. Multiplying their 8.9° latitude difference by about 111.2 km per degree and dividing by the delay gives roughly 596 m/s **if the wave travels south**. One delay constrains the projection of horizontal slowness on one baseline. It cannot fix both horizontal components. A second nonparallel baseline or another direction measurement is valuable. This example is a calculation from the authors’ published numbers, not a reanalysis of their recordings.
 
 The Chum work is a preprint. Its [linked replication archive](https://doi.org/10.34810/DATA3961) is described as derived Doppler series, scaled ionograms and HF interferometry. Closure has not validated its two-voltage calibration against those measurements. A mathematical plus or minus port needs measured antenna axes, the propagation direction, local magnetic field and leakage checks before a physical mode assignment. A shift between two port signals is a more limited claim than a height difference.
+
+## Can extra lines identify extra paths?
+
+[The HamSCI eclipse sounder experiment](https://doi.org/10.3389/fspas.2026.1723511) already compared chirp beats and autocorrelation, considered alternative paths and used Austin ionosonde heights. [Earlier work on the recordings](https://hamsci.org/publications/2024/analysis-of-the-hamsci-solar-eclipse-high-frequency-time-difference-of-arrival) describes the envelope and matched-filter approach. Our [comparison](echo-results.md) fixes a prediction on the first noise burst before measuring the later sweeps, and checks how much evidence the data supply for more complicated explanations.
+
+An amplifier driven by two tones can create outer intermodulation products. [Two-tone circuit characterization](https://catalogimages.wiley.com/images/db/pdf/9781394248124.excerpt.pdf#page=23) also discusses asymmetries in those products. The [gain test](gain.md) uses a restricted mathematical model with a common real sinusoidal modulation. Unknown filtering, frequency choices, time-varying components and actual receiver settings all matter. The radio archive cannot localize a nonlinear element.
 
 ## What could the January 2022 crest be?
 

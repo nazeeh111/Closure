@@ -46,6 +46,17 @@ The scorer verifies the receipt, the original leading samples and the computed f
 
 This is a hit under the 125 microsecond rule. Both simpler controls came closer on this file. What would you infer if a method won more hits but lost on average error? Look at the [full decision rule](../experiments/ECHO.md#primary-decision) and decide which score you would choose *before* running a new campaign.
 
+## Could the radio have made extra lines?
+
+```sh
+closure echo-gain measured.json --allowance 0.05 --out fit.json
+cat fit.json
+```
+
+The [model](gain.md) multiplies two components by a gain that rises and falls as they beat together. In this file, six sweeps disagree with it by more than 5% in the four fitted coefficients. Two fit and two lack the required lines. Try 0.10 with a new output name. Decide which errors an actual calibration could support. This is a separate experiment on already measured sweeps.
+
+[Compare all 159 records](echo-results.md) and [open the height measurements](../evidence/echo-heights.csv). On the 14:20 row, compare the first two height estimates with the independent reading at 14:20:05. A predicted virtual reflection height can differ from the height of peak electron density.
+
 ## Try to break it
 
 1. Copy `early.json` and change one number. With the original receipt the command must refuse the file. Even with a replacement receipt the recomputation must still agree with the prediction.

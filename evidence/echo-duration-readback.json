@@ -1,0 +1,9 @@
+{
+  "before": "Austin download and rerun. Earlier sweep processing stopped on recording 87. All held WAVs are already present.",
+  "commit": "591a671ec7797d0629df6d08386bc6ef0a64bed5",
+  "duration_sha256": "9301f707e84201f7995452ba23dce24a0a3243df106135151cd907a65368a40a",
+  "scope": "Public tag, commit, tree, amendment blobs, prior commitments and method identities. Local observation without third-party custody.",
+  "tag": "methods-011b",
+  "tag_object": "0eb045e3da83920a2ab3d0e8771712776cd49b82",
+  "verified_utc": "2026-12-29T08:30:20+00:00"
+}

@@ -21,6 +21,20 @@ def test_tables_with_real_counts(tmp_path):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
         assert len(get("flash-measurements")) == 1440
+        assert len(get("echo-issued")) == 146
+        assert len(get("echo-lines")) == 1580
+        assert len(get("echo-early")) == len(get("echo-delays")) == 159
+        held = [r for r in get("echo-delays") if r["development"] == "0"]
+        assert len(held) == 110
+        assert sum(r["pair_status"] == "paired" for r in held) == 64
+        assert sum(r["within_125_us"] == "1" for r in held) == 46
+        epochs = get("echo-heights")
+        assert len(epochs) == 36 and epochs[-1]["source_utc"] == ""
+        pairs = [r for r in epochs if r["sounder_utc"]]
+        assert len(pairs) == 35 and pairs[0]["sounder_utc"] == "2024-04-08T14:20:05Z"
+        for k, result in (("two_minus_one_km", 12.045201), ("static_km", 11.465579)):
+            mae = sum(abs(float(r[k]) - float(r["hmF2_km"])) for r in pairs) / len(pairs)
+            assert mae == pytest.approx(result, abs=1e-6)
         assert len(get("directions")) == 16
         choices, labels = get("tokyo-choices"), get("tokyo-labels")
         assert len(choices) == len(labels) == 11512

@@ -16,12 +16,17 @@ from . import (
     context,
     data,
     design,
+    echo_cut,
+    echo_duration,
+    echo_export,
+    echo_verify,
     external,
     fieldcheck,
     flash_check,
     flash_order,
     forecast,
     fringes,
+    gain_exact,
     hardware,
     launch_check,
     launch_sensitivity,
@@ -103,6 +108,10 @@ def check_commits():
         "tokyo.sha256",
         "flash.sha256",
         "flash-order.sha256",
+        "echo-forecast.sha256",
+        "echo-prefix.sha256",
+        "echo-side.sha256",
+        "echo-duration.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -196,6 +205,15 @@ def replay(args):
     if args.part in ("all", "flash"):
         flash_order.check(offline=args.offline, gh=args.gh)
         check("flash-crosscheck", flash_check.verify())
+    if args.part in ("all", "echo"):
+        sha = (EVIDENCE / "echo-duration.sha256").read_text().split()[0]
+        echo_duration.run(sha, offline=args.offline, gh=args.gh, replaying=True)
+        print("PASS early estimates, later sweeps, heights and duration checks", flush=True)
+        check("echo-cut", echo_cut.verify(training_only=False))
+        check("echo-audit", echo_verify.verify())
+        check("gain-audit", gain_exact.verify_archive())
+        for stage in ("forecast", "early", "score"):
+            echo_export.export(stage, check=True)
     if args.part in ("all", "circles"):
         check("circles", circles.study())
         check("circle-check", ring_check.validate())
@@ -257,6 +275,7 @@ if __name__ == "__main__":
             "oregon",
             "tokyo",
             "flash",
+            "echo",
             "circles",
             "gaps",
         ],

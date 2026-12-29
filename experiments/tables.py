@@ -232,6 +232,11 @@ def tables():
         "tokyo-choices",
         "tokyo-labels",
         "flash-measurements",
+        "echo-issued",
+        "echo-early",
+        "echo-delays",
+        "echo-lines",
+        "echo-heights",
     ):
         yield name + ".csv", (ROOT / "evidence" / (name + ".csv")).read_bytes()
     for f, k in (("docs/tables.md", "README.md"), ("NOTICE.md", "NOTICE.md")):

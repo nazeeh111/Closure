@@ -2,7 +2,9 @@
 
 Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 version 0.1.0 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
 
-The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the full replay to **216 inputs and 325,342,501 bytes**. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
+The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the 0.3.0 replay to 216 inputs and 325,342,501 bytes. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
+
+The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The full replay now consumes **378 inputs and 858,819,706 bytes**. Allow space for the checkout, environment and temporary files.
 
 ## Install
 
@@ -45,6 +47,18 @@ The method digests in the receipts refer to the exact committed bytes, including
 
 The [fifth register](../experiments/REPLICATION.md) states prospective tests for 13 February 2027. The replay verifies the predeclared method and predictions only. A successful check cannot establish the result of a future observation.
 
+## The eclipse sounder
+
+```sh
+git show predictions-011:evidence/echo-forecast.sha256
+git show predictions-011a:evidence/echo-prefix.sha256
+git show predictions-011a:evidence/echo-side.sha256
+git show methods-011b:evidence/echo-duration.sha256
+python -m experiments.reproduce --part echo
+```
+
+The calculation reopens the source WAVs, checks decisions recovered from recordings truncated to each issue time, repeats the sweep measurement and both length controls, matches the independent Austin soundings and checks the released CSVs. It verifies the archived error bounds directly. For the search that supplied the numerical gain estimates see [the separate calculation](gain.md). Floating optimization proposals can vary in the last decimal on another machine. The integer verifier checks the archived rational examples independently. Run `python -I -S experiments/echo_verify.py` to recount the predictions and decisions on the distributed tables without downloading any WAVs. For one small file and its reference try [the short lab](echo-workshop.md).
+
 ## Run the studies
 
 ```sh
@@ -55,7 +69,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part echo`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.

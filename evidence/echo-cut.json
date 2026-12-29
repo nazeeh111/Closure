@@ -1,0 +1,18 @@
+{
+  "AB5YO-40m": {
+    "decisions": 49,
+    "removed_frames": 34458761
+  },
+  "AB5YO-60m": {
+    "decisions": 39,
+    "removed_frames": 27311888
+  },
+  "N5DUP-40m": {
+    "decisions": 32,
+    "removed_frames": 23379453
+  },
+  "N6RFM-40m": {
+    "decisions": 39,
+    "removed_frames": 38282976
+  }
+}
