@@ -61,6 +61,16 @@ The calculation reopens the source WAVs, checks decisions recovered from recordi
 
 The [after-reveal receiver study](envelope.md) uses `python -m experiments.reproduce --part envelope` to refit the original voltage samples using the frozen peak choices. It also checks the injected calibration controls, alternative gain models, and [missing-sign calculations](phase-selection.md). `python -m experiments.image_leakage` runs a fast synthetic counterexample. `python -I -S experiments/envelope_check.py` independently tests the nominal lower limits on the printed correlations.
 
+### Offline echo lab
+
+```sh
+python -m experiments.echo_curves --check
+python -m experiments.echo_lab docs/echo.html --check
+node tests/echo-numerics.mjs
+```
+
+The first command uses the verified sounder WAVs. The other two require only the checkout and installed dependencies. The [display data](../evidence/echo-curves.json) contain ten 192 ms spectra of each available opening, three normalized lag curves and 1,580 measured sweep spectra. For the opening, average adjacent pairs of Fourier power bins from 90 through 729 and normalize all ten rows to a shared peak. For the sweeps use the actual analysis window and bins from −60 to +60 Hz every 0.25 Hz, each row relative to its own peak. Power displayed in decibels is clipped to [−60, 0]. Display levels use 256 steps. The page computes scores from the separate numerical tables at full published precision. Use `python -m experiments.echo_lab work/my-replay.html` to write a new copy. The lab runs locally as a single file.
+
 ## Run the studies
 
 ```sh

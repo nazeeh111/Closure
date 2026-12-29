@@ -2,7 +2,7 @@
 
 **The early burst carried timing information, but the forecast missed its target.** In 64 usable comparisons, the early estimate landed within 125 microseconds 46 times. A simpler power measurement did so 53 times. A constant fitted to each group's answers had a smaller mean error than either. Another 46 recordings lacked a prediction or an acceptable comparison. The [coverage rule](../experiments/ECHO.md#primary-decision) required at least 74 comparisons.
 
-[Four-megabyte exercise](echo-workshop.md) · [Mathematical model](echo-method.md) · [All predictions](../evidence/echo-issued.csv) · [All outcomes](../evidence/echo-delays.csv) · [Scores](../evidence/echo-scores.json)
+[Interactive echo lab](https://nazeeh111.github.io/Closure/echo.html) · [Four-megabyte exercise](echo-workshop.md) · [Mathematical model](echo-method.md) · [All predictions](../evidence/echo-issued.csv) · [All outcomes](../evidence/echo-delays.csv) · [Scores](../evidence/echo-scores.json)
 
 ## What the radio heard
 

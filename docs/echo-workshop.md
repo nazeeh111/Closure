@@ -1,5 +1,7 @@
 # Can you predict a radio echo before the next sweep?
 
+[Open the browser lab](https://nazeeh111.github.io/Closure/echo.html) to work without installing software. The default file comes from the held 60 m group. Select **AB5YO · 40 m** and **14:13 UTC** to follow the Python example below. Move the gold mark to your estimate and choose **Reveal sweeps**. On the first file, try a visual estimate before using any calculated peak. Save the practice CSV before closing the tab. Answers are distributed with the lab.
+
 This short lab uses two public technical WAV files from the [HamSCI eclipse experiment](https://doi.org/10.5281/zenodo.17326808). One is the transmitted sequence. The other is a recording made by AB5YO on the 40 m band on 8 April 2024. You need about 4 MB of input data. You do not need to transmit, play the audio, or own a radio.
 
 Use the source checkout and a Python 3.11 or newer environment. From the repository root run the following.

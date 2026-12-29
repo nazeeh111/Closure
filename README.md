@@ -4,7 +4,7 @@
 
 Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.3.0](https://github.com/nazeeh111/Closure/releases/tag/v0.3.0)
+[**Try the echo lab**](https://nazeeh111.github.io/Closure/echo.html) · [**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.3.0](https://github.com/nazeeh111/Closure/releases/tag/v0.3.0)
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
@@ -28,6 +28,8 @@ Try **±8 s** and **±9 s** in the map’s 64-cell table. With favorable shifts 
 This [exploratory calculation](docs/rings.md) follows a failed joint prediction. The receivers could also have responded together. The archive does not tell us which transmitter caused each peak. [Read the seven-page study (PDF)](output/pdf/closure-pulse-study.pdf) · [Reproduce the search](docs/reproduce.md#the-1527-pulse) · [Save the one-file replay](docs/pulse.html)
 
 ## Can a burst of noise predict the next echo?
+
+[**Pick a delay**](https://nazeeh111.github.io/Closure/echo.html) and open the later sweeps. Then [compare three paths against Austin](https://nazeeh111.github.io/Closure/echo.html#paths) or [try to rule out receiver gain](https://nazeeh111.github.io/Closure/echo.html#receiver). The [single offline file](docs/echo.html) contains the measured spectra, every forecast outcome and downloadable CSVs.
 
 [Run the four-megabyte lab](docs/echo-workshop.md) on a public 40 m eclipse recording. Stop at 17.05 seconds, save a prediction and check ten later sweeps. The [method](docs/echo-method.md) compares two halves of known noise and tests how much of the measured phase can be explained by a delay alone.
 

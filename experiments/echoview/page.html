@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Predict an echo in a HamSCI recording, test three ionospheric paths against the Austin sounder and investigate what the receivers could have added."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Closure · Echo lab</title>
+    <style>
+      __CSS__
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the instrument</a>
+    <header>
+      <div class="banner">
+        <a href="https://nazeeh111.github.io/Closure/" class="brand"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 36 32"
+            width="32"
+            height="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          >
+            <path d="M3 9H11L25 23H33M3 23H11L25 9H33M3 16H33M4 6V26M32 6V26" /></svg
+          >Closure</a
+        >
+        <nav aria-label="Experiments">
+          <a href="#predict">Predict a delay</a><a href="#paths">Compare paths</a
+          ><a href="#receiver">Test the receiver</a>
+        </nav>
+        <span class="spacer"></span>
+        <a href="https://nazeeh111.github.io/Closure/lab.html">Field lab ↗</a>
+        <a class="notes" href="https://github.com/nazeeh111/Closure/blob/main/docs/echo-results.md"
+          >Research notes ↗</a
+        >
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="predict" aria-labelledby="p-title">
+        <div class="intro">
+          <div>
+            <p class="kicker">
+              Echo lab <span>·</span> 8 April 2024 <span>·</span> HamSCI eclipse archive
+            </p>
+            <h1 id="p-title">Predict the next echo</h1>
+            <p>
+              Start with a burst of noise. Pick a delay, then check it against ten later sweeps.
+            </p>
+          </div>
+          <div class="controls">
+            <label>Receiver<select id="station"></select></label>
+            <label>Recording<select id="record"></select></label>
+            <div class="step">
+              <button id="prev" aria-label="Previous recording">‹</button
+              ><button id="next" aria-label="Next recording">›</button>
+            </div>
+          </div>
+        </div>
+        <div class="experiment">
+          <div class="scope">
+            <div class="bar">
+              <h2 id="scope-title">Opening burst</h2>
+              <select id="method" aria-label="Early measurement">
+                <option value="0">Phase difference</option>
+                <option value="1">Folded power</option>
+                <option value="2">Autocorrelation</option>
+              </select>
+              <select id="slot" aria-label="Inspect sweep" hidden></select>
+            </div>
+            <canvas
+              id="heat"
+              class="heat"
+              role="img"
+              aria-label="Power by time and frequency"
+            ></canvas>
+            <div class="bar micro">
+              <span id="heat-caption"></span><span class="scale"><span>−60</span><i></i>0 dB</span>
+            </div>
+            <div class="fine-rule"></div>
+            <div class="bar graph-label">
+              <span id="axis-name">Relative strength</span><span id="axis-mode"></span>
+            </div>
+            <canvas
+              id="plot"
+              class="plot"
+              role="img"
+              aria-label="Relative signal strength by lag"
+            ></canvas>
+            <p class="small" id="chart-hint"></p>
+          </div>
+          <aside class="side">
+            <div id="estimate">
+              <div class="bar">
+                <h2>Your estimate</h2>
+                <span id="origin" class="source"></span>
+              </div>
+              <div class="readout"><output id="delay" for="pick"></output> <span>ms</span></div>
+              <label class="sr" for="pick">Predicted delay in milliseconds</label>
+              <input type="range" id="pick" min="71" max="179" step="1" value="116" />
+              <div class="bar micro"><span>1.11 ms</span><span>2.80 ms</span></div>
+              <div class="values">
+                <div><span>Expected separation</span><strong id="hz"></strong></div>
+                <div><span>Audio used</span><strong id="end"></strong></div>
+              </div>
+              <p id="prompt"></p>
+              <div class="buttons">
+                <button id="guess">Use the peak</button
+                ><button id="show" class="primary">Reveal sweeps</button>
+              </div>
+            </div>
+            <div id="answer" hidden>
+              <div class="bar">
+                <h2>Sweep result</h2>
+                <span id="hit" class="source"></span>
+              </div>
+              <div class="readout"><span id="observed"></span> <span id="ms-label">ms</span></div>
+              <div class="values">
+                <div><span>Your estimate</span><strong id="frozen"></strong></div>
+                <div><span>Absolute error</span><strong id="error"></strong></div>
+                <div><span>Usable sweeps</span><strong id="usable"></strong></div>
+                <div><span>Time to sweeps</span><strong id="guard"></strong></div>
+              </div>
+              <p id="verdict" role="status"></p>
+              <div class="buttons">
+                <button id="look">See opening</button
+                ><button class="primary" id="new">Next file</button>
+              </div>
+            </div>
+            <div class="session">
+              <div class="bar">
+                <h3>Practice score</h3>
+                <span id="score"></span>
+              </div>
+              <p class="small" id="session"></p>
+              <div class="links">
+                <button class="plain" id="export">Save my trials</button
+                ><button class="plain" id="reset">Start over</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+        <div class="rail-wrap">
+          <div class="bar">
+            <h3 id="rail-label">Receiver timeline</h3>
+            <span class="small" id="progress"></span>
+          </div>
+          <div class="rail" id="rail" role="group" aria-label="Recordings in time order"></div>
+          <div class="bar micro">
+            <span id="earliest"></span
+            ><span class="keys"><i class="chosen"></i>Selected <i class="visited"></i>Opened</span
+            ><span id="latest"></span>
+          </div>
+        </div>
+        <details id="bench">
+          <summary>The published score and your trial record</summary>
+          <div class="detail sections">
+            <div>
+              <h2>What beat the early estimate?</h2>
+              <p id="truth"></p>
+              <div class="scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Early rule</th>
+                      <th>Mean error</th>
+                      <th>Within 125 µs</th>
+                    </tr>
+                  </thead>
+                  <tbody id="benchmark"></tbody>
+                </table>
+              </div>
+              <p>
+                Each group’s best constant was fitted to its own answers. All three signal rules
+                used the same opening samples.
+              </p>
+              <button class="plain" id="save-delay">Save 159 recording outcomes ↓</button>
+            </div>
+            <div>
+              <h2>What was available?</h2>
+              <p id="meta"></p>
+              <p class="micro">Leading sample digest, SHA-256</p>
+              <code id="prefix"></code>
+              <p id="truth-case"></p>
+              <p>
+                This replay includes the answers in the file. It can teach the decision rule. It
+                cannot establish independent custody.
+              </p>
+              <a href="https://github.com/nazeeh111/Closure/tree/predictions-011a"
+                >Inspect the sealed decisions ↗</a
+              >
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section id="paths" aria-labelledby="g-title" hidden>
+        <div class="intro">
+          <div>
+            <p class="kicker">Model comparison <span>·</span> 8 April 2024</p>
+            <h1 id="g-title">Which path fits the data?</h1>
+            <p>
+              Use an earlier 40 m echo to predict a height in Austin or a delay at another receiver.
+            </p>
+          </div>
+          <div class="controls">
+            <label
+              >Independent target<select id="target">
+                <option value="austin">Austin · AU930</option>
+              </select></label
+            >
+            <label
+              >Reflection model<select id="path-model">
+                <option>Two versus one</option>
+                <option>F versus E layer</option>
+                <option>Three versus one</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <div class="experiment">
+          <div class="scope">
+            <div class="bar">
+              <h2 id="compare-title">Peak height in Austin</h2>
+              <span id="path-epoch" class="source"></span>
+            </div>
+            <div class="legend">
+              <span class="mint">Measured</span><span class="yellow">Prediction</span
+              ><span class="fixed">Fixed</span>
+            </div>
+            <canvas
+              id="trajectory"
+              class="big"
+              role="img"
+              aria-label="Observed and predicted values, with times missing where there is no support"
+            ></canvas>
+            <label class="sr" for="epoch">Time of target observation</label
+            ><input type="range" id="epoch" min="0" max="35" step="1" />
+            <div class="bar micro">
+              <span id="left-time"></span><span>Observation time · UTC</span
+              ><span id="right-time"></span>
+            </div>
+            <div class="three">
+              <div>
+                <p>Source spacing</p>
+                <strong id="source-spacing"></strong>
+              </div>
+              <div>
+                <p>Prediction</p>
+                <strong class="gold" id="projected"></strong>
+              </div>
+              <div>
+                <p>Measurement</p>
+                <strong class="green" id="reading"></strong>
+              </div>
+            </div>
+            <p class="small" id="path-local" aria-live="polite"></p>
+          </div>
+          <aside class="side">
+            <h2>Mean absolute error</h2>
+            <div class="readout"><span id="mae"></span> <span id="error-unit"></span></div>
+            <p id="path-verdict"></p>
+            <div class="values" id="comparators"></div>
+            <p id="support" class="small"></p>
+            <button class="plain" id="save-height">Save 36 height predictions ↓</button>
+          </aside>
+        </div>
+        <div class="sections context">
+          <div>
+            <h2 id="sketch-title">A virtual reflection height</h2>
+            <canvas
+              id="geometry"
+              class="sketch"
+              role="img"
+              aria-label="Schematic of competing reflected paths"
+            ></canvas>
+            <p class="small">
+              Schematic with exaggerated height. The calculation uses spherical Earth geometry.
+            </p>
+          </div>
+          <div>
+            <h2>What the instruments measure</h2>
+            <p id="path-help"></p>
+            <p>
+              The radio file names give nominal times. A station’s clock and network latency can
+              change the available lead. The fixed control uses the full development day.
+            </p>
+            <a href="https://github.com/nazeeh111/Closure/tree/predictions-011"
+              >See the original height and delay predictions ↗</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="receiver" aria-labelledby="r-title" hidden>
+        <div class="intro">
+          <div>
+            <p class="kicker">After the reveal <span>·</span> 75 recordings with four lines</p>
+            <h1 id="r-title">Can two waves make four lines?</h1>
+            <p>
+              A varying receiver gain can create extra lines. Test how much error that explanation
+              needs.
+            </p>
+          </div>
+          <div class="controls">
+            <label>Receiver<select id="radio"></select></label>
+            <label>Recording<select id="case"></select></label
+            ><label>Sweep<select id="which"></select></label>
+          </div>
+        </div>
+        <div class="experiment">
+          <div class="scope">
+            <div class="bar">
+              <h2>Measured sweep</h2>
+              <span id="sweep-time" class="source"></span>
+            </div>
+            <div class="legend">
+              <span class="mint">Measured spectrum</span><span class="yellow">Central pair</span
+              ><span class="fixed">Outer positions</span>
+            </div>
+            <canvas
+              id="lines"
+              class="big"
+              role="img"
+              aria-label="Sweep spectrum and the four fitted positions"
+            ></canvas>
+            <p class="small" id="line-help"></p>
+            <div class="fine-rule"></div>
+            <div class="bar">
+              <h3>Whole archive · 576 selected sweeps</h3>
+              <span class="micro" id="all-bound"></span>
+            </div>
+            <div class="meter" id="meter"><span></span><span></span><span></span></div>
+            <p class="small" id="archive-count"></p>
+          </div>
+          <aside class="side">
+            <label class="label"
+              >Model<select id="gain">
+                <option value="0">Sinusoidal gain · four lines</option>
+                <option value="1">Any real gain · fixed tones</option>
+                <option value="2">Allow frequency errors</option>
+                <option value="3">Allow frequency and rate errors</option>
+              </select></label
+            >
+            <div class="bar">
+              <h2>Error allowance</h2>
+              <strong class="gold" id="tolerance"></strong>
+            </div>
+            <label class="sr" for="budget">Error allowance in percent</label
+            ><input id="budget" type="range" min="1" max="15" step="0.5" value="5" />
+            <div class="bar micro"><span>1%</span><span>15%</span></div>
+            <div class="fine-rule"></div>
+            <h2 id="case-verdict" aria-live="polite"></h2>
+            <p id="fit"></p>
+            <p id="assumptions" class="small"></p>
+            <button class="primary" id="sample">Next sweep</button>
+          </aside>
+        </div>
+        <div class="sections context phase">
+          <div>
+            <div class="bar">
+              <h2>The phase of the upper line</h2>
+              <select id="fit-variant" aria-label="Phase calculation">
+                <option value="original">Original fit</option>
+                <option value="native">Native rate</option>
+                <option value="narrow">Narrower window</option>
+              </select>
+            </div>
+            <canvas
+              id="phasors"
+              class="circle"
+              role="img"
+              aria-label="Upper phase by file on the complex plane"
+            ></canvas>
+            <p class="small" id="angle"></p>
+          </div>
+          <div>
+            <h2>How much can the gaps change?</h2>
+            <p>
+              Each point averages at least four sweeps in one file. Points below the horizontal axis
+              have a negative sign. Station, propagation and recording hardware all differed.
+            </p>
+            <div class="scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Receiver</th>
+                    <th>Negative</th>
+                    <th>Planned</th>
+                  </tr>
+                </thead>
+                <tbody id="sign-table"></tbody>
+              </table>
+            </div>
+            <label class="label"
+              >Possible error in each fitted line<select id="uncertainty">
+                <option value="0">0% of the primary</option>
+                <option value="1">1% of the primary</option>
+                <option value="3">3% of the primary</option>
+              </select></label
+            >
+            <p id="separation" aria-live="polite"></p>
+            <p class="small">
+              The missing-data bound always uses the original fit and the two-sided 3% line
+              selection. All three held groups missed the registered coverage requirement.
+            </p>
+            <a href="https://github.com/nazeeh111/Closure/blob/main/docs/envelope.md"
+              >Check the receiver model ↗</a
+            >
+          </div>
+        </div>
+      </section>
+      <noscript
+        >Enable JavaScript to run the lab. The repository also provides plain tables and the full
+        methods.</noscript
+      >
+    </main>
+    <footer>
+      <p>
+        Closure <span>·</span> HamSCI archive <span>·</span> Cerwin and colleagues, WA5FRF, AB5YO,
+        N5DUP, N6RFM and AU930
+      </p>
+      <div class="links">
+        <a href="https://github.com/nazeeh111/Closure/blob/main/docs/echo-workshop.md"
+          >Run the experiment ↗</a
+        ><a href="https://github.com/nazeeh111/Closure/blob/main/NOTICE.md">Credits ↗</a
+        ><a href="https://github.com/nazeeh111/Closure">GitHub ↗</a>
+      </div>
+    </footer>
+    <template id="font-license">__OFL__</template>
+    <script type="application/json" id="echo-data">
+      __PAYLOAD__
+    </script>
+    <script>
+      __CODE__;
+    </script>
+  </body>
+</html>
