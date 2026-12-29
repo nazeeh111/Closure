@@ -1295,3 +1295,21 @@ pre {
     print-color-adjust: exact;
   }
 }
+
+@media (min-width: 1101px) {
+  #rail #railClose {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .hero .bar .plain {
+    display: none;
+  }
+  .seg button {
+    min-height: 44px;
+  }
+  .appbar #open,
+  .appbar #save {
+    min-height: 44px;
+  }
+}

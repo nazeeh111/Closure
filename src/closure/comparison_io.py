@@ -149,23 +149,63 @@ def text(s):
     return s
 
 
-def infer(fields):
-    """Avoid guessing between multiple competing predictions or possible targets."""
-    found = {}
-    simple = [re.sub(r"[^a-z0-9]+", "_", v.lower()).strip("_") for v in fields]
-    for key, aliases in ROLES.items():
-        hits = [
-            fields[j]
-            for j, name in enumerate(simple)
-            if name in aliases
-            or (
-                key in ("a", "b", "y")
-                and re.sub("_(us|ms|s|min|hz|khz|mhz|m|km|db|deg)$", "", name) in aliases
+# Match a whole unit token rather than guessing from an arbitrary label ending.
+UNITS = {
+    name: symbol
+    for symbol, names in {
+        "s": "s sec secs second seconds",
+        "ms": "ms msec millisecond milliseconds",
+        "us": "us µs μs usec microsecond microseconds",
+        "ns": "ns nanosecond nanoseconds",
+        "min": "min mins minute minutes",
+        "h": "h hr hour hours",
+        "hz": "hz hertz",
+        "khz": "khz kilohertz",
+        "mhz": "mhz megahertz",
+        "ghz": "ghz gigahertz",
+        "m": "m meter meters metre metres",
+        "km": "km kilometer kilometers kilometre kilometres",
+        "cm": "cm",
+        "mm": "mm",
+        "db": "db",
+        "deg": "degree degrees deg °",
+        "rad": "rad radians",
+    }.items()
+    for name in names.split()
+}
+
+
+def physical_unit(s):
+    match = re.search(r"(?:^|[^a-z0-9µμ])([a-zµμ]+|°)[)\]]?$", s.strip().lower())
+    return UNITS.get(match[1]) if match else None
+
+
+def check_units(names, mode, unit=""):
+    if mode == "error":
+        recognized = {v for k in [*names, unit] if k and (v := physical_unit(k))}
+        if len(recognized) > 1:
+            raise ValueError(
+                "absolute error needs one common unit. Convert conflicting units first"
             )
-        ]
-        if len(hits) == 1:
-            found[key] = hits[0]
-    return found
+
+
+def candidates(fields):
+    choices = {}
+    for role, aliases in ROLES.items():
+        hits = []
+        for name in fields:
+            stripped = name.lower()
+            if role in ("a", "b", "y") and physical_unit(name):
+                stripped = re.sub(r"([a-zµμ]+|°)[)\]]?$", "", stripped)
+            simple = re.sub(r"[^a-z0-9]+", "_", stripped).strip("_")
+            if simple in aliases:
+                hits.append(name)
+        choices[role] = hits
+    return choices
+
+
+def infer(fields):
+    return {role: hits[0] for role, hits in candidates(fields).items() if len(hits) == 1}
 
 
 def read(raw):
@@ -193,28 +233,15 @@ def read(raw):
 
 
 def _mapping(fields, spec, roles):
+    for k, hits in candidates(fields).items():
+        if len(hits) > 1 and not spec.get(k):
+            raise ValueError(f"ambiguous {k} column. Select one of {', '.join(hits)}")
     auto = infer(fields)
     mapping = {k: spec.get(k, auto.get(k)) for k in roles}
     for k, v in mapping.items():
         if v is not None and v not in fields:
             raise ValueError(f"no column {v!r} for {k}")
     return mapping
-
-
-def _measurement_columns(mapping, mode):
-    used = [mapping.get(k) for k in ("a", "b", "y") if mapping.get(k)]
-    if len(set(used)) != len(used):
-        raise ValueError("map forecasts and outcome to separate columns")
-    if mode == "error":
-        units = set()
-        for key in used:
-            match = re.search(
-                r"(?:^|[^a-zA-Z])(us|ms|s|min|hz|khz|mhz|m|km|db|deg)\]?$", key.lower()
-            )
-            if match:
-                units.add(match[1])
-        if len(units) > 1:
-            raise ValueError("absolute error needs one common unit across all three columns")
 
 
 def parse(
@@ -242,7 +269,19 @@ def parse(
             + " explicitly. Available columns include "
             + ", ".join(fields[:12])
         )
-    _measurement_columns(cfg, mode)
+    used = [cfg[k] for k in ("a", "b", "y") if cfg[k]]
+    if len(set(used)) != len(used):
+        raise ValueError("map forecasts and outcome to separate columns")
+    check_units(used, mode, unit)
+    if freezing:
+        for name in candidates(fields)["y"]:
+            if name in (cfg["a"], cfg["b"]):
+                continue
+            j = fields.index(name)
+            if any(row[j].lower() not in GAPS for row in records):
+                raise ValueError(
+                    f"the potential outcome column {name!r} must be empty before issue"
+                )
     if freezing and len(set(cfg.values()) - {None}) < 2:
         raise ValueError("need two forecasts and a stable identifier")
     rows = []
@@ -291,6 +330,7 @@ def validate(doc):
         text(label)
     if doc["unit"] != "":
         text(doc["unit"])
+    check_units(doc["names"], doc["mode"], doc["unit"])
     for k in ("offset", "drift", "noise"):
         s = doc[k]
         if s is None or number(s) != s or s.startswith("-"):
@@ -355,9 +395,7 @@ def attach(doc, raw, *, key="id", outcome="observed", group=None, timestamp=None
         or any(k and k not in fields for k in (group, key, outcome, timestamp))
     ):
         raise ValueError("choose distinct target ID and measurement columns")
-    _measurement_columns(
-        dict(zip(("a", "b", "y"), [*doc["names"][:2], outcome], strict=True)), doc["mode"]
-    )
+    check_units([*doc["names"][:2], outcome], doc["mode"], doc["unit"])
     index = {}
     for i, row in enumerate(doc["rows"]):
         if row[4] is not None:

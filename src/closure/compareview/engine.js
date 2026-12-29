@@ -48,7 +48,14 @@ const ClosureEngine = (() => {
   function val(s) {
     if (s == null) return null;
     const [a, b = "1"] = String(s).split("/");
-    return Number(a) / Number(b);
+    if (a.length < 300 && b.length < 300) return Number(a) / Number(b);
+    const n = a.replace(/^-/, ""),
+      k = Math.min(16, n.length),
+      m = Math.min(16, b.length);
+    const exponent = n.length - k - (b.length - m);
+    return (
+      (((a.startsWith("-") ? -1 : 1) * Number(n.slice(0, k))) / Number(b.slice(0, m))) * 10 ** exponent
+    );
   }
   function maxArr(v) {
     let top = v[0];
@@ -224,38 +231,58 @@ const ClosureEngine = (() => {
     });
     return { fields, data };
   }
-  function infer(fields) {
-    const out = {};
-    for (const [role, options] of Object.entries(roles)) {
-      const names = fields.filter((field) => {
-        const s = field
-          .toLowerCase()
-          .replace(/[^a-z0-9]+/g, "_")
-          .replace(/^_+|_+$/g, "");
-        return (
-          options.includes(s) ||
-          (["a", "b", "y"].includes(role) &&
-            options.includes(s.replace(/_(us|ms|s|min|hz|khz|mhz|m|km|db|deg)$/, "")))
-        );
-      });
-      if (names.length === 1) out[role] = names[0];
-    }
-    return out;
+
+  const unitNames = new Map();
+  for (const labels of [
+    "s sec secs second seconds",
+    "ms msec millisecond milliseconds",
+    "us µs μs usec microsecond microseconds",
+    "ns nanosecond nanoseconds",
+    "min mins minute minutes",
+    "h hr hour hours",
+    "hz hertz",
+    "khz kilohertz",
+    "mhz megahertz",
+    "ghz gigahertz",
+    "m meter meters metre metres",
+    "km kilometer kilometers kilometre kilometres",
+    "cm",
+    "mm",
+    "db",
+    "deg degrees degree °",
+    "rad radians",
+  ]) {
+    const parts = labels.split(" ");
+    for (const label of parts) unitNames.set(label, parts[0]);
   }
-  function units(names, mode) {
-    if (new Set(names.filter(Boolean)).size !== names.filter(Boolean).length)
-      fail("Choose separate columns for the forecasts and the reference.");
-    if (mode === "error") {
-      const kinds = new Set(
-        names
-          .map(
-            (n) =>
-              (n || "").toLowerCase().match(/(?:^|[^a-z])(us|ms|s|min|hz|khz|mhz|m|km|db|deg)\]?$/)?.[1],
-          )
-          .filter(Boolean),
-      );
-      if (kinds.size > 1) fail("Convert all three columns to the same physical unit first.");
+  function physicalUnit(s) {
+    const key = (s || "")
+      .trim()
+      .toLowerCase()
+      .match(/(?:^|[^a-z0-9µμ])([a-zµμ]+|°)[)\]]?$/)?.[1];
+    return unitNames.get(key);
+  }
+  function units(names, mode, declared = "") {
+    if (mode === "error" && new Set([...names, declared].map(physicalUnit).filter(Boolean)).size > 1)
+      fail("Absolute error requires one physical unit. Convert the conflicting columns first.");
+  }
+  function candidates(fields) {
+    const matches = {};
+    for (const [role, options] of Object.entries(roles)) {
+      matches[role] = fields.filter((field) => {
+        let name = field.toLowerCase();
+        if (["a", "b", "y"].includes(role) && physicalUnit(name))
+          name = name.replace(/([a-zµμ]+|°)[)\]]?$/, "");
+        return options.includes(name.replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, ""));
+      });
     }
+    return matches;
+  }
+  function infer(fields) {
+    const result = {};
+    for (const [key, cols] of Object.entries(candidates(fields)))
+      if (cols.length === 1) result[key] = cols[0];
+    return result;
   }
   function at(i, fn) {
     try {
@@ -272,7 +299,21 @@ const ClosureEngine = (() => {
     for (const k of columns)
       if (cfg[k] && !fields.includes(cfg[k])) fail("Unknown column “" + cfg[k] + "”.");
     const mode = info.mode || "rank";
-    units([cfg.a, cfg.b, cfg.y], mode);
+    const names = [cfg.a, cfg.b, cfg.y].filter(Boolean);
+    if (new Set(names).size !== names.length)
+      fail("Choose separate columns for A, B and the observed outcome.");
+    const choices = candidates(fields);
+    for (const [k, options] of Object.entries(choices))
+      if (options.length > 1 && !cfg[k])
+        fail("Multiple possible columns for " + k + ". Select one of " + options.join(", ") + ".");
+    if (info.freezing)
+      for (const label of choices.y) {
+        if ([cfg.a, cfg.b].includes(label)) continue;
+        const j = fields.indexOf(label);
+        if (data.some((r) => !gaps.has(r[j].toLowerCase())))
+          fail("The possible outcome column “" + label + "” must be empty before issue.");
+      }
+    units(names, mode, info.unit);
     const idx = columns.map((k) => (cfg[k] ? fields.indexOf(cfg[k]) : -1));
     const rows = data.map((r, i) =>
       at(i, () => {
@@ -308,6 +349,7 @@ const ClosureEngine = (() => {
       fail("Expected two methods and a reference.");
     for (const s of [doc.title, ...doc.names]) text(s);
     if (doc.unit !== "") text(doc.unit);
+    units(doc.names, doc.mode, doc.unit);
     for (const key of ["offset", "drift", "noise"]) {
       const s = doc[key];
       if (s === null || decimal(s) !== s || s.startsWith("-")) fail("Error limits must be nonnegative.");
@@ -379,8 +421,9 @@ const ClosureEngine = (() => {
       names = Object.values(join)
         .filter((k) => k !== null)
         .map(text);
-    if (!key || !outcome || names.length !== new Set(names).size)
+    if (!key || !outcome || names.length !== new Set(names.map((x) => x.toLowerCase())).size)
       fail("Choose distinct column names for the target file.");
+    units([...doc.names.slice(0, 2), outcome], doc.mode, doc.unit);
     if (timestamp && doc.rows.some((r) => r[8] === null))
       fail("Timestamp checks require a planned target time.");
     return { schema: "closure-issued/1", table: doc, join };
@@ -390,7 +433,7 @@ const ClosureEngine = (() => {
       fail("Invalid forecast register.");
     const { key, outcome, group, timestamp } = sealed.join;
     const doc = sealed.table;
-    units([...doc.names.slice(0, 2), outcome], doc.mode);
+    units([...doc.names.slice(0, 2), outcome], doc.mode, doc.unit);
     const { fields, data } = targets;
     for (const name of Object.values(sealed.join))
       if (name !== null && !fields.includes(name))
@@ -935,6 +978,11 @@ const ClosureEngine = (() => {
     parse,
     validate,
     infer,
+    candidates,
+    rankColumn(values) {
+      const unit = scale(values);
+      return dense(values.map((s) => int(s, unit))).map((n) => (n === null ? null : n + 1));
+    },
     canonical,
     issue,
     attach,

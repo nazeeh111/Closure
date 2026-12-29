@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from decimal import Decimal
 from fractions import Fraction as F
 
 from . import affine_error, order_analysis
@@ -26,7 +27,13 @@ def decision(lo, hi, total):
 
 
 def ratio(v, den):
-    return str(F(v, den)) if den else None
+    if not den:
+        return None
+    q = F(v, den)
+    # Exact cross-group sums can have thousands of digits. Decimal(int)
+    # keeps all digits and leaves Python's global decimal-input guard intact.
+    n = str(Decimal(q.numerator))
+    return n if q.denominator == 1 else n + "/" + str(Decimal(q.denominator))
 
 
 def solve(doc):
@@ -162,8 +169,9 @@ def issue(doc, *, key="id", outcome="observed", group=None, timestamp=None):
     if group is None and len({r[1] for r in doc["rows"]}) != len(doc["rows"]):
         raise ValueError("choose --target-group for IDs that repeat across groups")
     labels = [io.text(k) for k in [key, outcome, group, timestamp] if k is not None]
-    if not key or not outcome or len(set(labels)) != len(labels):
+    if not key or not outcome or len({k.lower() for k in labels}) != len(labels):
         raise ValueError("use distinct target file columns")
+    io.check_units([*doc["names"][:2], outcome], doc["mode"], doc["unit"])
     if timestamp and any(r[8] is None for r in doc["rows"]):
         raise ValueError("target timestamp matching requires scheduled chronology")
     return {
@@ -217,7 +225,9 @@ def readable(doc, q):
     def show(v):
         if v is None:
             return "unavailable"
-        return f"{float(F(v)) * (100 if rank else 1):+.6g}"
+        a, _, b = v.partition("/")
+        number = F(int(Decimal(a)), int(Decimal(b or "1")))
+        return f"{float(number) * (100 if rank else 1):+.6g}"
 
     verdict = {
         "a": a + " wins",

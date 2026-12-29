@@ -181,3 +181,52 @@ def test_real_clock_and_radar_tables():
             u = comparison.solve({**t, "offset": "2", "drift": "2"})
             assert u["decision"] == "either"
             assert u["groups"][0]["scale"] == "10950737/11562500"
+
+
+def test_ambiguous_groups_and_outcomes_require_resolution():
+    raw = b"group,block,id,a,b,y\nEast,1,x,9,1,1\nEast,2,y,10,0,2\nWest,3,z,0,11,11\nWest,4,w,1,10,12\n"
+    with pytest.raises(ValueError, match="ambiguous group"):
+        comparison_io.parse(raw)
+    q = comparison.solve(comparison_io.parse(raw, columns={"group": "group"})[0])
+    assert (q["decision"], q["scored"], q["observed"]) == ("a", 2, "1")
+    leaked = b"id,a,b,observed,actual\nx,1,2,,3\n"
+    with pytest.raises(ValueError, match="ambiguous y"):
+        comparison_io.parse(leaked, freezing=True)
+    with pytest.raises(ValueError, match="empty"):
+        comparison_io.parse(leaked, freezing=True, columns={"y": "observed"})
+
+
+def test_declared_units_and_feasible_keyed_joins():
+    t, _ = comparison_io.parse(
+        b"id,forecast,baseline\nx,1,10\n", mode="error", unit="seconds", freezing=True
+    )
+    for future, reason in [("observed_ms", "unit"), ("ID", "distinct")]:
+        with pytest.raises(ValueError, match=reason):
+            comparison.issue(t, outcome=future)
+    with pytest.raises(ValueError, match="unit"):
+        comparison_io.attach(t, b"id,observed_ms\nx,1000", outcome="observed_ms")
+    with pytest.raises(ValueError, match="unit"):
+        comparison_io.parse(b"forecast (ms),baseline,actual\n1000,10,1\n", mode="error", unit="s")
+    # Two files may label the prediction and reference by the same physical name.
+    t, _ = comparison_io.parse(
+        b"id,temperature,baseline\nx,24,30\n",
+        mode="error",
+        columns={"a": "temperature"},
+        freezing=True,
+    )
+    p = comparison.issue(t, outcome="temperature")
+    verified = comparison_io.attach(t, b"id,temperature\nx,25\n", **p["join"])
+    assert comparison.solve(verified)["decision"] == "a"
+
+
+def test_long_exact_denominators_do_not_change_runtime_security_settings():
+    import sys
+
+    before = sys.get_int_max_str_digits()
+    k = 10**5700
+    assert len(comparison.ratio(k + 1, k)) == 11403
+    assert sys.get_int_max_str_digits() == before
+    t, _ = comparison_io.parse(b"id,a,b,y\nx,1,3,1\n", mode="error")
+    q = comparison.solve(t)
+    q["limits"][0] = comparison.ratio(k + 1, k)
+    assert "allows +1 to +2 units" in comparison.readable(t, q)

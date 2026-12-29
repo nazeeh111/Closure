@@ -90,3 +90,25 @@ console.log(
   "PASS all 110 Python and browser comparisons including complete results, witnesses and priorities.",
 );
 console.log("PASS CSV dialects, receipt join, late inputs, large integer ties and tampered analysis.");
+
+const conflict = engine.read(
+  "group,block,id,a,b,y\nEast,1,x,9,1,1\nEast,2,y,10,0,2\nWest,3,z,0,11,11\nWest,4,w,1,10,12\n",
+);
+assert.throws(() => engine.parse(conflict), /Multiple/);
+assert.equal(engine.solve(engine.parse(conflict, { columns: { group: "group" } })).observed, "1");
+assert.throws(() => engine.parse(engine.read("id,a,b,actual,observed\nx,1,10,2,1"), { freezing: true }));
+const typed = engine.parse(engine.read("id,forecast,baseline\nx,1,10"), {
+  freezing: true,
+  mode: "error",
+  unit: "s",
+});
+for (const outcome of ["observed_ms", "ID"]) assert.throws(() => engine.issue(typed, { outcome }));
+const shared = engine.issue(typed, { outcome: "forecast" });
+assert.equal(engine.solve(engine.attach(shared, engine.read("id,forecast\nx,1"))).decision, "a");
+assert.deepEqual(
+  engine.rankColumn(["0.00000000000000000001", "0", null, "9007199254740993", "9007199254740992"]),
+  [2, 1, null, 4, 3],
+);
+const huge = "1" + "0".repeat(5600);
+assert.equal(engine.val("-" + huge + "1/" + huge + "0"), -1);
+console.log("PASS ambiguous aliases, separate-file labels, mixed units and long exact fractions.");

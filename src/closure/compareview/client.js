@@ -215,7 +215,13 @@
   function load(i) {
     if (!cases[i]) return;
     const entry = cases[i];
-    if (entry.key) history.replaceState(null, "", "#" + entry.key);
+    if (entry.key) {
+      try {
+        history.replaceState(null, "", "#" + entry.key);
+      } catch {
+        /* Some file viewers disable history. */
+      }
+    }
     return calculate(entry.table, { index: i, receipt: entry.receipt });
   }
   function undo() {
@@ -405,7 +411,6 @@
     const one = lo === hi,
       labels = one ? [lo] : [lo, hi];
     if (!one && x(hi) - x(lo) < w * 0.45) {
-      const narrow = w < 350;
       draw += `<text x="${w / 2}" text-anchor="middle" class="note" y="16">${number(lo)} to ${number(hi)}</text>`;
     } else
       for (const v of labels) {
@@ -437,11 +442,6 @@
     );
     return times;
   }
-  function ranks(xs) {
-    const nums = [...new Set(xs.filter((x) => x !== null))].sort((a, b) => a - b);
-    const map = new Map(nums.map((v, k) => [v, k + 1]));
-    return xs.map((v) => (v === null ? null : map.get(v)));
-  }
   function lineChart() {
     const node = $("plot");
     if (!node) return;
@@ -468,7 +468,9 @@
       span = ts[n - 1] - x0;
     const vals = [2, 3, 4].map((k) => indices.map((i) => value(doc.rows[i][k])));
     const examples = indices.map((i) => value(q.examples[alt][i]));
-    let [a, b, y] = rank() ? vals.map(ranks) : vals;
+    let [a, b, y] = rank()
+      ? [2, 3, 4].map((k) => engine.rankColumn(indices.map((i) => doc.rows[i][k])))
+      : vals;
     if (rank() && choice) y = y.map((v, j) => (v === null ? null : examples[j]));
     const z = examples.map((v, i) => (choice && (y[i] == null || Math.abs(y[i] - v) > 1e-12) ? v : null));
     const all = [...a, ...b, ...y, ...z].filter((x) => x !== null && Number.isFinite(x));
@@ -858,11 +860,16 @@
   function mapData() {
     const { fields, data, freezing, title } = source,
       auto = engine.infer(fields);
+    const suggestions = engine.candidates(fields);
     const choices = [["", "Choose a column"], ...fields.map((f) => [f, f])];
     const role = (id, label, optional = false) =>
       field(
         label,
-        select("col-" + id, optional ? [["", "None"], ...choices.slice(1)] : choices, auto[id] || ""),
+        select(
+          "col-" + id,
+          optional && suggestions[id].length < 2 ? [["", "None"], ...choices.slice(1)] : choices,
+          auto[id] || "",
+        ),
       );
     const preview = tabular(
       fields,
