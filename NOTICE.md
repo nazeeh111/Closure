@@ -11,6 +11,10 @@ The repository includes new code, study specifications, summary measurements and
 - Konstantinos Themelis and collaborators provide the [T-FORS research data](https://github.com/themelis/LSTIDs_forecasting/tree/72eb719ffc6449a7682d4c30ab261606ca3863dd). Credit the Digisonde operators, HF Interferometry and DLR GNSS activity providers. See [forecasting system metadata](https://esc.pithia.eu/acquisitions/Acquisition_T-FORS_LSTID_Forecasting_TFT/).
 - Thanks to NIST WWV and NRC CHU. Closure is independent of these agencies and HamSCI. No endorsement is implied.
 
+## Radio and satellite observations
+
+Credit Shibaji Chakraborty and the [Geomagnetic Crochet archive](https://github.com/shibaji7/magnetic_crochet/tree/299dea80156f5c20c9a489dfd0c7603ed5683c2b), the [HamSCI Grape network](https://hamsci.org/GRAPE-science), participating stations and NOAA NCEI for [GOES-17 EXIS X-ray fluxes](https://www.ncei.noaa.gov/products/goes-r-extreme-ultraviolet-xray-irradiance). The [separate manifest](experiments/flash.json) specifies the versions. Closure reduces the 28 October 2021 radio records to UTC minutes and retains quality-screened satellite values. The 29 October satellite file is a format check only. We do not republish the source station headers. See the [upstream MIT license](experiments/crochet-LICENSE.txt).
+
 ## Tokyo receiver
 
 Kenji Rikitake, JJ1BDX, released the [Tokyo Grape 1 measurement tables](https://github.com/jj1bdx/hamsci-202112-freqdata/tree/5c9d5be72f7a0df2a1b4e65dfe0a6d04396529a5) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Closure uses the published level and frequency measurements for the December 2021 HamSCI campaign. See the [input manifest](experiments/tokyo.json) and [original recording metadata](https://doi.org/10.5281/zenodo.5774479).

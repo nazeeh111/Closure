@@ -1,0 +1,138 @@
+{
+  "2021-10-28T000000Z_N0000001_G1_EN91fh_FRQ_WWV5.csv": {
+    "blob": "9b4b7ab7984508c482832c1a70e5c83d9a7875d4",
+    "bytes": 3881870,
+    "path": "scripts/data/2021-10-28T000000Z_N0000001_G1_EN91fh_FRQ_WWV5.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000002_S1_EN91fl_FRQ_WWV2p5.csv": {
+    "blob": "f6e77de882aa6906958c0cc7f4c08a4dad2790b6",
+    "bytes": 2183969,
+    "path": "scripts/data/2021-10-28T000000Z_N0000002_S1_EN91fl_FRQ_WWV2p5.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000003_G1_EN91fh_FRQ_WWV2p5.csv": {
+    "blob": "5db1453160ca1c1d553a6efdaf364a1261ae4e8c",
+    "bytes": 3881920,
+    "path": "scripts/data/2021-10-28T000000Z_N0000003_G1_EN91fh_FRQ_WWV2p5.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000004_S1_EN91fl_FRQ_CHU7.csv": {
+    "blob": "3b50245fd2090f4337a390bca6162a67308b86ad",
+    "bytes": 3882009,
+    "path": "scripts/data/2021-10-28T000000Z_N0000004_S1_EN91fl_FRQ_CHU7.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv": {
+    "blob": "47ba1b72a0ebb96fbbce0e26826d50e775e06fc6",
+    "bytes": 3881955,
+    "path": "scripts/data/2021-10-28T000000Z_N0000007_G1_EN91fh_FRQ_WWV10.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000008_S1_EN91fl_FRQ_WWV10.csv": {
+    "blob": "3867aae7a322f8e66b47ea7ae791af4421e42ede",
+    "bytes": 3881995,
+    "path": "scripts/data/2021-10-28T000000Z_N0000008_S1_EN91fl_FRQ_WWV10.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000013_S1_DN70ln_FRQ_WWV10.csv": {
+    "blob": "bf19a61603b3c152260066dab50f0421862e085f",
+    "bytes": 3881946,
+    "path": "scripts/data/2021-10-28T000000Z_N0000013_S1_DN70ln_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000014_G1_FN21ei_FRQ_WWV10.csv": {
+    "blob": "3bb4d8ef66b0bf1dce07a0480f5f31499ad2730b",
+    "bytes": 3881885,
+    "path": "scripts/data/2021-10-28T000000Z_N0000014_G1_FN21ei_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000015_G1_FN20mp_FRQ_WWV10.csv": {
+    "blob": "f4da40305988de55d398685a8a16b51111667818",
+    "bytes": 3678380,
+    "path": "scripts/data/2021-10-28T000000Z_N0000015_G1_FN20mp_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000034_G1_FN13wd_FRQ_WWV10.csv": {
+    "blob": "4333399a74c2af678287bfd45f028c96a5a0a00a",
+    "bytes": 3881927,
+    "path": "scripts/data/2021-10-28T000000Z_N0000034_G1_FN13wd_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000035_C1_JO33lg_FRQ_CHU14.csv": {
+    "blob": "3f79f81ea4640d086ad4a62b1c79a3da4134d147",
+    "bytes": 3876111,
+    "path": "scripts/data/2021-10-28T000000Z_N0000035_C1_JO33lg_FRQ_CHU14.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N0000036_G1_FN42hp_FRQ_WWV10.csv": {
+    "blob": "5c21740b0c98b9f861c1971030efa3559fff8ef6",
+    "bytes": 3881947,
+    "path": "scripts/data/2021-10-28T000000Z_N0000036_G1_FN42hp_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N00009_G1_FN20ge_FRQ_WWV10.csv": {
+    "blob": "48c225f952fc9cf91b453f9bba75eeb200b91f8e",
+    "bytes": 3881387,
+    "path": "scripts/data/2021-10-28T000000Z_N00009_G1_FN20ge_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T000000Z_N00010_G1_EN91ii_FRQ_WWV10.csv": {
+    "blob": "14a3d715ec58c714c6eaac52e6e9f09808489c78",
+    "bytes": 3881439,
+    "path": "scripts/data/2021-10-28T000000Z_N00010_G1_EN91ii_FRQ_WWV10.csv",
+    "phase": "training",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "2021-10-28T001206Z_N0000029_G1_DM45dc_FRQ_WWV10.csv": {
+    "blob": "c40d14bfab2c96008882b1da4229b1bfdb786aba",
+    "bytes": 3849227,
+    "path": "scripts/data/2021-10-28T001206Z_N0000029_G1_DM45dc_FRQ_WWV10.csv",
+    "phase": "radio",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "sci_xrsf-l2-avg1m_g17_d20211028_v2-1-0.nc": {
+    "blob": "0012f9d3230e81bd7d8928f0cf025c59422d7366",
+    "bytes": 3141746,
+    "path": "scripts/data/goes/sci_xrsf-l2-avg1m_g17_d20211028_v2-1-0.nc",
+    "phase": "satellite",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  },
+  "sci_xrsf-l2-avg1m_g17_d20211029_v2-1-0.nc": {
+    "blob": "d73d0a9c1a412048bbd29bdb906f6efc41cc9ef6",
+    "bytes": 3141746,
+    "path": "scripts/data/goes/sci_xrsf-l2-avg1m_g17_d20211029_v2-1-0.nc",
+    "phase": "layout",
+    "ref": "299dea80156f5c20c9a489dfd0c7603ed5683c2b",
+    "repo": "shibaji7/magnetic_crochet"
+  }
+}

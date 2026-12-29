@@ -1,0 +1,469 @@
+{
+  "controls": [
+    "2021-10-28T13:55:00Z",
+    "2021-10-28T14:25:00Z",
+    "2021-10-28T14:55:00Z",
+    "2021-10-28T15:55:00Z",
+    "2021-10-28T16:25:00Z",
+    "2021-10-28T16:55:00Z"
+  ],
+  "design": {
+    "midpoint": {
+      "augmented_s": {
+        "CM87": 150.9856174,
+        "CN87": 368.1734248,
+        "DM13": 83.6688931,
+        "DM79": 83.6688931,
+        "DN13": 252.362773,
+        "EL09": 262.8309586,
+        "EM10": 252.5702151,
+        "EM65": 180.3988466,
+        "EN52": 83.6688931,
+        "FN31": 83.6688931
+      },
+      "best": "CN87",
+      "current_s": 83.6688931
+    },
+    "variable": {
+      "augmented_s": {
+        "CM87": 75.4928087,
+        "CN87": 184.0867124,
+        "DM13": 0.0,
+        "DM79": 10.8096948,
+        "DN13": 126.1813865,
+        "EL09": 54.9159467,
+        "EM10": 49.785575,
+        "EM65": 13.6998907,
+        "EN52": 0.0,
+        "FN31": 0.0
+      },
+      "best": "CN87",
+      "current_s": 0.0
+    }
+  },
+  "geometric_limit": {
+    "azimuth_degrees": 156.4884,
+    "condition": "independent 25 to 75 percent footprints on the declared WWV paths",
+    "exact_fit_for_span_up_to_s": 680,
+    "origin_lead_s": 1614.5,
+    "speed_m_s": 100
+  },
+  "minute_reference": "start UTC minutes since midnight. End of last used minute is issue time.",
+  "name": "Closure 010, 28 October 2021",
+  "quiet_candidates": [
+    "2021-10-28T13:10:00Z",
+    "2021-10-28T13:40:00Z",
+    "2021-10-28T14:10:00Z",
+    "2021-10-28T14:40:00Z",
+    "2021-10-28T15:10:00Z",
+    "2021-10-28T15:40:00Z",
+    "2021-10-28T16:10:00Z",
+    "2021-10-28T16:40:00Z",
+    "2021-10-28T17:10:00Z",
+    "2021-10-28T17:40:00Z",
+    "2021-10-28T18:10:00Z",
+    "2021-10-28T18:40:00Z",
+    "2021-10-28T19:10:00Z",
+    "2021-10-28T19:40:00Z",
+    "2021-10-28T20:10:00Z",
+    "2021-10-28T20:40:00Z"
+  ],
+  "regional_10mhz": {
+    "14": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "FN21ei",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    },
+    "15": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "FN20mp",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    },
+    "29": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "DM45dc",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    },
+    "34": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "FN13wd",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    },
+    "36": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "FN42hp",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    },
+    "9": {
+      "confirmation": {
+        "future_loss_start": "2021-10-28T15:32:00Z",
+        "future_loss_stop_exclusive": "2021-10-28T15:41:00Z",
+        "issued": "2021-10-28T15:27:00Z",
+        "minimum_median_loss_db": 8,
+        "minimum_rise_hz": 0.5,
+        "near": "2021-10-28T15:27:30Z",
+        "prompt_bin_starts": [
+          "2021-10-28T15:25:00Z",
+          "2021-10-28T15:26:00Z",
+          "2021-10-28T15:27:00Z",
+          "2021-10-28T15:28:00Z",
+          "2021-10-28T15:29:00Z"
+        ]
+      },
+      "grid": "FN20ge",
+      "watches": [
+        {
+          "accepted_starts": [
+            "2021-10-28T14:07:00Z",
+            "2021-10-28T14:08:00Z"
+          ],
+          "center": "2021-10-28T14:07:30Z",
+          "issue": "2021-10-28T14:06:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T15:27:00Z",
+            "2021-10-28T15:28:00Z"
+          ],
+          "center": "2021-10-28T15:27:30Z",
+          "issue": "2021-10-28T15:26:00Z"
+        },
+        {
+          "accepted_starts": [
+            "2021-10-28T17:39:00Z",
+            "2021-10-28T17:40:00Z"
+          ],
+          "center": "2021-10-28T17:39:30Z",
+          "issue": "2021-10-28T17:38:00Z"
+        }
+      ]
+    }
+  },
+  "rules": {
+    "experiments/FLASH.md": "0cf93ad3756bb01beccfd4e7fd4ac7f3595f6b7c6b8ffbb48d145e24cc4a1d06",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/flash.json": "8b5f56eff94d3432c775cea118ed54334759dc33ebd3e61d5ea1f3f47b497be9",
+    "experiments/flash_inputs.py": "44e05bac4d3f0959acb31afdf5715a0f93a11068869bed87d037aee8fa3b79da",
+    "experiments/flashes.py": "ee5394ca775b1cb5027ca77f543e03f4298399dc2bdef47daf68be98e8cd0cc0",
+    "src/closure/flash.py": "f0fbfcb8228f11b4b3f2aed4dd8acda90a4172feff4e044274cc8595a26721c4",
+    "src/closure/geometry.py": "d0b12da5fb493e45dbd5846c2959b21c295a7fbe75ba3e86529c7a771869e333",
+    "src/closure/timing_bounds.py": "448ecd73e0653dd11c0eab1a3ee1508c5eed2b15ad2af457c7be025012a74f58"
+  },
+  "satellite": {
+    "channel": "GOES-17 XRS-B",
+    "claim": "Step comes before absolute maximum and is closer than maximum to predicted time.",
+    "largest_positive_flux_step_near": "2021-10-28T15:27:30Z",
+    "tolerance_s": 120
+  },
+  "source_coverage": {
+    "1": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91fh",
+      "level_minutes": 1440,
+      "nominal": "WWV5",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "10": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91ii",
+      "level_minutes": 1440,
+      "nominal": "WWV10",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "2": {
+      "conflict_seconds": [],
+      "frequency_minutes": 810,
+      "grid": "EN91fl",
+      "level_minutes": 810,
+      "nominal": "WWV2p5",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "3": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91fh",
+      "level_minutes": 1440,
+      "nominal": "WWV2p5",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "4": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91fl",
+      "level_minutes": 1440,
+      "nominal": "CHU7",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "7": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91fh",
+      "level_minutes": 1440,
+      "nominal": "WWV10",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    },
+    "8": {
+      "conflict_seconds": [],
+      "frequency_minutes": 1440,
+      "grid": "EN91fl",
+      "level_minutes": 1440,
+      "nominal": "WWV10",
+      "repeated_rows": 0,
+      "wrong_day": 0
+    }
+  },
+  "stages": [
+    {
+      "issue": 846,
+      "peak_center_min": 847.5,
+      "source_hz": [
+        0.197,
+        0.184,
+        0.319
+      ],
+      "stage": "watch",
+      "trigger": 845
+    },
+    {
+      "issue": 926,
+      "peak_center_min": 927.5,
+      "source_hz": [
+        0.176,
+        0.2775,
+        0.255
+      ],
+      "stage": "watch",
+      "trigger": 925
+    },
+    {
+      "fade_start": 932,
+      "fade_stop": 941,
+      "issue": 927,
+      "source_hz": [
+        1.7915,
+        1.5435,
+        0.06
+      ],
+      "stage": "confirmation",
+      "trigger": 925
+    },
+    {
+      "issue": 1058,
+      "peak_center_min": 1059.5,
+      "source_hz": [
+        0.338,
+        0.29,
+        0.183
+      ],
+      "stage": "watch",
+      "trigger": 1057
+    }
+  ],
+  "supplementary": {
+    "13": "neither a prompt peak nor a fade",
+    "35": "joint prompt peak and fade"
+  }
+}
