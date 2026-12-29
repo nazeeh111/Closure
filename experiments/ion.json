@@ -1,0 +1,466 @@
+{
+  "GIRO-2026-02-06.csv": {
+    "blob": "86877497fd6bd041e034f8db0a0443914011363c",
+    "bytes": 22917,
+    "path": "GIRO_data/2026-02-06.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-07.csv": {
+    "blob": "80783618ecbc261e4154fa82cc1d2687042dc556",
+    "bytes": 22916,
+    "path": "GIRO_data/2026-02-07.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-08.csv": {
+    "blob": "f8b3ef19cf36939682b8c52e09d609307d750650",
+    "bytes": 22955,
+    "path": "GIRO_data/2026-02-08.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-09.csv": {
+    "blob": "5414969744ccd2b21e1df3a2046fb1350f2d46ea",
+    "bytes": 23243,
+    "path": "GIRO_data/2026-02-09.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-10.csv": {
+    "blob": "891faebca6638249d711696b3833368ea075ed7b",
+    "bytes": 23142,
+    "path": "GIRO_data/2026-02-10.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-11.csv": {
+    "blob": "690cd6ab5b82ad6743cd8cdce61cee7c8cd2abcf",
+    "bytes": 23213,
+    "path": "GIRO_data/2026-02-11.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-12.csv": {
+    "blob": "b7d122bc3141f413648623789c29b09f90f85b36",
+    "bytes": 22292,
+    "path": "GIRO_data/2026-02-12.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-13.csv": {
+    "blob": "204e9c625cf84d19fed6549a2b658939b351dc0c",
+    "bytes": 22330,
+    "path": "GIRO_data/2026-02-13.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-14.csv": {
+    "blob": "05d71f4f240555c0ce13883e2015b65932df9d23",
+    "bytes": 23123,
+    "path": "GIRO_data/2026-02-14.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-15.csv": {
+    "blob": "f9acac7c9bcd714a8de088f4f3fa169b1426e2a7",
+    "bytes": 20535,
+    "path": "GIRO_data/2026-02-15.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-16.csv": {
+    "blob": "9da64335d0119a8d2c708c494059dc23899ddab1",
+    "bytes": 22969,
+    "path": "GIRO_data/2026-02-16.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-17.csv": {
+    "blob": "6254d4bc50419de63d4913146c5ccbccdebe7368",
+    "bytes": 22745,
+    "path": "GIRO_data/2026-02-17.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-18.csv": {
+    "blob": "6a217cde7df4fe0619a9dbee223db536cc2eb834",
+    "bytes": 23333,
+    "path": "GIRO_data/2026-02-18.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-19.csv": {
+    "blob": "f9b719e455d8a9312bf3be6c3a45739a44d41ece",
+    "bytes": 23479,
+    "path": "GIRO_data/2026-02-19.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-20.csv": {
+    "blob": "8ec64eda8e4a0cbba550fc0cb50d3e124aec5981",
+    "bytes": 23501,
+    "path": "GIRO_data/2026-02-20.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-21.csv": {
+    "blob": "2950fbdffa81116a852ef24a4d306b4a0d6dec7f",
+    "bytes": 23450,
+    "path": "GIRO_data/2026-02-21.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-22.csv": {
+    "blob": "da9518193ac5ad4e1623e5dbbf2a83bfb33928d9",
+    "bytes": 23043,
+    "path": "GIRO_data/2026-02-22.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-23.csv": {
+    "blob": "2fdc4aea18e7e4a4ffc53c42c56c3e9b8f02e3f6",
+    "bytes": 20560,
+    "path": "GIRO_data/2026-02-23.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-24.csv": {
+    "blob": "fe5d1d7fb6bc5211fc1af8ab4c51357aeda28838",
+    "bytes": 21213,
+    "path": "GIRO_data/2026-02-24.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-25.csv": {
+    "blob": "8933d6ea4ef9c5e09da63cc19dbb981b4d74884d",
+    "bytes": 22959,
+    "path": "GIRO_data/2026-02-25.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-26.csv": {
+    "blob": "13ced42a5a140b2f8e142ce6e0b03d23a6cb0f92",
+    "bytes": 22403,
+    "path": "GIRO_data/2026-02-26.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-27.csv": {
+    "blob": "d10b877e3617e3a613474bd291dc6c07f170c5de",
+    "bytes": 22803,
+    "path": "GIRO_data/2026-02-27.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-02-28.csv": {
+    "blob": "bb0cd00059c36a896fca47953a127dfdcacdd983",
+    "bytes": 23325,
+    "path": "GIRO_data/2026-02-28.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-01.csv": {
+    "blob": "da089aa4ef816629351c217348da7efb832a2ede",
+    "bytes": 23358,
+    "path": "GIRO_data/2026-03-01.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-02.csv": {
+    "blob": "018adbaa217be1c3bb9ecf169c50b80e3220c2c8",
+    "bytes": 23471,
+    "path": "GIRO_data/2026-03-02.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-03.csv": {
+    "blob": "61a3b97ca455f3db5423c5308d7e9787727a79de",
+    "bytes": 23334,
+    "path": "GIRO_data/2026-03-03.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-04.csv": {
+    "blob": "33fd32511d7c993e2ef0b303d2329901c307253b",
+    "bytes": 23305,
+    "path": "GIRO_data/2026-03-04.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-05.csv": {
+    "blob": "e25a3ecdbdd9ed301db93afe1f791701c4654ed2",
+    "bytes": 23428,
+    "path": "GIRO_data/2026-03-05.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "GIRO-2026-03-06.csv": {
+    "blob": "b4a7a77a5d4dae086882bdc4d9aa581e5f49b204",
+    "bytes": 14767,
+    "path": "GIRO_data/2026-03-06.csv",
+    "phase": "target",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-06.csv": {
+    "blob": "4b9e5e2e0dd7a0f914d5edb92dedcdca9426d8d0",
+    "bytes": 68323,
+    "path": "Scranton_data/2026-02-06.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-07.csv": {
+    "blob": "18b84429ba1581ce614d6486a0373b996781a498",
+    "bytes": 55166,
+    "path": "Scranton_data/2026-02-07.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-08.csv": {
+    "blob": "c04dfce6367e0b70413222069d95b5b54fe4069e",
+    "bytes": 121137,
+    "path": "Scranton_data/2026-02-08.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-09.csv": {
+    "blob": "30462a25900ef2c676ff7e54f8e3b57e12c7e70e",
+    "bytes": 60359,
+    "path": "Scranton_data/2026-02-09.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-10.csv": {
+    "blob": "73efa16a45db2bb20371d89a65d19fbcefb0723c",
+    "bytes": 61072,
+    "path": "Scranton_data/2026-02-10.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-11.csv": {
+    "blob": "6053c8537dc09afeffb6a8590a8c90db77265ed5",
+    "bytes": 121685,
+    "path": "Scranton_data/2026-02-11.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-12.csv": {
+    "blob": "cd5762e6f76880caeb4f2d0275b38118814cd4b3",
+    "bytes": 60859,
+    "path": "Scranton_data/2026-02-12.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-13.csv": {
+    "blob": "4927fcccdddb5d115570cfd2be16781071f533f0",
+    "bytes": 52855,
+    "path": "Scranton_data/2026-02-13.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-14.csv": {
+    "blob": "e2da8af39c2897b7cc11246cb2931cd46973ae7f",
+    "bytes": 21535,
+    "path": "Scranton_data/2026-02-14.csv",
+    "phase": "fit",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-15.csv": {
+    "blob": "c3b642a708d2761edf2e3f8edcc7ec46252acb33",
+    "bytes": 21155,
+    "path": "Scranton_data/2026-02-15.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-16.csv": {
+    "blob": "c7f7779c987d90a97207d2bcbcb087e85d9a0226",
+    "bytes": 26001,
+    "path": "Scranton_data/2026-02-16.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-17.csv": {
+    "blob": "e402708645d6271aa3b26336973aaa853b05d26e",
+    "bytes": 62148,
+    "path": "Scranton_data/2026-02-17.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-18.csv": {
+    "blob": "c85a3ea63bbbcea968ffc065f66d2b7834601082",
+    "bytes": 121871,
+    "path": "Scranton_data/2026-02-18.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-19.csv": {
+    "blob": "6aa148545f53a163d6f8276af11eab571c150015",
+    "bytes": 60296,
+    "path": "Scranton_data/2026-02-19.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-20.csv": {
+    "blob": "258392d9bf8c1240dcfc988733cd4b90620dc0b1",
+    "bytes": 60819,
+    "path": "Scranton_data/2026-02-20.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-21.csv": {
+    "blob": "feb73abad37d15d0ed2eaea2505863094ea36081",
+    "bytes": 60228,
+    "path": "Scranton_data/2026-02-21.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-22.csv": {
+    "blob": "477a5a21f0e1f2bb88653271e22b2aa3b7425f2d",
+    "bytes": 58970,
+    "path": "Scranton_data/2026-02-22.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-23.csv": {
+    "blob": "d98174a59749357b6858d5efe7c835b891e1555a",
+    "bytes": 60302,
+    "path": "Scranton_data/2026-02-23.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-24.csv": {
+    "blob": "0d4f62ecc10ca0aad2b7fe884aa205afdec3e1c9",
+    "bytes": 57486,
+    "path": "Scranton_data/2026-02-24.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-25.csv": {
+    "blob": "561a369fad5aa33007bad528fe0a7840b6e91cb4",
+    "bytes": 27647,
+    "path": "Scranton_data/2026-02-25.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-26.csv": {
+    "blob": "f7a445006c8d3de7cd36ec0edc7101e394163281",
+    "bytes": 58,
+    "path": "Scranton_data/2026-02-26.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-27.csv": {
+    "blob": "992b1767f4b560563060ce9c92468bc88beb741d",
+    "bytes": 17478,
+    "path": "Scranton_data/2026-02-27.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-02-28.csv": {
+    "blob": "873a665539bb33508baaf91e8a5119632e944966",
+    "bytes": 59760,
+    "path": "Scranton_data/2026-02-28.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-01.csv": {
+    "blob": "5784f960e54fcda75717dc5f99657c659388ea41",
+    "bytes": 59634,
+    "path": "Scranton_data/2026-03-01.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-02.csv": {
+    "blob": "4cf183b49dbe5f8879d4188d27471eec465893d2",
+    "bytes": 103644,
+    "path": "Scranton_data/2026-03-02.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-03.csv": {
+    "blob": "6ca86160ad62d17700679158b58e3560e8c321a0",
+    "bytes": 60130,
+    "path": "Scranton_data/2026-03-03.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-04.csv": {
+    "blob": "04b8b29d96fed3f256f0ce673f8773c0714dcd84",
+    "bytes": 58831,
+    "path": "Scranton_data/2026-03-04.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-05.csv": {
+    "blob": "e6d57fa47a7a25e180f951180ab8b2fda169507e",
+    "bytes": 58244,
+    "path": "Scranton_data/2026-03-05.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  },
+  "Scranton-2026-03-06.csv": {
+    "blob": "724ce2afe486259588498c3b48c37d1a4e7166c8",
+    "bytes": 35899,
+    "path": "Scranton_data/2026-03-06.csv",
+    "phase": "source",
+    "ref": "f522da801f468718447d0d2e17d73c7445779013",
+    "repo": "HamSCI/hamsci_ionosonde"
+  }
+}
