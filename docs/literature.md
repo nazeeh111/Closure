@@ -36,6 +36,12 @@ The [HamSCI physics software](https://github.com/HamSCI/hamsci-physics/tree/e993
 
 [Heard signals can disagree on direction](https://amt.copernicus.org/articles/18/1909/2025/) even when radio and other measurements are associated with the same event. Short baselines, different sampled volumes and the selection of a dominant component can change the estimated bearing. The [SuperDARN study](https://doi.org/10.1002/2015JA022168) reports a preferred equatorward direction and strong seasonal structure. A high raw fraction of similar bearings is therefore hard to interpret. [Register 007](../experiments/RADARS.md) pairs dates from the same observing season and asks whether swapping their labels changes the agreement. The power comparison and the direction comparison have different physical meanings.
 
+## Which transmitter produced the pulse?
+
+[Collins et al.](https://essd.copernicus.org/articles/15/1403/2023/essd-15-1403-2023.html) describe the Grape network and the October 2021 flash. We use that known event to test cross-station timing and signal loss against held radio files and an independent irradiance record. In [register 010](flash.md), the X-ray timing failed the joint threshold. A prompt change in radio propagation could be driven across widely separated paths without a wave traveling horizontally between them.
+
+The [WWV](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv) and [WWVH](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwvh) stations share 10 MHz. Their [seconds markers](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/wwv-and-wwvh-digital-time-code) differ. A label on a receiver cannot establish which carrier produced the largest change. The [spherical calculation](rings.md) therefore enumerates the transmitter assignments and asks which ones could change the physical interpretation. Marker reception alone cannot tie one of those carriers to a Doppler peak.
+
 ## Data reuse
 
 Each study retains input identifiers and the exact scoring code. See [source attributions and radar acknowledgments](../NOTICE.md), [reproduction](reproduce.md) and the [issue tags](https://github.com/nazeeh111/Closure/tags).

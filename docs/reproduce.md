@@ -55,7 +55,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.
@@ -143,3 +143,17 @@ python -m experiments.coastlines
 Rebuild the level display with `python -m experiments.clip_lab` after `--part tokyo`. The Tokyo plot rounds each relative level to 0.2 dB. The hardware replay also checks the [cross-receiver comparison](retain.md) and [published survey draws](survey.md).
 
 The third command expects the six recordings from `--part neighbors`. The fourth expects the 10 May archive from `--part hardware`. These commands check existing files without overwriting them. The final command retrieves four hashed [Natural Earth](../NOTICE.md#field-lab) layers in `work/map/` and verifies the simplified coastlines, lakes and boundaries. Add `--gh` to use the GitHub CLI for the map. The page rebuild itself uses the verified geometry included in the repository. To write a new copy, use `python -m experiments.lab work/new-lab.html`.
+
+
+## The 15:27 pulse
+
+Run `python -m experiments.reproduce --part flash` to start with the original station and satellite files. The following commands use just the archived [minute measurements](../evidence/flash-measurements.csv), scores and geometry in this repository. They are safe to repeat with no network connection. Give the output file in the last command a fresh name each time.
+
+```sh
+python -m experiments.reproduce --offline --part circles
+python -m experiments.pulse_lab docs/pulse.html --check
+node tests/pulse-numerics.mjs
+closure rings examples/rings.json --out my-identifications.json
+```
+
+The first command checks the [spherical search](rings.md), a second implementation and all map examples. Node.js 20 or later verifies the numerical part of the interactive study across 45 receiver windows, 192 geometric examples and 105 combinations of timing and path allowances. To create another self-contained page, run `python -m experiments.pulse_lab work/new-pulse.html`. The wider range of fractions and the alternative transmitter assignments were tried after seeing the peaks. No new radio measurements enter that calculation.

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Closure · The 15:27 pulse</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Follow the 28 October 2021 Doppler flash on 15 receiver paths, compare GOES-17 and test which traveling waves could fit the same minute."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <style>
+      __CSS__
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the measurements</a>
+    <header>
+      <div class="banner">
+        <a href="https://nazeeh111.github.io/Closure/" class="brand"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 36 32"
+            width="32"
+            height="28"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          >
+            <path d="M3 9H11L25 23H33M3 23H11L25 9H33M3 16H33M4 6V26M32 6V26" /></svg
+          >Closure</a
+        >
+        <nav aria-label="Study views">
+          <a href="#records">The recordings</a><a href="#wave">Test a wave</a>
+        </nav>
+        <span class="spacer"></span>
+        <a href="https://nazeeh111.github.io/Closure/lab.html">Field lab ↗</a>
+        <a class="methods" href="https://github.com/nazeeh111/Closure/blob/main/docs/flash.md"
+          >Research notes ↗</a
+        >
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="records">
+        <div class="intro">
+          <div>
+            <p class="kicker">28 October 2021 <span>·</span> HamSCI and GOES-17</p>
+            <h1>The 15:27 pulse</h1>
+            <p>
+              Eight radio paths peaked in the same minute. When did the satellite see its sharpest
+              rise?
+            </p>
+          </div>
+          <div>
+            <label class="small" for="watch">Ohio watch · UTC</label>
+            <div class="choice">
+              <select id="watch">
+                <option value="845">14:06 · First</option>
+                <option value="925" selected>15:26 · Confirmed</option>
+                <option value="1057">17:38 · Third</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="panel split">
+          <article class="plot">
+            <div class="between">
+              <h2 id="plotHeading">Radio and satellite</h2>
+              <output id="timeStamp" for="cursor" class="readout"></output>
+            </div>
+            <p id="traceHelp" class="help">
+              Select the chart or drag the time control. Thin lines show the six regional targets.
+            </p>
+            <canvas id="signals" role="img" aria-describedby="traceHelp"></canvas>
+            <div class="scrub">
+              <button id="back" aria-label="Previous minute">←</button
+              ><input aria-label="Measurement time" type="range" id="cursor" /><button
+                id="forth"
+                aria-label="Next minute"
+              >
+                →
+              </button>
+            </div>
+            <div class="legend">
+              <span><i class="swatch"></i>Selected radio</span
+              ><span><i class="swatch gold"></i>X-ray flux</span
+              ><span><i class="block"></i>Peak test</span
+              ><span><i class="block fade"></i>Fade test</span>
+            </div>
+          </article>
+          <aside>
+            <div class="between">
+              <h2>Receiver paths</h2>
+              <select id="subset" aria-label="Paths to inspect">
+                <option value="region">Six targets</option>
+                <option value="source">Ohio sources</option>
+                <option value="extras">Other checks</option>
+                <option value="all">All fifteen</option>
+              </select>
+            </div>
+            <p class="help">Select a node to compare its trace with the others</p>
+            <div class="stationRow columnNames" aria-hidden="true">
+              <span>Node · MHz</span><span>Peak UTC</span><span>Loss, dB</span>
+            </div>
+            <div id="stations" role="group" aria-label="Receiver measurements"></div>
+            <p class="help" id="which"></p>
+            <div class="conclusion">
+              <h3 id="regionalTitle"></h3>
+              <p id="regionalCopy"></p>
+            </div>
+          </aside>
+        </div>
+        <div class="after">
+          <section>
+            <h2>The joint prediction missed</h2>
+            <p>
+              At 15:27 UTC the Ohio detector predicted a fade for 15:32–15:41. Five of six held US
+              links met the 8 dB threshold. Four also showed a prompt peak. The largest GOES-17
+              XRS-B step came at 15:30, outside the two-minute allowance by 30 seconds.
+            </p>
+            <p>
+              The full set of three watches gave four guarded hits out of 18 station forecasts. The
+              event was known and used in development. These observations do not establish a warning
+              service.
+            </p>
+          </section>
+          <section>
+            <h2>Could it be a moving front?</h2>
+            <p>
+              On 10 MHz, two transmitters share the channel. Changing which one supplied the
+              measured peak changes where a traveling front would have to pass.
+            </p>
+            <a href="#wave" class="go">Test the geometry <span>→</span></a>
+          </section>
+        </div>
+        <details>
+          <summary>Measurement definitions and data gaps</summary>
+          <p>
+            A radio point is a one-minute median relative to the median of the ten minutes before a
+            trigger. Frequency is in hertz. Level is a change in decibels. A negative level change
+            means a loss. The flux is the one-minute XRS-B mean in microwatts per square metre. The
+            largest rise is measured at the boundary between two adjacent minutes. A dot marks a
+            sample at its minute centre.
+          </p>
+          <p>
+            The blue band spans the five-minute prompt test. Only the third and fourth minutes can
+            count for the stricter advance test. The green band spans the nine minutes used for a
+            fade label. Only the second watch reached confirmation. Other bands show comparison
+            windows. The peak picker searches 81 minutes, including earlier times. Gaps stay blank.
+            Node 15 lost its peak label because only 64 of 81 minutes were supported. Its 129
+            conflicting seconds were removed. All headline decisions survive omitting the whole
+            node.
+          </p>
+          <p>
+            Radio labels name the archive channel. Co-channel signals, paths and interference remain
+            unresolved. The October event was previously reported by
+            <a href="https://doi.org/10.5194/essd-15-1403-2023">Collins and colleagues</a>.
+          </p>
+          <div class="links">
+            <a href="https://github.com/nazeeh111/Closure/tree/predictions-010">Predictions ↗</a
+            ><a href="https://github.com/nazeeh111/Closure/tree/methods-010a">Clock amendment ↗</a
+            ><button id="saveCsv">Save minute table</button>
+          </div>
+        </details>
+      </section>
+      <section id="wave" hidden>
+        <div class="intro">
+          <div>
+            <p class="kicker">After the observation <span>·</span> Eight paths at 15:27 UTC</p>
+            <h1>Can one wave fit?</h1>
+            <p>
+              Choose which transmitter each receiver heard. Test one expanding circle anywhere on
+              Earth.
+            </p>
+          </div>
+          <div>
+            <label class="small" for="extent">Allowed part of each radio path</label>
+            <select id="extent">
+              <option value="0">Midpoint only</option>
+              <option value="10" selected>40–60% of the path</option>
+              <option value="25">25–75% of the path</option>
+            </select>
+          </div>
+        </div>
+        <div class="panel split">
+          <article class="plot geo">
+            <div class="between">
+              <h2>Possible wavefront</h2>
+              <span class="small">Model · 1,000 m/s</span>
+            </div>
+            <p class="help">Each dot is one possible sampling point on a radio path</p>
+            <canvas id="earth" role="img"></canvas>
+            <div class="legend">
+              <span><i class="swatch"></i>Fitted circle</span
+              ><span><i class="swatch gold"></i>Radio path</span
+              ><span><i class="point"></i>Sampled position</span
+              ><span><i class="square"></i>Receiver</span>
+            </div>
+            <div class="between modelStats">
+              <div>
+                <p class="small">Smallest timing error</p>
+                <strong id="resid"></strong>
+                <p class="help">At the nominal positions</p>
+              </div>
+              <div>
+                <p class="small">Your assignment</p>
+                <strong id="result"></strong>
+                <p class="help">Allowing 10 km displacement</p>
+              </div>
+              <div>
+                <p class="small">Fits across all choices</p>
+                <strong id="numFits"></strong>
+                <p class="help">Out of 64 assignments</p>
+              </div>
+            </div>
+          </article>
+          <aside>
+            <div class="between">
+              <h2>Who sent the signal?</h2>
+              <button id="restore">Reset</button>
+            </div>
+            <p class="help">
+              Switch a 10 MHz path between Colorado and Hawaii. The two CHU paths stay fixed.
+            </p>
+            <div id="choices"></div>
+            <div class="between timing">
+              <label for="precision">Timing allowance</label
+              ><output id="allowance" for="precision"></output>
+            </div>
+            <input id="precision" type="range" min="10" step="5" max="180" value="60" />
+            <div class="conclusion">
+              <h3 id="judgement" aria-live="polite"></h3>
+              <p id="explain"></p>
+            </div>
+          </aside>
+        </div>
+        <div class="after">
+          <section>
+            <h2>Try changing only node 34</h2>
+            <p>
+              At the default settings, assigning node 34 to Hawaii and node 29 to Colorado lets a
+              front fit. The other four 10 MHz choices can change the shape without changing the
+              answer. Try widening the allowed part of each path, then restricting it to halfway.
+            </p>
+            <p>
+              The labels are hypothetical. The 2021 frequency files do not tell us which transmitter
+              produced a peak. A fit only shows what is possible.
+            </p>
+          </section>
+          <section>
+            <h2>What would settle it?</h2>
+            <p>
+              For a repeat, record both nodes simultaneously. Identify the transmitter behind the
+              peak at 29 or 34 first. If a wave still fits, check the other node on the same
+              event. We also need independent evidence of where each path responded.
+            </p>
+            <p>
+              At the default settings, a wave would have to start before 14:49:12 UTC. A wave
+              launched at the 15:26 watch could never reach all the paths in time.
+            </p>
+            <a class="go" href="https://github.com/nazeeh111/Closure/blob/main/docs/rings.md"
+              >Read the mathematics <span>↗</span></a
+            >
+          </section>
+        </div>
+        <details>
+          <summary>Assumptions and solver checks</summary>
+          <p>
+            We selected eight strong peaks after seeing the data. For each assignment a numerical
+            search over the whole sphere bounds the smallest possible worst timing error. The
+            circle displayed is a numerical example at the upper bound. It is not an observed wave
+            or a source estimate.
+          </p>
+          <p>
+            A single common launch time is free. Each position can move independently along a
+            specified fraction of the shorter great-circle path. Of speeds up to 1,000 m/s, the
+            fastest is most favorable for simultaneous measurements. We allow up to 10 km of
+            displacement in either direction between the assumed and actual sampling regions.
+            “Unresolved” means the bounds overlap the tolerance. Counts are possibilities, not
+            probabilities.
+          </p>
+          <p>
+            The model assumes one transmitter per path and one identified feature. Multiple
+            arrivals, unrelated peaks, longer routes or localized propagation changes can invalidate
+            it.
+          </p>
+          <div class="links">
+            <a href="https://github.com/nazeeh111/Closure/blob/main/evidence/circles.json"
+              >Numerical examples ↗</a
+            ><a href="https://github.com/nazeeh111/Closure/blob/main/evidence/circle-check.json"
+              >Independent check ↗</a
+            ><button id="saveFit">Save current fit</button>
+          </div>
+        </details>
+      </section>
+      <noscript
+        >Enable JavaScript to operate the local replay. All numerical evidence is available in the
+        repository.</noscript
+      >
+    </main>
+    <footer>
+      <p>
+        Closure <span>·</span> Archive replay <span>·</span> Shibaji Chakraborty, HamSCI volunteers,
+        NOAA NCEI and Natural Earth
+      </p>
+      <div class="links">
+        <a href="https://github.com/nazeeh111/Closure/blob/main/NOTICE.md">Credits ↗</a
+        ><a href="https://github.com/nazeeh111/Closure">GitHub ↗</a>
+      </div>
+    </footer>
+    <template id="font-license">__OFL__</template>
+    <script type="application/json" id="pulse-data">
+      __PAYLOAD__
+    </script>
+    <script>
+      __CODE__;
+    </script>
+  </body>
+</html>

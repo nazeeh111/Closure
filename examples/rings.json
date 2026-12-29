@@ -1,0 +1,79 @@
+{
+  "coincident_utc": "2021-10-28T15:27:30Z",
+  "fastest_m_s": 1000,
+  "half_span": 0.1,
+  "paths": [
+    {
+      "carrier_hz": 10000000,
+      "grid": "EN91fh",
+      "node": "7",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 10000000,
+      "grid": "EN91fl",
+      "node": "8",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 10000000,
+      "grid": "FN21ei",
+      "node": "14",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 10000000,
+      "grid": "DM45dc",
+      "node": "29",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 10000000,
+      "grid": "FN13wd",
+      "node": "34",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 10000000,
+      "grid": "FN42hp",
+      "node": "36",
+      "transmitters": [
+        "WWV",
+        "WWVH"
+      ]
+    },
+    {
+      "carrier_hz": 7850000,
+      "grid": "EN91fl",
+      "node": "4",
+      "transmitters": [
+        "CHU"
+      ]
+    },
+    {
+      "carrier_hz": 14670000,
+      "grid": "JO33lg",
+      "node": "35",
+      "transmitters": [
+        "CHU"
+      ]
+    }
+  ],
+  "position_km": 10,
+  "timing_s": 60
+}

@@ -138,6 +138,14 @@ def parser():
         action="store_true",
         help="trade typical separation against one new receiver failing, for two or three equal-cost sites",
     )
+    rings = cmds.add_parser(
+        "rings",
+        help="test a coincident peak against spherical fronts and rank transmitter identifications",
+    )
+    rings.add_argument(
+        "input", type=Path, help="coincident epoch, ray geometry, timing allowance and alternatives"
+    )
+    rings.add_argument("--out", type=Path, help="new full report including example fits")
     pulse = cmds.add_parser("pulse-plan", help="separate a common pulse from a traveling front")
     pulse.add_argument("input", type=Path, help="receiver grids, speed and timing assumptions")
     pulse.add_argument("--sites", type=int, choices=(0, 1, 2), default=1)
@@ -303,6 +311,17 @@ def demo(out):
 def run(args):
     if args.cmd == "demo":
         demo(args.out)
+        return
+    if args.cmd == "rings":
+        from .ring_plan import plan as ring_plan
+
+        report = ring_plan(decode(args.input.read_text()))
+        if args.out:
+            save(args.out, dump(report))
+        print(
+            dump({k: v for k, v in report.items() if k not in ("assignments", "assumptions")}),
+            end="",
+        )
         return
     if args.cmd == "pulse-plan":
         from .pulse_plan import plan as pulse_plan

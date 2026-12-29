@@ -2,7 +2,7 @@
 
 **The joint test failed.** The Ohio receivers identified a real change on other radio paths. Both GOES-17 X-ray bands registered their largest observed one-minute rise 150 seconds after the radio prediction, outside the 120-second allowance. Across the full day’s three watches the detector timed only four of 18 station peaks under the required lead rule.
 
-[Issued record](https://github.com/nazeeh111/Closure/tree/predictions-010) · [Clock amendment](https://github.com/nazeeh111/Closure/tree/methods-010a) · [Local sequence log](../evidence/flash-readback.json) · [Every minute](../evidence/flash-measurements.csv) · [Full results](../evidence/flash-scores.json) · [Leave node 15 out](../evidence/flash-without-15.json)
+[Explore the recordings](https://nazeeh111.github.io/Closure/pulse.html) · [Issued record](https://github.com/nazeeh111/Closure/tree/predictions-010) · [Clock amendment](https://github.com/nazeeh111/Closure/tree/methods-010a) · [Local sequence log](../evidence/flash-readback.json) · [Every minute](../evidence/flash-measurements.csv) · [Full results](../evidence/flash-scores.json) · [Leave node 15 out](../evidence/flash-without-15.json)
 
 ## What the radios showed
 
@@ -54,6 +54,8 @@ Grouping measurements by UTC removed 129 seconds with conflicting values. Node 1
 Node 7 and the four strong regional targets give the same minute. A common time fits exactly. A traveling plane with halfway sampling and speed between 100 and 1,000 m/s requires a worst timing discrepancy of **51.039 s**, inside the illustrative 60 s allowance. A plane with independently varying path fractions fits exactly. These cases are not distinguishable under those assumptions. A common solar response, a traveling feature, changing ray dominance and a shared measurement issue are not assigned posterior probabilities.
 
 The geometry itself explains an ambiguity. [An explicit competing solution](pulse-design.md) fits any peak pattern spanning up to 680 seconds on the original seven grids. Adding an observer in CN87 gives a conditional way to tell the two timing models apart. A successful observation would require the same feature on all paths, a checked clock and defensible propagation bounds.
+
+A later [expanding-circle test](rings.md) adds CHU, includes all eight strong paths and explicitly considers WWVH on the six 10 MHz links. Only 16 of 64 transmitter assignments fit at 40–60% path sampling, but all 64 fit at 25–75%. These choices were explored after the satellite timing miss. The original test remains failed.
 
 ## Check the calculations
 

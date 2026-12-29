@@ -99,3 +99,15 @@ Open [Keep a clip](https://nazeeh111.github.io/Closure/lab.html#clips). Choose a
 Set the chance of saving the model's pick to **20%**, then **100%**. Leave the threshold at **0.50 Hz**. How much does the rate in the saved sample change? Does the underlying archive change? Try **Survey setting** and explain why the largest weight is two. A uniformly random clip gives better precision for this bound. Why might a field team still favor a promising clip?
 
 The displayed survey uses exact expectations over the full archive. For a real experiment choose the threshold first and keep the first draw. Use the [survey protocol](survey.md) to check it on the other radio in a pair.
+
+
+## 9. Follow a pulse from radio to satellite
+
+Open [The 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html). Pick the middle Ohio watch and select node 14. Move the time cursor through the radio peak, the sharp rise in X-ray flux and the later fade. What would you have predicted at 15:26 if you could only see earlier minutes? Try the two other watches. Which observations could change your opinion?
+
+1. Choose node 15. Why does it have a measured loss but no peak time? Read the measurement definitions. How would counting an unknown as a miss change the interpretation?
+2. Open **Test a wave**. Leave the timing allowance at 60 s. Change node 34 to WWVH, then node 29 to WWVH. Which change makes the wave possible and which rules it out?
+3. Choose **Midpoint only**, then **25–75% of the path**. You have changed only an assumption about where the radio samples the sky. Why are there now so many possible fits?
+4. Check the [two-path distance bound](rings.md#how-late-could-the-wave-have-started). Could a wave launched at the 15:26 watch reach every path? Propose an observation that would rule out one explanation even if all eight radios gave the same peak minute again.
+
+The station labels record the channel being monitored. The map uses hypothetical transmitter choices. A fit is only one way to explain the data. Compare it with [the original prediction and its misses](flash.md).

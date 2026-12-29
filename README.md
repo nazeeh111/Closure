@@ -4,7 +4,7 @@
 
 Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
 
-[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.2.0](https://github.com/nazeeh111/Closure/releases/tag/v0.2.0)
+[**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.2.0](https://github.com/nazeeh111/Closure/releases/tag/v0.2.0)
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
@@ -14,9 +14,16 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 2. [Tune a receiver clock](https://nazeeh111.github.io/Closure/lab.html#clock). Scrub through a 24-hour frequency plot made from two HamSCI streams. Use the April correction on a May storm.
 3. [Build an array](https://nazeeh111.github.io/Closure/lab.html#array). Sixteen different wave models fit three observed phases. Compare 231 layouts, then drop a station and measure the loss.
 4. [Compare radars](https://nazeeh111.github.io/Closure/lab.html#radar). Choose a pair of dates and reveal the second radar. Does agreement on the stronger day carry over to a particular wave?
-5. [Inspect the evidence](https://nazeeh111.github.io/Closure/lab.html#log). Change the sunlight test, open a forecast and export the hits and misses.
+5. [Keep twelve seconds](https://nazeeh111.github.io/Closure/lab.html#clips). Choose one part of a minute from a Tokyo strength trace. See how often a selective recording misses a change.
+6. [Inspect the evidence](https://nazeeh111.github.io/Closure/lab.html#log). Change the sunlight test, open a forecast and export the hits and misses.
 
-The [offline lab](docs/lab.html) contains all five activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
+The [offline lab](docs/lab.html) contains all six activities in one file. Run the [workshop](docs/workshop.md) with a browser, or use your own recordings with a partner. Answers are embedded for offline practice. The research registers use a separate prediction and reveal process.
+
+## Could one wave reach eight paths in the same minute?
+
+[Replay the 15:27 pulse](https://nazeeh111.github.io/Closure/pulse.html) on 15 radios alongside GOES-17. [Switch just one transmitter](https://nazeeh111.github.io/Closure/pulse.html#wave) and the answer changes. Under a 60-second timing allowance, a 1 km/s speed limit and sampling in the middle 20% of each path, **16 of 64** transmitter assignments fit a circular wave. Each needs Colorado at node 29 and Hawaii at node 34. A wave would have to start before **14:49:12 UTC**. Expand the allowed path range to 25–75% and all 64 fit.
+
+This [exploratory calculation](docs/rings.md) follows a failed joint prediction. The receivers could also have responded together. The archive does not tell us which transmitter caused each peak. [Reproduce the search](docs/reproduce.md#the-1527-pulse) or [save the one-file replay](docs/pulse.html).
 
 ## Do two radars see the same wave?
 

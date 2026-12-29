@@ -1,0 +1,103 @@
+{
+  "all_64_assignments_checked": true,
+  "fits": 16,
+  "lower_checks": [
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.0,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.1,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 60.0,
+      "half_span": 0.13,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 114.9,
+      "half_span": 0,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 73.3,
+      "half_span": 0.1,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 60.25,
+      "half_span": 0.13,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 6.05,
+      "half_span": 0.25,
+      "node29": "WWV",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.0,
+      "node29": "WWV",
+      "node34": "WWVH"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.0,
+      "node29": "WWVH",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.1,
+      "node29": "WWVH",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 60.0,
+      "half_span": 0.13,
+      "node29": "WWVH",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 60.0,
+      "half_span": 0.131,
+      "node29": "WWVH",
+      "node34": "WWV"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.0,
+      "node29": "WWVH",
+      "node34": "WWVH"
+    },
+    {
+      "exceeds_km": 70.0,
+      "half_span": 0.1,
+      "node29": "WWVH",
+      "node34": "WWVH"
+    },
+    {
+      "exceeds_km": 60.0,
+      "half_span": 0.13,
+      "node29": "WWVH",
+      "node34": "WWVH"
+    },
+    {
+      "exceeds_km": 60.0,
+      "half_span": 0.131,
+      "node29": "WWVH",
+      "node34": "WWVH"
+    }
+  ],
+  "witnesses_checked": 112
+}

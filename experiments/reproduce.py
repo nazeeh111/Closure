@@ -8,6 +8,7 @@ import math
 
 from . import (
     bands,
+    circles,
     clip_lab,
     clip_pair,
     clip_survey,
@@ -32,6 +33,8 @@ from . import (
     radar_check,
     radars,
     replication,
+    ring_check,
+    ring_views,
     score,
     selection,
     sensitivity,
@@ -190,6 +193,10 @@ def replay(args):
     if args.part in ("all", "flash"):
         flash_order.check(offline=args.offline, gh=args.gh)
         check("flash-crosscheck", flash_check.verify())
+    if args.part in ("all", "circles"):
+        check("circles", circles.study())
+        check("circle-check", ring_check.validate())
+        check("circle-views", ring_views.study())
     if args.part in ("all", "tokyo"):
         tokyo.run_check(offline=args.offline, gh=args.gh)
         check("tokyo-recount", verify_tokyo.verify())
@@ -244,6 +251,7 @@ if __name__ == "__main__":
             "oregon",
             "tokyo",
             "flash",
+            "circles",
             "gaps",
         ],
         default="all",

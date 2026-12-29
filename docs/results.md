@@ -8,6 +8,12 @@ The public [first register](https://github.com/nazeeh111/Closure/tree/prediction
 
 The later studies have their own records. Try [nearby receivers](neighbors.md), [radar comparisons](radars.md), [Oregon replication](oregon.md), [missing measurements](gaps.md), [one clip per minute](tokyo.md) and [the measured flare response](flash.md).
 
+## A simultaneous minute on eight paths
+
+On 28 October 2021 four of six withheld regional stations showed both a prompt rise and a later fade. Across three watches only 4 of 18 primary station forecasts met the lead and timing rule. The largest GOES-17 X-ray rise came 150 seconds after the prediction, 30 seconds outside the tolerance. The [combined test](flash.md) failed. The [interactive archive](https://nazeeh111.github.io/Closure/pulse.html) includes every watch, a clock reversal and an unsupported peak.
+
+Eight strong peaks including the development sites had the same UTC minute. A [follow-up calculation](rings.md) considers a single circular front traveling up to 1 km/s. With 40–60% path sampling, up to 10 km additional displacement and 60 s timing uncertainty, a front fits exactly those assignments that use WWV at node 29 and WWVH at 34. Such a front must have started before 14:49:12 UTC. A common response is still possible. Wider path uncertainty admits every assignment. None of these calculations measures a transmitter identity.
+
 ## The two-stream measurement
 
 At W2NAF, one [HamSCI archive](https://github.com/HamSCI/HamSCI_DRF_Plot/tree/39f1fe733f0c5327c5d260680f7445c46582596c) interleaves hourly nine-channel integer recordings and one-channel complex float minutes. Both have a 10 MHz channel at 10 complex samples per second. We separated receiver identifiers, sample clocks and carrier metadata. Calling every file in this directory one recording would silently mix overlapping streams. This is real receiver replay. The metadata do not prove independent antennas, absolute timing, or two independent propagation paths.
