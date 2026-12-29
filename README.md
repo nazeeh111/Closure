@@ -24,6 +24,12 @@ In a [ten-winter test](docs/radars.md), radars at Fort Hays agreed on the more a
 
 At [Christmas Valley, Oregon](docs/oregon.md), we fixed a replication test before acquiring either side. On the 2,257 comparisons with a leading wave estimate in all four recordings, **activity scored 67.0%, period 49.3% and direction 51.2%**. A [missing-data stress test](docs/gaps.md) found that different completions of the Oregon gaps can reverse the winner. [Initial protocol](https://github.com/nazeeh111/Closure/tree/methods-008) · [Calendar amendment](experiments/CALENDAR.md) · [Predictions](https://github.com/nazeeh111/Closure/tree/predictions-008)
 
+## A radio pulse and a satellite timing miss
+
+Four of six withheld US radio paths had their strongest minute at **15:27 UTC** during the 28 October 2021 flare, then faded. GOES-17’s largest X-ray rise came 150 seconds after the radio prediction, outside the 120-second tolerance. The combined test failed. [Every outcome and control](docs/flash.md) · [Original predictions](https://github.com/nazeeh111/Closure/tree/predictions-010) · [Clock amendment](experiments/ORDER.md)
+
+The same seven paths can fit **any** set of times spanning eleven minutes with a traveling front if each path’s sampling point can move between 25% and 75% of its length. [Check the construction and plan a station that could distinguish the models](docs/pulse-design.md).
+
 ## Which twelve seconds should a receiver keep?
 
 [Try choosing a clip in Tokyo](https://nazeeh111.github.io/Closure/lab.html#clips). Given a minute of signal strength, Closure identified the clip with the largest four-second-lag change in the frequency estimate **4,831 times in 11,512 minutes**. Picking the lowest average signal got 4,276. An alternative using inverse power got 4,713. A minute later the advantage disappeared. The measurements share one receiver and filter. A weak signal can increase measurement error. [Test and limitations](docs/tokyo.md) · [See the choices before scoring](https://github.com/nazeeh111/Closure/tree/predictions-009)

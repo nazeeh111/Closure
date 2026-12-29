@@ -20,6 +20,7 @@ def test_tables_with_real_counts(tmp_path):
         def get(key):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
+        assert len(get("flash-measurements")) == 1440
         assert len(get("directions")) == 16
         choices, labels = get("tokyo-choices"), get("tokyo-labels")
         assert len(choices) == len(labels) == 11512

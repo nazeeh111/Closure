@@ -1,0 +1,26 @@
+{
+  "amended_run_complete_by_utc": "2026-12-29T00:20:27Z",
+  "amended_run_started_utc": "2026-12-29T00:19:11Z",
+  "amendment": {
+    "commit": "29b0965fb95bba1751b752ff0ae3b95ad5ace200",
+    "git_tag": "cb491e92eb16aa29a3f60ac03042c17d37fa9cd2",
+    "local_held_files": 9,
+    "output_files": 0,
+    "read_utc": "2026-12-29T00:18:29.993040+00:00",
+    "receipt": "4c6ca7f07fa0c74dfcb1d8869cccdc6a68c8b3d2bfe6547cc17f77778860751e",
+    "tag": "methods-010a"
+  },
+  "first_held_fetch_complete_by_utc": "2026-12-29T00:13:35Z",
+  "first_held_fetch_utc": "2026-12-29T00:13:00Z",
+  "first_score": "ValueError: reversed clock at node 15. No scores written.",
+  "original": {
+    "commit": "dfc9e29de03a756a3132886e3d066b0c37111bcb",
+    "git_tag": "2e3379ff1f06769334d6b43367af67a089a95505",
+    "local_held_files": 0,
+    "read_utc": "2026-12-29T00:12:02.862253+00:00",
+    "receipt": "fe3e4cd8b42fc8426c8afa3d5d9d679ce3209fdc415ab386a195844521d51914",
+    "source_files_checked": 8,
+    "tag": "predictions-010"
+  },
+  "scope": "Local checks against remote tags and rule files. The archive was public. No independent custody."
+}

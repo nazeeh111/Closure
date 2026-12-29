@@ -1,0 +1,9 @@
+{
+  "beacon": "WWV",
+  "carrier_hz": 10000000,
+  "grids": ["EN91fh", "FN20ge", "FN21ei", "FN20mp", "DM45dc", "FN13wd", "FN42hp"],
+  "candidates": ["CN87", "CM87", "DM13", "DN13", "DM79", "EM10", "EL09", "EM65", "EN52", "FN31"],
+  "fraction": [0.25, 0.75],
+  "speed_m_s": [100, 1000],
+  "timing_s": 60
+}

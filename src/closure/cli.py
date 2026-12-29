@@ -138,6 +138,11 @@ def parser():
         action="store_true",
         help="trade typical separation against one new receiver failing, for two or three equal-cost sites",
     )
+    pulse = cmds.add_parser("pulse-plan", help="separate a common pulse from a traveling front")
+    pulse.add_argument("input", type=Path, help="receiver grids, speed and timing assumptions")
+    pulse.add_argument("--sites", type=int, choices=(0, 1, 2), default=1)
+    pulse.add_argument("--one-loss", action="store_true", help="include any one receiver failure")
+    pulse.add_argument("--out", type=Path)
     keep = cmds.add_parser(
         "retain", help="keep a sample-exact 12-second clip per eligible UTC minute"
     )
@@ -298,6 +303,17 @@ def demo(out):
 def run(args):
     if args.cmd == "demo":
         demo(args.out)
+        return
+    if args.cmd == "pulse-plan":
+        from .pulse_plan import plan as pulse_plan
+
+        result = pulse_plan(
+            decode(args.input.read_text()), sites=args.sites, one_loss=args.one_loss
+        )
+        if args.out:
+            save(args.out, dump(result))
+        else:
+            print(dump(result), end="")
         return
     if args.cmd == "design":
         from .aliases import design, joint_design

@@ -2,7 +2,7 @@
 
 Use a clean checkout and an empty project-local `work/data/` for the closest reproduction. The original measurements remain with their providers. The [input tables](../experiments/sources.json), [external-instrument tables](../experiments/external.json) and [additional receiver tables](../experiments/bands.json) identify all 113 version 0.1.0 blobs, revisions, paths and sizes (187,281,248 bytes in total). Credit and license notes are in [NOTICE.md](../NOTICE.md). The data code checks the upstream Git blob ID before consuming a file. Do not substitute a similarly named recording.
 
-The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). This brings the full replay to **199 inputs and 262,771,042 bytes**. The map geometry is separately reproducible from four source layers.
+The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the full replay to **216 inputs and 325,342,501 bytes**. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
 
 ## Install
 
@@ -31,6 +31,8 @@ git show methods-008:evidence/oregon-plan.sha256
 git show methods-008a:evidence/oregon-amendment.sha256
 git show predictions-008:evidence/oregon.sha256
 git show predictions-009:evidence/tokyo.sha256
+git show predictions-010:evidence/flash.sha256
+git show methods-010a:evidence/flash-order.sha256
 shasum -a 256 -c evidence/tokyo.sha256
 shasum -a 256 -c evidence/commitment.sha256
 shasum -a 256 -c evidence/external.sha256
@@ -53,7 +55,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.

@@ -17,6 +17,8 @@ from . import (
     design,
     external,
     fieldcheck,
+    flash_check,
+    flash_order,
     forecast,
     fringes,
     hardware,
@@ -93,6 +95,8 @@ def check_commits():
         "oregon-amendment.sha256",
         "oregon.sha256",
         "tokyo.sha256",
+        "flash.sha256",
+        "flash-order.sha256",
     ):
         for line in (EVIDENCE / file).read_text().splitlines():
             expected, name = line.split()
@@ -183,6 +187,9 @@ def replay(args):
         check("radar-check", radar_check.study())
     if args.part in ("all", "oregon"):
         oregon.check(gh=args.gh, offline=args.offline)
+    if args.part in ("all", "flash"):
+        flash_order.check(offline=args.offline, gh=args.gh)
+        check("flash-crosscheck", flash_check.verify())
     if args.part in ("all", "tokyo"):
         tokyo.run_check(offline=args.offline, gh=args.gh)
         check("tokyo-recount", verify_tokyo.verify())
@@ -236,6 +243,7 @@ if __name__ == "__main__":
             "radar",
             "oregon",
             "tokyo",
+            "flash",
             "gaps",
         ],
         default="all",

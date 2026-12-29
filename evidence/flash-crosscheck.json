@@ -1,0 +1,17 @@
+{
+  "all_measurements_match": true,
+  "confirmed_at": [
+    927
+  ],
+  "fade": 5,
+  "guarded": 4,
+  "joint": 4,
+  "station_windows": 375,
+  "watches": [
+    845,
+    925,
+    1057
+  ],
+  "xrsb_max_change_boundary_min": 930,
+  "xrsb_peak_min": 935
+}
