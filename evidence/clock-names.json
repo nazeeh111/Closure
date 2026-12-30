@@ -1,0 +1,8 @@
+{
+  "iq-a": "kiwisdr.local_2021-11-15T00_03_22Z_10000.00_iq.wav",
+  "iq-b": "w2naf.com_2021-11-15T19_07_36Z_10000.00_iq.wav",
+  "tone-a": "media/2021-08-10T15 31 22Z_5000.0kHz_8ksr.wav",
+  "tone-b": "samples/gqrx_20261207_205502_14999000.wav",
+  "tone-c": "samples/gqrx_20261207_211610_14999000.wav",
+  "unlabeled": "test.wav"
+}

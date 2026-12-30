@@ -1,0 +1,183 @@
+{
+  "commits": {
+    "methods-013": "7148b5f87334d12f8223e58d915416c0dd746fa7",
+    "methods-013a": "3190b05def3579885482f8927a27d187d61cff90",
+    "methods-013b": "7c642a074179a9e7a8b2f418320880bacf1f81a3",
+    "methods-013c": "e13b711a202379211461ef838ebca00bb289ed5b",
+    "predictions-013": "f569ab085249957cfa2cdb6ac66ddb2aa7900df0",
+    "predictions-013b": "719fe99f03b98bfb42512820f0af98817c70afeb",
+    "predictions-013c": "612e9cae1edae2d9ac870715f51e3fe030094e7a"
+  },
+  "rows": [
+    [
+      "iq-a",
+      "primary",
+      1,
+      840,
+      true
+    ],
+    [
+      "iq-b",
+      "primary",
+      2,
+      null,
+      true
+    ],
+    [
+      "tone-a",
+      "primary",
+      0,
+      null,
+      false
+    ],
+    [
+      "tone-b",
+      "primary",
+      0,
+      null,
+      false
+    ],
+    [
+      "tone-c",
+      "primary",
+      0,
+      null,
+      false
+    ],
+    [
+      "iq-a",
+      "layout",
+      1,
+      840,
+      true
+    ],
+    [
+      "iq-b",
+      "layout",
+      2,
+      null,
+      true
+    ],
+    [
+      "tone-a",
+      "layout",
+      1,
+      -194221,
+      false
+    ],
+    [
+      "tone-b",
+      "layout",
+      0,
+      null,
+      false
+    ],
+    [
+      "tone-c",
+      "layout",
+      0,
+      null,
+      false
+    ],
+    [
+      "iq-a",
+      "marker",
+      1,
+      840,
+      true
+    ],
+    [
+      "iq-b",
+      "marker",
+      1,
+      360,
+      true
+    ],
+    [
+      "tone-a",
+      "marker",
+      1,
+      -194221,
+      false
+    ],
+    [
+      "tone-b",
+      "marker",
+      0,
+      null,
+      false
+    ],
+    [
+      "tone-c",
+      "marker",
+      0,
+      null,
+      false
+    ],
+    [
+      "tone-b",
+      "envelope",
+      2,
+      null,
+      true
+    ],
+    [
+      "tone-b",
+      "lower",
+      4,
+      null,
+      true
+    ],
+    [
+      "tone-b",
+      "upper",
+      1,
+      875,
+      true
+    ],
+    [
+      "tone-c",
+      "envelope",
+      1,
+      447,
+      true
+    ],
+    [
+      "tone-c",
+      "lower",
+      1,
+      448,
+      true
+    ],
+    [
+      "tone-c",
+      "upper",
+      1,
+      447,
+      true
+    ]
+  ],
+  "unique_hits_unique_predictions_any_matches": {
+    "layout": [
+      1,
+      2,
+      2
+    ],
+    "marker": [
+      2,
+      3,
+      2
+    ],
+    "primary": [
+      1,
+      1,
+      2
+    ]
+  },
+  "utah_after_reveal": {
+    "begin": "2021-08-10T15:28:07.779+00:00",
+    "duration_ms": 194784,
+    "end": "2021-08-10T15:31:22.563+00:00",
+    "end_minus_name_ms": 563
+  }
+}

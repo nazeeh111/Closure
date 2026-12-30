@@ -23,6 +23,8 @@ Run all experiment commands **from the source tree**. The installed wheel suppli
 
 [Run the receiver example](broadcast-clock.md#reproduce) to verify the 100 Hz symbol extraction and replay all three archived cases. The [independent calendar and clip audit](../experiments/clock_check.py) also runs offline without the original waveform.
 
+The [timestamp holdout](clock-holdout.md#check-the-measurements-yourself) uses seven additional public WAVs. Run `python -I -S experiments/clock_audit.py` to check the published decisions independently. Use `python -m experiments.reproduce --part utc --gh` to check all samples, including rejected files. Its original acquisition protocol uses the GitHub CLI to address files by blob ID, even when other replay steps use direct download.
+
 ## Recompute the comparison lab without any downloads
 
 Use the checked-in forecast and observation tables. Two stand-alone audits run with the Python standard library. The research command rebuilds the numeric results and compares every byte of the interactive page. Node.js checks the browser arithmetic against Python.

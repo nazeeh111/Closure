@@ -4,6 +4,8 @@ A weak signal can make a recorder look an hour wrong. In one real HamSCI minute 
 
 [**Open the clock lab**](https://nazeeh111.github.io/Closure/clock.html) · [Save the self-contained file](https://github.com/nazeeh111/Closure/raw/refs/heads/main/docs/clock.html) · [Inspect the time symbols](../evidence/clock-study.json) · [Check the timing proof](../experiments/clock_check.py)
 
+[What happened on five unfamiliar recordings?](clock-holdout.md) The primary rule failed. A separate tone resolved an eight-minute ambiguity, while a 194-second discrepancy exposed a possible end-time label.
+
 ## Try a real fade
 
 1. Open **Faded signal**. Each column is one second. Read down from its start. A longer 100 Hz tone leaves a longer dark band. Look at the trace for second 20. Try **Bit 0**, then **Bit 1**. Open **Possible times** after each choice. Reset to the original observations.

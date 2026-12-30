@@ -1,0 +1,52 @@
+{
+  "files": {
+    "tone-b": {
+      "envelope": {
+        "any_match": true,
+        "hit": false,
+        "labels": 2,
+        "signed_error_ms": null,
+        "status": "ambiguous"
+      },
+      "lower": {
+        "any_match": true,
+        "hit": false,
+        "labels": 4,
+        "signed_error_ms": null,
+        "status": "ambiguous"
+      },
+      "upper": {
+        "any_match": true,
+        "hit": true,
+        "labels": 1,
+        "signed_error_ms": 875,
+        "status": "unique"
+      }
+    },
+    "tone-c": {
+      "envelope": {
+        "any_match": true,
+        "hit": true,
+        "labels": 1,
+        "signed_error_ms": 447,
+        "status": "unique"
+      },
+      "lower": {
+        "any_match": true,
+        "hit": true,
+        "labels": 1,
+        "signed_error_ms": 448,
+        "status": "unique"
+      },
+      "upper": {
+        "any_match": true,
+        "hit": true,
+        "labels": 1,
+        "signed_error_ms": 447,
+        "status": "unique"
+      }
+    }
+  },
+  "issue_sha256": "23179b981d2dc85076393b31f6aa549a2fdd451f27ef12a5bc3001d6f2ab044d",
+  "names_sha256": "ae628b94777073528302f8edf47a15bb7c215542fdfcea0fa99c25590e2b4946"
+}

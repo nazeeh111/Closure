@@ -6,6 +6,8 @@ Two clocks observing a shared signal exposed a sample-time drift of about **12 s
 
 In the [AC0G-B4 clock examples](broadcast-clock.md), one minute has a unique calendar reading, one leaves 16 times possible and one has no supported frame. Four clean seconds can distinguish the 16 possibilities in the next minute if alignment is retained. In a four-minute horizon a single continuous clip must be at least 192 seconds to allow a marked five-second loss and a separate wrong bit. These results concern the timestamp carried by the signal. They cannot separate a clock offset from propagation. The descriptions of all three cases were known during development.
 
+The [five-recording timestamp test](clock-holdout.md) achieved one unique filename match out of five, below the required three. A separate 1000 Hz minute marker resolved an eight-minute ambiguity at W2NAF. A radio recording from Utah disagreed with the filename by 194.221 seconds as a start but by only 0.563 seconds as an end. Three spoken announcements support the inferred sequence of minutes. The end-time explanation followed the reveal and the start remains a miss. The separate translated-carrier estimates at 1004 Hz are also reported.
+
 ## How many incorrect observations would change the answer?
 
 In an [exploratory comparison of Oregon radar predictors](measurement-budget.md), Closure placed all 908 missing west-radar outcomes against the east-radar spectrum. The spectrum still outranked mean intensity on that schedule. Changing 13 measured reference values cannot erase the advantage. Changing 14 can. The result counts pairs within month and UTC. Its support and weighting differ from the [registered radar score](oregon.md).

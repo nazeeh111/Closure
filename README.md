@@ -14,6 +14,8 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 Try **Open WAV** with WWV or WWVH audio from your receiver. The lab looks for the 100 Hz time code and keeps the possible dates. Your recording stays on your device. [Recording instructions](docs/broadcast-clock.md#bring-a-recording) · [Check every possible start](experiments/clock_check.py)
 
+The [blind timestamp test](docs/clock-holdout.md) scored one of five. A different tone in the W2NAF recording resolved an eight-minute ambiguity. One Utah file was off by almost exactly its duration. [Listen for the three spoken minutes](docs/clock-holdout.md#check-the-measurements-yourself) to check whether its filename could mark the end.
+
 ## Can the missing readings change the winner?
 
 [**Open the comparison lab**](https://nazeeh111.github.io/Closure/compare.html) or [save it offline](https://github.com/nazeeh111/Closure/raw/refs/heads/main/docs/compare.html). Open a measurement table or paste spreadsheet rows. Everything runs locally. Compare two predictions on the same possible readings. See a concrete set of values that changes the answer, check a shared drifting clock, and choose the next reading to recover.

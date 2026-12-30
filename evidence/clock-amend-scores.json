@@ -1,0 +1,118 @@
+{
+  "file_layout": {
+    "hits": 1,
+    "issue_sha256": "ec802a12e7794d565e910c888eacc494cc11336f457276ef739e5bf517fc87f0",
+    "listed_matches": 2,
+    "names_sha256": "ae628b94777073528302f8edf47a15bb7c215542fdfcea0fa99c25590e2b4946",
+    "records": {
+      "iq-a": {
+        "any_listed_match": true,
+        "candidates": 1,
+        "name_utc": "2021-11-15T00:03:22Z",
+        "nearest_abs_ms": 840,
+        "primary_hit": true,
+        "signed_error_ms": 840,
+        "status": "unique"
+      },
+      "iq-b": {
+        "any_listed_match": true,
+        "candidates": 2,
+        "name_utc": "2021-11-15T19:07:36Z",
+        "nearest_abs_ms": 360,
+        "primary_hit": false,
+        "signed_error_ms": null,
+        "status": "ambiguous"
+      },
+      "tone-a": {
+        "any_listed_match": false,
+        "candidates": 1,
+        "name_utc": "2021-08-10T15:31:22Z",
+        "nearest_abs_ms": 194221,
+        "primary_hit": false,
+        "signed_error_ms": -194221,
+        "status": "unique"
+      },
+      "tone-b": {
+        "any_listed_match": false,
+        "candidates": null,
+        "name_utc": "2026-12-07T20:55:02Z",
+        "nearest_abs_ms": null,
+        "primary_hit": false,
+        "signed_error_ms": null,
+        "status": "no_frame"
+      },
+      "tone-c": {
+        "any_listed_match": false,
+        "candidates": null,
+        "name_utc": "2026-12-07T21:16:10Z",
+        "nearest_abs_ms": null,
+        "primary_hit": false,
+        "signed_error_ms": null,
+        "status": "no_frame"
+      }
+    },
+    "scheduled": 5,
+    "schema": "closure-clock-scores/1",
+    "supported": 3,
+    "unique": 2,
+    "unscored": "unsupported"
+  },
+  "marker": {
+    "hits": 2,
+    "issue_sha256": "ec802a12e7794d565e910c888eacc494cc11336f457276ef739e5bf517fc87f0",
+    "listed_matches": 2,
+    "names_sha256": "ae628b94777073528302f8edf47a15bb7c215542fdfcea0fa99c25590e2b4946",
+    "records": {
+      "iq-a": {
+        "any_listed_match": true,
+        "candidates": 1,
+        "name_utc": "2021-11-15T00:03:22Z",
+        "nearest_abs_ms": 840,
+        "primary_hit": true,
+        "signed_error_ms": 840,
+        "status": "unique"
+      },
+      "iq-b": {
+        "any_listed_match": true,
+        "candidates": 1,
+        "name_utc": "2021-11-15T19:07:36Z",
+        "nearest_abs_ms": 360,
+        "primary_hit": true,
+        "signed_error_ms": 360,
+        "status": "unique"
+      },
+      "tone-a": {
+        "any_listed_match": false,
+        "candidates": 1,
+        "name_utc": "2021-08-10T15:31:22Z",
+        "nearest_abs_ms": 194221,
+        "primary_hit": false,
+        "signed_error_ms": -194221,
+        "status": "unique"
+      },
+      "tone-b": {
+        "any_listed_match": false,
+        "candidates": null,
+        "name_utc": "2026-12-07T20:55:02Z",
+        "nearest_abs_ms": null,
+        "primary_hit": false,
+        "signed_error_ms": null,
+        "status": "no_frame"
+      },
+      "tone-c": {
+        "any_listed_match": false,
+        "candidates": null,
+        "name_utc": "2026-12-07T21:16:10Z",
+        "nearest_abs_ms": null,
+        "primary_hit": false,
+        "signed_error_ms": null,
+        "status": "no_frame"
+      }
+    },
+    "scheduled": 5,
+    "schema": "closure-clock-scores/1",
+    "supported": 3,
+    "unique": 3,
+    "unscored": "unsupported"
+  }
+}

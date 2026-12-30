@@ -13,7 +13,11 @@ from . import (
     clip_lab,
     clip_pair,
     clip_survey,
+    clock_amend,
+    clock_audit,
     clock_check,
+    clock_holdout,
+    clock_if,
     clock_lab,
     clock_study,
     compare_ion,
@@ -267,6 +271,11 @@ def replay(args):
         check("count-check", count_check.verify())
         check("time-support", time_support.study())
         check("compare-ion", compare_ion.study())
+    if args.part in ("all", "utc"):
+        check("clock-scores", clock_holdout.replay(args.offline))
+        check("clock-amend-scores", clock_amend.replay())
+        check("clock-if-scores", clock_if.replay())
+        check("clock-audit", clock_audit.audit())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())
@@ -364,6 +373,7 @@ if __name__ == "__main__":
             "ion",
             "compare",
             "clock",
+            "utc",
             "circles",
             "gaps",
         ],
