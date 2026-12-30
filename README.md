@@ -8,6 +8,10 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
+## Six steady tones, half a second apart
+
+[**Check the measurements**](docs/tones.md). One tone rose 4.07 dB as another fell 4.16 dB. The main W2NAF prediction missed, while the separate phase test passed. Giving any one tone a free pass still requires at least **23.33%** relative error in another reading to explain the first level with only gain, phase and delay. [Inspect the exact limits](docs/tone-limits.md).
+
 ## What changed in 27 seconds?
 
 WWV sent the same noise twice. [Two receivers heard a change](docs/shape.md) that survived a free gain, phase and delay. Our prediction of which response would recur failed. [Check every possible delay](docs/shape-method.md) with the published coefficients and Python alone.

@@ -1,0 +1,86 @@
+{
+  "commit": "2c9b4cd0608ba75b5ad5d1e1af3b1376d29dc569",
+  "counts": {
+    "pilot": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      }
+    },
+    "source": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "phase_early": 0
+      }
+    },
+    "target": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 5,
+        "one_loss_early": 5,
+        "phase_early": 3
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 1,
+        "phase_early": 1
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 0,
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 0,
+        "phase_early": 0
+      }
+    }
+  },
+  "phase_pass": true,
+  "primary_pass": false,
+  "schema": "closure-comb-check/1"
+}

@@ -1,0 +1,16 @@
+{
+  "absent": [
+    "comb-outcome.json"
+  ],
+  "commit": "2c9b4cd0608ba75b5ad5d1e1af3b1376d29dc569",
+  "files": {
+    "evidence/comb-prediction.json": "0d30ea9e3a3378d5327509cd9ee2ebdfb03c3fee1d4e997cd232609dbd140255"
+  },
+  "inputs": 8,
+  "prior_use": "Public raw files and prior calendar and prefix results already available. N6GN pilot and reference inspected. Earlier noise and time measurements on both stations. W2NAF tone projections reserved.",
+  "scope": "Downloaded annotated tag, tree and listed evidence bytes. Does not certify custody or knowledge.",
+  "tag": "predictions-015",
+  "tag_object": "111c35d79b9c23389bdf993b9d858b518338268f",
+  "tree": "10a71bcf165086aa6efff58a9f0370ce1895e920",
+  "verified_utc": "2026-12-30T17:01:30.103369+00:00"
+}

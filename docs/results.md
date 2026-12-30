@@ -2,6 +2,12 @@
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Did the steady tones change within a second?
+
+[Register 015](tones.md) predicted at least two of the first five W2NAF levels would show more than 2 dB spread after one neighboring-frequency allowance. Only one did, so the primary prediction failed. The separate phase test passed at 31.443° after allowances. Two receivers observed different RF frequencies. Instrument response and a changing radio path remain confounded.
+
+A [subsequent bound](tone-limits.md) on the same first level gives 46.08–46.09% as the minimum maximum relative complex correction allowing a common gain, phase and delay. Discard any one tone and it is still at least 23.33%. The comparable six-tone value at N6GN is 1.19–1.20%. Guard-based and fractional tolerances lead to different priorities for a calibration.
+
 ## When WWV repeated its noise, did the receiver response repeat?
 
 [Two receivers at 19:08 UTC](shape.md) measured different relative spectra on two identical noise passages 27 seconds apart. Even after allowing a free delay, phase and scale, the best held similarity was 0.654146. [An independent calculation](shape-method.md) puts the minimum maximum relative correction to the product vectors at 41.5844–41.5845%. One reserved segment preferred the wrong response and neither met the prediction margin. The original band test and follow-up failed. The measurement does not identify where in the transmitting, propagation or receiving chain the change arose.

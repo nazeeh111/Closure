@@ -21,6 +21,8 @@ from . import (
     clock_lab,
     clock_samples,
     clock_study,
+    comb_check,
+    comb_study,
     compare_ion,
     compare_lab,
     comparison_check,
@@ -63,6 +65,8 @@ from . import (
     phase_certificate,
     phase_design,
     phase_selection,
+    phasor_check,
+    phasor_study,
     polarimeter,
     power,
     powerpair,
@@ -295,6 +299,16 @@ def replay(args):
         check("shape-cut", shape_cut.replay())
         check("shape-bounds", shape_bounds.study())
         check("shape-bounds-check", shape_bounds_check.audit())
+    if args.part in ("all", "tones"):
+        for key in ("iq-b", "iq-open", "unlabeled"):
+            clock_holdout.acquire(key, offline=args.offline)
+        check("comb-outcome", comb_study.scores())
+        check("comb-check", comb_check.recount())
+        if comb_check.reproject() != 2520:
+            raise ValueError("missing tone or guard projection")
+        print("PASS 2520 direct tone and guard projections", flush=True)
+        check("phasor-study", phasor_study.study())
+        check("phasor-check", phasor_check.audit())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())
@@ -396,6 +410,7 @@ if __name__ == "__main__":
             "clock",
             "utc",
             "shape",
+            "tones",
             "circles",
             "gaps",
         ],

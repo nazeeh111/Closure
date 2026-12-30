@@ -1,0 +1,107 @@
+{
+  "checked": 44,
+  "excluded_intervals": {
+    "magnitude": 402,
+    "phase": 6731
+  },
+  "minimum_by_subset_size": {
+    "pilot/guard/0/5": [
+      33747,
+      33748
+    ],
+    "pilot/guard/0/6": [
+      45582,
+      45583
+    ],
+    "pilot/guard/1/6": [
+      3305,
+      3306
+    ],
+    "pilot/guard/2/6": [
+      3744,
+      3745
+    ],
+    "pilot/guard/3/6": [
+      3041,
+      3042
+    ],
+    "pilot/guard/4/6": [
+      4240,
+      4241
+    ],
+    "pilot/relative/0/5": [
+      92,
+      93
+    ],
+    "pilot/relative/0/6": [
+      119,
+      120
+    ],
+    "pilot/relative/1/6": [
+      15,
+      16
+    ],
+    "pilot/relative/2/6": [
+      20,
+      21
+    ],
+    "pilot/relative/3/6": [
+      16,
+      17
+    ],
+    "pilot/relative/4/6": [
+      24,
+      25
+    ],
+    "target/guard/0/5": [
+      32906,
+      32907
+    ],
+    "target/guard/0/6": [
+      47111,
+      47112
+    ],
+    "target/guard/1/6": [
+      15046,
+      15047
+    ],
+    "target/guard/2/5": [
+      15700,
+      15701
+    ],
+    "target/guard/3/6": [
+      19830,
+      19831
+    ],
+    "target/guard/4/5": [
+      11001,
+      11002
+    ],
+    "target/relative/0/5": [
+      2333,
+      2334
+    ],
+    "target/relative/0/6": [
+      4608,
+      4609
+    ],
+    "target/relative/1/6": [
+      2110,
+      2111
+    ],
+    "target/relative/2/5": [
+      2270,
+      2271
+    ],
+    "target/relative/3/6": [
+      3481,
+      3482
+    ],
+    "target/relative/4/5": [
+      1922,
+      1923
+    ]
+  },
+  "schema": "closure-phasor-check/1",
+  "units": 10000
+}

@@ -1,0 +1,2872 @@
+{
+  "phase_pass": true,
+  "prediction": "0d30ea9e3a3378d5327509cd9ee2ebdfb03c3fee1d4e997cd232609dbd140255",
+  "primary_pass": false,
+  "schema": "closure-comb-result/1",
+  "target": {
+    "checks": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 5,
+        "one_loss_early": 5,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -2000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                18231329358816,
+                6218819206091
+              ],
+              "spread_mdb": 9342
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -2000,
+                3000
+              ],
+              "over_2db": true,
+              "ratio": [
+                175090072836429,
+                67891346181820
+              ],
+              "spread_mdb": 8229
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 16565,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 16557
+              },
+              "positive": {
+                "angle_mdeg": 77695,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 77687
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -4000,
+                -2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                129521548841911,
+                72049340776928
+              ],
+              "spread_mdb": 5094
+            },
+            "one_loss": {
+              "extremes_hz": [
+                2000,
+                -2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                127295876545591,
+                76194078111408
+              ],
+              "spread_mdb": 4458
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -76084,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 76076
+              },
+              "positive": {
+                "angle_mdeg": -43231,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 43223
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -2000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                65312180912639,
+                33457710599350
+              ],
+              "spread_mdb": 5810
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                82499189574482,
+                51417820483275
+              ],
+              "spread_mdb": 4107
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 5274,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 5266
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                15612886165949,
+                6653623626740
+              ],
+              "spread_mdb": 7408
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                -3000
+              ],
+              "over_2db": true,
+              "ratio": [
+                1522923450584,
+                979780344165
+              ],
+              "spread_mdb": 3831
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -81363,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 81355
+              },
+              "positive": {
+                "angle_mdeg": 20701,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 20693
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -3000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                4677854705449,
+                2399407316004
+              ],
+              "spread_mdb": 5799
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                7420873499387,
+                5732949807720
+              ],
+              "spread_mdb": 2242
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11662,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 11654
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                3000,
+                -4000
+              ],
+              "over_2db": true,
+              "ratio": [
+                4049778434905,
+                2282568620526
+              ],
+              "spread_mdb": 4980
+            },
+            "one_loss": {
+              "extremes_hz": [
+                3000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                16961604572255,
+                12608725200048
+              ],
+              "spread_mdb": 2576
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11515,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 11507
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {
+              "positive": {
+                "angle_mdeg": -20293,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 20285
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 7,
+            "usable_hz": []
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 8,
+            "usable_hz": [
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 9,
+            "usable_hz": []
+          }
+        ],
+        "phase_early": 3
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 1,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -2000,
+                3000
+              ],
+              "over_2db": true,
+              "ratio": [
+                40336121940631,
+                19242819809651
+              ],
+              "spread_mdb": 6429
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -2000,
+                2000
+              ],
+              "over_2db": true,
+              "ratio": [
+                104747005035717,
+                60305998044328
+              ],
+              "spread_mdb": 4796
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 16565,
+                "guard_mdeg": 41774,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77695,
+                "guard_mdeg": 46252,
+                "remaining_mdeg": 31443
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                4689774341560,
+                3961595459051
+              ],
+              "spread_mdb": 1466
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -4000,
+                4000
+              ],
+              "over_2db": false,
+              "ratio": [
+                20142503716776,
+                18489141209215
+              ],
+              "spread_mdb": 744
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -76084,
+                "guard_mdeg": 83039,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -43231,
+                "guard_mdeg": 59183,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                -4000
+              ],
+              "over_2db": false,
+              "ratio": [
+                24735509384811,
+                23528391975596
+              ],
+              "spread_mdb": 435
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 5274,
+                "guard_mdeg": 79790,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                389144687826,
+                336781007525
+              ],
+              "spread_mdb": 1255
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -81363,
+                "guard_mdeg": 85022,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 20701,
+                "guard_mdeg": 37205,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11662,
+                "guard_mdeg": 46528,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11515,
+                "guard_mdeg": 56194,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {
+              "positive": {
+                "angle_mdeg": -20293,
+                "guard_mdeg": 86961,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 7,
+            "usable_hz": []
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 8,
+            "usable_hz": [
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 9,
+            "usable_hz": []
+          }
+        ],
+        "phase_early": 1
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -2000,
+                3000
+              ],
+              "over_2db": true,
+              "ratio": [
+                296299102545775,
+                173126732872269
+              ],
+              "spread_mdb": 4667
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 16565,
+                "guard_mdeg": 84083,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77695,
+                "guard_mdeg": 93684,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -76084,
+                "guard_mdeg": 170909,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -43231,
+                "guard_mdeg": 119682,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 5274,
+                "guard_mdeg": 163654,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -81363,
+                "guard_mdeg": 175386,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 20701,
+                "guard_mdeg": 74779,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11662,
+                "guard_mdeg": 93566,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11515,
+                "guard_mdeg": 113513,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {
+              "positive": {
+                "angle_mdeg": -20293,
+                "guard_mdeg": 177653,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 7,
+            "usable_hz": []
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 8,
+            "usable_hz": [
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 9,
+            "usable_hz": []
+          }
+        ],
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 1,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -2000,
+                3000
+              ],
+              "over_2db": true,
+              "ratio": [
+                271010526735039,
+                193335215548823
+              ],
+              "spread_mdb": 2934
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 16565,
+                "guard_mdeg": 127581,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77695,
+                "guard_mdeg": 144011,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -76084,
+                "guard_mdeg": 273086,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -43231,
+                "guard_mdeg": 183233,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 5274,
+                "guard_mdeg": 259438,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -81363,
+                "guard_mdeg": 287780,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 20701,
+                "guard_mdeg": 113165,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11662,
+                "guard_mdeg": 141712,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "positive": {
+                "angle_mdeg": 11515,
+                "guard_mdeg": 173417,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {
+              "positive": {
+                "angle_mdeg": -20293,
+                "guard_mdeg": 277875,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 7,
+            "usable_hz": []
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 8,
+            "usable_hz": [
+              4000
+            ]
+          },
+          {
+            "eligible": false,
+            "gain": null,
+            "one_loss": null,
+            "phase": {},
+            "step": 9,
+            "usable_hz": []
+          }
+        ],
+        "phase_early": 0
+      }
+    },
+    "measurement": {
+      "carrier_eighths": 142,
+      "minute_ms": 23640,
+      "offset_frames": -67,
+      "rate": 20250,
+      "steps": [
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 16750806,
+                  "guards": [
+                    1222894,
+                    933836,
+                    664869,
+                    569044,
+                    927332,
+                    649119
+                  ],
+                  "phase_mdeg": -140066
+                },
+                {
+                  "amplitude": 9341275,
+                  "guards": [
+                    461042,
+                    442947,
+                    1388924,
+                    202738,
+                    93040,
+                    455124
+                  ],
+                  "phase_mdeg": 93344
+                },
+                {
+                  "amplitude": 15038615,
+                  "guards": [
+                    868950,
+                    861023,
+                    614317,
+                    645195,
+                    1122440,
+                    1296729
+                  ],
+                  "phase_mdeg": 2215
+                },
+                {
+                  "amplitude": 11385080,
+                  "guards": [
+                    885141,
+                    315500,
+                    369774,
+                    1457626,
+                    2351774,
+                    365434
+                  ],
+                  "phase_mdeg": -82983
+                },
+                {
+                  "amplitude": 29157347,
+                  "guards": [
+                    1328883,
+                    940718,
+                    783495,
+                    798885,
+                    645871,
+                    644796
+                  ],
+                  "phase_mdeg": -151563
+                },
+                {
+                  "amplitude": 15415645,
+                  "guards": [
+                    864307,
+                    647591,
+                    1046783,
+                    971778,
+                    1055920,
+                    1524729
+                  ],
+                  "phase_mdeg": 142406
+                }
+              ],
+              "samples": [
+                744931,
+                748981
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 19165513,
+                  "guards": [
+                    880641,
+                    379917,
+                    749869,
+                    230215,
+                    1450823,
+                    718578
+                  ],
+                  "phase_mdeg": -107932
+                },
+                {
+                  "amplitude": 13804740,
+                  "guards": [
+                    801865,
+                    334912,
+                    494227,
+                    561595,
+                    1108316,
+                    908999
+                  ],
+                  "phase_mdeg": 110171
+                },
+                {
+                  "amplitude": 24020028,
+                  "guards": [
+                    688039,
+                    601508,
+                    828739,
+                    724160,
+                    614193,
+                    294349
+                  ],
+                  "phase_mdeg": 20300
+                },
+                {
+                  "amplitude": 6202851,
+                  "guards": [
+                    391396,
+                    109985,
+                    294756,
+                    1180648,
+                    436549,
+                    242860
+                  ],
+                  "phase_mdeg": 13949
+                },
+                {
+                  "amplitude": 18057872,
+                  "guards": [
+                    206110,
+                    292488,
+                    459784,
+                    789917,
+                    382624,
+                    539256
+                  ],
+                  "phase_mdeg": -170728
+                },
+                {
+                  "amplitude": 15374566,
+                  "guards": [
+                    478722,
+                    700337,
+                    1987947,
+                    804105,
+                    471137,
+                    192797
+                  ],
+                  "phase_mdeg": 84839
+                }
+              ],
+              "samples": [
+                755056,
+                759106
+              ]
+            }
+          ],
+          "step": 0
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 10323178,
+                  "guards": [
+                    516073,
+                    669271,
+                    508640,
+                    333199,
+                    518531,
+                    1128034
+                  ],
+                  "phase_mdeg": -50351
+                },
+                {
+                  "amplitude": 4269627,
+                  "guards": [
+                    194322,
+                    484751,
+                    177451,
+                    547962,
+                    993740,
+                    847905
+                  ],
+                  "phase_mdeg": 129771
+                },
+                {
+                  "amplitude": 9580201,
+                  "guards": [
+                    397821,
+                    618061,
+                    392071,
+                    203675,
+                    443074,
+                    136476
+                  ],
+                  "phase_mdeg": 36187
+                },
+                {
+                  "amplitude": 10917033,
+                  "guards": [
+                    234948,
+                    480282,
+                    1012326,
+                    312654,
+                    232322,
+                    533165
+                  ],
+                  "phase_mdeg": -9807
+                },
+                {
+                  "amplitude": 6578690,
+                  "guards": [
+                    463220,
+                    544085,
+                    181682,
+                    821363,
+                    1205778,
+                    346677
+                  ],
+                  "phase_mdeg": -169786
+                },
+                {
+                  "amplitude": 7207575,
+                  "guards": [
+                    554699,
+                    792201,
+                    411295,
+                    482489,
+                    398205,
+                    423151
+                  ],
+                  "phase_mdeg": 25462
+                }
+              ],
+              "samples": [
+                765181,
+                769231
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 13519711,
+                  "guards": [
+                    315700,
+                    960815,
+                    455697,
+                    520887,
+                    215027,
+                    255970
+                  ],
+                  "phase_mdeg": -7591
+                },
+                {
+                  "amplitude": 5037332,
+                  "guards": [
+                    843903,
+                    372266,
+                    1351711,
+                    746311,
+                    229896,
+                    463582
+                  ],
+                  "phase_mdeg": -156574
+                },
+                {
+                  "amplitude": 6979376,
+                  "guards": [
+                    395790,
+                    785943,
+                    130564,
+                    142839,
+                    351637,
+                    1323526
+                  ],
+                  "phase_mdeg": 64653
+                },
+                {
+                  "amplitude": 13287391,
+                  "guards": [
+                    833197,
+                    442202,
+                    955230,
+                    355070,
+                    642266,
+                    694819
+                  ],
+                  "phase_mdeg": -41121
+                },
+                {
+                  "amplitude": 6315457,
+                  "guards": [
+                    393154,
+                    333915,
+                    726410,
+                    682581,
+                    476317,
+                    161969
+                  ],
+                  "phase_mdeg": 159703
+                },
+                {
+                  "amplitude": 5577665,
+                  "guards": [
+                    880740,
+                    351807,
+                    56075,
+                    637008,
+                    804552,
+                    398787
+                  ],
+                  "phase_mdeg": -47477
+                }
+              ],
+              "samples": [
+                775306,
+                779356
+              ]
+            }
+          ],
+          "step": 1
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 13622597,
+                  "guards": [
+                    591127,
+                    722087,
+                    225350,
+                    275270,
+                    1215795,
+                    607604
+                  ],
+                  "phase_mdeg": 10424
+                },
+                {
+                  "amplitude": 7450386,
+                  "guards": [
+                    871359,
+                    401549,
+                    940985,
+                    276816,
+                    775188,
+                    974575
+                  ],
+                  "phase_mdeg": -117261
+                },
+                {
+                  "amplitude": 3478502,
+                  "guards": [
+                    663847,
+                    171418,
+                    233487,
+                    774004,
+                    277714,
+                    358349
+                  ],
+                  "phase_mdeg": 139187
+                },
+                {
+                  "amplitude": 9602963,
+                  "guards": [
+                    2692276,
+                    868294,
+                    1037536,
+                    553200,
+                    1174141,
+                    635827
+                  ],
+                  "phase_mdeg": -53893
+                },
+                {
+                  "amplitude": 2520414,
+                  "guards": [
+                    860627,
+                    151856,
+                    1015367,
+                    419112,
+                    552530,
+                    201167
+                  ],
+                  "phase_mdeg": -9824
+                },
+                {
+                  "amplitude": 5345763,
+                  "guards": [
+                    385778,
+                    238379,
+                    437673,
+                    554206,
+                    224697,
+                    349688
+                  ],
+                  "phase_mdeg": -129465
+                }
+              ],
+              "samples": [
+                785431,
+                789481
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 14712858,
+                  "guards": [
+                    414332,
+                    738264,
+                    650422,
+                    1238678,
+                    281862,
+                    545678
+                  ],
+                  "phase_mdeg": 18070
+                },
+                {
+                  "amplitude": 9262560,
+                  "guards": [
+                    1225345,
+                    2468383,
+                    1205302,
+                    319949,
+                    1233015,
+                    721806
+                  ],
+                  "phase_mdeg": -104105
+                },
+                {
+                  "amplitude": 6801253,
+                  "guards": [
+                    1300985,
+                    255839,
+                    837288,
+                    355067,
+                    1227402,
+                    1113103
+                  ],
+                  "phase_mdeg": 163127
+                },
+                {
+                  "amplitude": 9618425,
+                  "guards": [
+                    887580,
+                    1056603,
+                    595845,
+                    662506,
+                    276273,
+                    949756
+                  ],
+                  "phase_mdeg": -55847
+                },
+                {
+                  "amplitude": 8551226,
+                  "guards": [
+                    229515,
+                    705880,
+                    1394346,
+                    177208,
+                    420656,
+                    428819
+                  ],
+                  "phase_mdeg": -87421
+                },
+                {
+                  "amplitude": 8591014,
+                  "guards": [
+                    616192,
+                    71432,
+                    131064,
+                    224803,
+                    189609,
+                    576654
+                  ],
+                  "phase_mdeg": 164778
+                }
+              ],
+              "samples": [
+                795556,
+                799606
+              ]
+            }
+          ],
+          "step": 2
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 9080547,
+                  "guards": [
+                    664496,
+                    389216,
+                    194384,
+                    63704,
+                    448078,
+                    309480
+                  ],
+                  "phase_mdeg": 32509
+                },
+                {
+                  "amplitude": 6772552,
+                  "guards": [
+                    259155,
+                    430275,
+                    1359171,
+                    510448,
+                    990575,
+                    754430
+                  ],
+                  "phase_mdeg": -84403
+                },
+                {
+                  "amplitude": 3753062,
+                  "guards": [
+                    948339,
+                    508842,
+                    625273,
+                    550427,
+                    814702,
+                    893894
+                  ],
+                  "phase_mdeg": 153191
+                },
+                {
+                  "amplitude": 9127941,
+                  "guards": [
+                    1324906,
+                    395410,
+                    432422,
+                    54732,
+                    934320,
+                    1297847
+                  ],
+                  "phase_mdeg": -62558
+                },
+                {
+                  "amplitude": 8291062,
+                  "guards": [
+                    525691,
+                    241081,
+                    499815,
+                    534720,
+                    407749,
+                    268729
+                  ],
+                  "phase_mdeg": -150965
+                },
+                {
+                  "amplitude": 6654715,
+                  "guards": [
+                    593310,
+                    313413,
+                    95861,
+                    179498,
+                    461400,
+                    312454
+                  ],
+                  "phase_mdeg": 95581
+                }
+              ],
+              "samples": [
+                805681,
+                809731
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 10346971,
+                  "guards": [
+                    780011,
+                    629641,
+                    561613,
+                    457932,
+                    807398,
+                    519614
+                  ],
+                  "phase_mdeg": 55145
+                },
+                {
+                  "amplitude": 5447547,
+                  "guards": [
+                    927860,
+                    507334,
+                    211937,
+                    134495,
+                    664534,
+                    898899
+                  ],
+                  "phase_mdeg": -68190
+                },
+                {
+                  "amplitude": 1999672,
+                  "guards": [
+                    346973,
+                    361729,
+                    648845,
+                    108070,
+                    390461,
+                    450418
+                  ],
+                  "phase_mdeg": 81618
+                },
+                {
+                  "amplitude": 11028184,
+                  "guards": [
+                    973915,
+                    1098081,
+                    1274565,
+                    336988,
+                    1058819,
+                    1120860
+                  ],
+                  "phase_mdeg": -90445
+                },
+                {
+                  "amplitude": 8555745,
+                  "guards": [
+                    49330,
+                    86234,
+                    303810,
+                    417512,
+                    421005,
+                    512278
+                  ],
+                  "phase_mdeg": 145263
+                },
+                {
+                  "amplitude": 8320079,
+                  "guards": [
+                    296295,
+                    365742,
+                    186731,
+                    297642,
+                    120750,
+                    411545
+                  ],
+                  "phase_mdeg": 16625
+                }
+              ],
+              "samples": [
+                815806,
+                819856
+              ]
+            }
+          ],
+          "step": 3
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 7362573,
+                  "guards": [
+                    350386,
+                    650641,
+                    248441,
+                    476305,
+                    686300,
+                    209141
+                  ],
+                  "phase_mdeg": 68343
+                },
+                {
+                  "amplitude": 2646302,
+                  "guards": [
+                    374147,
+                    406973,
+                    526537,
+                    769976,
+                    92151,
+                    689425
+                  ],
+                  "phase_mdeg": -26650
+                },
+                {
+                  "amplitude": 882405,
+                  "guards": [
+                    78826,
+                    88843,
+                    607954,
+                    173489,
+                    406562,
+                    458188
+                  ],
+                  "phase_mdeg": -48927
+                },
+                {
+                  "amplitude": 8394296,
+                  "guards": [
+                    364963,
+                    132949,
+                    726791,
+                    728823,
+                    245416,
+                    623076
+                  ],
+                  "phase_mdeg": -123645
+                },
+                {
+                  "amplitude": 6003058,
+                  "guards": [
+                    99695,
+                    476143,
+                    312672,
+                    209458,
+                    212539,
+                    83921
+                  ],
+                  "phase_mdeg": 97452
+                },
+                {
+                  "amplitude": 6322860,
+                  "guards": [
+                    452843,
+                    707854,
+                    388152,
+                    503495,
+                    246357,
+                    116375
+                  ],
+                  "phase_mdeg": -34166
+                }
+              ],
+              "samples": [
+                825931,
+                829981
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 6968801,
+                  "guards": [
+                    390219,
+                    654800,
+                    535119,
+                    307043,
+                    385047,
+                    312518
+                  ],
+                  "phase_mdeg": 90936
+                },
+                {
+                  "amplitude": 4458127,
+                  "guards": [
+                    638998,
+                    253613,
+                    1446943,
+                    265159,
+                    966032,
+                    562458
+                  ],
+                  "phase_mdeg": 11875
+                },
+                {
+                  "amplitude": 1814396,
+                  "guards": [
+                    450297,
+                    445806,
+                    396306,
+                    310923,
+                    130701,
+                    401505
+                  ],
+                  "phase_mdeg": -171544
+                },
+                {
+                  "amplitude": 7253616,
+                  "guards": [
+                    153733,
+                    304656,
+                    387757,
+                    564104,
+                    455792,
+                    858244
+                  ],
+                  "phase_mdeg": -175566
+                },
+                {
+                  "amplitude": 6377846,
+                  "guards": [
+                    492833,
+                    129583,
+                    291466,
+                    230987,
+                    695417,
+                    197098
+                  ],
+                  "phase_mdeg": 40473
+                },
+                {
+                  "amplitude": 7072301,
+                  "guards": [
+                    824408,
+                    518489,
+                    216160,
+                    292266,
+                    380565,
+                    429639
+                  ],
+                  "phase_mdeg": -84541
+                }
+              ],
+              "samples": [
+                836056,
+                840106
+              ]
+            }
+          ],
+          "step": 4
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 5325844,
+                  "guards": [
+                    614953,
+                    152819,
+                    292264,
+                    503082,
+                    588613,
+                    683699
+                  ],
+                  "phase_mdeg": 120837
+                },
+                {
+                  "amplitude": 3588428,
+                  "guards": [
+                    157268,
+                    872396,
+                    394687,
+                    543684,
+                    519411,
+                    767168
+                  ],
+                  "phase_mdeg": 289
+                },
+                {
+                  "amplitude": 3011448,
+                  "guards": [
+                    151501,
+                    140193,
+                    405961,
+                    411624,
+                    320871,
+                    655532
+                  ],
+                  "phase_mdeg": 145007
+                },
+                {
+                  "amplitude": 5576531,
+                  "guards": [
+                    335823,
+                    408562,
+                    467852,
+                    465726,
+                    260653,
+                    179026
+                  ],
+                  "phase_mdeg": 141020
+                },
+                {
+                  "amplitude": 5261328,
+                  "guards": [
+                    359936,
+                    407905,
+                    398217,
+                    289238,
+                    506167,
+                    365652
+                  ],
+                  "phase_mdeg": -9511
+                },
+                {
+                  "amplitude": 4875115,
+                  "guards": [
+                    349663,
+                    409399,
+                    314672,
+                    234560,
+                    151783,
+                    312602
+                  ],
+                  "phase_mdeg": -144041
+                }
+              ],
+              "samples": [
+                846181,
+                850231
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 3470711,
+                  "guards": [
+                    811855,
+                    376838,
+                    136150,
+                    893870,
+                    750172,
+                    707870
+                  ],
+                  "phase_mdeg": 124885
+                },
+                {
+                  "amplitude": 2822285,
+                  "guards": [
+                    330645,
+                    338405,
+                    490625,
+                    1014379,
+                    673378,
+                    526560
+                  ],
+                  "phase_mdeg": -32763
+                },
+                {
+                  "amplitude": 3011456,
+                  "guards": [
+                    708781,
+                    821893,
+                    606655,
+                    145377,
+                    528077,
+                    299979
+                  ],
+                  "phase_mdeg": 117278
+                },
+                {
+                  "amplitude": 4792982,
+                  "guards": [
+                    541852,
+                    398768,
+                    388614,
+                    381957,
+                    330479,
+                    110637
+                  ],
+                  "phase_mdeg": 105940
+                },
+                {
+                  "amplitude": 6083210,
+                  "guards": [
+                    127217,
+                    981623,
+                    240042,
+                    631879,
+                    877414,
+                    209235
+                  ],
+                  "phase_mdeg": -55103
+                },
+                {
+                  "amplitude": 5226693,
+                  "guards": [
+                    947679,
+                    642861,
+                    740216,
+                    425458,
+                    361738,
+                    747772
+                  ],
+                  "phase_mdeg": 171370
+                }
+              ],
+              "samples": [
+                856306,
+                860356
+              ]
+            }
+          ],
+          "step": 5
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 2274833,
+                  "guards": [
+                    963969,
+                    1101559,
+                    961945,
+                    684300,
+                    397215,
+                    606116
+                  ],
+                  "phase_mdeg": 105867
+                },
+                {
+                  "amplitude": 2572298,
+                  "guards": [
+                    838602,
+                    572961,
+                    425614,
+                    1150741,
+                    275612,
+                    773418
+                  ],
+                  "phase_mdeg": -87214
+                },
+                {
+                  "amplitude": 2127444,
+                  "guards": [
+                    351890,
+                    405008,
+                    728186,
+                    752836,
+                    513791,
+                    158184
+                  ],
+                  "phase_mdeg": 108519
+                },
+                {
+                  "amplitude": 3666709,
+                  "guards": [
+                    574696,
+                    837233,
+                    542582,
+                    414604,
+                    679470,
+                    526054
+                  ],
+                  "phase_mdeg": 61579
+                },
+                {
+                  "amplitude": 4386244,
+                  "guards": [
+                    596019,
+                    508907,
+                    491692,
+                    550214,
+                    561219,
+                    596937
+                  ],
+                  "phase_mdeg": -98698
+                },
+                {
+                  "amplitude": 4863435,
+                  "guards": [
+                    647806,
+                    874887,
+                    114138,
+                    666584,
+                    456132,
+                    793473
+                  ],
+                  "phase_mdeg": 117939
+                }
+              ],
+              "samples": [
+                866431,
+                870481
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 1595746,
+                  "guards": [
+                    716954,
+                    1143301,
+                    429675,
+                    124716,
+                    892506,
+                    180668
+                  ],
+                  "phase_mdeg": 39976
+                },
+                {
+                  "amplitude": 3385521,
+                  "guards": [
+                    912923,
+                    929266,
+                    1513001,
+                    685337,
+                    1098854,
+                    599380
+                  ],
+                  "phase_mdeg": -135768
+                },
+                {
+                  "amplitude": 1106107,
+                  "guards": [
+                    110479,
+                    374118,
+                    778874,
+                    961229,
+                    837404,
+                    594557
+                  ],
+                  "phase_mdeg": 93457
+                },
+                {
+                  "amplitude": 4256097,
+                  "guards": [
+                    565406,
+                    267086,
+                    541505,
+                    510730,
+                    650748,
+                    988423
+                  ],
+                  "phase_mdeg": 56507
+                },
+                {
+                  "amplitude": 4077053,
+                  "guards": [
+                    780299,
+                    439366,
+                    618797,
+                    388483,
+                    545054,
+                    295560
+                  ],
+                  "phase_mdeg": -125839
+                },
+                {
+                  "amplitude": 6008578,
+                  "guards": [
+                    747806,
+                    1274691,
+                    308171,
+                    846545,
+                    426029,
+                    711735
+                  ],
+                  "phase_mdeg": 48436
+                }
+              ],
+              "samples": [
+                876556,
+                880606
+              ]
+            }
+          ],
+          "step": 6
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 754985,
+                  "guards": [
+                    312204,
+                    940591,
+                    330595,
+                    201728,
+                    767566,
+                    530294
+                  ],
+                  "phase_mdeg": -87430
+                },
+                {
+                  "amplitude": 1623961,
+                  "guards": [
+                    589612,
+                    347417,
+                    1081627,
+                    1233027,
+                    1305879,
+                    1011368
+                  ],
+                  "phase_mdeg": -46365
+                },
+                {
+                  "amplitude": 146345,
+                  "guards": [
+                    401434,
+                    238790,
+                    563208,
+                    207325,
+                    656239,
+                    870253
+                  ],
+                  "phase_mdeg": -19032
+                },
+                {
+                  "amplitude": 2239222,
+                  "guards": [
+                    407679,
+                    624856,
+                    282300,
+                    490460,
+                    269475,
+                    279567
+                  ],
+                  "phase_mdeg": 43646
+                },
+                {
+                  "amplitude": 2275707,
+                  "guards": [
+                    1297038,
+                    477476,
+                    356126,
+                    718486,
+                    237433,
+                    411662
+                  ],
+                  "phase_mdeg": -142183
+                },
+                {
+                  "amplitude": 2818308,
+                  "guards": [
+                    750688,
+                    597705,
+                    459779,
+                    197467,
+                    249131,
+                    823742
+                  ],
+                  "phase_mdeg": -13495
+                }
+              ],
+              "samples": [
+                886681,
+                890731
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 647737,
+                  "guards": [
+                    1521791,
+                    762992,
+                    557497,
+                    68564,
+                    500464,
+                    531328
+                  ],
+                  "phase_mdeg": 43900
+                },
+                {
+                  "amplitude": 852994,
+                  "guards": [
+                    590370,
+                    1381329,
+                    1045084,
+                    1008336,
+                    971369,
+                    529935
+                  ],
+                  "phase_mdeg": -64819
+                },
+                {
+                  "amplitude": 746426,
+                  "guards": [
+                    557306,
+                    594276,
+                    489325,
+                    276436,
+                    285621,
+                    1040399
+                  ],
+                  "phase_mdeg": -16741
+                },
+                {
+                  "amplitude": 2276077,
+                  "guards": [
+                    484078,
+                    1171879,
+                    515689,
+                    547796,
+                    786949,
+                    966584
+                  ],
+                  "phase_mdeg": 16778
+                },
+                {
+                  "amplitude": 2768170,
+                  "guards": [
+                    488050,
+                    426689,
+                    758540,
+                    758145,
+                    379104,
+                    594953
+                  ],
+                  "phase_mdeg": -173973
+                },
+                {
+                  "amplitude": 2296461,
+                  "guards": [
+                    446349,
+                    928467,
+                    157020,
+                    56493,
+                    518932,
+                    571217
+                  ],
+                  "phase_mdeg": -48438
+                }
+              ],
+              "samples": [
+                896806,
+                900856
+              ]
+            }
+          ],
+          "step": 7
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 320414,
+                  "guards": [
+                    436228,
+                    698008,
+                    96796,
+                    721570,
+                    476118,
+                    124185
+                  ],
+                  "phase_mdeg": -61329
+                },
+                {
+                  "amplitude": 1039924,
+                  "guards": [
+                    311490,
+                    942943,
+                    266058,
+                    299013,
+                    1416376,
+                    725195
+                  ],
+                  "phase_mdeg": -139465
+                },
+                {
+                  "amplitude": 1006142,
+                  "guards": [
+                    356624,
+                    537050,
+                    395524,
+                    433595,
+                    789784,
+                    353631
+                  ],
+                  "phase_mdeg": -12007
+                },
+                {
+                  "amplitude": 1531993,
+                  "guards": [
+                    790574,
+                    796192,
+                    668922,
+                    529769,
+                    428780,
+                    442542
+                  ],
+                  "phase_mdeg": -11887
+                },
+                {
+                  "amplitude": 1087410,
+                  "guards": [
+                    1101720,
+                    909647,
+                    551367,
+                    570492,
+                    723361,
+                    502611
+                  ],
+                  "phase_mdeg": 96883
+                },
+                {
+                  "amplitude": 2472482,
+                  "guards": [
+                    390995,
+                    131234,
+                    229269,
+                    791521,
+                    226808,
+                    751941
+                  ],
+                  "phase_mdeg": -102441
+                }
+              ],
+              "samples": [
+                906931,
+                910981
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 1087731,
+                  "guards": [
+                    163586,
+                    1101441,
+                    272340,
+                    1008969,
+                    1199925,
+                    369031
+                  ],
+                  "phase_mdeg": -57751
+                },
+                {
+                  "amplitude": 2277197,
+                  "guards": [
+                    500203,
+                    613067,
+                    746546,
+                    730658,
+                    990554,
+                    1210611
+                  ],
+                  "phase_mdeg": 84482
+                },
+                {
+                  "amplitude": 2278136,
+                  "guards": [
+                    799605,
+                    903620,
+                    913091,
+                    734597,
+                    1493474,
+                    678825
+                  ],
+                  "phase_mdeg": -130831
+                },
+                {
+                  "amplitude": 1002573,
+                  "guards": [
+                    726882,
+                    879944,
+                    138986,
+                    1067279,
+                    267436,
+                    531425
+                  ],
+                  "phase_mdeg": -27576
+                },
+                {
+                  "amplitude": 754183,
+                  "guards": [
+                    629115,
+                    894241,
+                    316189,
+                    499323,
+                    1096223,
+                    670373
+                  ],
+                  "phase_mdeg": 67765
+                },
+                {
+                  "amplitude": 1877201,
+                  "guards": [
+                    584770,
+                    325521,
+                    582596,
+                    116507,
+                    460051,
+                    496379
+                  ],
+                  "phase_mdeg": -166946
+                }
+              ],
+              "samples": [
+                917056,
+                921106
+              ]
+            }
+          ],
+          "step": 8
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 568859,
+                  "guards": [
+                    731056,
+                    179192,
+                    388319,
+                    1664069,
+                    1034240,
+                    332730
+                  ],
+                  "phase_mdeg": -78437
+                },
+                {
+                  "amplitude": 1392157,
+                  "guards": [
+                    252623,
+                    644091,
+                    322119,
+                    417691,
+                    1123185,
+                    338816
+                  ],
+                  "phase_mdeg": 89342
+                },
+                {
+                  "amplitude": 471051,
+                  "guards": [
+                    722481,
+                    499090,
+                    283042,
+                    555951,
+                    201200,
+                    229217
+                  ],
+                  "phase_mdeg": 148529
+                },
+                {
+                  "amplitude": 1425081,
+                  "guards": [
+                    612644,
+                    897249,
+                    726562,
+                    236739,
+                    482527,
+                    57729
+                  ],
+                  "phase_mdeg": -12607
+                },
+                {
+                  "amplitude": 1371512,
+                  "guards": [
+                    224282,
+                    711905,
+                    477676,
+                    297910,
+                    737225,
+                    679214
+                  ],
+                  "phase_mdeg": -77009
+                },
+                {
+                  "amplitude": 885065,
+                  "guards": [
+                    113755,
+                    275942,
+                    900786,
+                    665327,
+                    238871,
+                    298175
+                  ],
+                  "phase_mdeg": -118753
+                }
+              ],
+              "samples": [
+                927181,
+                931231
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 603422,
+                  "guards": [
+                    811958,
+                    689679,
+                    610545,
+                    523480,
+                    139608,
+                    438337
+                  ],
+                  "phase_mdeg": -125582
+                },
+                {
+                  "amplitude": 1649911,
+                  "guards": [
+                    498773,
+                    707087,
+                    753236,
+                    323848,
+                    34866,
+                    603907
+                  ],
+                  "phase_mdeg": 92498
+                },
+                {
+                  "amplitude": 452883,
+                  "guards": [
+                    454274,
+                    610957,
+                    514260,
+                    454442,
+                    233788,
+                    502991
+                  ],
+                  "phase_mdeg": -141065
+                },
+                {
+                  "amplitude": 1327841,
+                  "guards": [
+                    1156973,
+                    434934,
+                    654151,
+                    211632,
+                    952325,
+                    782354
+                  ],
+                  "phase_mdeg": -27427
+                },
+                {
+                  "amplitude": 1368159,
+                  "guards": [
+                    939204,
+                    582206,
+                    623797,
+                    1353101,
+                    248800,
+                    1156556
+                  ],
+                  "phase_mdeg": 153452
+                },
+                {
+                  "amplitude": 919509,
+                  "guards": [
+                    1248916,
+                    1341550,
+                    874958,
+                    765527,
+                    1204233,
+                    625891
+                  ],
+                  "phase_mdeg": -152667
+                }
+              ],
+              "samples": [
+                937306,
+                941356
+              ]
+            }
+          ],
+          "step": 9
+        }
+      ]
+    }
+  }
+}
