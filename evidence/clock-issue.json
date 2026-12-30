@@ -1,0 +1,191 @@
+{
+  "method_sha256": "7439700bb8bae8a810012034a93c594de49c2cabfe56f6b067c80fb9d71e2b33",
+  "predictions": {
+    "iq-a": {
+      "calendar": {
+        "allowed_errors": 0,
+        "best_count": 1,
+        "count": 1,
+        "count_at_one_error": 1,
+        "erasures": 2,
+        "frames": 4,
+        "labels": [
+          "2021-11-15T00:05Z"
+        ],
+        "listed": true,
+        "minimum_errors": 0,
+        "next": null,
+        "second_best_errors": 4,
+        "status": "unique"
+      },
+      "frames": [
+        {
+          "bits": "100010100000000001001100?110100",
+          "erased_seconds": [
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            59
+          ],
+          "start_ms": 97160,
+          "symbols": ".00.10000M101000000M000000000M10010100.M110000000??01000100M"
+        },
+        {
+          "bits": "100001100000000001?011000110100",
+          "erased_seconds": [
+            31
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 157160,
+          "symbols": ".00010000M011000000M000000000M1.0101000M1100000.0M001000100M"
+        },
+        {
+          "bits": "1000111000000000010011000110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 217160,
+          "symbols": ".00010000M111000000M000000000?100101000M110000000M001000100M"
+        },
+        {
+          "bits": "1000000100000000010011000110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 277160,
+          "symbols": ".00010000M00010000?M000000000M100101000M110000000M0010001?0M"
+        }
+      ],
+      "layout": {
+        "available": 9480704,
+        "bits_per_sample": 16,
+        "channels": 2,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "iq",
+        "sample_rate": 20250,
+        "used": 7290000
+      },
+      "phase_ms": 160,
+      "sha256": "6311ecd44cc414ac7ee187c89ce12d965ac0411f35c2fb58b0213afd5fc822e1",
+      "starts": [
+        "2021-11-15T00:03:22.840Z"
+      ],
+      "status": "unique"
+    },
+    "iq-b": {
+      "calendar": {
+        "allowed_errors": 0,
+        "best_count": 2,
+        "count": 2,
+        "count_at_one_error": 52,
+        "erasures": 4,
+        "frames": 1,
+        "labels": [
+          "2021-11-15T19:00Z",
+          "2021-11-15T19:08Z"
+        ],
+        "listed": true,
+        "minimum_errors": 0,
+        "next": {
+          "after_minutes": 1,
+          "different_seconds": [
+            13
+          ],
+          "minimum_seconds": [
+            13
+          ],
+          "one": 1,
+          "second": 13,
+          "through_second": 13,
+          "worst_remaining": 1,
+          "zero": 1
+        },
+        "second_best_errors": 0,
+        "status": "ambiguous"
+      },
+      "frames": [
+        {
+          "bits": "1000000?00010011?1?01100?110100",
+          "erased_seconds": [
+            13,
+            26,
+            31,
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 23640,
+          "symbols": ".00010000M000?00000M100101?00M1?010100?M110000000M001000100M"
+        }
+      ],
+      "layout": {
+        "available": 1782784,
+        "bits_per_sample": 16,
+        "channels": 2,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "iq",
+        "sample_rate": 20250,
+        "used": 1782784
+      },
+      "phase_ms": 640,
+      "sha256": "5c213cc5c0597cbb821ac942264fb183f45336ec541557d7dd4d8f0f1208d383",
+      "starts": [
+        "2021-11-15T18:59:36.360Z",
+        "2021-11-15T19:07:36.360Z"
+      ],
+      "status": "ambiguous"
+    },
+    "tone-a": {
+      "reason": "incomplete or unsupported RIFF/WAVE header",
+      "sha256": "9a537349869feb3ce9bd6692bdd91bca196de1b150fd034d1829d4d0424f8701",
+      "status": "unsupported"
+    },
+    "tone-b": {
+      "reason": "use mono audio or select --iq for a known complex channel pair",
+      "sha256": "bcaca2bbf7678e43f21b0568a4fc64e1c9653b82679a903c3bf3cb06e7c98573",
+      "status": "unsupported"
+    },
+    "tone-c": {
+      "reason": "use mono audio or select --iq for a known complex channel pair",
+      "sha256": "b9a238649af5da61b5faf062b415bb393a9a1b3caffa7299302d9cc38141b336",
+      "status": "unsupported"
+    },
+    "unlabeled": {
+      "reason": "use 60\u2013360 seconds of audio",
+      "sha256": "46f78034376221d7061ea05e9077b05de1b0f88a47c156e125837a33a0b571a2",
+      "status": "unsupported"
+    }
+  },
+  "schema": "closure-clock-issue/1",
+  "scope": "UTC inferred from samples. Start names and timestamp payloads excluded. Public archive with analyst-held metadata, no third-party custody."
+}
