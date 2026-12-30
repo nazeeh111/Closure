@@ -1,0 +1,6846 @@
+{
+  "denominator": 5,
+  "gain_hits_required": 2,
+  "gain_strictly_above_mdb": 2000,
+  "guard_multiplier": 1,
+  "inputs": {
+    "evidence/shape-issue.json": "c784a81b1e4604602f9d57a5715341e61e71cdb42c78f4cd3afb4e59bd4d51a2",
+    "experiments/COMB.md": "0c297e6c70dad10b41583952243d183d78f47045b1d1110a7ecdde8f73fbef06",
+    "experiments/clock-holdout.json": "dd1174520fbacef7ffeb2b5f0c5241e3fedd421e18b7b245534c81dadeac0e4b",
+    "experiments/clock_holdout.py": "dc90ebc5fc9e1dc1a12bed88ac020ff236a1a3b25c59d1bdce6204e6873786ef",
+    "experiments/comb_study.py": "d6dde15f27f52871e5a335e8f929f337108e63bfd0ca85f3a34cf2b891c9d261",
+    "src/closure/audio_code.py": "1185cb8900c0107964591f805034144ec2324ec5da637d0944b2b67b7a78405a",
+    "src/closure/comb.py": "74809ed4c0bc9d278a016abbdeac6f1cd50b66d3f4c41aafce2704a346d93d11",
+    "src/closure/repeat.py": "deb14f72a63333e6ff89f519501b2ebf122ca2ff7568a5e2ee70500360e6ba65"
+  },
+  "phase_hits_required": 1,
+  "phase_strictly_above_mdeg": 20000,
+  "pilot": {
+    "checks": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                115127257500021,
+                110841685271689
+              ],
+              "spread_mdb": 330
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -3000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                60308615661138,
+                58134602743705
+              ],
+              "spread_mdb": 319
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -252,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 244
+              },
+              "positive": {
+                "angle_mdeg": 551,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 543
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -3000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                62573520617505,
+                62275437292681
+              ],
+              "spread_mdb": 41
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -3000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                20965247438391,
+                20889455694914
+              ],
+              "spread_mdb": 31
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -13,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 5
+              },
+              "positive": {
+                "angle_mdeg": -69,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 61
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -3000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                11397038058917,
+                11337563150430
+              ],
+              "spread_mdb": 45
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -3000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                11510012384234,
+                11474766109715
+              ],
+              "spread_mdb": 27
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -109,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 101
+              },
+              "positive": {
+                "angle_mdeg": 192,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 184
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                2196429051950,
+                2190782915817
+              ],
+              "spread_mdb": 22
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                9116574879958,
+                9097339666985
+              ],
+              "spread_mdb": 18
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 24,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 16
+              },
+              "positive": {
+                "angle_mdeg": 77,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 69
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                4606967350651,
+                4594476519594
+              ],
+              "spread_mdb": 24
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                1477282502804,
+                1475751636333
+              ],
+              "spread_mdb": 9
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -264,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 256
+              },
+              "positive": {
+                "angle_mdeg": -102,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 94
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -3000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                5137701256941,
+                5119464353206
+              ],
+              "spread_mdb": 31
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                5069658738832,
+                5055181155003
+              ],
+              "spread_mdb": 25
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -139,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 131
+              },
+              "positive": {
+                "angle_mdeg": 16,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 8
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                3000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                979267383932,
+                975587391811
+              ],
+              "spread_mdb": 33
+            },
+            "one_loss": {
+              "extremes_hz": [
+                3000,
+                4000
+              ],
+              "over_2db": false,
+              "ratio": [
+                2673718708296,
+                2668349954843
+              ],
+              "spread_mdb": 17
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -58,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 50
+              },
+              "positive": {
+                "angle_mdeg": 171,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 163
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                323672533647,
+                317438443832
+              ],
+              "spread_mdb": 169
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                168080470518,
+                165214885403
+              ],
+              "spread_mdb": 149
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 161,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 153
+              },
+              "positive": {
+                "angle_mdeg": 269,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 261
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                3000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                317952559912,
+                316772667407
+              ],
+              "spread_mdb": 32
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -3000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                325234698932,
+                324405219233
+              ],
+              "spread_mdb": 22
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -363,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 355
+              },
+              "positive": {
+                "angle_mdeg": 143,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 135
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                -4000,
+                4000
+              ],
+              "over_2db": false,
+              "ratio": [
+                52665362717,
+                52466339248
+              ],
+              "spread_mdb": 33
+            },
+            "one_loss": {
+              "extremes_hz": [
+                -3000,
+                4000
+              ],
+              "over_2db": false,
+              "ratio": [
+                106452600072,
+                106101157429
+              ],
+              "spread_mdb": 29
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 503,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 495
+              },
+              "positive": {
+                "angle_mdeg": -359,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 351
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                12723167784414,
+                12376026593525
+              ],
+              "spread_mdb": 240
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                57330697664088,
+                55868828510231
+              ],
+              "spread_mdb": 224
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -252,
+                "guard_mdeg": 1273,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 551,
+                "guard_mdeg": 1185,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -13,
+                "guard_mdeg": 1676,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -69,
+                "guard_mdeg": 2098,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -109,
+                "guard_mdeg": 2495,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 192,
+                "guard_mdeg": 2443,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 24,
+                "guard_mdeg": 2592,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77,
+                "guard_mdeg": 2293,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -264,
+                "guard_mdeg": 2831,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -102,
+                "guard_mdeg": 2495,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -139,
+                "guard_mdeg": 2126,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 16,
+                "guard_mdeg": 2494,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -58,
+                "guard_mdeg": 3239,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 171,
+                "guard_mdeg": 3519,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 161,
+                "guard_mdeg": 2096,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 269,
+                "guard_mdeg": 2261,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -363,
+                "guard_mdeg": 3492,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 143,
+                "guard_mdeg": 3444,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 503,
+                "guard_mdeg": 4239,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -359,
+                "guard_mdeg": 3563,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                113891225684635,
+                111927966329097
+              ],
+              "spread_mdb": 151
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                57023629507565,
+                56181259350801
+              ],
+              "spread_mdb": 129
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -252,
+                "guard_mdeg": 2532,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 551,
+                "guard_mdeg": 2358,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -13,
+                "guard_mdeg": 3341,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -69,
+                "guard_mdeg": 4184,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -109,
+                "guard_mdeg": 4977,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 192,
+                "guard_mdeg": 4876,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 24,
+                "guard_mdeg": 5173,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77,
+                "guard_mdeg": 4572,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -264,
+                "guard_mdeg": 5651,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -102,
+                "guard_mdeg": 4975,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -139,
+                "guard_mdeg": 4238,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 16,
+                "guard_mdeg": 4977,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -58,
+                "guard_mdeg": 6466,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 171,
+                "guard_mdeg": 7028,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 161,
+                "guard_mdeg": 4179,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 269,
+                "guard_mdeg": 4510,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -363,
+                "guard_mdeg": 6969,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 143,
+                "guard_mdeg": 6878,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 503,
+                "guard_mdeg": 8470,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -359,
+                "guard_mdeg": 7111,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [
+                4000,
+                2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                1471109147724,
+                1460686574465
+              ],
+              "spread_mdb": 62
+            },
+            "one_loss": {
+              "extremes_hz": [
+                4000,
+                -2000
+              ],
+              "over_2db": false,
+              "ratio": [
+                56717286884136,
+                56494536730555
+              ],
+              "spread_mdb": 34
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -252,
+                "guard_mdeg": 3792,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 551,
+                "guard_mdeg": 3527,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -13,
+                "guard_mdeg": 5007,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -69,
+                "guard_mdeg": 6273,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -109,
+                "guard_mdeg": 7459,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 192,
+                "guard_mdeg": 7307,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 24,
+                "guard_mdeg": 7753,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 77,
+                "guard_mdeg": 6855,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -264,
+                "guard_mdeg": 8471,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -102,
+                "guard_mdeg": 7456,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -139,
+                "guard_mdeg": 6352,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 16,
+                "guard_mdeg": 7460,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -58,
+                "guard_mdeg": 9694,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 171,
+                "guard_mdeg": 10534,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 161,
+                "guard_mdeg": 6263,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 269,
+                "guard_mdeg": 6759,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": -363,
+                "guard_mdeg": 10451,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 143,
+                "guard_mdeg": 10312,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 503,
+                "guard_mdeg": 12702,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": -359,
+                "guard_mdeg": 10664,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      }
+    },
+    "measurement": {
+      "carrier_eighths": 0,
+      "minute_ms": 10310,
+      "offset_frames": -53,
+      "rate": 20249,
+      "steps": [
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 10583442,
+                  "guards": [
+                    24400,
+                    10466,
+                    6983,
+                    33222,
+                    35836,
+                    35219
+                  ],
+                  "phase_mdeg": 106652
+                },
+                {
+                  "amplitude": 10634410,
+                  "guards": [
+                    27026,
+                    11542,
+                    6794,
+                    34501,
+                    39462,
+                    36331
+                  ],
+                  "phase_mdeg": 115045
+                },
+                {
+                  "amplitude": 10895190,
+                  "guards": [
+                    26898,
+                    9626,
+                    5574,
+                    36391,
+                    39182,
+                    34231
+                  ],
+                  "phase_mdeg": 123030
+                },
+                {
+                  "amplitude": 10881039,
+                  "guards": [
+                    31298,
+                    13252,
+                    3341,
+                    38901,
+                    39506,
+                    31521
+                  ],
+                  "phase_mdeg": 138755
+                },
+                {
+                  "amplitude": 10440093,
+                  "guards": [
+                    26959,
+                    9924,
+                    3454,
+                    34205,
+                    35350,
+                    29367
+                  ],
+                  "phase_mdeg": 148388
+                },
+                {
+                  "amplitude": 10137989,
+                  "guards": [
+                    27576,
+                    10053,
+                    2688,
+                    33182,
+                    32840,
+                    26998
+                  ],
+                  "phase_mdeg": 157600
+                }
+              ],
+              "samples": [
+                474989,
+                479039
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 11003326,
+                  "guards": [
+                    20024,
+                    18976,
+                    5644,
+                    3803,
+                    2777,
+                    4494
+                  ],
+                  "phase_mdeg": 146698
+                },
+                {
+                  "amplitude": 11085084,
+                  "guards": [
+                    19030,
+                    18380,
+                    7051,
+                    6267,
+                    2732,
+                    4213
+                  ],
+                  "phase_mdeg": 145037
+                },
+                {
+                  "amplitude": 10960210,
+                  "guards": [
+                    19118,
+                    25512,
+                    5323,
+                    5582,
+                    1420,
+                    5806
+                  ],
+                  "phase_mdeg": 142716
+                },
+                {
+                  "amplitude": 10933301,
+                  "guards": [
+                    10827,
+                    17674,
+                    5831,
+                    5260,
+                    2461,
+                    7033
+                  ],
+                  "phase_mdeg": 120979
+                },
+                {
+                  "amplitude": 10874504,
+                  "guards": [
+                    18508,
+                    17408,
+                    4635,
+                    5729,
+                    2112,
+                    3833
+                  ],
+                  "phase_mdeg": 119665
+                },
+                {
+                  "amplitude": 10580539,
+                  "guards": [
+                    18305,
+                    18517,
+                    3675,
+                    4850,
+                    2050,
+                    5421
+                  ],
+                  "phase_mdeg": 118481
+                }
+              ],
+              "samples": [
+                485113,
+                489163
+              ]
+            }
+          ],
+          "step": 0
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 7609219,
+                  "guards": [
+                    27537,
+                    14697,
+                    22021,
+                    20210,
+                    15440,
+                    24441
+                  ],
+                  "phase_mdeg": 115311
+                },
+                {
+                  "amplitude": 7677559,
+                  "guards": [
+                    32486,
+                    7850,
+                    18446,
+                    12601,
+                    16018,
+                    21686
+                  ],
+                  "phase_mdeg": 121488
+                },
+                {
+                  "amplitude": 7724217,
+                  "guards": [
+                    47006,
+                    11751,
+                    14336,
+                    12004,
+                    16919,
+                    13087
+                  ],
+                  "phase_mdeg": 127206
+                },
+                {
+                  "amplitude": 7684645,
+                  "guards": [
+                    53376,
+                    9520,
+                    11969,
+                    12586,
+                    17756,
+                    21658
+                  ],
+                  "phase_mdeg": 138560
+                },
+                {
+                  "amplitude": 7524912,
+                  "guards": [
+                    42262,
+                    14546,
+                    17484,
+                    13161,
+                    20699,
+                    27950
+                  ],
+                  "phase_mdeg": 144778
+                },
+                {
+                  "amplitude": 7325780,
+                  "guards": [
+                    46198,
+                    25820,
+                    23467,
+                    18695,
+                    25899,
+                    31079
+                  ],
+                  "phase_mdeg": 151246
+                }
+              ],
+              "samples": [
+                495238,
+                499288
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 8068315,
+                  "guards": [
+                    22238,
+                    20891,
+                    912,
+                    4901,
+                    7876,
+                    8403
+                  ],
+                  "phase_mdeg": 154003
+                },
+                {
+                  "amplitude": 8142669,
+                  "guards": [
+                    20491,
+                    21965,
+                    159,
+                    4326,
+                    7992,
+                    8026
+                  ],
+                  "phase_mdeg": 150423
+                },
+                {
+                  "amplitude": 8162538,
+                  "guards": [
+                    22334,
+                    16821,
+                    1739,
+                    4888,
+                    9004,
+                    8028
+                  ],
+                  "phase_mdeg": 146371
+                },
+                {
+                  "amplitude": 8111359,
+                  "guards": [
+                    28158,
+                    22798,
+                    1525,
+                    2635,
+                    7856,
+                    6029
+                  ],
+                  "phase_mdeg": 119174
+                },
+                {
+                  "amplitude": 7978525,
+                  "guards": [
+                    21146,
+                    22752,
+                    699,
+                    2608,
+                    9101,
+                    7769
+                  ],
+                  "phase_mdeg": 115595
+                },
+                {
+                  "amplitude": 7766800,
+                  "guards": [
+                    21088,
+                    21433,
+                    1178,
+                    4180,
+                    6560,
+                    6195
+                  ],
+                  "phase_mdeg": 112197
+                }
+              ],
+              "samples": [
+                505362,
+                509412
+              ]
+            }
+          ],
+          "step": 1
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 5612747,
+                  "guards": [
+                    14261,
+                    40476,
+                    18820,
+                    18499,
+                    31089,
+                    12565
+                  ],
+                  "phase_mdeg": 121930
+                },
+                {
+                  "amplitude": 5674155,
+                  "guards": [
+                    22737,
+                    36209,
+                    17418,
+                    13794,
+                    29702,
+                    9517
+                  ],
+                  "phase_mdeg": 126364
+                },
+                {
+                  "amplitude": 5768438,
+                  "guards": [
+                    36364,
+                    31423,
+                    14207,
+                    13889,
+                    28343,
+                    14998
+                  ],
+                  "phase_mdeg": 130402
+                },
+                {
+                  "amplitude": 5711819,
+                  "guards": [
+                    33677,
+                    33846,
+                    15530,
+                    12147,
+                    22702,
+                    6308
+                  ],
+                  "phase_mdeg": 136041
+                },
+                {
+                  "amplitude": 5548506,
+                  "guards": [
+                    30327,
+                    31529,
+                    15645,
+                    10619,
+                    26682,
+                    3590
+                  ],
+                  "phase_mdeg": 140319
+                },
+                {
+                  "amplitude": 5400570,
+                  "guards": [
+                    30556,
+                    36478,
+                    19184,
+                    12817,
+                    30581,
+                    3146
+                  ],
+                  "phase_mdeg": 144759
+                }
+              ],
+              "samples": [
+                515487,
+                519537
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 5912513,
+                  "guards": [
+                    26907,
+                    23622,
+                    3555,
+                    1507,
+                    8097,
+                    10566
+                  ],
+                  "phase_mdeg": 160845
+                },
+                {
+                  "amplitude": 5986029,
+                  "guards": [
+                    24907,
+                    23598,
+                    1150,
+                    2125,
+                    9497,
+                    10509
+                  ],
+                  "phase_mdeg": 155475
+                },
+                {
+                  "amplitude": 6066859,
+                  "guards": [
+                    25320,
+                    18197,
+                    2243,
+                    2558,
+                    10021,
+                    11999
+                  ],
+                  "phase_mdeg": 149600
+                },
+                {
+                  "amplitude": 5994318,
+                  "guards": [
+                    32090,
+                    25752,
+                    3855,
+                    1666,
+                    9732,
+                    8941
+                  ],
+                  "phase_mdeg": 116875
+                },
+                {
+                  "amplitude": 5845874,
+                  "guards": [
+                    25485,
+                    24498,
+                    3302,
+                    1860,
+                    7957,
+                    10089
+                  ],
+                  "phase_mdeg": 111143
+                },
+                {
+                  "amplitude": 5689694,
+                  "guards": [
+                    24574,
+                    22400,
+                    1634,
+                    1133,
+                    7785,
+                    9086
+                  ],
+                  "phase_mdeg": 105765
+                }
+              ],
+              "samples": [
+                525611,
+                529661
+              ]
+            }
+          ],
+          "step": 2
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 4081265,
+                  "guards": [
+                    8288,
+                    37129,
+                    13716,
+                    18098,
+                    12671,
+                    17558
+                  ],
+                  "phase_mdeg": 128765
+                },
+                {
+                  "amplitude": 4141614,
+                  "guards": [
+                    5662,
+                    36225,
+                    11194,
+                    12009,
+                    12661,
+                    15544
+                  ],
+                  "phase_mdeg": 131387
+                },
+                {
+                  "amplitude": 4236428,
+                  "guards": [
+                    10029,
+                    40636,
+                    12347,
+                    14304,
+                    10786,
+                    13032
+                  ],
+                  "phase_mdeg": 133628
+                },
+                {
+                  "amplitude": 4181797,
+                  "guards": [
+                    2825,
+                    36950,
+                    11029,
+                    13445,
+                    4196,
+                    14924
+                  ],
+                  "phase_mdeg": 133746
+                },
+                {
+                  "amplitude": 4043625,
+                  "guards": [
+                    3390,
+                    28969,
+                    12415,
+                    9661,
+                    8848,
+                    14757
+                  ],
+                  "phase_mdeg": 135912
+                },
+                {
+                  "amplitude": 3931332,
+                  "guards": [
+                    5083,
+                    26886,
+                    14225,
+                    11344,
+                    10881,
+                    13769
+                  ],
+                  "phase_mdeg": 138564
+                }
+              ],
+              "samples": [
+                535736,
+                539786
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 4303897,
+                  "guards": [
+                    10792,
+                    9128,
+                    349,
+                    1111,
+                    5763,
+                    5382
+                  ],
+                  "phase_mdeg": 167915
+                },
+                {
+                  "amplitude": 4366908,
+                  "guards": [
+                    8816,
+                    8011,
+                    890,
+                    2360,
+                    7195,
+                    4197
+                  ],
+                  "phase_mdeg": 160694
+                },
+                {
+                  "amplitude": 4458098,
+                  "guards": [
+                    10255,
+                    5379,
+                    1846,
+                    1862,
+                    7145,
+                    6353
+                  ],
+                  "phase_mdeg": 153116
+                },
+                {
+                  "amplitude": 4402524,
+                  "guards": [
+                    14903,
+                    8303,
+                    576,
+                    4843,
+                    3377,
+                    4150
+                  ],
+                  "phase_mdeg": 114867
+                },
+                {
+                  "amplitude": 4262314,
+                  "guards": [
+                    8952,
+                    8799,
+                    1831,
+                    2594,
+                    4421,
+                    6159
+                  ],
+                  "phase_mdeg": 107129
+                },
+                {
+                  "amplitude": 4147700,
+                  "guards": [
+                    9209,
+                    8725,
+                    1680,
+                    1966,
+                    5643,
+                    4773
+                  ],
+                  "phase_mdeg": 99954
+                }
+              ],
+              "samples": [
+                545860,
+                549910
+              ]
+            }
+          ],
+          "step": 3
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 2900438,
+                  "guards": [
+                    9199,
+                    27733,
+                    14882,
+                    11341,
+                    8191,
+                    13801
+                  ],
+                  "phase_mdeg": 135930
+                },
+                {
+                  "amplitude": 2941013,
+                  "guards": [
+                    8433,
+                    23231,
+                    14930,
+                    8094,
+                    9326,
+                    12657
+                  ],
+                  "phase_mdeg": 136784
+                },
+                {
+                  "amplitude": 3021046,
+                  "guards": [
+                    5672,
+                    29482,
+                    14151,
+                    5853,
+                    10726,
+                    11610
+                  ],
+                  "phase_mdeg": 137577
+                },
+                {
+                  "amplitude": 2985362,
+                  "guards": [
+                    4824,
+                    26627,
+                    11162,
+                    9955,
+                    3620,
+                    14811
+                  ],
+                  "phase_mdeg": 131744
+                },
+                {
+                  "amplitude": 2873877,
+                  "guards": [
+                    7737,
+                    21982,
+                    14334,
+                    6537,
+                    6457,
+                    13006
+                  ],
+                  "phase_mdeg": 132190
+                },
+                {
+                  "amplitude": 2794873,
+                  "guards": [
+                    8492,
+                    19304,
+                    15438,
+                    6256,
+                    8007,
+                    13452
+                  ],
+                  "phase_mdeg": 133154
+                }
+              ],
+              "samples": [
+                555985,
+                560035
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 3086371,
+                  "guards": [
+                    10009,
+                    9275,
+                    2840,
+                    3812,
+                    3707,
+                    2462
+                  ],
+                  "phase_mdeg": 175148
+                },
+                {
+                  "amplitude": 3122683,
+                  "guards": [
+                    10213,
+                    10759,
+                    4910,
+                    2470,
+                    3273,
+                    2053
+                  ],
+                  "phase_mdeg": 166232
+                },
+                {
+                  "amplitude": 3207498,
+                  "guards": [
+                    8883,
+                    12697,
+                    4578,
+                    3030,
+                    2696,
+                    2477
+                  ],
+                  "phase_mdeg": 156991
+                },
+                {
+                  "amplitude": 3168126,
+                  "guards": [
+                    9175,
+                    10408,
+                    4705,
+                    3546,
+                    2626,
+                    3468
+                  ],
+                  "phase_mdeg": 112946
+                },
+                {
+                  "amplitude": 3052396,
+                  "guards": [
+                    8040,
+                    9753,
+                    2893,
+                    2952,
+                    3126,
+                    1584
+                  ],
+                  "phase_mdeg": 103472
+                },
+                {
+                  "amplitude": 2969052,
+                  "guards": [
+                    7435,
+                    7392,
+                    4319,
+                    2453,
+                    3802,
+                    657
+                  ],
+                  "phase_mdeg": 94414
+                }
+              ],
+              "samples": [
+                566109,
+                570159
+              ]
+            }
+          ],
+          "step": 4
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 2150547,
+                  "guards": [
+                    6999,
+                    10329,
+                    7525,
+                    7181,
+                    7140,
+                    6423
+                  ],
+                  "phase_mdeg": 142683
+                },
+                {
+                  "amplitude": 2177894,
+                  "guards": [
+                    11574,
+                    10271,
+                    8048,
+                    7336,
+                    5399,
+                    5335
+                  ],
+                  "phase_mdeg": 142032
+                },
+                {
+                  "amplitude": 2247779,
+                  "guards": [
+                    16010,
+                    7457,
+                    11045,
+                    8052,
+                    7794,
+                    4447
+                  ],
+                  "phase_mdeg": 141092
+                },
+                {
+                  "amplitude": 2220987,
+                  "guards": [
+                    11494,
+                    12537,
+                    8742,
+                    8131,
+                    4892,
+                    9244
+                  ],
+                  "phase_mdeg": 129356
+                },
+                {
+                  "amplitude": 2128840,
+                  "guards": [
+                    14090,
+                    7361,
+                    8120,
+                    5770,
+                    5765,
+                    5828
+                  ],
+                  "phase_mdeg": 128170
+                },
+                {
+                  "amplitude": 2069738,
+                  "guards": [
+                    15163,
+                    6331,
+                    10761,
+                    5008,
+                    8494,
+                    6428
+                  ],
+                  "phase_mdeg": 127261
+                }
+              ],
+              "samples": [
+                576234,
+                580284
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 2255408,
+                  "guards": [
+                    5260,
+                    3827,
+                    567,
+                    2528,
+                    7507,
+                    7902
+                  ],
+                  "phase_mdeg": -177829
+                },
+                {
+                  "amplitude": 2285679,
+                  "guards": [
+                    4140,
+                    3850,
+                    1177,
+                    2304,
+                    7001,
+                    8183
+                  ],
+                  "phase_mdeg": 171715
+                },
+                {
+                  "amplitude": 2350649,
+                  "guards": [
+                    6484,
+                    4732,
+                    338,
+                    2280,
+                    8614,
+                    8103
+                  ],
+                  "phase_mdeg": 160831
+                },
+                {
+                  "amplitude": 2323758,
+                  "guards": [
+                    14095,
+                    4766,
+                    1537,
+                    3289,
+                    8080,
+                    10470
+                  ],
+                  "phase_mdeg": 110795
+                },
+                {
+                  "amplitude": 2232336,
+                  "guards": [
+                    5609,
+                    4328,
+                    1264,
+                    1421,
+                    6201,
+                    8681
+                  ],
+                  "phase_mdeg": 99761
+                },
+                {
+                  "amplitude": 2169619,
+                  "guards": [
+                    3284,
+                    2889,
+                    1405,
+                    1690,
+                    7113,
+                    7056
+                  ],
+                  "phase_mdeg": 89020
+                }
+              ],
+              "samples": [
+                586358,
+                590408
+              ]
+            }
+          ],
+          "step": 5
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 1681353,
+                  "guards": [
+                    4452,
+                    1180,
+                    2515,
+                    5896,
+                    5594,
+                    10013
+                  ],
+                  "phase_mdeg": 148035
+                },
+                {
+                  "amplitude": 1706241,
+                  "guards": [
+                    3707,
+                    2728,
+                    2253,
+                    4075,
+                    5404,
+                    8819
+                  ],
+                  "phase_mdeg": 147127
+                },
+                {
+                  "amplitude": 1778533,
+                  "guards": [
+                    1989,
+                    9806,
+                    4871,
+                    6969,
+                    6646,
+                    10239
+                  ],
+                  "phase_mdeg": 145959
+                },
+                {
+                  "amplitude": 1758620,
+                  "guards": [
+                    9867,
+                    1367,
+                    3107,
+                    3385,
+                    3896,
+                    10123
+                  ],
+                  "phase_mdeg": 124919
+                },
+                {
+                  "amplitude": 1666853,
+                  "guards": [
+                    4544,
+                    348,
+                    1757,
+                    5546,
+                    5830,
+                    8948
+                  ],
+                  "phase_mdeg": 123827
+                },
+                {
+                  "amplitude": 1618658,
+                  "guards": [
+                    3070,
+                    1314,
+                    2766,
+                    4090,
+                    5527,
+                    8719
+                  ],
+                  "phase_mdeg": 122714
+                }
+              ],
+              "samples": [
+                596483,
+                600533
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 1663109,
+                  "guards": [
+                    8588,
+                    6841,
+                    1946,
+                    6513,
+                    8460,
+                    15440
+                  ],
+                  "phase_mdeg": -172709
+                },
+                {
+                  "amplitude": 1688629,
+                  "guards": [
+                    8492,
+                    6516,
+                    2759,
+                    6799,
+                    6635,
+                    14379
+                  ],
+                  "phase_mdeg": 176593
+                },
+                {
+                  "amplitude": 1755861,
+                  "guards": [
+                    10405,
+                    13125,
+                    6750,
+                    7834,
+                    5498,
+                    13985
+                  ],
+                  "phase_mdeg": 165577
+                },
+                {
+                  "amplitude": 1740065,
+                  "guards": [
+                    11094,
+                    10140,
+                    2115,
+                    7867,
+                    4027,
+                    18211
+                  ],
+                  "phase_mdeg": 106099
+                },
+                {
+                  "amplitude": 1651812,
+                  "guards": [
+                    7987,
+                    5884,
+                    3201,
+                    7280,
+                    4708,
+                    15453
+                  ],
+                  "phase_mdeg": 95162
+                },
+                {
+                  "amplitude": 1600831,
+                  "guards": [
+                    10856,
+                    8154,
+                    2712,
+                    6733,
+                    3340,
+                    16254
+                  ],
+                  "phase_mdeg": 84375
+                }
+              ],
+              "samples": [
+                606607,
+                610657
+              ]
+            }
+          ],
+          "step": 6
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 1208756,
+                  "guards": [
+                    2390,
+                    1487,
+                    3905,
+                    5264,
+                    4811,
+                    5768
+                  ],
+                  "phase_mdeg": 155089
+                },
+                {
+                  "amplitude": 1224719,
+                  "guards": [
+                    1025,
+                    2798,
+                    3314,
+                    3458,
+                    3901,
+                    5723
+                  ],
+                  "phase_mdeg": 152635
+                },
+                {
+                  "amplitude": 1276415,
+                  "guards": [
+                    2131,
+                    9068,
+                    2009,
+                    6333,
+                    2199,
+                    5263
+                  ],
+                  "phase_mdeg": 149951
+                },
+                {
+                  "amplitude": 1266348,
+                  "guards": [
+                    9572,
+                    2535,
+                    1811,
+                    7550,
+                    6089,
+                    6304
+                  ],
+                  "phase_mdeg": 122541
+                },
+                {
+                  "amplitude": 1198155,
+                  "guards": [
+                    574,
+                    2242,
+                    1807,
+                    4452,
+                    1994,
+                    6983
+                  ],
+                  "phase_mdeg": 120035
+                },
+                {
+                  "amplitude": 1161232,
+                  "guards": [
+                    1244,
+                    4042,
+                    2515,
+                    4757,
+                    3252,
+                    5752
+                  ],
+                  "phase_mdeg": 117185
+                }
+              ],
+              "samples": [
+                616732,
+                620782
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 1061828,
+                  "guards": [
+                    2244,
+                    2709,
+                    833,
+                    1979,
+                    1843,
+                    1161
+                  ],
+                  "phase_mdeg": -163877
+                },
+                {
+                  "amplitude": 1074079,
+                  "guards": [
+                    1122,
+                    927,
+                    1169,
+                    1741,
+                    687,
+                    3547
+                  ],
+                  "phase_mdeg": -177618
+                },
+                {
+                  "amplitude": 1103658,
+                  "guards": [
+                    2283,
+                    6603,
+                    2231,
+                    415,
+                    1527,
+                    4033
+                  ],
+                  "phase_mdeg": 168572
+                },
+                {
+                  "amplitude": 1093454,
+                  "guards": [
+                    8486,
+                    892,
+                    2052,
+                    3251,
+                    3564,
+                    2256
+                  ],
+                  "phase_mdeg": 106012
+                },
+                {
+                  "amplitude": 1048826,
+                  "guards": [
+                    1175,
+                    907,
+                    1198,
+                    1232,
+                    1194,
+                    2363
+                  ],
+                  "phase_mdeg": 91944
+                },
+                {
+                  "amplitude": 1022381,
+                  "guards": [
+                    1498,
+                    2249,
+                    1777,
+                    745,
+                    2876,
+                    1892
+                  ],
+                  "phase_mdeg": 77801
+                }
+              ],
+              "samples": [
+                626856,
+                630906
+              ]
+            }
+          ],
+          "step": 7
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 764504,
+                  "guards": [
+                    4682,
+                    6591,
+                    3097,
+                    4177,
+                    3313,
+                    2522
+                  ],
+                  "phase_mdeg": 163470
+                },
+                {
+                  "amplitude": 774997,
+                  "guards": [
+                    2941,
+                    4535,
+                    3012,
+                    1744,
+                    4487,
+                    1050
+                  ],
+                  "phase_mdeg": 157853
+                },
+                {
+                  "amplitude": 800161,
+                  "guards": [
+                    5195,
+                    6838,
+                    6924,
+                    2556,
+                    7920,
+                    4081
+                  ],
+                  "phase_mdeg": 152323
+                },
+                {
+                  "amplitude": 791752,
+                  "guards": [
+                    6768,
+                    7347,
+                    2454,
+                    5449,
+                    1786,
+                    4323
+                  ],
+                  "phase_mdeg": 122164
+                },
+                {
+                  "amplitude": 756763,
+                  "guards": [
+                    3433,
+                    5306,
+                    3460,
+                    3860,
+                    1745,
+                    3606
+                  ],
+                  "phase_mdeg": 116137
+                },
+                {
+                  "amplitude": 737497,
+                  "guards": [
+                    3582,
+                    4640,
+                    3601,
+                    2485,
+                    2879,
+                    803
+                  ],
+                  "phase_mdeg": 110312
+                }
+              ],
+              "samples": [
+                636981,
+                641031
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 809691,
+                  "guards": [
+                    4147,
+                    3701,
+                    806,
+                    1056,
+                    1995,
+                    1701
+                  ],
+                  "phase_mdeg": -157744
+                },
+                {
+                  "amplitude": 821557,
+                  "guards": [
+                    5355,
+                    3546,
+                    1249,
+                    1427,
+                    1184,
+                    2375
+                  ],
+                  "phase_mdeg": -172965
+                },
+                {
+                  "amplitude": 847955,
+                  "guards": [
+                    4721,
+                    10466,
+                    1004,
+                    2903,
+                    541,
+                    2175
+                  ],
+                  "phase_mdeg": 171538
+                },
+                {
+                  "amplitude": 837178,
+                  "guards": [
+                    7627,
+                    3348,
+                    1726,
+                    595,
+                    2604,
+                    3920
+                  ],
+                  "phase_mdeg": 102663
+                },
+                {
+                  "amplitude": 803162,
+                  "guards": [
+                    5229,
+                    5737,
+                    3584,
+                    603,
+                    968,
+                    2325
+                  ],
+                  "phase_mdeg": 86834
+                },
+                {
+                  "amplitude": 780401,
+                  "guards": [
+                    4410,
+                    5404,
+                    823,
+                    1466,
+                    2026,
+                    1251
+                  ],
+                  "phase_mdeg": 71350
+                }
+              ],
+              "samples": [
+                647105,
+                651155
+              ]
+            }
+          ],
+          "step": 8
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 558304,
+                  "guards": [
+                    4342,
+                    4889,
+                    1742,
+                    1077,
+                    2369,
+                    2592
+                  ],
+                  "phase_mdeg": 169451
+                },
+                {
+                  "amplitude": 564521,
+                  "guards": [
+                    2832,
+                    6244,
+                    3293,
+                    2079,
+                    3181,
+                    2788
+                  ],
+                  "phase_mdeg": 162626
+                },
+                {
+                  "amplitude": 584047,
+                  "guards": [
+                    4654,
+                    8580,
+                    3622,
+                    2344,
+                    3711,
+                    1467
+                  ],
+                  "phase_mdeg": 155075
+                },
+                {
+                  "amplitude": 575225,
+                  "guards": [
+                    6826,
+                    5312,
+                    2449,
+                    2692,
+                    4308,
+                    3144
+                  ],
+                  "phase_mdeg": 118973
+                },
+                {
+                  "amplitude": 552561,
+                  "guards": [
+                    3170,
+                    3855,
+                    1196,
+                    2480,
+                    1426,
+                    5231
+                  ],
+                  "phase_mdeg": 111207
+                },
+                {
+                  "amplitude": 538586,
+                  "guards": [
+                    2622,
+                    3229,
+                    3519,
+                    1212,
+                    1802,
+                    3027
+                  ],
+                  "phase_mdeg": 103743
+                }
+              ],
+              "samples": [
+                657230,
+                661280
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 586707,
+                  "guards": [
+                    2516,
+                    1458,
+                    245,
+                    833,
+                    1597,
+                    1692
+                  ],
+                  "phase_mdeg": -151170
+                },
+                {
+                  "amplitude": 592956,
+                  "guards": [
+                    2193,
+                    1443,
+                    1642,
+                    1719,
+                    2628,
+                    2622
+                  ],
+                  "phase_mdeg": -168114
+                },
+                {
+                  "amplitude": 612116,
+                  "guards": [
+                    3172,
+                    9239,
+                    1539,
+                    1718,
+                    2750,
+                    697
+                  ],
+                  "phase_mdeg": 174719
+                },
+                {
+                  "amplitude": 603180,
+                  "guards": [
+                    7982,
+                    1569,
+                    1645,
+                    385,
+                    1181,
+                    2409
+                  ],
+                  "phase_mdeg": 99799
+                },
+                {
+                  "amplitude": 578721,
+                  "guards": [
+                    1557,
+                    1791,
+                    655,
+                    1216,
+                    1742,
+                    1008
+                  ],
+                  "phase_mdeg": 82415
+                },
+                {
+                  "amplitude": 563847,
+                  "guards": [
+                    2112,
+                    1147,
+                    2933,
+                    533,
+                    1880,
+                    2269
+                  ],
+                  "phase_mdeg": 64974
+                }
+              ],
+              "samples": [
+                667354,
+                671404
+              ]
+            }
+          ],
+          "step": 9
+        }
+      ]
+    }
+  },
+  "schema": "closure-comb-issue/1",
+  "source": {
+    "checks": {
+      "0": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 8,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "1": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "2": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      },
+      "3": {
+        "eligible_early": 5,
+        "gain_early": 0,
+        "one_loss_early": 0,
+        "pairs": [
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 0,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 1,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 2,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 3,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 4,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 5,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 6,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 7,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 8,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          },
+          {
+            "eligible": true,
+            "gain": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "one_loss": {
+              "extremes_hz": [],
+              "over_2db": false,
+              "ratio": [
+                1,
+                1
+              ],
+              "spread_mdb": 0
+            },
+            "phase": {
+              "negative": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              },
+              "positive": {
+                "angle_mdeg": 0,
+                "guard_mdeg": 16,
+                "remaining_mdeg": 0
+              }
+            },
+            "step": 9,
+            "usable_hz": [
+              -4000,
+              -3000,
+              -2000,
+              2000,
+              3000,
+              4000
+            ]
+          }
+        ],
+        "phase_early": 0
+      }
+    },
+    "measurement": {
+      "carrier_eighths": 0,
+      "minute_ms": 0,
+      "offset_frames": 0,
+      "rate": 48000,
+      "steps": [
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 125000176,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000071,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 124997833,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    163,
+                    163
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 124997833,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    163,
+                    163
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000071,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000176,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                631200,
+                640800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 125000176,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000071,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 124997833,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    163,
+                    163
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 124997833,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    163,
+                    163
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000071,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 125000176,
+                  "guards": [
+                    543,
+                    543,
+                    272,
+                    272,
+                    164,
+                    164
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                655200,
+                664800
+              ]
+            }
+          ],
+          "step": 0
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 88389330,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88388326,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88390044,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    115,
+                    115
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88390044,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    115,
+                    115
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88388326,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88389330,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                679200,
+                688800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 88389330,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88388326,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88390044,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    115,
+                    115
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88390044,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    115,
+                    115
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88388326,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 88389330,
+                  "guards": [
+                    384,
+                    384,
+                    192,
+                    192,
+                    116,
+                    116
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                703200,
+                712800
+              ]
+            }
+          ],
+          "step": 1
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 62498987,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62501079,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62500594,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62500594,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62501079,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62498987,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                727200,
+                736800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 62498987,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62501079,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62500594,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62500594,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62501079,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 62498987,
+                  "guards": [
+                    272,
+                    272,
+                    136,
+                    136,
+                    82,
+                    82
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                751200,
+                760800
+              ]
+            }
+          ],
+          "step": 2
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 44196022,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44193194,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44194954,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44194954,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44193194,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44196022,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                775200,
+                784800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 44196022,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44193194,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44194954,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44194954,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44193194,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 44196022,
+                  "guards": [
+                    192,
+                    192,
+                    96,
+                    96,
+                    58,
+                    58
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                799200,
+                808800
+              ]
+            }
+          ],
+          "step": 3
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 31250680,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250296,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31249264,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31249264,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250296,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250680,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                823200,
+                832800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 31250680,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250296,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31249264,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31249264,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250296,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 31250680,
+                  "guards": [
+                    136,
+                    136,
+                    68,
+                    68,
+                    41,
+                    41
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                847200,
+                856800
+              ]
+            }
+          ],
+          "step": 4
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 22099600,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22095554,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22098477,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22098477,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22095554,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22099600,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                871200,
+                880800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 22099600,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22095554,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22098477,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22098477,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22095554,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 22099600,
+                  "guards": [
+                    96,
+                    96,
+                    48,
+                    48,
+                    29,
+                    29
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                895200,
+                904800
+              ]
+            }
+          ],
+          "step": 5
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 15626208,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15625010,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15624277,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15624277,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15625010,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15626208,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                919200,
+                928800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 15626208,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15625010,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15624277,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15624277,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15625010,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 15626208,
+                  "guards": [
+                    68,
+                    68,
+                    34,
+                    34,
+                    20,
+                    20
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                943200,
+                952800
+              ]
+            }
+          ],
+          "step": 6
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 11050521,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11045909,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11049170,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11049170,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11045909,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11050521,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                967200,
+                976800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 11050521,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11045909,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11049170,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11049170,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11045909,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 11050521,
+                  "guards": [
+                    48,
+                    48,
+                    24,
+                    24,
+                    14,
+                    14
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                991200,
+                1000800
+              ]
+            }
+          ],
+          "step": 7
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 7813973,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813198,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7811454,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7811454,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813198,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813973,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                1015200,
+                1024800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 7813973,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813198,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7811454,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7811454,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813198,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 7813973,
+                  "guards": [
+                    34,
+                    34,
+                    17,
+                    17,
+                    10,
+                    10
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                1039200,
+                1048800
+              ]
+            }
+          ],
+          "step": 8
+        },
+        {
+          "sections": [
+            {
+              "lines": [
+                {
+                  "amplitude": 5525749,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5522955,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5524574,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5524574,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5522955,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5525749,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                1063200,
+                1072800
+              ]
+            },
+            {
+              "lines": [
+                {
+                  "amplitude": 5525749,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5522955,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5524574,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5524574,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5522955,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                },
+                {
+                  "amplitude": 5525749,
+                  "guards": [
+                    24,
+                    24,
+                    12,
+                    12,
+                    7,
+                    7
+                  ],
+                  "phase_mdeg": 0
+                }
+              ],
+              "samples": [
+                1087200,
+                1096800
+              ]
+            }
+          ],
+          "step": 9
+        }
+      ]
+    }
+  },
+  "target": "iq-b"
+}
