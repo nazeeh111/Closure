@@ -77,6 +77,9 @@ from . import (
     score,
     selection,
     sensitivity,
+    shape_check,
+    shape_cut,
+    shape_study,
     skycheck,
     slot_check,
     slot_study,
@@ -284,6 +287,10 @@ def replay(args):
         check("clock-samples", clock_samples.replay())
         check("sample-check", sample_check.audit())
         check("clock-masked", clock_samples.mask_check())
+    if args.part in ("all", "shape"):
+        check("shape-scores", shape_study.replay(args.offline))
+        check("shape-check", shape_check.audit())
+        check("shape-cut", shape_cut.replay())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())
@@ -384,6 +391,7 @@ if __name__ == "__main__":
             "compare",
             "clock",
             "utc",
+            "shape",
             "circles",
             "gaps",
         ],

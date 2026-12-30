@@ -2,6 +2,10 @@
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## When WWV repeated its noise, did the receiver response repeat?
+
+[Two receivers at 19:08 UTC](shape.md) measured different relative spectra on two identical noise passages 27 seconds apart. Even after allowing a free delay, phase and scale, the best held similarity was 0.654146. [An independent calculation](shape-method.md) puts the minimum maximum relative correction to the product vectors at 41.5844–41.5845%. One reserved segment preferred the wrong response and neither met the prediction margin. The original band test and follow-up failed. The measurement does not identify where in the transmitting, propagation or receiving chain the change arose.
+
 ## Can the time be read from the radio alone?
 
 In the [AC0G-B4 clock examples](broadcast-clock.md), one minute has a unique calendar reading, one leaves 16 times possible and one has no supported frame. Four clean seconds can distinguish the 16 possibilities in the next minute if alignment is retained. In a four-minute horizon a single continuous clip must be at least 192 seconds to allow a marked five-second loss and a separate wrong bit. These results concern the timestamp carried by the signal. They cannot separate a clock offset from propagation. The descriptions of all three cases were known during development.

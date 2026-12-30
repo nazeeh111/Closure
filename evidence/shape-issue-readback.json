@@ -1,0 +1,19 @@
+{
+  "absent": [
+    "repeat-scores.json",
+    "shape-scores.json"
+  ],
+  "commit": "18fa3ee4e7b287d4edbf8484aa257b407057b7c5",
+  "files": {
+    "evidence/shape-issue.json": "c784a81b1e4604602f9d57a5715341e61e71cdb42c78f4cd3afb4e59bd4d51a2",
+    "evidence/shape-method-readback.json": "36f0f0ea17dd5ec84bd5902e092b0d7231f565bdd8bb7300561b15a1c7acb542",
+    "evidence/shape-method.json": "8d87f0fd892daf1659605367a99acf227d446a68c80c03d3d4c0e087e3a2120e"
+  },
+  "inputs": 11,
+  "prior_use": "Public raw files and prior calendar and prefix results already available. Both pilot halves and all selection spectra already examined.",
+  "scope": "Downloaded annotated tag, tree and listed evidence bytes. Does not certify custody or knowledge.",
+  "tag": "predictions-014a",
+  "tag_object": "7bda337dac3790ecb328762970e52547db95a0f0",
+  "tree": "f1537101789ef7006d9d3014b06e04305913822d",
+  "verified_utc": "2026-12-30T11:40:08.610688+00:00"
+}

@@ -57,3 +57,9 @@ The [WWV](https://www.nist.gov/pml/time-and-frequency-division/time-distribution
 ## Data reuse
 
 Each study retains input identifiers and the exact scoring code. See [source attributions and radar acknowledgments](../NOTICE.md), [reproduction](reproduce.md) and the [issue tags](https://github.com/nazeeh111/Closure/tags).
+
+## Repeated noise and calibration
+
+[NIST and HamSCI](https://www.nist.gov/pml/time-and-frequency-division/time-services/wwvwwvh-scientific-modulation-working-group) describe the characterization broadcasts. [Collins and collaborators](https://doi.org/10.5281/zenodo.5602094) provide the reference signal design. [Nguyen’s timing study](https://hamsci.org/publications/2022/an-algorithm-for-determining-the-timing-of-components-within-the-hamsci-wwv) and [public recording repository](https://github.com/hopper19/wwv-experimental-signal-timing/tree/548ed14b873db4721ab1555acc090a88db3a34a6) precede this analysis. [Weitzen, Frechette and Lebsack](https://hamsci.org/publications/2026/study-of-hf-channel-conditions-using-wwv-wwvh-test-modulation-signals) report multipath and Doppler profiles at the 2026 HamSCI workshop. These are important precedents for measuring propagation with this signal.
+
+Closure’s [paired measurement](shape-method.md) uses crossed products of signed-band responses and asks how far they are from a model with arbitrary gain and delay. An independent checker encloses the entire continuous delay search. The [published prediction](shape.md) tests identity on different noise samples within a single recorded pair. These results do not establish priority or an independently calibrated propagation change.

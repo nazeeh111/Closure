@@ -8,6 +8,10 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
+## What changed in 27 seconds?
+
+WWV sent the same noise twice. [Two receivers heard a change](docs/shape.md) that survived a free gain, phase and delay. Our prediction of which response would recur failed. [Check every possible delay](docs/shape-method.md) with the published coefficients and Python alone.
+
 ## Lost the timestamp on a recording?
 
 [**Open the broadcast clock**](https://nazeeh111.github.io/Closure/clock.html) and inspect second 20. A fade can change the apparent hour. This real HamSCI minute fits 16 possible times. Four well-chosen, clean seconds from the next minute can separate them. Allow a five-second fade and one more wrong bit, and the shortest continuous check takes 192 seconds within a four-minute horizon. [See why 191 cannot work](docs/broadcast-clock.md#the-shortest-check-that-survives-failure).

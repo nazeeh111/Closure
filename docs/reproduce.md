@@ -19,6 +19,10 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Check the repeated noise measurements
+
+Run `python -I -S experiments/shape_check.py` with no raw files to [bound the continuous delay fit](shape-method.md) independently. Run `python -m experiments.reproduce --part shape --gh` to fetch the four source WAVs from the existing clock manifest or replace `--gh` with `--offline` after acquisition. This checks both [published comparisons](shape.md#what-was-held-out) and repeats six separate masked measurements.
+
 ## Verify the broadcast clock
 
 [Run the receiver example](broadcast-clock.md#reproduce) to verify the 100 Hz symbol extraction and replay all three archived cases. The [independent calendar and clip audit](../experiments/clock_check.py) also runs offline without the original waveform.

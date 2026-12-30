@@ -1,0 +1,35 @@
+{
+  "replays": {
+    "iq-a": {
+      "scoring": {
+        "erased_frames": 9443444,
+        "kept_frames": 37260
+      },
+      "selection": {
+        "erased_frames": 9443444,
+        "kept_frames": 37260
+      }
+    },
+    "iq-b": {
+      "scoring": {
+        "erased_frames": 1745524,
+        "kept_frames": 37260
+      },
+      "selection": {
+        "erased_frames": 1745524,
+        "kept_frames": 37260
+      }
+    },
+    "iq-open": {
+      "scoring": {
+        "erased_frames": 1458294,
+        "kept_frames": 37258
+      },
+      "selection": {
+        "erased_frames": 1458294,
+        "kept_frames": 37258
+      }
+    }
+  },
+  "schema": "closure-shape-cut/1"
+}
