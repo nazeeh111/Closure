@@ -13,6 +13,9 @@ from . import (
     clip_lab,
     clip_pair,
     clip_survey,
+    clock_check,
+    clock_lab,
+    clock_study,
     compare_ion,
     compare_lab,
     comparison_check,
@@ -264,6 +267,11 @@ def replay(args):
         check("count-check", count_check.verify())
         check("time-support", time_support.study())
         check("compare-ion", compare_ion.study())
+    if args.part in ("all", "clock"):
+        check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
+        check("clock-check", clock_check.audit())
+        check("clock-traces", clock_lab.traces())
+        clock_lab.run(check=True)
     if args.part in ("all", "compare"):
         compare_lab.run(check=True, page=data.ROOT / "docs/compare.html")
         check("comparison-study", comparison_study.verify())
@@ -355,6 +363,7 @@ if __name__ == "__main__":
             "voltage",
             "ion",
             "compare",
+            "clock",
             "circles",
             "gaps",
         ],

@@ -17,6 +17,10 @@ Start with a recording and a second volunteer. You can contribute an observation
 
 Use a receiver that actually covers the chosen HF bands. A generic VHF dongle may require an HF converter. Check that the input, cabling and antenna arrangement follow their manufacturers' requirements and local rules. Use an existing safe receiving installation. There is no reason to radiate a calibration signal. The [Grape receiver documentation](https://www.hamsci.org/grape111-archive) and [NIST WWV station description](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv) give hardware and beacon context.
 
+## Check the recording clock
+
+With an AM receiver that retains the 100 Hz code, record about 130 seconds on WWV or WWVH. Check the [broadcast clock](https://nazeeh111.github.io/Closure/clock.html) or run `closure clock --wav radio.wav`. Keep the unmodified recording and log separately. For a known complex recording use `--iq`. A 10 sample/s carrier alone lacks the required bandwidth. A received label includes propagation and filtering delays. Use this check to detect gross time errors or ambiguity and retain a separate calibration of timing uncertainty. [Scope and recording requirements](broadcast-clock.md).
+
 ## Before acquisition
 
 1. A coordinator copies [array.json](../examples/array.json), changes the ID and UTC start, and sets the epoch count. Use 60 s cadence on whole UTC minutes. Choose 3–6 hours with simultaneous reception expected. A useful minimum for a wave fit is two complete cycles, with additional time for holdout. Give each site a pseudonym and a consented Maidenhead square. A four-character locator limits precision. Record that approximation in the campaign log.

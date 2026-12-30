@@ -2,6 +2,10 @@
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Can the time be read from the radio alone?
+
+In the [AC0G-B4 clock examples](broadcast-clock.md), one minute has a unique calendar reading, one leaves 16 times possible and one has no supported frame. Four clean seconds can distinguish the 16 possibilities in the next minute if alignment is retained. In a four-minute horizon a single continuous clip must be at least 192 seconds to allow a marked five-second loss and a separate wrong bit. These results concern the timestamp carried by the signal. They cannot separate a clock offset from propagation. The descriptions of all three cases were known during development.
+
 ## How many incorrect observations would change the answer?
 
 In an [exploratory comparison of Oregon radar predictors](measurement-budget.md), Closure placed all 908 missing west-radar outcomes against the east-radar spectrum. The spectrum still outranked mean intensity on that schedule. Changing 13 measured reference values cannot erase the advantage. Changing 14 can. The result counts pairs within month and UTC. Its support and weighting differ from the [registered radar score](oregon.md).

@@ -25,6 +25,11 @@ def render(cases, notice=""):
         raise ValueError("expected at least one table")
     for case in cases:
         validate(case["table"])
+    return pack(ROOT, cases, notice)
+
+
+def pack(folder, cases, notice):
+    """Assemble a local instrument with shared fonts, icons and licensing."""
     fonts = []
     for face, weight, suffix in [
         ("Sans", 400, "Regular"),
@@ -37,12 +42,18 @@ def render(cases, notice=""):
         fonts.append(
             f"@font-face{{font-family:'IBM Plex {face}';font-style:normal;font-weight:{weight};font-display:swap;src:url(data:font/woff2;base64,{src}) format('woff2')}}"
         )
-    page = (ROOT / "page.html").read_text()
+    page = (folder / "page.html").read_text()
+    styles = (ROOT / "styles.css").read_text()
+    if folder != ROOT:
+        shared = (ROOT / "page.html").read_text()
+        part = shared[shared.index('    <svg width="0"') : shared.index('    <a href="#workspace"')]
+        page = page.replace("    <!-- INSTRUMENT ICONS -->", part.rstrip())
+        styles += "\n" + (folder / "styles.css").read_text()
     pieces = {
         "FONT FACES": "\n".join(fonts),
-        "STYLES": (ROOT / "styles.css").read_text(),
-        "ENGINE": (ROOT / "engine.js").read_text(),
-        "CLIENT": (ROOT / "client.js").read_text(),
+        "STYLES": styles,
+        "ENGINE": (folder / "engine.js").read_text(),
+        "CLIENT": (folder / "client.js").read_text(),
         "LICENSES": jsdata({"font": (ROOT / "OFL.txt").read_text(), "notice": notice}),
         "EXAMPLES": jsdata(cases),
     }

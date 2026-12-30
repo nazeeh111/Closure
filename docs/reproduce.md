@@ -19,6 +19,10 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Verify the broadcast clock
+
+[Run the receiver example](broadcast-clock.md#reproduce) to verify the 100 Hz symbol extraction and replay all three archived cases. The [independent calendar and clip audit](../experiments/clock_check.py) also runs offline without the original waveform.
+
 ## Recompute the comparison lab without any downloads
 
 Use the checked-in forecast and observation tables. Two stand-alone audits run with the Python standard library. The research command rebuilds the numeric results and compares every byte of the interactive page. Node.js checks the browser arithmetic against Python.

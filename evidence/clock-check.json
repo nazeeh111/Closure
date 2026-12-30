@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "b4_0103_faded": [
+      16,
+      376
+    ],
+    "b4_1803": [
+      1,
+      23
+    ]
+  },
+  "plans": {
+    "both": {
+      "clip": {
+        "seconds": 192,
+        "start": 20,
+        "stop": 212
+      },
+      "minimum_distance": 3,
+      "pair_loss_checks": 23040,
+      "verified_starts": 240
+    },
+    "fade": {
+      "clip": {
+        "seconds": 77,
+        "start": 135,
+        "stop": 212
+      },
+      "minimum_distance": 1,
+      "pair_loss_checks": 9240,
+      "verified_starts": 240
+    },
+    "next": {
+      "clip": {
+        "seconds": 19,
+        "start": 13,
+        "stop": 32
+      },
+      "minimum_distance": 1,
+      "pair_loss_checks": 120,
+      "verified_starts": 60
+    },
+    "short": {
+      "clip": null,
+      "minimum_distance": null,
+      "pair_loss_checks": 0,
+      "verified_starts": 180
+    },
+    "wait": {
+      "clip": {
+        "seconds": 17,
+        "start": 135,
+        "stop": 152
+      },
+      "minimum_distance": 1,
+      "pair_loss_checks": 120,
+      "verified_starts": 240
+    },
+    "wrong": {
+      "clip": {
+        "seconds": 132,
+        "start": 20,
+        "stop": 152
+      },
+      "minimum_distance": 3,
+      "pair_loss_checks": 120,
+      "verified_starts": 240
+    }
+  }
+}

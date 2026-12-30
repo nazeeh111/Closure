@@ -1,0 +1,66 @@
+{
+  "iq-a": {
+    "blob": "1a279b99f9f885b8c744d6bc9226cb5d77273fd7",
+    "bytes": 37945388,
+    "mode": "iq",
+    "name_sha256": "52e25c73c1ccbec91df92da64307e3ebeb36d45d0e6505a214563fd3bd81d1d8",
+    "phase": "held",
+    "ref": "548ed14b873db4721ab1555acc090a88db3a34a6",
+    "repo": "hopper19/wwv-experimental-signal-timing"
+  },
+  "iq-b": {
+    "blob": "5ca467aa6496b875eb67dab7cb2ecb54f10cc05d",
+    "bytes": 7143468,
+    "mode": "iq",
+    "name_sha256": "987a6e6067782079fc3afa012129f88187cb61cf94c0b8f7413355af726a1259",
+    "phase": "held",
+    "ref": "548ed14b873db4721ab1555acc090a88db3a34a6",
+    "repo": "hopper19/wwv-experimental-signal-timing"
+  },
+  "iq-open": {
+    "blob": "528c26b68824b47f8c314ab99e2aa5116dd567d8",
+    "bytes": 11964474,
+    "mode": "iq",
+    "name_sha256": "6f87f8b0acb9e793bf97986224bf3d4c459761e35b8530e43db456900c27f095",
+    "path": "N6GN_20211115T190749_iq_15.wav",
+    "phase": "pilot",
+    "ref": "548ed14b873db4721ab1555acc090a88db3a34a6",
+    "repo": "hopper19/wwv-experimental-signal-timing"
+  },
+  "tone-a": {
+    "blob": "c9c5789e3dffd8368a242df4c805aaab35c9ac55",
+    "bytes": 3116588,
+    "mode": "audio",
+    "name_sha256": "41a38d5bc5d7fe36d59ecddbd3b765f2476ac2c7ba3fec9b5835522aae46673d",
+    "phase": "held",
+    "ref": "dfb323d11ae6f6861b6fdefd19ac0b137cf0bb10",
+    "repo": "KE7KUS/WWV-Decoder"
+  },
+  "tone-b": {
+    "blob": "3f6f46053343fac5ef2180342473eecb97700a3a",
+    "bytes": 31907136,
+    "mode": "audio",
+    "name_sha256": "49258627cd48be78025c89dd5edaa9ad8e954a474184bd43d7d032c2bc1670ee",
+    "phase": "held",
+    "ref": "264826c084c0d9d2c2c62b47daa3e601b1cb609d",
+    "repo": "synandro/wwv-decoder"
+  },
+  "tone-c": {
+    "blob": "399b56bcd3ea2f75f716b5f2bc90538830b1cbbe",
+    "bytes": 56008000,
+    "mode": "audio",
+    "name_sha256": "2d6f7df7669a8070d0ad824a15a070bf2d7ade5020858565ae9578db3a5423c9",
+    "phase": "held",
+    "ref": "264826c084c0d9d2c2c62b47daa3e601b1cb609d",
+    "repo": "synandro/wwv-decoder"
+  },
+  "unlabeled": {
+    "blob": "774d89cc71490ec4cfbb3c1f1c3325dee8dc868b",
+    "bytes": 4032044,
+    "mode": "audio",
+    "name_sha256": "2fd4ebb200dd2fe94d70a11d3d470581469c5a174a903e7476b8b17cbf039b55",
+    "phase": "unsupported",
+    "ref": "548ed14b873db4721ab1555acc090a88db3a34a6",
+    "repo": "hopper19/wwv-experimental-signal-timing"
+  }
+}

@@ -1,0 +1,389 @@
+/* The same instrument frame as the comparison lab. */
+.work {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(302px, 1fr);
+  gap: var(--gap);
+  align-items: start;
+}
+.stack {
+  display: grid;
+  gap: var(--gap);
+  min-width: 0;
+}
+.case {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.case .heading {
+  flex-wrap: wrap;
+  row-gap: 7px;
+}
+.case h2 {
+  font-size: 16px;
+}
+.case .heading select {
+  max-width: 160px;
+  width: max-content;
+}
+.number {
+  font-weight: 600;
+  font-size: clamp(23px, 2vw, 31px);
+  letter-spacing: -0.035em;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+.em {
+  font-weight: 600;
+  color: var(--accent);
+}
+.candidateList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(164px, 1fr));
+  gap: 9px 13px;
+}
+.candidateList code {
+  padding: 7px 10px;
+  background: var(--raised);
+  font-size: 12px;
+  border-radius: 4px;
+}
+.clockplot {
+  position: relative;
+  margin-left: 40px;
+  margin-right: 5px;
+  min-width: 0;
+}
+#wave {
+  display: block;
+  width: 100%;
+  height: clamp(175px, 17vw, 276px);
+  cursor: crosshair;
+  touch-action: pan-y;
+  outline-offset: 5px;
+}
+#selected {
+  position: absolute;
+  pointer-events: none;
+  top: 0;
+  bottom: 0;
+  background: rgba(251, 182, 69, 0.16);
+  outline: 1.6px solid var(--warn);
+}
+.ruler {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font: 11px var(--mono);
+  margin: 6px 0 0 40px;
+}
+.ruler span {
+  min-width: 0;
+}
+.axis {
+  position: absolute;
+  right: calc(100% + 7px);
+  font: 11px var(--mono);
+  color: var(--muted);
+  transform: translateY(-50%);
+}
+.key {
+  display: flex;
+  align-items: center;
+  gap: 12px 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+.key span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.key i {
+  height: 10px;
+  width: 10px;
+  display: inline-block;
+  background: var(--chart);
+}
+.key i.gap {
+  background: transparent;
+  outline: 1.4px solid var(--warn);
+}
+.key i.missing {
+  background: var(--active);
+}
+.detail {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) minmax(210px, 1.2fr);
+  gap: 18px;
+  align-items: center;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+#focus {
+  width: 100%;
+  display: block;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.flow {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.flow button {
+  font-size: 13px;
+  padding: 6px 10px;
+}
+.flow button[aria-pressed="true"] {
+  background: var(--active);
+  font-weight: 600;
+  border-color: var(--accent);
+}
+.light {
+  background: var(--raised);
+  padding: 14px 16px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.warn {
+  color: var(--warn);
+  font-weight: 500;
+}
+.labelword {
+  display: block;
+  font: 13px var(--mono);
+  letter-spacing: 1.2px;
+  overflow-wrap: anywhere;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+}
+.check input {
+  margin: 0;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+.controls select {
+  width: auto;
+}
+.controlLabel {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.controlLabel select {
+  color: var(--text);
+}
+.note {
+  font-size: 13px;
+  color: var(--muted);
+}
+#map {
+  outline-offset: 6px;
+}
+.captiontext {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.session {
+  margin-top: 2px;
+  display: grid;
+  gap: 6px;
+}
+.timeline {
+  height: 32px;
+  width: 100%;
+  display: flex;
+  background: var(--raised);
+  border: 1px solid var(--border);
+  position: relative;
+}
+.timeline i {
+  position: absolute;
+  height: 100%;
+  background: var(--chart);
+  top: 0;
+}
+.timeline em {
+  position: absolute;
+  border-left: 1px solid var(--control);
+  height: 100%;
+  top: 0;
+}
+.session .ruler {
+  margin: 0;
+}
+.minuteHelp {
+  max-width: 72ch;
+}
+.proof {
+  font: 12px var(--mono);
+  line-height: 1.6;
+  word-break: break-word;
+}
+.pair {
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 6px;
+  padding-top: 12px;
+}
+#pane .case p,
+#pane .case .light {
+  overflow-wrap: anywhere;
+}
+.choose {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--border);
+}
+.choose span {
+  margin-right: auto;
+  font-family: var(--mono);
+  font-size: 13px;
+}
+#calendarWord,
+#reply {
+  font: 14px var(--mono);
+  min-height: 80px;
+  resize: vertical;
+}
+#pane .source {
+  margin-top: 18px;
+}
+@media (max-width: 1240px) {
+  .case {
+    padding: 16px;
+    gap: 13px;
+  }
+  .detail {
+    grid-template-columns: 1fr;
+  }
+  .detail .box {
+    gap: 6px;
+  }
+}
+@media (max-width: 1100px) and (min-width: 960px) {
+  .detail {
+    grid-template-columns: minmax(140px, 1fr) minmax(205px, 1fr);
+  }
+}
+@media (max-width: 830px) {
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .detail {
+    grid-template-columns: minmax(140px, 1fr) minmax(180px, 1fr);
+  }
+  .case {
+    gap: 14px;
+  }
+  .number {
+    font-size: 24px;
+  }
+  #wave {
+    height: 180px;
+  }
+}
+@media (max-width: 530px) {
+  .case {
+    padding: 14px;
+  }
+  .detail {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .clockplot {
+    margin-left: 35px;
+    margin-right: 0;
+  }
+  .ruler {
+    margin-left: 35px;
+  }
+  #tune {
+    font-size: 12px;
+    padding: 5px 7px;
+  }
+  #tune .icon {
+    display: none;
+  }
+  #head {
+    gap: 10px;
+  }
+  .case .heading h2 {
+    font-size: 15px;
+  }
+  .number {
+    font-size: 23px;
+  }
+  .key {
+    gap: 7px 11px;
+  }
+  .tabs {
+    gap: 18px;
+  }
+  .candidateList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .labelword {
+    font-size: 12px;
+    letter-spacing: 0.3px;
+  }
+  #wave {
+    height: 165px;
+  }
+  .check {
+    font-size: 13px;
+  }
+  .flow button {
+    min-height: 35px;
+  }
+}
+@media (max-width: 390px) {
+  .tabs {
+    gap: 14px;
+  }
+  .tabs button {
+    font-size: 13px;
+  }
+  .key {
+    font-size: 11px;
+  }
+  .appbar {
+    gap: 4px;
+  }
+  #head {
+    align-items: start;
+    flex-direction: column;
+  }
+}

@@ -15,6 +15,36 @@ The repository includes new code, study specifications, summary measurements and
 
 The [HamSCI HF-TDOA release](https://doi.org/10.5281/zenodo.17326808) by Stephen A. Cerwin and colleagues provides the April 2024 eclipse sounder data, technical reference waveforms and the AU930 Austin ionosonde table. Credit the transmitting station WA5FRF and the AB5YO, N5DUP and N6RFM receiving stations. The [published article](https://doi.org/10.3389/fspas.2026.1723511) presents the original experiment and physical models. The [specific repository version](https://github.com/HamSCI/HF-TDOA-Frontiers-2025/tree/9466da06373a72e7c431eecc7589f47f90f875a8) supplies a [GPL v3 licence](https://github.com/HamSCI/HF-TDOA-Frontiers-2025/blob/9466da06373a72e7c431eecc7589f47f90f875a8/LICENSE). The [manifest](experiments/echo.json) pins individual files. Closure generates its own prefix predictions, delay measurements and competing geometries. The raw audio stays with the provider.
 
+## Receiver time code
+
+Credit Michael James Hauan, AC0G-B4 and [HamSCI hf-timestd](https://github.com/HamSCI/hf-timestd/tree/2d2f768678ba5921c2562eeb897fb264b1b4db4b) for the three real September 2026 envelope examples and their published descriptions. The [input manifest](experiments/clock.json) identifies the public test data. The 20 ms tone magnitudes and time symbols in Closure are derived measurements. Original audio and receiver metadata stay with the project. WWV and WWVH use the [NIST broadcast format](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/wwv-and-wwvh-digital-time-code).
+
+MIT License
+
+Copyright (c) 2025 Michael James Hauan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Additional time-code recordings
+
+The [separate catalogue](experiments/clock-holdout.json) pins the WAV inputs by blob ID. Credit [KE7KUS](https://github.com/KE7KUS/WWV-Decoder/tree/dfb323d11ae6f6861b6fdefd19ac0b137cf0bb10), [synandro](https://github.com/synandro/wwv-decoder/tree/264826c084c0d9d2c2c62b47daa3e601b1cb609d) and [Cuong Nguyen](https://github.com/hopper19/wwv-experimental-signal-timing/tree/548ed14b873db4721ab1555acc090a88db3a34a6) for the source repositories. The N6GN development example is described in the [KiwiSDR archive](https://zenodo.org/records/5715673). Retain the providers’ licensing terms. Closure distributes its own estimates, metadata references and code. No WAV files from these collections are bundled.
+
 ## Radio and satellite observations
 
 Credit Shibaji Chakraborty and the [Geomagnetic Crochet archive](https://github.com/shibaji7/magnetic_crochet/tree/299dea80156f5c20c9a489dfd0c7603ed5683c2b), the [HamSCI Grape network](https://hamsci.org/GRAPE-science), participating stations and NOAA NCEI for [GOES-17 EXIS X-ray fluxes](https://www.ncei.noaa.gov/products/goes-r-extreme-ultraviolet-xray-irradiance). The [separate manifest](experiments/flash.json) specifies the versions. Closure reduces the 28 October 2021 radio records to UTC minutes and retains quality-screened satellite values. The 29 October satellite file is a format check only. We do not republish the source station headers. See the [upstream MIT license](experiments/crochet-LICENSE.txt).

@@ -1,0 +1,10 @@
+{
+  "ac0g-b4-wwv.npz": {
+    "blob": "cca6e71e7a62d5c84641687235aa21b0a007cbd0",
+    "bytes": 335738,
+    "path": "tests/fixtures/wwv_minute_code/real_minutes.npz",
+    "phase": "clock",
+    "ref": "2d2f768678ba5921c2562eeb897fb264b1b4db4b",
+    "repo": "HamSCI/hf-timestd"
+  }
+}

@@ -8,6 +8,12 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
 
+## Lost the timestamp on a recording?
+
+[**Open the broadcast clock**](https://nazeeh111.github.io/Closure/clock.html) and inspect second 20. A fade can change the apparent hour. This real HamSCI minute fits 16 possible times. Four well-chosen, clean seconds from the next minute can separate them. Allow a five-second fade and one more wrong bit, and the shortest continuous check takes 192 seconds within a four-minute horizon. [See why 191 cannot work](docs/broadcast-clock.md#the-shortest-check-that-survives-failure).
+
+Try **Open WAV** with WWV or WWVH audio from your receiver. The lab looks for the 100 Hz time code and keeps the possible dates. Your recording stays on your device. [Recording instructions](docs/broadcast-clock.md#bring-a-recording) · [Check every possible start](experiments/clock_check.py)
+
 ## Can the missing readings change the winner?
 
 [**Open the comparison lab**](https://nazeeh111.github.io/Closure/compare.html) or [save it offline](https://github.com/nazeeh111/Closure/raw/refs/heads/main/docs/compare.html). Open a measurement table or paste spreadsheet rows. Everything runs locally. Compare two predictions on the same possible readings. See a concrete set of values that changes the answer, check a shared drifting clock, and choose the next reading to recover.
