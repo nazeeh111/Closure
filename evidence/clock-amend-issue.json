@@ -1,0 +1,536 @@
+{
+  "method_sha256": "4d6ca3014df803d5638884b11aad8637d765dcf6b2bafc766eb86fa0d68fc2f0",
+  "readings": {
+    "iq-a": {
+      "calendar": {
+        "allowed_errors": 0,
+        "best_count": 1,
+        "count": 1,
+        "count_at_one_error": 1,
+        "erasures": 2,
+        "frames": 4,
+        "labels": [
+          "2021-11-15T00:05Z"
+        ],
+        "listed": true,
+        "minimum_errors": 0,
+        "next": null,
+        "second_best_errors": 4,
+        "status": "unique"
+      },
+      "frames": [
+        {
+          "bits": "100010100000000001001100?110100",
+          "erased_seconds": [
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            59
+          ],
+          "start_ms": 97160,
+          "symbols": ".00.10000M101000000M000000000M10010100.M110000000??01000100M"
+        },
+        {
+          "bits": "100001100000000001?011000110100",
+          "erased_seconds": [
+            31
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 157160,
+          "symbols": ".00010000M011000000M000000000M1.0101000M1100000.0M001000100M"
+        },
+        {
+          "bits": "1000111000000000010011000110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 217160,
+          "symbols": ".00010000M111000000M000000000?100101000M110000000M001000100M"
+        },
+        {
+          "bits": "1000000100000000010011000110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 277160,
+          "symbols": ".00010000M00010000?M000000000M100101000M110000000M0010001?0M"
+        }
+      ],
+      "layout": {
+        "available": 9480704,
+        "bits_per_sample": 16,
+        "channels": 2,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "iq",
+        "normalization": [],
+        "sample_rate": 20250,
+        "used": 7290000
+      },
+      "marker": {
+        "checks": [
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.7137452,
+                  0.0158707,
+                  0.0003367
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.88194,
+                  0.0050134,
+                  6.09e-05
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9051603,
+                  0.0003498,
+                  2.99e-05
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 0
+          },
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.6826963,
+                  0.0008891,
+                  0.0009191
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.4279253,
+                  0.0015248,
+                  0.0008385
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.509355,
+                  0.0074195,
+                  0.0007047
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 1
+          },
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9736281,
+                  5.21e-05,
+                  2.68e-05
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9721326,
+                  0.0007978,
+                  3.38e-05
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9652081,
+                  0.0005657,
+                  7.83e-05
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 2
+          },
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.7598845,
+                  0.0059037,
+                  0.0004386
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.5955977,
+                  0.0406494,
+                  0.0005035
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.762516,
+                  0.0289068,
+                  0.0006257
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 3
+          }
+        ],
+        "labels": [
+          "2021-11-15T00:05Z"
+        ],
+        "status": "unique"
+      },
+      "phase_ms": 160,
+      "sample_rate": 20250,
+      "samples": 7290000,
+      "schema": "closure-broadcast/1",
+      "status": "unique",
+      "unused_bytes": 22528
+    },
+    "iq-b": {
+      "calendar": {
+        "allowed_errors": 0,
+        "best_count": 2,
+        "count": 2,
+        "count_at_one_error": 52,
+        "erasures": 4,
+        "frames": 1,
+        "labels": [
+          "2021-11-15T19:00Z",
+          "2021-11-15T19:08Z"
+        ],
+        "listed": true,
+        "minimum_errors": 0,
+        "next": {
+          "after_minutes": 1,
+          "different_seconds": [
+            13
+          ],
+          "minimum_seconds": [
+            13
+          ],
+          "one": 1,
+          "second": 13,
+          "through_second": 13,
+          "worst_remaining": 1,
+          "zero": 1
+        },
+        "second_best_errors": 0,
+        "status": "ambiguous"
+      },
+      "frames": [
+        {
+          "bits": "1000000?00010011?1?01100?110100",
+          "erased_seconds": [
+            13,
+            26,
+            31,
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 23640,
+          "symbols": ".00010000M000?00000M100101?00M1?010100?M110000000M001000100M"
+        }
+      ],
+      "layout": {
+        "available": 1782784,
+        "bits_per_sample": 16,
+        "channels": 2,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "iq",
+        "normalization": [],
+        "sample_rate": 20250,
+        "used": 1782784
+      },
+      "marker": {
+        "checks": [
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9475703,
+                  0.0003585,
+                  3.62e-05
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9553778,
+                  0.0001137,
+                  2.47e-05
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9607842,
+                  0.0005164,
+                  6.98e-05
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 0
+          }
+        ],
+        "labels": [
+          "2021-11-15T19:08Z"
+        ],
+        "status": "unique"
+      },
+      "phase_ms": 640,
+      "sample_rate": 20250,
+      "samples": 1782784,
+      "schema": "closure-broadcast/1",
+      "status": "ambiguous",
+      "unused_bytes": 12288
+    },
+    "tone-a": {
+      "calendar": {
+        "allowed_errors": 0,
+        "best_count": 1,
+        "count": 1,
+        "count_at_one_error": 2,
+        "erasures": 1,
+        "frames": 2,
+        "labels": [
+          "2021-08-10T15:29Z"
+        ],
+        "listed": true,
+        "minimum_errors": 0,
+        "next": null,
+        "second_best_errors": 1,
+        "status": "unique"
+      },
+      "frames": [
+        {
+          "bits": "1000100101010101001000100010100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 52221,
+          "symbols": ".01010000M100100100M101001000M010000100M010000000M?0100110?M"
+        },
+        {
+          "bits": "1000000011010101001000100?10100",
+          "erased_seconds": [
+            40
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 112221,
+          "symbols": ".01010000M000001100M101001000M010000100M?10000000M001001100M"
+        }
+      ],
+      "layout": {
+        "available": 1558272,
+        "bits_per_sample": 16,
+        "channels": 1,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "audio",
+        "normalization": [
+          "length_includes_header"
+        ],
+        "sample_rate": 8000,
+        "used": 1558272
+      },
+      "marker": {
+        "checks": [
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9982045,
+                  2.53e-05,
+                  2.4e-06
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.99814,
+                  4.47e-05,
+                  3.9e-06
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9986764,
+                  5.36e-05,
+                  1.6e-06
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 0
+          },
+          {
+            "blocks": [
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9987503,
+                  1.4e-05,
+                  1.4e-06
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.998755,
+                  5.5e-06,
+                  1.2e-06
+                ]
+              },
+              {
+                "class": "ordinary",
+                "fraction": [
+                  0.9986255,
+                  5.7e-06,
+                  3.7e-06
+                ]
+              }
+            ],
+            "class": "ordinary",
+            "minute": 1
+          }
+        ],
+        "labels": [
+          "2021-08-10T15:29Z"
+        ],
+        "status": "unique"
+      },
+      "phase_ms": 221,
+      "sample_rate": 8000,
+      "samples": 1558272,
+      "schema": "closure-broadcast/1",
+      "status": "unique",
+      "unused_bytes": 0
+    },
+    "tone-b": {
+      "calendar": null,
+      "frames": [],
+      "layout": {
+        "available": 7976773,
+        "bits_per_sample": 16,
+        "channels": 1,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "audio",
+        "normalization": [
+          "identical_channels"
+        ],
+        "sample_rate": 48000,
+        "used": 7976773
+      },
+      "marker": {
+        "checks": [],
+        "labels": [],
+        "status": "unsupported"
+      },
+      "phase_ms": null,
+      "sample_rate": 48000,
+      "samples": 7976773,
+      "schema": "closure-broadcast/1",
+      "status": "no_frame",
+      "unused_bytes": 0
+    },
+    "tone-c": {
+      "calendar": null,
+      "frames": [],
+      "layout": {
+        "available": 14001989,
+        "bits_per_sample": 16,
+        "channels": 1,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "audio",
+        "normalization": [
+          "identical_channels"
+        ],
+        "sample_rate": 48000,
+        "used": 14001989
+      },
+      "marker": {
+        "checks": [],
+        "labels": [],
+        "status": "unsupported"
+      },
+      "phase_ms": null,
+      "sample_rate": 48000,
+      "samples": 14001989,
+      "schema": "closure-broadcast/1",
+      "status": "no_frame",
+      "unused_bytes": 0
+    },
+    "unlabeled": {
+      "reason": "use 60\u2013360 seconds of audio",
+      "status": "unsupported",
+      "unused_bytes": 0
+    }
+  },
+  "schema": "closure-clock-amend-issue/1",
+  "status": "secondary decisions before timestamp reveal"
+}
