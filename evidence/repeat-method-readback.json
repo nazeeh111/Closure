@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "repeat-scores.json",
+    "repeat-issue.json"
+  ],
+  "commit": "9a8c8c63d1391bf1e5b4159dc91d6aca74632eab",
+  "files": {
+    "evidence/repeat-method.json": "09f608fdea1ff9efaaedceccf66d2c5892b23ab2206bd85ffd94d377bf5befb6"
+  },
+  "inputs": 6,
+  "prior_use": "Public raw files and prior calendar and prefix results already available. Pilot spectra already examined.",
+  "scope": "Downloaded annotated tag, tree and listed evidence bytes. Does not certify custody or knowledge.",
+  "tag": "methods-014",
+  "tag_object": "7b2016727f5dfd67c054e796b8c6a84debc4d377",
+  "tree": "847cb74ed973c701c7940a90b0e321408eaa936e",
+  "verified_utc": "2026-12-30T10:01:20.519221+00:00"
+}
