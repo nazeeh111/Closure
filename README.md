@@ -16,7 +16,7 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 Try **Open WAV** with WWV or WWVH audio from your receiver. The lab reads the 100 Hz time code. **File check** compares the possible starts with the recording label and duration. Your recording stays on your device. [Recording instructions](docs/broadcast-clock.md#bring-a-recording) · [Check every possible start](experiments/clock_check.py)
 
-The [blind timestamp test](docs/clock-holdout.md) scored one of five. A different tone in the [W2NAF recording](https://nazeeh111.github.io/Closure/clock.html#minute) resolved an eight-minute ambiguity. Three readings of a [Gqrx signal](https://nazeeh111.github.io/Closure/clock.html#carrier) agree on one minute even if one can fail. One [Utah file](https://nazeeh111.github.io/Closure/clock.html#utah) was off by almost exactly its duration. [Listen for the three spoken minutes](docs/clock-holdout.md#check-the-measurements-yourself) to check whether its filename could mark the end.
+The [blind timestamp test](docs/clock-holdout.md) scored one of five. A different tone in the [W2NAF recording](https://nazeeh111.github.io/Closure/clock.html#minute) resolved an eight-minute ambiguity. On a [Gqrx signal](https://nazeeh111.github.io/Closure/clock.html#carrier), [a single second in an unfinished minute](docs/one-pulse.md) separates 20:56 from 22:56. One [Utah file](https://nazeeh111.github.io/Closure/clock.html#utah) was off by almost exactly its duration. [Listen for the three spoken minutes](docs/clock-holdout.md#check-the-measurements-yourself) to check whether its filename could mark the end.
 
 ## Can the missing readings change the winner?
 

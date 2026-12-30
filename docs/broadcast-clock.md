@@ -54,6 +54,8 @@ The reader can compare a single explicit UTC filename (for example `2021-08-10T1
 
 For translated audio, **Possible times** and **Next recording** use the envelope. For AM and I/Q these use the 100 Hz calendar alone. The separate checks in **File check** can expose conflicts. They never prune the list sent to the planner. The [joint rule and its limits](clock-holdout.md#when-one-analysis-can-fail) also apply to the command-line results.
 
+The reader also checks for a useful pulse in the last incomplete minute. For a stricter replay, use `closure clock --wav radio.wav --acquire 120 --minutes 1`. This estimates alignment on the first 120 seconds and reads only the selected seconds afterwards. [See six real examples](one-pulse.md).
+
 ## From the samples to a calendar
 
 The [NIST format](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/radio-station-wwv/wwv-and-wwvh-digital-time-code) and [Special Publication 250-67, Figure 2.7](https://www.nist.gov/sites/default/files/documents/calibrations/sp250-67.pdf) specify a common pulse code. Apart from the empty first slot, the tone rises 30 ms into each second. Its nominal falling edges are at 200 ms for a zero, 500 ms for a one and 800 ms for a position marker. The 100 Hz code carries a calendar. The audible ticks and minute tones are distinct signals.

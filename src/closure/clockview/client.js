@@ -586,6 +586,24 @@
       <p class="note">Audio stays in memory on this device. Its name and file date do not enter the calculation.</p>`,
     );
   }
+  function partial() {
+    const extraBit = extra?.fragment;
+    if (!extraBit) return "";
+    const q = extraBit,
+      seconds = entry.fragment.symbols.length;
+    const predicted = [0, 1].map((b) =>
+      list.labels.filter((t) => e.signature(t, list.frames, [q.slot]) === String(b)),
+    );
+    return `<section class="case">
+      <div class="heading"><h2>Partial next minute</h2><span class="small">${seconds} s available</span></div>
+      <p class="dim">One more pulse is already in the recording. The full frames picked second <b>${q.slot}</b> for a check. It starts ${((entry.fragment.start_ms + 1000 * q.slot) / 1000).toFixed(3)} s into the file.</p>
+      <div class="box"><div class="number em">${q.answer === "?" ? "No reading" : "Bit " + q.answer}</div>
+      <p>${q.conflict ? "The fragment contradicts the expected frame. Check the alignment." : q.answer === "?" ? "The pulse does not give a stable answer." : q.labels.length === 1 ? "With this pulse, one time fits. <b>" + formatTime(q.labels[0]) + " UTC</b>" : amount(q.labels.length, "possible time") + " with this pulse."}</p></div>
+      ${predicted.map((choices, i) => `<div class="line"><span>Bit ${i}</span><b>${choices.length === 1 ? formatTime(choices[0]) + " UTC" : amount(choices.length, "time")}</b></div>`).join("")}
+      <p class="note">This check assumes the grid continues and the extra bit is correct. It uses the same signal to estimate alignment. The original list and plan stay unchanged.</p>
+    </section>`;
+  }
+
   function crossView() {
     if (!entry.layout) return "";
     const chk = extra;
@@ -694,8 +712,8 @@
       ${entry.layout.ignored_after_riff ? `<p>Ignored ${fmt(entry.layout.ignored_after_riff)} bytes after the declared I/Q data.</p>` : ""}
       <p class="note">All checks are conditional on the alignment and signal model. Radio propagation and the recording clock contribute to the same delay.</p>
       ${tab("overview", "Back to the signal")}</section>`;
-    if (!suggestion && !stamp && !detail && inline) return "";
-    return `<section class="case"><h2>${head}</h2>${note ? `<p class="dim">${note}</p>` : ""}${detail}
+    if (!suggestion && !stamp && !detail && inline) return partial();
+    return `${!inline ? partial() : ""}<section class="case"><h2>${head}</h2>${note ? `<p class="dim">${note}</p>` : ""}${detail}
        ${suggestion ? `<p>${suggestion}</p>` : ""}${stamp}
        ${inline ? tab("cross", "Inspect recording " + icon("arrow")) : ""}</section>${inline ? "" : general}`;
   }
@@ -799,6 +817,7 @@
       carrier: entry.carrier,
       other: entry.other,
       cross_check: extra,
+      fragment: entry.fragment,
       reference_ms: entry.reference,
     };
     const link = document.createElement("a");

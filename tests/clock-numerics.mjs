@@ -133,6 +133,9 @@ if (process.argv.includes("--holdout")) {
       ref.frames,
     );
     assert.deepEqual(cal, ref.calendar);
+    const fullAnalysis = require("../evidence/clock-samples.json").cases[name].full_analysis;
+    assert.deepEqual(q.fragment, fullAnalysis.fragment);
+    assert.deepEqual(checked.fragment, fullAnalysis.extra_bit);
     if (q.other)
       for (const [n, v] of Object.entries(checked.sides))
         assert.deepEqual(v, shifted[name].readings[n].calendar);

@@ -28,6 +28,8 @@ closure clock --word '011011?0000?00000??001010010100' \
 
 The first string is real. The second is a worked example. The two losses fall at 30 and 31. The conflicting bit is at 80. The only first-frame label consistent with the example is **7 September 2026 at 01:03 UTC**. The result assumes the stated model. More errors can produce a consistent but wrong label. If the lost readings span more than five seconds, the lab flags the broken assumption and shows the possibilities left by the available bits.
 
+[Try the same procedure on recorded samples](one-pulse.md). The earlier Gqrx file needs one more selected second. The KiwiSDR example requests 104 and loses two.
+
 ## What a single doubtful bit costs
 
 Start with the same 27 original bits. Change how much confidence to place in them. Keep the follow-up conditions unchanged. Within four ordinary minutes, one marked fade can erase any five consecutive seconds and one other answer may be wrong. These are **nonadaptive** schedules, chosen before seeing any answers.

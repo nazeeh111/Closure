@@ -11,7 +11,9 @@ import re
 from collections import Counter
 from datetime import UTC, datetime, timedelta
 
-from . import audio_code, broadcast, low_if, receiver_clock
+import numpy as np
+
+from . import audio_code, broadcast, low_if, receiver_clock, time_slots
 
 
 def _utc(t):
@@ -92,12 +94,8 @@ def combine(readings):
     }
 
 
-def decode(raw, *, iq=False, prefix=False, carrier=None, errors=0):
-    """Return the default decision and all applicable cross-checks, without metadata."""
-    if iq and carrier not in (None, 0):
-        raise ValueError("choose complex I/Q or a translated mono carrier")
-    if carrier is not None and (type(carrier) is not int or carrier < 0):
-        raise ValueError("use a nonnegative whole-Hz carrier")
+def declared(raw, iq):
+    """Ignore only bytes after a complete declared I/Q container."""
     if len(raw) > audio_code.MAX_FILE:
         raise ValueError("WAV exceeds 128 MiB")
     trimmed = 0
@@ -110,8 +108,15 @@ def decode(raw, *, iq=False, prefix=False, carrier=None, errors=0):
             raw_audio = raw
     else:
         raw_audio = raw
-    x, rate, layout = receiver_clock.read(raw_audio, iq=iq, prefix=prefix)
-    layout.update(ignored_after_riff=trimmed)
+    return raw_audio, trimmed
+
+
+def analyze(x, rate, *, iq=False, carrier=None, errors=0):
+    """Analyze the selected samples. Carrier estimates use only this interval."""
+    if iq and carrier not in (None, 0):
+        raise ValueError("choose complex I/Q or a translated mono carrier")
+    if carrier is not None and (type(carrier) is not int or carrier < 0):
+        raise ValueError("use a nonnegative whole-Hz carrier")
     direct = broadcast.inspect(x, rate, errors=errors)
     record = direct.copy()
     record["reader"] = "iq" if iq else "am"
@@ -131,6 +136,68 @@ def decode(raw, *, iq=False, prefix=False, carrier=None, errors=0):
                 "direct": direct,
                 "joint": combine(views),
             }
+    return record
+
+
+def fragment(x, rate, record):
+    """Describe whole seconds after the final usable frame, if less than one minute.
+
+    This exploratory check uses the alignment estimated with the full analysis
+    interval. A separate acquisition replay isolates a prefix and specific slots.
+    """
+    if not record.get("calendar"):
+        return None
+    start_ms = record["frames"][-1]["start_ms"] + 60_000
+    seconds = (1000 * len(x) // rate - start_ms) // 1000
+    if not 1 <= seconds < 60:
+        return None
+    if record.get("translated"):
+        x = abs(low_if.baseband(x, rate, record["translated"]["carrier_hz"]))
+        rate = 1000
+    trace = broadcast._mix(x, rate)
+    _, high, floor = broadcast._phase(trace)
+    starts = start_ms + 1000 * np.arange(seconds)
+    symbols = [
+        broadcast._shape(broadcast._blocks(trace, starts + d), high, floor) for d in (-10, 0, 10)
+    ]
+    code = "".join(a if a == b == c else "?" for a, b, c in zip(*symbols, strict=True))
+    return {"start_ms": start_ms, "symbols": code}
+
+
+def extra_bit(tail, calendar):
+    """Read the one next-second choice made from full frames, if available."""
+    if not tail or not calendar or not calendar["next"]:
+        return None
+    slot = calendar["next"]["second"]
+    if slot >= len(tail["symbols"]):
+        return None
+    bit = tail["symbols"][slot]
+    # Reject contradictions in the visible part of the partial frame.
+    conflicts = any(
+        (s == 0 and c in "01M")
+        or (s in broadcast.MARKERS and c in "01")
+        or (s not in broadcast.MARKERS and c == "M")
+        or (s in broadcast.RESERVED and c == "1")
+        for s, c in enumerate(tail["symbols"])
+    )
+    if bit not in "01" or conflicts:
+        return {"slot": slot, "answer": "?", "labels": calendar["labels"], "conflict": conflicts}
+    selected = [
+        label
+        for label in calendar["labels"]
+        if time_slots.signature(label, calendar["frames"], [slot]) == bit
+    ]
+    return {"slot": slot, "answer": bit, "labels": selected, "conflict": False}
+
+
+def decode(raw, *, iq=False, prefix=False, carrier=None, errors=0):
+    """Return the default decision and all applicable cross-checks, without metadata."""
+    raw_audio, trimmed = declared(raw, iq)
+    x, rate, layout = receiver_clock.read(raw_audio, iq=iq, prefix=prefix)
+    layout.update(ignored_after_riff=trimmed)
+    record = analyze(x, rate, iq=iq, carrier=carrier, errors=errors)
+    record["fragment"] = fragment(x, rate, record)
+    record["extra_bit"] = extra_bit(record["fragment"], record["calendar"])
     record["layout"] = layout
     record["wav_sha256"] = hashlib.sha256(raw).hexdigest()
     return record
@@ -149,6 +216,8 @@ def check_time(record, *, stamp=None):
     if record["calendar"] and record["calendar"]["listed"]:
         pos = record["frames"][0]["start_ms"]
         add("calendar", record["calendar"]["labels"], pos)
+        if record.get("extra_bit") and record["extra_bit"]["answer"] != "?":
+            add("fragment", record["extra_bit"]["labels"], pos)
         if record.get("marker", {}).get("checks"):
             add("marker", record["marker"]["labels"], pos)
     if record.get("joint"):

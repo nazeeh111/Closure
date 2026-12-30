@@ -1,0 +1,2957 @@
+{
+  "cases": {
+    "iq-a": {
+      "acquisition_seconds": 160,
+      "available": 9480704,
+      "carrier_hz": null,
+      "first_ms": 97156,
+      "frames": [
+        {
+          "bits": "100010100000000001001100?110100",
+          "erased_seconds": [
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            59
+          ],
+          "start_ms": 97156,
+          "symbols": ".00.10000M101000000M000000000M10010100.M110000000??01000100M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": null,
+        "fragment": {
+          "start_ms": 337160,
+          "symbols": ".00010000M100100000M00"
+        }
+      },
+      "hash": "6311ecd44cc414ac7ee187c89ce12d965ac0411f35c2fb58b0213afd5fc822e1",
+      "labels": [
+        "2001-11-15T00:05Z",
+        "2020-11-14T00:05Z",
+        "2021-04-29T00:05Z",
+        "2021-07-18T00:05Z",
+        "2021-08-07T00:05Z",
+        "2021-10-26T00:05Z",
+        "2021-11-05T00:05Z",
+        "2021-11-07T00:05Z",
+        "2021-11-14T00:05Z",
+        "2021-11-15T00:01Z",
+        "2021-11-15T00:04Z",
+        "2021-11-15T00:05Z",
+        "2021-11-15T00:07Z",
+        "2021-11-15T00:15Z",
+        "2021-11-15T00:25Z",
+        "2021-11-15T00:45Z",
+        "2021-11-15T01:05Z",
+        "2021-11-15T02:05Z",
+        "2021-11-15T04:05Z",
+        "2021-11-15T08:05Z",
+        "2021-11-15T10:05Z",
+        "2021-11-15T20:05Z",
+        "2021-12-05T00:05Z",
+        "2021-12-25T00:05Z",
+        "2023-11-15T00:05Z",
+        "2025-11-15T00:05Z",
+        "2029-11-15T00:05Z",
+        "2031-11-15T00:05Z",
+        "2061-11-15T00:05Z"
+      ],
+      "observed": {
+        "answers": "10000110000000001110001101010001100000000011100011010100001000000000111000110101000000000??0011100011010",
+        "examined_seconds": 104,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2021-11-15T00:05Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "1",
+            "sample": 3263409,
+            "shifts": "111",
+            "slot": 4,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3283659,
+            "shifts": "000",
+            "slot": 5,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3303909,
+            "shifts": "000",
+            "slot": 6,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3324159,
+            "shifts": "000",
+            "slot": 7,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3384909,
+            "shifts": "000",
+            "slot": 10,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3405159,
+            "shifts": "111",
+            "slot": 11,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3425409,
+            "shifts": "111",
+            "slot": 12,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3486159,
+            "shifts": "000",
+            "slot": 15,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3506409,
+            "shifts": "000",
+            "slot": 16,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3526659,
+            "shifts": "000",
+            "slot": 17,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3587409,
+            "shifts": "000",
+            "slot": 20,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3607659,
+            "shifts": "000",
+            "slot": 21,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3627909,
+            "shifts": "000",
+            "slot": 22,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3648159,
+            "shifts": "000",
+            "slot": 23,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3688659,
+            "shifts": "000",
+            "slot": 25,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3708909,
+            "shifts": "000",
+            "slot": 26,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3789909,
+            "shifts": "111",
+            "slot": 30,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3850659,
+            "shifts": "111",
+            "slot": 33,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3891159,
+            "shifts": "111",
+            "slot": 35,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3911409,
+            "shifts": "000",
+            "slot": 36,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3931659,
+            "shifts": "000",
+            "slot": 37,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 3951909,
+            "shifts": "000",
+            "slot": 38,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 3992409,
+            "shifts": "111",
+            "slot": 40,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 4012659,
+            "shifts": "111",
+            "slot": 41,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4215159,
+            "shifts": "000",
+            "slot": 51,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 4235409,
+            "shifts": "111",
+            "slot": 52,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4255659,
+            "shifts": "000",
+            "slot": 53,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 4478409,
+            "shifts": "111",
+            "slot": 64,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4498659,
+            "shifts": "000",
+            "slot": 65,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4518909,
+            "shifts": "000",
+            "slot": 66,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4539159,
+            "shifts": "000",
+            "slot": 67,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 4599909,
+            "shifts": "111",
+            "slot": 70,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 4640409,
+            "shifts": "111",
+            "slot": 72,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4701159,
+            "shifts": "000",
+            "slot": 75,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4721409,
+            "shifts": "000",
+            "slot": 76,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4741659,
+            "shifts": "000",
+            "slot": 77,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4802409,
+            "shifts": "000",
+            "slot": 80,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4822659,
+            "shifts": "000",
+            "slot": 81,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4842909,
+            "shifts": "000",
+            "slot": 82,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4863159,
+            "shifts": "000",
+            "slot": 83,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4903659,
+            "shifts": "000",
+            "slot": 85,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 4923909,
+            "shifts": "000",
+            "slot": 86,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5004909,
+            "shifts": "111",
+            "slot": 90,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5065659,
+            "shifts": "111",
+            "slot": 93,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5106159,
+            "shifts": "111",
+            "slot": 95,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5126409,
+            "shifts": "000",
+            "slot": 96,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5146659,
+            "shifts": "000",
+            "slot": 97,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5166909,
+            "shifts": "000",
+            "slot": 98,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5207409,
+            "shifts": "111",
+            "slot": 100,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5227659,
+            "shifts": "111",
+            "slot": 101,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5430159,
+            "shifts": "000",
+            "slot": 111,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5450409,
+            "shifts": "111",
+            "slot": 112,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5470659,
+            "shifts": "000",
+            "slot": 113,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5693409,
+            "shifts": "111",
+            "slot": 124,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5713659,
+            "shifts": "000",
+            "slot": 125,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5733909,
+            "shifts": "000",
+            "slot": 126,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5754159,
+            "shifts": "000",
+            "slot": 127,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5855409,
+            "shifts": "000",
+            "slot": 132,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5875659,
+            "shifts": "111",
+            "slot": 133,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5916159,
+            "shifts": "000",
+            "slot": 135,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5936409,
+            "shifts": "000",
+            "slot": 136,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5956659,
+            "shifts": "000",
+            "slot": 137,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6017409,
+            "shifts": "000",
+            "slot": 140,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6037659,
+            "shifts": "000",
+            "slot": 141,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6057909,
+            "shifts": "000",
+            "slot": 142,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6078159,
+            "shifts": "000",
+            "slot": 143,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6118659,
+            "shifts": "000",
+            "slot": 145,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6138909,
+            "shifts": "000",
+            "slot": 146,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6219909,
+            "shifts": "111",
+            "slot": 150,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6280659,
+            "shifts": "111",
+            "slot": 153,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6321159,
+            "shifts": "111",
+            "slot": 155,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6341409,
+            "shifts": "000",
+            "slot": 156,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6361659,
+            "shifts": "000",
+            "slot": 157,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6381909,
+            "shifts": "000",
+            "slot": 158,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6422409,
+            "shifts": "111",
+            "slot": 160,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6442659,
+            "shifts": "111",
+            "slot": 161,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6645159,
+            "shifts": "000",
+            "slot": 171,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6665409,
+            "shifts": "111",
+            "slot": 172,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6685659,
+            "shifts": "000",
+            "slot": 173,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6908409,
+            "shifts": "111",
+            "slot": 184,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6928659,
+            "shifts": "000",
+            "slot": 185,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6948909,
+            "shifts": "000",
+            "slot": 186,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6969159,
+            "shifts": "000",
+            "slot": 187,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7070409,
+            "shifts": "000",
+            "slot": 192,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7131159,
+            "shifts": "000",
+            "slot": 195,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7151409,
+            "shifts": "000",
+            "slot": 196,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7171659,
+            "shifts": "000",
+            "slot": 197,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7232409,
+            "shifts": "000",
+            "slot": 200,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7252659,
+            "shifts": "000",
+            "slot": 201,
+            "status": "read"
+          },
+          {
+            "answer": "?",
+            "sample": 7272909,
+            "shifts": "??0",
+            "slot": 202,
+            "status": "uncertain"
+          },
+          {
+            "answer": "?",
+            "sample": 7293159,
+            "shifts": "...",
+            "slot": 203,
+            "status": "uncertain"
+          },
+          {
+            "answer": "0",
+            "sample": 7333659,
+            "shifts": "000",
+            "slot": 205,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7353909,
+            "shifts": "000",
+            "slot": 206,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7434909,
+            "shifts": "111",
+            "slot": 210,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7495659,
+            "shifts": "111",
+            "slot": 213,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7536159,
+            "shifts": "111",
+            "slot": 215,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7556409,
+            "shifts": "000",
+            "slot": 216,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7576659,
+            "shifts": "000",
+            "slot": 217,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7596909,
+            "shifts": "000",
+            "slot": 218,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7637409,
+            "shifts": "111",
+            "slot": 220,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7657659,
+            "shifts": "111",
+            "slot": 221,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7860159,
+            "shifts": "000",
+            "slot": 231,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7880409,
+            "shifts": "111",
+            "slot": 232,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7900659,
+            "shifts": "000",
+            "slot": 233,
+            "status": "read"
+          }
+        ],
+        "missing_span": 2,
+        "origin_ms": 157156,
+        "plan": 0,
+        "slots": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          30,
+          33,
+          35,
+          36,
+          37,
+          38,
+          40,
+          41,
+          51,
+          52,
+          53,
+          64,
+          65,
+          66,
+          67,
+          70,
+          72,
+          75,
+          76,
+          77,
+          80,
+          81,
+          82,
+          83,
+          85,
+          86,
+          90,
+          93,
+          95,
+          96,
+          97,
+          98,
+          100,
+          101,
+          111,
+          112,
+          113,
+          124,
+          125,
+          126,
+          127,
+          132,
+          133,
+          135,
+          136,
+          137,
+          140,
+          141,
+          142,
+          143,
+          145,
+          146,
+          150,
+          153,
+          155,
+          156,
+          157,
+          158,
+          160,
+          161,
+          171,
+          172,
+          173,
+          184,
+          185,
+          186,
+          187,
+          192,
+          195,
+          196,
+          197,
+          200,
+          201,
+          202,
+          203,
+          205,
+          206,
+          210,
+          213,
+          215,
+          216,
+          217,
+          218,
+          220,
+          221,
+          231,
+          232,
+          233
+        ],
+        "within_fade": true
+      },
+      "original_errors": 1,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            5,
+            233,
+            11,
+            28,
+            53
+          ],
+          [
+            5,
+            53,
+            240,
+            1,
+            11,
+            64
+          ],
+          [
+            53,
+            240,
+            240,
+            0,
+            11,
+            112
+          ]
+        ],
+        "clip": {
+          "seconds": 230,
+          "start": 4,
+          "stop": 234
+        },
+        "erased_run_s": 5,
+        "horizon_minutes": 4,
+        "required_differences": 3,
+        "sparse": {
+          "bounds": [
+            [
+              230,
+              104
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 25,
+          "method": "components",
+          "plans": [
+            {
+              "count": 104,
+              "lower_bound": 104,
+              "slots": [
+                4,
+                5,
+                6,
+                7,
+                10,
+                11,
+                12,
+                15,
+                16,
+                17,
+                20,
+                21,
+                22,
+                23,
+                25,
+                26,
+                30,
+                33,
+                35,
+                36,
+                37,
+                38,
+                40,
+                41,
+                51,
+                52,
+                53,
+                64,
+                65,
+                66,
+                67,
+                70,
+                72,
+                75,
+                76,
+                77,
+                80,
+                81,
+                82,
+                83,
+                85,
+                86,
+                90,
+                93,
+                95,
+                96,
+                97,
+                98,
+                100,
+                101,
+                111,
+                112,
+                113,
+                124,
+                125,
+                126,
+                127,
+                132,
+                133,
+                135,
+                136,
+                137,
+                140,
+                141,
+                142,
+                143,
+                145,
+                146,
+                150,
+                153,
+                155,
+                156,
+                157,
+                158,
+                160,
+                161,
+                171,
+                172,
+                173,
+                184,
+                185,
+                186,
+                187,
+                192,
+                195,
+                196,
+                197,
+                200,
+                201,
+                202,
+                203,
+                205,
+                206,
+                210,
+                213,
+                215,
+                216,
+                217,
+                218,
+                220,
+                221,
+                231,
+                232,
+                233
+              ],
+              "span": 230
+            }
+          ],
+          "support_count": 31
+        },
+        "step_minutes": 1,
+        "wrong_bits": 1
+      },
+      "rate": 20250,
+      "reader": "iq",
+      "source": "iq-a",
+      "timestamp_comparison": [
+        {
+          "minute": "2021-11-15T00:05Z",
+          "start": "2021-11-15T00:03:22.844Z",
+          "start_minus_stamp_ms": 844
+        }
+      ]
+    },
+    "iq-b": {
+      "acquisition_seconds": 85,
+      "available": 1782784,
+      "carrier_hz": null,
+      "first_ms": 23640,
+      "frames": [
+        {
+          "bits": "1000000?00010011?1?01100?110100",
+          "erased_seconds": [
+            13,
+            26,
+            31,
+            38
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 23640,
+          "symbols": ".00010000M000?00000M100101?00M1?010100?M110000000M001000100M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": null,
+        "fragment": {
+          "start_ms": 83640,
+          "symbols": ".000"
+        }
+      },
+      "hash": "5c213cc5c0597cbb821ac942264fb183f45336ec541557d7dd4d8f0f1208d383",
+      "labels": [
+        "2021-11-15T19:00Z",
+        "2021-11-15T19:08Z"
+      ],
+      "observed": {
+        "answers": "?",
+        "examined_seconds": 0,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:00Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:08Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "?",
+            "sample": 1956960,
+            "slot": 13,
+            "status": "outside_recording"
+          }
+        ],
+        "missing_span": 1,
+        "origin_ms": 83640,
+        "plan": 0,
+        "slots": [
+          13
+        ],
+        "within_fade": false
+      },
+      "original_errors": 0,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            14,
+            13,
+            0,
+            1,
+            null
+          ],
+          [
+            14,
+            60,
+            60,
+            0,
+            1,
+            null
+          ]
+        ],
+        "clip": {
+          "seconds": 1,
+          "start": 13,
+          "stop": 14
+        },
+        "erased_run_s": 0,
+        "horizon_minutes": 1,
+        "required_differences": 1,
+        "sparse": {
+          "bounds": [
+            [
+              1,
+              1
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 1,
+          "method": "components",
+          "plans": [
+            {
+              "count": 1,
+              "lower_bound": 1,
+              "slots": [
+                13
+              ],
+              "span": 1
+            }
+          ],
+          "support_count": 1
+        },
+        "step_minutes": 1,
+        "wrong_bits": 0
+      },
+      "rate": 20250,
+      "reader": "iq",
+      "source": "iq-b",
+      "timestamp_comparison": [
+        {
+          "minute": "2021-11-15T19:00Z",
+          "start": "2021-11-15T18:59:36.360Z",
+          "start_minus_stamp_ms": -479640
+        },
+        {
+          "minute": "2021-11-15T19:08Z",
+          "start": "2021-11-15T19:07:36.360Z",
+          "start_minus_stamp_ms": 360
+        }
+      ]
+    },
+    "iq-open": {
+      "acquisition_seconds": 72,
+      "available": 1495552,
+      "carrier_hz": null,
+      "first_ms": 10310,
+      "frames": [
+        {
+          "bits": "1000000100010011010011000110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 10310,
+          "symbols": ".00010000M000100000M100101000M100101000M110000000M001000100M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": null,
+        "fragment": {
+          "start_ms": 70310,
+          "symbols": ".00"
+        }
+      },
+      "hash": "ee9ebdfc54e972907b0922e618a9bc534898dbf9f0e18f826f15a4f01a633e60",
+      "labels": [
+        "2001-11-15T19:08Z",
+        "2020-11-14T19:08Z",
+        "2021-04-29T19:08Z",
+        "2021-08-07T19:08Z",
+        "2021-11-05T19:08Z",
+        "2021-11-07T19:08Z",
+        "2021-11-14T19:08Z",
+        "2021-11-15T09:08Z",
+        "2021-11-15T11:08Z",
+        "2021-11-15T18:08Z",
+        "2021-11-15T19:00Z",
+        "2021-11-15T19:08Z",
+        "2021-11-15T19:09Z",
+        "2021-11-15T19:18Z",
+        "2021-11-15T19:28Z",
+        "2021-11-15T19:48Z",
+        "2021-12-05T19:08Z",
+        "2021-12-25T19:08Z",
+        "2023-11-15T19:08Z",
+        "2025-11-15T19:08Z",
+        "2029-11-15T19:08Z",
+        "2031-11-15T19:08Z",
+        "2061-11-15T19:08Z"
+      ],
+      "observed": {
+        "answers": "?????????????????????",
+        "examined_seconds": 0,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2001-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2020-11-14T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-04-29T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-08-07T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-05T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-07T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-14T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T09:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T11:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T18:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:00Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:09Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:18Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:28Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-15T19:48Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-12-05T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-12-25T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2023-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2025-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2029-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2031-11-15T19:08Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2061-11-15T19:08Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "?",
+            "sample": 1504703,
+            "slot": 4,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1524952,
+            "slot": 5,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1545201,
+            "slot": 6,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1565450,
+            "slot": 7,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1686944,
+            "slot": 13,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1727442,
+            "slot": 15,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1747691,
+            "slot": 16,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1767940,
+            "slot": 17,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1828687,
+            "slot": 20,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1889434,
+            "slot": 23,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 1929932,
+            "slot": 25,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2031177,
+            "slot": 30,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2091924,
+            "slot": 33,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2132422,
+            "slot": 35,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2152671,
+            "slot": 36,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2172920,
+            "slot": 37,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2233667,
+            "slot": 40,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2253916,
+            "slot": 41,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2456406,
+            "slot": 51,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2476655,
+            "slot": 52,
+            "status": "outside_recording"
+          },
+          {
+            "answer": "?",
+            "sample": 2496904,
+            "slot": 53,
+            "status": "outside_recording"
+          }
+        ],
+        "missing_span": 50,
+        "origin_ms": 70310,
+        "plan": 0,
+        "slots": [
+          4,
+          5,
+          6,
+          7,
+          13,
+          15,
+          16,
+          17,
+          20,
+          23,
+          25,
+          30,
+          33,
+          35,
+          36,
+          37,
+          40,
+          41,
+          51,
+          52,
+          53
+        ],
+        "within_fade": false
+      },
+      "original_errors": 1,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            5,
+            53,
+            11,
+            22,
+            null
+          ],
+          [
+            5,
+            53,
+            60,
+            1,
+            11,
+            null
+          ],
+          [
+            53,
+            60,
+            60,
+            0,
+            11,
+            null
+          ]
+        ],
+        "clip": {
+          "seconds": 50,
+          "start": 4,
+          "stop": 54
+        },
+        "erased_run_s": 0,
+        "horizon_minutes": 1,
+        "required_differences": 1,
+        "sparse": {
+          "bounds": [
+            [
+              50,
+              21
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 21,
+          "method": "components",
+          "plans": [
+            {
+              "count": 21,
+              "lower_bound": 21,
+              "slots": [
+                4,
+                5,
+                6,
+                7,
+                13,
+                15,
+                16,
+                17,
+                20,
+                23,
+                25,
+                30,
+                33,
+                35,
+                36,
+                37,
+                40,
+                41,
+                51,
+                52,
+                53
+              ],
+              "span": 50
+            }
+          ],
+          "support_count": 21
+        },
+        "step_minutes": 1,
+        "wrong_bits": 0
+      },
+      "rate": 20249,
+      "reader": "iq",
+      "source": "iq-open",
+      "timestamp_comparison": [
+        {
+          "minute": "2001-11-15T19:08Z",
+          "start": "2001-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": -631151999310
+        },
+        {
+          "minute": "2020-11-14T19:08Z",
+          "start": "2020-11-14T19:07:49.690Z",
+          "start_minus_stamp_ms": -31622399310
+        },
+        {
+          "minute": "2021-04-29T19:08Z",
+          "start": "2021-04-29T19:07:49.690Z",
+          "start_minus_stamp_ms": -17279999310
+        },
+        {
+          "minute": "2021-08-07T19:08Z",
+          "start": "2021-08-07T19:07:49.690Z",
+          "start_minus_stamp_ms": -8639999310
+        },
+        {
+          "minute": "2021-11-05T19:08Z",
+          "start": "2021-11-05T19:07:49.690Z",
+          "start_minus_stamp_ms": -863999310
+        },
+        {
+          "minute": "2021-11-07T19:08Z",
+          "start": "2021-11-07T19:07:49.690Z",
+          "start_minus_stamp_ms": -691199310
+        },
+        {
+          "minute": "2021-11-14T19:08Z",
+          "start": "2021-11-14T19:07:49.690Z",
+          "start_minus_stamp_ms": -86399310
+        },
+        {
+          "minute": "2021-11-15T09:08Z",
+          "start": "2021-11-15T09:07:49.690Z",
+          "start_minus_stamp_ms": -35999310
+        },
+        {
+          "minute": "2021-11-15T11:08Z",
+          "start": "2021-11-15T11:07:49.690Z",
+          "start_minus_stamp_ms": -28799310
+        },
+        {
+          "minute": "2021-11-15T18:08Z",
+          "start": "2021-11-15T18:07:49.690Z",
+          "start_minus_stamp_ms": -3599310
+        },
+        {
+          "minute": "2021-11-15T19:00Z",
+          "start": "2021-11-15T18:59:49.690Z",
+          "start_minus_stamp_ms": -479310
+        },
+        {
+          "minute": "2021-11-15T19:08Z",
+          "start": "2021-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 690
+        },
+        {
+          "minute": "2021-11-15T19:09Z",
+          "start": "2021-11-15T19:08:49.690Z",
+          "start_minus_stamp_ms": 60690
+        },
+        {
+          "minute": "2021-11-15T19:18Z",
+          "start": "2021-11-15T19:17:49.690Z",
+          "start_minus_stamp_ms": 600690
+        },
+        {
+          "minute": "2021-11-15T19:28Z",
+          "start": "2021-11-15T19:27:49.690Z",
+          "start_minus_stamp_ms": 1200690
+        },
+        {
+          "minute": "2021-11-15T19:48Z",
+          "start": "2021-11-15T19:47:49.690Z",
+          "start_minus_stamp_ms": 2400690
+        },
+        {
+          "minute": "2021-12-05T19:08Z",
+          "start": "2021-12-05T19:07:49.690Z",
+          "start_minus_stamp_ms": 1728000690
+        },
+        {
+          "minute": "2021-12-25T19:08Z",
+          "start": "2021-12-25T19:07:49.690Z",
+          "start_minus_stamp_ms": 3456000690
+        },
+        {
+          "minute": "2023-11-15T19:08Z",
+          "start": "2023-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 63072000690
+        },
+        {
+          "minute": "2025-11-15T19:08Z",
+          "start": "2025-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 126230400690
+        },
+        {
+          "minute": "2029-11-15T19:08Z",
+          "start": "2029-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 252460800690
+        },
+        {
+          "minute": "2031-11-15T19:08Z",
+          "start": "2031-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 315532800690
+        },
+        {
+          "minute": "2061-11-15T19:08Z",
+          "start": "2061-11-15T19:07:49.690Z",
+          "start_minus_stamp_ms": 1262304000690
+        }
+      ]
+    },
+    "tone-a": {
+      "acquisition_seconds": 115,
+      "available": 1558272,
+      "carrier_hz": null,
+      "first_ms": 52221,
+      "frames": [
+        {
+          "bits": "1000100101010101001000100010100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 52221,
+          "symbols": ".01010000M100100100M101001000M010000100M010000000M?0100110?M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": null,
+        "fragment": {
+          "start_ms": 172221,
+          "symbols": ".01010000M100001100M10"
+        }
+      },
+      "hash": "9a537349869feb3ce9bd6692bdd91bca196de1b150fd034d1829d4d0424f8701",
+      "labels": [
+        "2001-08-10T15:29Z",
+        "2020-08-09T15:29Z",
+        "2021-01-22T15:29Z",
+        "2021-07-21T15:29Z",
+        "2021-08-08T15:29Z",
+        "2021-08-10T05:29Z",
+        "2021-08-10T11:29Z",
+        "2021-08-10T14:29Z",
+        "2021-08-10T15:09Z",
+        "2021-08-10T15:21Z",
+        "2021-08-10T15:28Z",
+        "2021-08-10T15:29Z",
+        "2021-08-10T15:39Z",
+        "2021-08-10T17:29Z",
+        "2021-08-11T15:29Z",
+        "2021-08-14T15:29Z",
+        "2021-08-20T15:29Z",
+        "2021-09-19T15:29Z",
+        "2021-11-18T15:29Z",
+        "2023-08-10T15:29Z",
+        "2025-08-10T15:29Z",
+        "2029-08-10T15:29Z",
+        "2031-08-10T15:29Z",
+        "2061-08-10T15:29Z"
+      ],
+      "observed": {
+        "answers": "10000111011010010?1010",
+        "examined_seconds": 22,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2021-08-10T15:29Z"
+          },
+          {
+            "disagreements": [],
+            "label": "2021-11-18T15:29Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "1",
+            "sample": 929768,
+            "shifts": "111",
+            "slot": 4,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 937768,
+            "shifts": "000",
+            "slot": 5,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 945768,
+            "shifts": "000",
+            "slot": 6,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 953768,
+            "shifts": "000",
+            "slot": 7,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 977768,
+            "shifts": "000",
+            "slot": 10,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1017768,
+            "shifts": "111",
+            "slot": 15,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1025768,
+            "shifts": "111",
+            "slot": 16,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1057768,
+            "shifts": "111",
+            "slot": 20,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1065768,
+            "shifts": "000",
+            "slot": 21,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1073768,
+            "shifts": "111",
+            "slot": 22,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1097768,
+            "shifts": "111",
+            "slot": 25,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1137768,
+            "shifts": "000",
+            "slot": 30,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1145768,
+            "shifts": "111",
+            "slot": 31,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1153768,
+            "shifts": "000",
+            "slot": 32,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1177768,
+            "shifts": "000",
+            "slot": 35,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1185768,
+            "shifts": "111",
+            "slot": 36,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1193768,
+            "shifts": "000",
+            "slot": 37,
+            "status": "read"
+          },
+          {
+            "answer": "?",
+            "sample": 1217768,
+            "shifts": "?00",
+            "slot": 40,
+            "status": "uncertain"
+          },
+          {
+            "answer": "1",
+            "sample": 1225768,
+            "shifts": "111",
+            "slot": 41,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1305768,
+            "shifts": "000",
+            "slot": 51,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 1313768,
+            "shifts": "111",
+            "slot": 52,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 1321768,
+            "shifts": "000",
+            "slot": 53,
+            "status": "read"
+          }
+        ],
+        "missing_span": 1,
+        "origin_ms": 112221,
+        "plan": 0,
+        "slots": [
+          4,
+          5,
+          6,
+          7,
+          10,
+          15,
+          16,
+          20,
+          21,
+          22,
+          25,
+          30,
+          31,
+          32,
+          35,
+          36,
+          37,
+          40,
+          41,
+          51,
+          52,
+          53
+        ],
+        "within_fade": false
+      },
+      "original_errors": 1,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            5,
+            53,
+            11,
+            23,
+            null
+          ],
+          [
+            5,
+            53,
+            60,
+            1,
+            11,
+            null
+          ],
+          [
+            53,
+            60,
+            60,
+            0,
+            11,
+            null
+          ]
+        ],
+        "clip": {
+          "seconds": 50,
+          "start": 4,
+          "stop": 54
+        },
+        "erased_run_s": 0,
+        "horizon_minutes": 1,
+        "required_differences": 1,
+        "sparse": {
+          "bounds": [
+            [
+              50,
+              22
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 21,
+          "method": "components",
+          "plans": [
+            {
+              "count": 22,
+              "lower_bound": 22,
+              "slots": [
+                4,
+                5,
+                6,
+                7,
+                10,
+                15,
+                16,
+                20,
+                21,
+                22,
+                25,
+                30,
+                31,
+                32,
+                35,
+                36,
+                37,
+                40,
+                41,
+                51,
+                52,
+                53
+              ],
+              "span": 50
+            }
+          ],
+          "support_count": 24
+        },
+        "step_minutes": 1,
+        "wrong_bits": 0
+      },
+      "rate": 8000,
+      "reader": "am",
+      "source": "tone-a",
+      "timestamp_comparison": [
+        {
+          "minute": "2021-08-10T15:29Z",
+          "start": "2021-08-10T15:28:07.779Z",
+          "start_minus_stamp_ms": -194221
+        },
+        {
+          "minute": "2021-11-18T15:29Z",
+          "start": "2021-11-18T15:28:07.779Z",
+          "start_minus_stamp_ms": 8639805779
+        }
+      ]
+    },
+    "tone-b": {
+      "acquisition_seconds": 120,
+      "available": 7976773,
+      "carrier_hz": 1004,
+      "first_ms": 57127,
+      "frames": [
+        {
+          "bits": "011001101010?000110000010110100",
+          "erased_seconds": [
+            21
+          ],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 57127,
+          "symbols": ".00001100M011001010M0?0000100M100000010M110000000M001000100M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": {
+          "answer": "0",
+          "conflict": false,
+          "labels": [
+            "2026-12-07T20:56Z"
+          ],
+          "slot": 21
+        },
+        "fragment": {
+          "start_ms": 117127,
+          "symbols": ".00001100M111001010M000000100M100000010M110000000"
+        }
+      },
+      "hash": "bcaca2bbf7678e43f21b0568a4fc64e1c9653b82679a903c3bf3cb06e7c98573",
+      "labels": [
+        "2026-12-07T20:56Z",
+        "2026-12-07T22:56Z"
+      ],
+      "observed": {
+        "answers": "0",
+        "examined_seconds": 1,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2026-12-07T20:56Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "0",
+            "sample": 6630096,
+            "shifts": "000",
+            "slot": 21,
+            "status": "read"
+          }
+        ],
+        "missing_span": 0,
+        "origin_ms": 117127,
+        "plan": 0,
+        "slots": [
+          21
+        ],
+        "within_fade": true
+      },
+      "original_errors": 0,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            22,
+            21,
+            0,
+            1,
+            null
+          ],
+          [
+            22,
+            60,
+            60,
+            0,
+            1,
+            null
+          ]
+        ],
+        "clip": {
+          "seconds": 1,
+          "start": 21,
+          "stop": 22
+        },
+        "erased_run_s": 0,
+        "horizon_minutes": 1,
+        "required_differences": 1,
+        "sparse": {
+          "bounds": [
+            [
+              1,
+              1
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 1,
+          "method": "components",
+          "plans": [
+            {
+              "count": 1,
+              "lower_bound": 1,
+              "slots": [
+                21
+              ],
+              "span": 1
+            }
+          ],
+          "support_count": 1
+        },
+        "step_minutes": 1,
+        "wrong_bits": 0
+      },
+      "rate": 48000,
+      "reader": "translated",
+      "source": "tone-b",
+      "timestamp_comparison": [
+        {
+          "minute": "2026-12-07T20:56Z",
+          "start": "2026-12-07T20:55:02.873Z",
+          "start_minus_stamp_ms": 873
+        }
+      ]
+    },
+    "tone-c": {
+      "acquisition_seconds": 110,
+      "available": 14001989,
+      "carrier_hz": 1004,
+      "first_ms": 49555,
+      "frames": [
+        {
+          "bits": "0110111010010000110000010110100",
+          "erased_seconds": [],
+          "markers": [
+            9,
+            19,
+            29,
+            39,
+            49,
+            59
+          ],
+          "start_ms": 49555,
+          "symbols": ".00001100M111001000M100000100M100000010M110000???M001000100M"
+        }
+      ],
+      "full_analysis": {
+        "extra_bit": null,
+        "fragment": {
+          "start_ms": 289553,
+          "symbols": ".0"
+        }
+      },
+      "hash": "b9a238649af5da61b5faf062b415bb393a9a1b3caffa7299302d9cc38141b336",
+      "labels": [
+        "2006-12-07T21:17Z",
+        "2022-12-07T21:17Z",
+        "2024-12-06T21:17Z",
+        "2026-05-21T21:17Z",
+        "2026-08-29T21:17Z",
+        "2026-10-28T21:17Z",
+        "2026-12-06T21:17Z",
+        "2026-12-07T01:17Z",
+        "2026-12-07T20:17Z",
+        "2026-12-07T21:07Z",
+        "2026-12-07T21:13Z",
+        "2026-12-07T21:15Z",
+        "2026-12-07T21:16Z",
+        "2026-12-07T21:17Z",
+        "2026-12-07T21:37Z",
+        "2026-12-07T21:57Z",
+        "2026-12-07T23:17Z",
+        "2026-12-09T21:17Z",
+        "2026-12-11T21:17Z",
+        "2026-12-15T21:17Z",
+        "2026-12-17T21:17Z",
+        "2026-12-27T21:17Z",
+        "2027-12-07T21:17Z",
+        "2036-12-06T21:17Z",
+        "2066-12-07T21:17Z"
+      ],
+      "observed": {
+        "answers": "0110101011000001110100110010101100000111010011001101100000111010",
+        "examined_seconds": 64,
+        "matches": [
+          {
+            "disagreements": [],
+            "label": "2026-12-07T21:17Z"
+          }
+        ],
+        "measurements": [
+          {
+            "answer": "0",
+            "sample": 5450640,
+            "shifts": "000",
+            "slot": 4,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5498640,
+            "shifts": "111",
+            "slot": 5,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5546640,
+            "shifts": "111",
+            "slot": 6,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 5786640,
+            "shifts": "000",
+            "slot": 11,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 5978640,
+            "shifts": "111",
+            "slot": 15,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6026640,
+            "shifts": "000",
+            "slot": 16,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6218640,
+            "shifts": "111",
+            "slot": 20,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6266640,
+            "shifts": "000",
+            "slot": 21,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6506640,
+            "shifts": "111",
+            "slot": 26,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 6698640,
+            "shifts": "111",
+            "slot": 30,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6746640,
+            "shifts": "000",
+            "slot": 31,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6794640,
+            "shifts": "000",
+            "slot": 32,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6842640,
+            "shifts": "000",
+            "slot": 33,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6938640,
+            "shifts": "000",
+            "slot": 35,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 6986640,
+            "shifts": "000",
+            "slot": 36,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7034640,
+            "shifts": "111",
+            "slot": 37,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7178640,
+            "shifts": "111",
+            "slot": 40,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7226640,
+            "shifts": "111",
+            "slot": 41,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7706640,
+            "shifts": "000",
+            "slot": 51,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 7754640,
+            "shifts": "111",
+            "slot": 52,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 7802640,
+            "shifts": "000",
+            "slot": 53,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 8330640,
+            "shifts": "000",
+            "slot": 64,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 8378640,
+            "shifts": "111",
+            "slot": 65,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 8426640,
+            "shifts": "111",
+            "slot": 66,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 8666640,
+            "shifts": "000",
+            "slot": 71,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 8714640,
+            "shifts": "000",
+            "slot": 72,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 8762640,
+            "shifts": "111",
+            "slot": 73,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 8906640,
+            "shifts": "000",
+            "slot": 76,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 9098640,
+            "shifts": "111",
+            "slot": 80,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9146640,
+            "shifts": "000",
+            "slot": 81,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 9386640,
+            "shifts": "111",
+            "slot": 86,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 9578640,
+            "shifts": "111",
+            "slot": 90,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9626640,
+            "shifts": "000",
+            "slot": 91,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9674640,
+            "shifts": "000",
+            "slot": 92,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9722640,
+            "shifts": "000",
+            "slot": 93,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9818640,
+            "shifts": "000",
+            "slot": 95,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 9866640,
+            "shifts": "000",
+            "slot": 96,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 9914640,
+            "shifts": "111",
+            "slot": 97,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 10058640,
+            "shifts": "111",
+            "slot": 100,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 10106640,
+            "shifts": "111",
+            "slot": 101,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 10586640,
+            "shifts": "000",
+            "slot": 111,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 10634640,
+            "shifts": "111",
+            "slot": 112,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 10682640,
+            "shifts": "000",
+            "slot": 113,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 11210640,
+            "shifts": "000",
+            "slot": 124,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 11258640,
+            "shifts": "111",
+            "slot": 125,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 11306640,
+            "shifts": "111",
+            "slot": 126,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 11642640,
+            "shifts": "000",
+            "slot": 133,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 11738640,
+            "shifts": "000",
+            "slot": 135,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 11786640,
+            "shifts": "111",
+            "slot": 136,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 11978640,
+            "shifts": "111",
+            "slot": 140,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12026640,
+            "shifts": "000",
+            "slot": 141,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 12266640,
+            "shifts": "111",
+            "slot": 146,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 12458640,
+            "shifts": "111",
+            "slot": 150,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12506640,
+            "shifts": "000",
+            "slot": 151,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12554640,
+            "shifts": "000",
+            "slot": 152,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12602640,
+            "shifts": "000",
+            "slot": 153,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12698640,
+            "shifts": "000",
+            "slot": 155,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 12746640,
+            "shifts": "000",
+            "slot": 156,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 12794640,
+            "shifts": "111",
+            "slot": 157,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 12938640,
+            "shifts": "111",
+            "slot": 160,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 12986640,
+            "shifts": "111",
+            "slot": 161,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 13466640,
+            "shifts": "000",
+            "slot": 171,
+            "status": "read"
+          },
+          {
+            "answer": "1",
+            "sample": 13514640,
+            "shifts": "111",
+            "slot": 172,
+            "status": "read"
+          },
+          {
+            "answer": "0",
+            "sample": 13562640,
+            "shifts": "000",
+            "slot": 173,
+            "status": "read"
+          }
+        ],
+        "missing_span": 0,
+        "origin_ms": 109555,
+        "plan": 0,
+        "slots": [
+          4,
+          5,
+          6,
+          11,
+          15,
+          16,
+          20,
+          21,
+          26,
+          30,
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          40,
+          41,
+          51,
+          52,
+          53,
+          64,
+          65,
+          66,
+          71,
+          72,
+          73,
+          76,
+          80,
+          81,
+          86,
+          90,
+          91,
+          92,
+          93,
+          95,
+          96,
+          97,
+          100,
+          101,
+          111,
+          112,
+          113,
+          124,
+          125,
+          126,
+          133,
+          135,
+          136,
+          140,
+          141,
+          146,
+          150,
+          151,
+          152,
+          153,
+          155,
+          156,
+          157,
+          160,
+          161,
+          171,
+          172,
+          173
+        ],
+        "within_fade": true
+      },
+      "original_errors": 1,
+      "plan": {
+        "certificate": [
+          [
+            0,
+            5,
+            173,
+            13,
+            24,
+            null
+          ],
+          [
+            5,
+            6,
+            180,
+            13,
+            22,
+            null
+          ],
+          [
+            6,
+            7,
+            180,
+            2,
+            13,
+            null
+          ],
+          [
+            7,
+            53,
+            180,
+            1,
+            13,
+            null
+          ],
+          [
+            53,
+            180,
+            180,
+            0,
+            13,
+            null
+          ]
+        ],
+        "clip": {
+          "seconds": 170,
+          "start": 4,
+          "stop": 174
+        },
+        "erased_run_s": 0,
+        "horizon_minutes": 3,
+        "required_differences": 3,
+        "sparse": {
+          "bounds": [
+            [
+              170,
+              64
+            ]
+          ],
+          "complete": true,
+          "disjoint_count": 20,
+          "method": "components",
+          "plans": [
+            {
+              "count": 64,
+              "lower_bound": 64,
+              "slots": [
+                4,
+                5,
+                6,
+                11,
+                15,
+                16,
+                20,
+                21,
+                26,
+                30,
+                31,
+                32,
+                33,
+                35,
+                36,
+                37,
+                40,
+                41,
+                51,
+                52,
+                53,
+                64,
+                65,
+                66,
+                71,
+                72,
+                73,
+                76,
+                80,
+                81,
+                86,
+                90,
+                91,
+                92,
+                93,
+                95,
+                96,
+                97,
+                100,
+                101,
+                111,
+                112,
+                113,
+                124,
+                125,
+                126,
+                133,
+                135,
+                136,
+                140,
+                141,
+                146,
+                150,
+                151,
+                152,
+                153,
+                155,
+                156,
+                157,
+                160,
+                161,
+                171,
+                172,
+                173
+              ],
+              "span": 170
+            }
+          ],
+          "support_count": 41
+        },
+        "step_minutes": 1,
+        "wrong_bits": 1
+      },
+      "rate": 48000,
+      "reader": "translated",
+      "source": "tone-c",
+      "timestamp_comparison": [
+        {
+          "minute": "2026-12-07T21:17Z",
+          "start": "2026-12-07T21:16:10.445Z",
+          "start_minus_stamp_ms": 445
+        }
+      ]
+    }
+  },
+  "schema": "closure-clock-samples/1",
+  "status": "post-reveal demonstration"
+}

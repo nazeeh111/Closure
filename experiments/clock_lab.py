@@ -135,7 +135,9 @@ def render():
             }
         )
     extra = json.loads((data.EVIDENCE / "clock-station-traces.json").read_bytes())
+    fragments = json.loads((data.EVIDENCE / "clock-samples.json").read_bytes())["cases"]
     for k, item in other_cases():
+        item["fragment"] = fragments[k]["full_analysis"]["fragment"]
         for f, values in zip(item["frames"], extra[k], strict=True):
             f["trace"] = values
         cases.append(item)

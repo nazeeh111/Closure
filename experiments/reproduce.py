@@ -19,6 +19,7 @@ from . import (
     clock_holdout,
     clock_if,
     clock_lab,
+    clock_samples,
     clock_study,
     compare_ion,
     compare_lab,
@@ -72,6 +73,7 @@ from . import (
     replication,
     ring_check,
     ring_views,
+    sample_check,
     score,
     selection,
     sensitivity,
@@ -279,6 +281,9 @@ def replay(args):
         check("clock-if-scores", clock_if.replay())
         check("clock-audit", clock_audit.audit())
         check("clock-station-traces", clock_lab.other_traces())
+        check("clock-samples", clock_samples.replay())
+        check("sample-check", sample_check.audit())
+        check("clock-masked", clock_samples.mask_check())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())

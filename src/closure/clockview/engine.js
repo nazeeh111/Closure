@@ -773,6 +773,13 @@ const ClosureClock = (() => {
     out.status = out.frames.some((r) => (r.start_ms - origin) % 60000)
       ? "alignment_conflict"
       : "supported";
+    const start_ms = out.frames.at(-1).start_ms + 60000;
+    const available = Math.floor((len - start_ms) / 1000);
+    const pos = (start_ms - tick) / 1000;
+    out.fragment =
+      out.status === "supported" && available > 0 && available < 60
+        ? { start_ms, symbols: stream.slice(pos, pos + available) }
+        : null;
     return out;
   }
   // Additional checks are derived only from the same received audio.
@@ -977,8 +984,26 @@ const ClosureClock = (() => {
         .sort(),
     };
   }
+  function fragmentBit(tail, cal) {
+    if (!tail || !cal?.next) return null;
+    const slot = cal.next.second;
+    if (slot >= tail.symbols.length) return null;
+    const conflict = [...tail.symbols].some(
+      (c, s) =>
+        (s === 0 && "01M".includes(c)) ||
+        (markers.includes(s) && "01".includes(c)) ||
+        (!markers.includes(s) && c === "M") ||
+        (reserved.includes(s) && c === "1"),
+    );
+    const answer = tail.symbols[slot];
+    if (!"01".includes(answer) || conflict)
+      return { slot, answer: "?", labels: cal.labels, conflict };
+    const labels = cal.labels.filter((t) => signature(t, cal.frames, [slot]) === answer);
+    return { slot, answer, labels, conflict };
+  }
+
   function crossCheck(entry, cal, errors = 0) {
-    const check = {};
+    const check = { fragment: fragmentBit(entry.fragment, cal) };
     if (entry.checks?.length && cal?.listed && cal.count) {
       const retained = cal.labels.filter((t) =>
         entry.checks.every((z) => {

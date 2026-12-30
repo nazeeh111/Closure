@@ -1,0 +1,11 @@
+{
+  "omitted_samples": {
+    "iq-a": 4134704,
+    "iq-b": 61534,
+    "iq-open": 37624,
+    "tone-a": 462272,
+    "tone-b": 2168773,
+    "tone-c": 5649989
+  },
+  "schema": "closure-masked-clock/1"
+}

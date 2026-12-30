@@ -8,6 +8,10 @@ In the [AC0G-B4 clock examples](broadcast-clock.md), one minute has a unique cal
 
 The [five-recording timestamp test](clock-holdout.md) achieved one unique filename match out of five, below the required three. A separate 1000 Hz minute marker resolved an eight-minute ambiguity at W2NAF. A radio recording from Utah disagreed with the filename by 194.221 seconds as a start but by only 0.563 seconds as an end. Three spoken announcements support the inferred sequence of minutes. The end-time explanation followed the reveal and the start remains a miss. The separate translated-carrier estimates at 1004 Hz are also reported.
 
+With a known second grid, one five-second marked fade and one further wrong bit, the [minimum storage](time-slots.md) is 16 one-second slots over 199 seconds. Allow one original retained bit also to be wrong, and the minimum is 106 slots over 230 seconds. Both results are conditional on the same real faded minute and a four-minute follow-up horizon.
+
+In a separate [post-reveal replay](one-pulse.md), one second in an unfinished minute distinguishes 20:56 from 22:56 in the earlier Gqrx recording. Across six replays, blanking 12,514,896 normalized sample frames outside the acquisition and scheduled windows leaves every decision unchanged.
+
 ## How many incorrect observations would change the answer?
 
 In an [exploratory comparison of Oregon radar predictors](measurement-budget.md), Closure placed all 908 missing west-radar outcomes against the east-radar spectrum. The spectrum still outranked mean intensity on that schedule. Changing 13 measured reference values cannot erase the advantage. Changing 14 can. The result counts pairs within month and UTC. Its support and weighting differ from the [registered radar score](oregon.md).

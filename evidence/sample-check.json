@@ -1,0 +1,111 @@
+{
+  "decisions": {
+    "iq-a": {
+      "initial": 29,
+      "remaining": 1,
+      "requested": 104,
+      "unread": [
+        202,
+        203
+      ]
+    },
+    "iq-b": {
+      "initial": 2,
+      "remaining": 2,
+      "requested": 1,
+      "unread": [
+        13
+      ]
+    },
+    "iq-open": {
+      "initial": 23,
+      "remaining": 23,
+      "requested": 21,
+      "unread": [
+        4,
+        5,
+        6,
+        7,
+        13,
+        15,
+        16,
+        17,
+        20,
+        23,
+        25,
+        30,
+        33,
+        35,
+        36,
+        37,
+        40,
+        41,
+        51,
+        52,
+        53
+      ]
+    },
+    "tone-a": {
+      "initial": 24,
+      "remaining": 2,
+      "requested": 22,
+      "unread": [
+        40
+      ]
+    },
+    "tone-b": {
+      "initial": 2,
+      "remaining": 1,
+      "requested": 1,
+      "unread": []
+    },
+    "tone-c": {
+      "initial": 25,
+      "remaining": 1,
+      "requested": 64,
+      "unread": []
+    }
+  },
+  "pulse": {
+    "amplitude_pcm": {
+      "1004": [
+        7506.955,
+        9042.569,
+        9231.376,
+        9415.914,
+        9481.963
+      ],
+      "1104": [
+        948.497,
+        62.834,
+        41.422,
+        53.088,
+        46.01
+      ],
+      "904": [
+        848.337,
+        37.317,
+        61.145,
+        43.871,
+        56.528
+      ]
+    },
+    "at_sample": 6630096,
+    "middle_to_early": [
+      0.07208,
+      0.06625
+    ],
+    "predictions": {
+      "0": "2026-12-07T20:56Z",
+      "1": "2026-12-07T22:56Z"
+    },
+    "windows_ms": [
+      50,
+      250,
+      350,
+      650,
+      850
+    ]
+  },
+  "schema": "closure-sample-check/1"
+}

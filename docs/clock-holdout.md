@@ -52,6 +52,8 @@ In the earlier Gqrx example, the envelope allows 20:56 and 22:56. The lower side
 
 Before comparison we require a nonempty, fully enumerated list for each reading. Shift labels back by the nearest whole number of minutes from the earliest first detected boundary. Reject the combination if any residual exceeds 50 ms in magnitude. Estimate the boundary using the median of the three shifted positions. Tolerance of one failed calendar analysis assumes valid alignment. It gives no guarantee about absolute phase, shared clock error or demodulator delay.
 
+A separate [one-second measurement](one-pulse.md) in the unfinished minute reached the same decision. It uses only the envelope after the first 120 seconds of acquisition. This was an exploratory follow-up after the labels were known.
+
 ## Freeze, read back, reveal
 
 Each decision below links to the public tag and the [local record of each fetched commit](../evidence/clock-audit.json). The standard-library checker verifies the recorded hashes, enumerates the feasible calendar times from the stored bits and recomputes the scores. It cannot reconstruct a private history of access or verify an external clock.

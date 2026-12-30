@@ -6,7 +6,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from . import audio_code, clock_reader, time_slots, timecode
+from . import audio_code, clock_reader, clock_samples, time_slots, timecode
 
 
 def register(commands):
@@ -25,6 +25,12 @@ def register(commands):
     )
     p.add_argument(
         "--prefix", action="store_true", help="use the first six minutes of a longer WAV"
+    )
+    p.add_argument(
+        "--acquire",
+        type=int,
+        metavar="SECONDS",
+        help="plan from this WAV prefix, then read only scheduled later seconds",
     )
     p.add_argument(
         "--carrier",
@@ -90,7 +96,9 @@ def describe(packet):
             out.append(
                 f"Excluded {layout['ignored_after_riff']} bytes beyond the declared recording."
             )
-        if layout["available"] != layout["used"]:
+        if "acquisition_seconds" in layout:
+            out.append(f"Using {layout['acquisition_seconds']} seconds for acquisition.")
+        elif layout["available"] != layout["used"]:
             out.append("Using the first six minutes.")
     if record.get("translated"):
         t = record["translated"]
@@ -156,10 +164,24 @@ def describe(packet):
                 + (", ".join(q["labels"][:5]) if q["labels"] else "conflict")
                 + (" …" if len(q["labels"]) > 5 else "")
             )
+    if record.get("extra_bit"):
+        extra = record["extra_bit"]
+        out.append(
+            f"Partial next minute · second {extra['slot']} reads {extra['answer']}. "
+            + (
+                "Check framing before use."
+                if extra["conflict"]
+                else "With correct alignment and an exact bit, one label remains."
+                if len(extra["labels"]) == 1
+                else f"With correct alignment and an exact bit, {len(extra['labels'])} labels remain."
+            )
+        )
     info = record.get("timing", {})
     for k, name in [
         ("calendar", "Calendar"),
         ("marker", "With marker"),
+        ("fragment", "With partial minute"),
+        ("readback", "With follow-up"),
         ("one_view_may_fail", "Allow one faulty analysis"),
     ]:
         rows = info.get(k, [])
@@ -205,6 +227,19 @@ def describe(packet):
                 out.append(", ".join(map(str, p["slots"])))
         if "readback" in packet:
             result = packet["readback"]
+            if "measurements" in result:
+                out.append(
+                    f"Examined {_units(result['examined_seconds'], 'individual second')} after acquisition."
+                )
+                out.append("Readings in schedule order · " + result["answers"])
+                for flag, why in [
+                    ("overlaps_prefix", "inside the acquisition"),
+                    ("outside_recording", "beyond the recording"),
+                    ("uncertain", "uncertain"),
+                ]:
+                    lost = [str(m["slot"]) for m in result["measurements"] if m["status"] == flag]
+                    if lost:
+                        out.append(f"Slots {why} · " + ", ".join(lost))
             if not result["within_fade"]:
                 out.append("Recorded losses exceed the specified fade. The guarantee is lost.")
             rows = result["matches"]
@@ -232,18 +267,24 @@ def run(args):
         args.iq or args.prefix or args.stamp is not None or args.carrier is not None
     ):
         raise ValueError("sample layout and timestamp options require --wav")
+    if args.acquire is not None and (not args.wav or args.prefix or args.answers is not None):
+        raise ValueError("use --acquire with --wav and without --prefix or --answers")
+    tape = None
     if args.wav:
         with args.wav.open("rb") as f:
             raw = f.read(audio_code.MAX_FILE + 1)
-        record = clock_reader.decode(
-            raw, iq=args.iq, prefix=args.prefix, carrier=args.carrier, errors=args.errors
-        )
+        if args.acquire is None:
+            record = clock_reader.decode(
+                raw, iq=args.iq, prefix=args.prefix, carrier=args.carrier, errors=args.errors
+            )
+        else:
+            tape = clock_samples.Tape(raw, iq=args.iq)
+            record = tape.acquire(args.acquire, carrier=args.carrier, errors=args.errors)
         stamp = (
             datetime.fromisoformat(args.stamp)
             if args.stamp
             else clock_reader.label_time(args.wav.name)
         )
-        record["timing"] = clock_reader.check_time(record, stamp=stamp)
     else:
         cal = timecode.candidates(args.word, errors=args.errors)
         record = {
@@ -253,8 +294,15 @@ def run(args):
             "frames": [{"bits": w} for w in args.word],
         }
     result = _plan(record, args.minutes, args.fade, args.wrong)
-    if args.schedule is not None and args.answers is None:
-        raise ValueError("use --schedule with --answers")
+    if tape is not None:
+        if result["followup"] and result["followup"]["sparse"]:
+            result["readback"] = tape.check(
+                record, result["followup"], 0 if args.schedule is None else args.schedule - 1
+            )
+        elif args.schedule is not None:
+            raise ValueError("no schedule available after acquisition")
+    elif args.schedule is not None and args.answers is None:
+        raise ValueError("use --schedule with --answers or --acquire")
     if args.answers is not None:
         if not result["followup"]:
             raise ValueError("need an ambiguous recording with an available plan")
@@ -264,6 +312,15 @@ def run(args):
             0 if args.schedule is None else args.schedule - 1,
             args.answers,
         )
+    if args.wav:
+        record["timing"] = clock_reader.check_time(record, stamp=stamp)
+        if "readback" in result and record["frames"]:
+            record["timing"]["readback"] = clock_reader.intervals(
+                [r["label"] for r in result["readback"]["matches"]],
+                record["frames"][0]["start_ms"],
+                record["layout"],
+                stamp,
+            )
     if args.out:
         body = (json.dumps(result, allow_nan=False, sort_keys=True, indent=2) + "\n").encode()
         with args.out.open("xb") as f:
