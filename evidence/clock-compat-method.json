@@ -1,0 +1,10 @@
+{
+  "files": {
+    "experiments/CLOCK-SIDES.md": "2d939c1cbe8021810d162e468f4043f44070830b9a7ff889cb5843b45488f588",
+    "experiments/clock_followup.py": "f421acea1576e3038178443f5bb9b0d51fd3eb71e471ba6b57c073becac59922",
+    "src/closure/receiver_clock.py": "c3a278f1e7402900b67c596c30ce01de3f804258de22d13362006b34747e904f"
+  },
+  "parent_issue": "0bd8d9f7644e259d2d5c75d3580646a1a3ba92be3a43f13d1d4568d78aa51630",
+  "parent_readback": "ab516daf3b51097a2870cd5b39c36551f61fbfa91ce367dfa7ffabf22956438c",
+  "schema": "closure-clock-compat-method/1"
+}
