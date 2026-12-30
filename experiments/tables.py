@@ -219,8 +219,264 @@ def peak_forecasts():
             )
 
 
+def clock_replays():
+    yield (
+        "source",
+        "prefix_s",
+        "rate_hz",
+        "first_frame_ms",
+        "old_errors",
+        "new_errors",
+        "fade_s",
+        "initial_labels",
+        "selected",
+        "read",
+        "remaining",
+        "within_loss",
+        "minute_if_unique",
+        "label_offset_ms",
+    )
+    for k, r in sorted(load("clock-samples")["cases"].items()):
+        a, p = r["observed"], r["plan"]
+        matches = a["matches"]
+        only = r["timestamp_comparison"][0] if len(matches) == 1 else {}
+        yield (
+            k,
+            r["acquisition_seconds"],
+            r["rate"],
+            r["first_ms"],
+            r["original_errors"],
+            p["wrong_bits"],
+            p["erased_run_s"],
+            len(r["labels"]),
+            len(a["slots"]),
+            a["answers"].count("0") + a["answers"].count("1"),
+            len(matches),
+            int(a["within_fade"]),
+            only.get("minute"),
+            only.get("start_minus_stamp_ms"),
+        )
+
+
+def clock_schedules():
+    yield (
+        "old_errors",
+        "labels",
+        "schedule",
+        "span_s",
+        "kept_s",
+        "slot",
+        "followup_minute",
+        "second",
+    )
+    for r in load("slot-study")["cases"]:
+        for i, q in enumerate(r["plan"]["sparse"]["plans"], 1):
+            for s in q["slots"]:
+                m, t = divmod(s, 60)
+                yield r["original_errors"], len(r["labels"]), i, q["span"], q["count"], s, m + 1, t
+
+
+def packets():
+    q = load("comb-prediction")
+    return (
+        ("W2NAF", load("comb-outcome")["target"]),
+        ("N6GN", q["pilot"]),
+        ("reference", q["source"]),
+    )
+
+
+def tone_lines():
+    yield (
+        "source",
+        "level",
+        "window",
+        "start_sample",
+        "stop_sample",
+        "rate_hz",
+        "baseband_hz",
+        "carrier_offset_hz",
+        "amplitude_units",
+        "phase_mdeg",
+        "guard_units",
+        "minus25",
+        "plus25",
+        "minus35",
+        "plus35",
+        "minus45",
+        "plus45",
+    )
+    for name, packet in packets():
+        t = packet["measurement"]
+        for s in t["steps"]:
+            for w, r in zip(("early", "late"), s["sections"], strict=True):
+                for k, v in zip((-4000, -3000, -2000, 2000, 3000, 4000), r["lines"], strict=True):
+                    yield (
+                        name,
+                        s["step"] + 1,
+                        w,
+                        *r["samples"],
+                        t["rate"],
+                        k,
+                        t["carrier_eighths"] / 8,
+                        v["amplitude"],
+                        v["phase_mdeg"],
+                        max(v["guards"]),
+                        *v["guards"],
+                    )
+
+
+def tone_results():
+    yield (
+        "source",
+        "level",
+        "early",
+        "guards",
+        "usable",
+        "eligible",
+        "spread_mdb",
+        "gain_hit",
+        "after_one_loss_mdb",
+        "phase_negative_mdeg",
+        "phase_positive_mdeg",
+        "phase_hit",
+    )
+    for name, packet in packets():
+        for guard, q in sorted(packet["checks"].items()):
+            for r in q["pairs"]:
+                phase = [
+                    r["phase"].get(key, {}).get("remaining_mdeg")
+                    for key in ("negative", "positive")
+                ]
+                yield (
+                    name,
+                    r["step"] + 1,
+                    int(r["step"] < 5),
+                    guard,
+                    len(r["usable_hz"]),
+                    int(r["eligible"]),
+                    (r["gain"] or {}).get("spread_mdb"),
+                    int(r["gain"]["over_2db"]) if r["gain"] else None,
+                    (r["one_loss"] or {}).get("spread_mdb"),
+                    *phase,
+                    int(any(v is not None and v > 20000 for v in phase)) if r["phase"] else None,
+                )
+
+
+def tone_alignment():
+    study = load("tone-shift")
+    yield ("source", *study["columns"])
+    for k, name in [("iq-b", "W2NAF"), ("iq-open", "N6GN")]:
+        for r in study["records"][k]["rows"]:
+            yield name, *r
+
+
+def tone_error():
+    yield (
+        "source",
+        "level",
+        "error_scale",
+        "retained_hz",
+        "lower",
+        "upper",
+        "gain_num",
+        "gain_den",
+        "phase_udeg_num",
+        "phase_udeg_den",
+        "slope_udeg_num",
+        "slope_udeg_den",
+        "interval_count",
+    )
+    for row in load("phasor-study")["plans"]:
+        q = row["result"]
+        w = q["witness"]
+        yield (
+            "W2NAF" if row["source"] == "target" else "N6GN",
+            row["step"] + 1,
+            row["basis"],
+            " ".join(map(str, q["frequencies_hz"])),
+            q["lower"] / q["units"],
+            q["upper"] / q["units"],
+            *w["gain"],
+            *w["phase_udeg"],
+            *w["slope_udeg"],
+            len(q["excluded_intervals"] or []),
+        )
+
+
+def band_support():
+    yield (
+        "record",
+        "index",
+        "center_hz",
+        "level_mdb",
+        "phase_mdeg",
+        "weakest_ppm",
+        "membership",
+        "in_example",
+    )
+    for name, item in load("shape-bounds")["records"].items():
+        q = item["fits"]["joint"]
+        for r in item["contrasts"]:
+            k = r["index"]
+            status = next(g for g in ("always_kept", "always_dropped", "exchangeable") if k in q[g])
+            yield (
+                name,
+                k,
+                r["center_hz"],
+                r["level_mdb"],
+                r["phase_mdeg"],
+                r["weakest_ppm"],
+                status,
+                int(k in q["witness"]["kept"]),
+            )
+
+
+def spectral_matches():
+    yield (
+        "window",
+        "held_copy",
+        "candidate_copy",
+        "lower",
+        "upper",
+        "minimum_relative_correction",
+        "maximum_of_minimum",
+        "same_copy",
+    )
+    q = load("shape-check")
+    for mode, s in q["comparisons"].items():
+        for j, b in enumerate(s["pairs"], 1):
+            for i, v in enumerate(b, 1):
+                lo, hi = v["minimum_relative_error_ppm"]
+                yield (
+                    mode,
+                    j,
+                    i,
+                    v["lower"] / q["score_scale"],
+                    v["upper"] / q["score_scale"],
+                    lo / 1e6,
+                    hi / 1e6,
+                    int(i == j),
+                )
+
+
 def tables():
-    for function in (timing, crests, windows, directions, spacing, quarters, peak_forecasts):
+    for function in (
+        timing,
+        crests,
+        windows,
+        directions,
+        spacing,
+        quarters,
+        peak_forecasts,
+        clock_replays,
+        clock_schedules,
+        tone_lines,
+        tone_results,
+        tone_alignment,
+        tone_error,
+        band_support,
+        spectral_matches,
+    ):
         buf = io.StringIO(newline="")
         csv.writer(buf, lineterminator="\n").writerows(function())
         yield function.__name__.replace("_", "-") + ".csv", buf.getvalue().encode()
@@ -238,6 +494,7 @@ def tables():
         "echo-lines",
         "echo-heights",
         "ion-issued",
+        "comparison-witness",
     ):
         yield name + ".csv", (ROOT / "evidence" / (name + ".csv")).read_bytes()
     for f, k in (("docs/tables.md", "README.md"), ("NOTICE.md", "NOTICE.md")):

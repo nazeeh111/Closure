@@ -5,7 +5,7 @@
 ## First try the archived signal
 
 1. On **W2NAF**, look at the six dots. Each is the change between two measurements half a second apart. A common gain would put every dot at the same horizontal position. The bars allow a separate error in each reading. The gap between incompatible ranges is **6.429 dB**.
-2. Select the −2 kHz row to remove one frequency. Select it again to restore it. Raise the interference allowance, or change the window placement to **Automatic search**. You are now exploring different assumptions. Restore the original settings to compare with the published prediction.
+2. Select the +3 kHz row to remove the frequency that reduces this spread most. It falls to 4.796 dB. Select it again to restore it. Raise the interference allowance, or change the window placement to **Automatic search**. You are now exploring different assumptions. Restore the original settings to compare with the published prediction.
 3. Open [**Alignment**](https://nazeeh111.github.io/Closure/tones.html#w2naf-timing). Click **Nearest reversal**. A shift of just **+9 ms** changes the early gain count from one to two. The strongest level still shows a spread above 6 dB there. Try the phase test and the N6GN pilot.
 4. In **Error limits**, compare the amount of error needed to account for every frequency under a common gain, phase and delay. These are precomputed limits on the published recording. They always use the original alignment.
 5. **Data** shows both readings and the exact sample frame numbers for the chosen level. **Save** writes a local JSON file including the assumptions. You can inspect the measured amplitudes and dropouts without sending audio anywhere.

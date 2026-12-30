@@ -254,7 +254,7 @@
        <div class="summary" role="status"><div class="loud">${q ? fixed(q.spread_mdb / 1000) + " <span>dB</span>" : "Insufficient data"}</div><p>${wording}</p></div>
        ${line("Usable tones", support + " / 6")}
        ${q?.extremes_hz.length ? line("Limiting pair", q.extremes_hz.map(tone).join(" and ")) : ""}
-       ${q ? line(skip === null ? "With any one tone lost" : "With another loss", md(z.one_loss.spread_mdb)) : ""}
+       ${q ? line("Minimum without " + tone(active().drop), md(z.one_loss.spread_mdb)) : ""}
        ${settings()}
        ${item.shift ? btn("Check alignment " + icon("arrow"), "timing") : ""}
       </section>
@@ -542,14 +542,14 @@
       source: item.key || "local",
       measurement: measurement(),
       search: automatic ? item.automatic.search : item.search,
-      registered: plane() && !automatic,
+      registered: plane() && !automatic && skip === null && guard === 1,
       guard,
       omitted_hz: skip,
       report: measurement() ? report : null,
     };
     if (tab === "timing")
       value.alignment = {
-        registered: true,
+        registered: shift === 0 && delta === 0,
         selected: item.shift.rows.find((r) => r[0] === shift && r[1] === delta),
         columns: [
           "shift_ms",

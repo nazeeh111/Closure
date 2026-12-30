@@ -20,6 +20,24 @@ def test_tables_with_real_counts(tmp_path):
         def get(key):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
+        assert sum(name.endswith(".csv") for name in z.namelist()) == 29
+        assert len(get("clock-schedules")) == 139
+        assert len(get("clock-replays")) == 6
+        assert len(get("spectral-matches")) == 8
+        assert len(get("tone-lines")) == 360
+        assert len(get("tone-error")) == 44
+        assert len(get("tone-alignment")) == 2178
+        tones = get("tone-results")
+        assert len(tones) == 120
+        primary = [
+            r for r in tones if (r["source"], r["early"], r["guards"]) == ("W2NAF", "1", "1")
+        ]
+        assert len(primary) == 5
+        assert sum(int(r["gain_hit"] or 0) for r in primary) == 1
+        assert sum(int(r["phase_hit"] or 0) for r in primary) == 1
+        bands = [r for r in get("band-support") if r["record"] == "held"]
+        assert len(bands) == 76 and sum(int(r["in_example"]) for r in bands) == 25
+        assert sum(r["membership"] == "exchangeable" for r in bands) == 2
         assert len(get("flash-measurements")) == 1440
         issues = get("ion-issued")
         assert len(issues) == 880

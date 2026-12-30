@@ -1,12 +1,24 @@
 # Closure
 
-**Can a group of imperfect radios tell a moving ionosphere from a drifting clock?**
+**What can imperfect radios tell us about the ionosphere?**
 
-Closure is an open-source, receive-only high-frequency (HF) radio observatory. It turns recordings into time-stamped measurements, finds combinations that cancel receiver and transmitter errors, and reports when the network cannot separate the sky from the hardware. It looks for traveling ionospheric disturbances (TIDs), waves in the density of free electrons above Earth. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI observations.
+Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
-[**Compare forecasts**](https://nazeeh111.github.io/Closure/compare.html) · [**Try the echo lab**](https://nazeeh111.github.io/Closure/echo.html) · [**Open the field lab**](https://nazeeh111.github.io/Closure/lab.html) · [**Explore the 15:27 pulse**](https://nazeeh111.github.io/Closure/pulse.html) · [25-minute workshop](docs/workshop.md) · [Explore the real recordings](https://nazeeh111.github.io/Closure/) · [Try the synthetic network](https://nazeeh111.github.io/Closure/array.html) · [Receiver study (PDF)](output/pdf/closure-research-note.pdf) · [Radar study (PDF)](output/pdf/closure-radar-study.pdf) · [All results](docs/results.md) · [Download Closure 0.4.0](https://github.com/nazeeh111/Closure/releases/tag/v0.4.0)
+**[Try the tone lab](https://nazeeh111.github.io/Closure/tones.html)** · [Read the illustrated study](output/pdf/closure-uncertainty-study.pdf) · [Download Closure 0.5.0](https://github.com/nazeeh111/Closure/releases/tag/v0.5.0) · [All measurements and misses](docs/results.md)
 
-[![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
+In the tone lab, select **+3 kHz**. Even after removing that reading, two tones disagree by at least **4.796 dB** under the displayed error model. Choose **Alignment → Nearest reversal**. Moving the windows nine milliseconds changes the five-level verdict. The recording is real. [Check how it was scored](docs/tones.md).
+
+| Start with | Open | Try |
+|---|---|---|
+| No radio | [Field lab](https://nazeeh111.github.io/Closure/lab.html) | [A 25-minute workshop](docs/workshop.md) on real signals |
+| A WWV or WWVH audio file | [Broadcast clock](https://nazeeh111.github.io/Closure/clock.html) | [Recover a missing timestamp](docs/broadcast-clock.md#bring-a-recording) |
+| Complex I/Q samples | [Tone lab](https://nazeeh111.github.io/Closure/tones.html) | [Find six tones automatically](docs/tone-reader.md) |
+| A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
+| Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
+
+The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 444 pinned inputs.
+
+**Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
 
 ## Six steady tones, half a second apart
 
@@ -113,6 +125,8 @@ In the [sixth prediction register](https://github.com/nazeeh111/Closure/tree/pre
 
 ## Try the measurement
 
+[![Measured relative lag on May 10 and 11 follows the transferred clock model. Coverage falls from 41 to 15 of 48 half-hours.](docs/timing.svg)](https://nazeeh111.github.io/Closure/#clock)
+
 Open the replay, select **May 11**, and move the time slider. The model continues across the day. Blue points disappear when the receivers no longer support a timing estimate. Switch to **Station holdouts**, compare the prediction with the issue time and reveal the measurement. Under **Wave geometry**, change the wave model and watch which directions could have produced the same three phases.
 
 The most convincing result so far is a **relative clock correction**. Two overlapping 10 MHz streams exhibited a lag change of about 12 seconds per day. On May 10 and 11, 2024, 681 of 789 eligible minutes with split carrier peaks still yielded a confirmed differential beat near the predicted offset. Only one matched minute in the shifted control did.
@@ -123,7 +137,7 @@ The station forecasts failed an important test. Across 176 future windows, 28 of
 
 ## Run a five-station experiment
 
-Use Python 3.11 or newer. Installation fetches NumPy and a checksum-pinned QuartzLab wheel. Replay needs no account, receiver, cloud service or GPU.
+Use Python 3.11 or newer. Installation fetches NumPy and a checksum-pinned QuartzLab wheel. The simulated campaign and the bundled matching example need no receiver, cloud service or GPU.
 
 ```sh
 git clone https://github.com/nazeeh111/Closure.git
@@ -157,6 +171,7 @@ If large public GitHub downloads are unavailable over the default transport, see
 | If you want to… | Start here |
 |---|---|
 | Inspect the historical forecasts before reveal | [First register](https://github.com/nazeeh111/Closure/tree/predictions-001), [independent validation](https://github.com/nazeeh111/Closure/tree/predictions-002), [missing band](https://github.com/nazeeh111/Closure/tree/predictions-003) and [power-only spacing](https://github.com/nazeeh111/Closure/tree/predictions-004) |
+| Revisit the earlier interactive experiments | [Eclipse echoes](https://nazeeh111.github.io/Closure/echo.html), [solar flare](https://nazeeh111.github.io/Closure/pulse.html), [receiver study](output/pdf/closure-research-note.pdf) and [radar study](output/pdf/closure-radar-study.pdf) |
 | Audit all misses, controls and gaps | [Results](docs/results.md), [per-window evidence](evidence/) and [experiment protocols](experiments/) |
 | Test a prediction on fresh recordings | [Open February 2027 replication](experiments/REPLICATION.md) and [fixed predictions](evidence/future.json) |
 | Practice a forecast without a radio | [A two-batch rehearsal](docs/practice.md) |

@@ -1,5 +1,16 @@
 # Release history
 
+## 0.5.0
+
+[Compare six tones](https://nazeeh111.github.io/Closure/tones.html), [recover a recording time](https://nazeeh111.github.io/Closure/clock.html) or [challenge a forecast](https://nazeeh111.github.io/Closure/compare.html). All three accept local data. The [ten-page study](output/pdf/closure-uncertainty-study.pdf) explains the measurements, proof checks and remaining field questions.
+
+- [Tone test](docs/tones.md). The main W2NAF prediction missed at one of five levels. The separate phase test passed. Moving the analysis windows by nine milliseconds changes the five-level result. The strongest spread stays at least 4.775 dB across the 1,089 tested alignments. Use `closure tones` for complex I/Q.
+- [Repeated WWV noise](docs/shape.md). Both the original template test and the phase-based follow-up missed. An independent calculation encloses the continuous delay fits. Two solvers find the [largest consistent frequency sets](docs/band-support.md).
+- [Clock](docs/clock-holdout.md). The five-recording timestamp test matched one. The viewer and `closure clock` compare time signals, partial minutes, sidebands and file labels. A [sparse recording plan](docs/time-slots.md) distinguishes 16 possible times with 16 one-second slots under a specified loss and error model.
+- [Comparisons](docs/compare.md). `closure compare` accepts shared missing readings, uncertain calibration and fixed pair lists. Use `freeze`, `reveal` and `verify` to commit and score a comparison. On [one Oregon schedule](docs/measurement-budget.md), thirteen changed references cannot overturn the order. Fourteen can.
+- [Independent sounders](docs/ion-results.md). Both primary height-order tests failed on held dates. A comparison of 90-minute changes passed on the observed subset. Missing targets and physical interpretation remain open.
+- Eight offline HTML instruments, five studies, 29 CSV tables, the wheel and source archive accompany the release. The complete replay uses 444 provider files. The [prospective field trial](experiments/REPLICATION.md) and real coherent dual-polarization validation remain open.
+
 ## 0.4.0
 
 [Echo lab](https://nazeeh111.github.io/Closure/echo.html) lets you predict a delay before revealing the sweeps, compare the Austin ionosonde, test receiver gain and choose a calibration that survives missing frequencies. It uses 159 HamSCI eclipse recordings with 1,580 measured sweep spectra. The offline copy contains the answers and can record your practice results locally.

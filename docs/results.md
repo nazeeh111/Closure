@@ -1,5 +1,9 @@
 # What the receivers resolved
 
+[Ten-page illustrated study](../output/pdf/closure-uncertainty-study.pdf) · [Try the measurements](https://nazeeh111.github.io/Closure/tones.html) · [Check the 29 tables](tables.md)
+
+The withheld-station timing comparison failed, with 28 of 81 alerts within five minutes against 31 for the fixed midpoint. The results below address more limited measurement questions. None establishes a reliable disturbance warning.
+
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
 ## Did the steady tones change within a second?

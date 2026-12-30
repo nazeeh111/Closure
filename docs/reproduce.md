@@ -142,7 +142,7 @@ The runner compares the original forecast values, all scores, model alternatives
 
 - Use `--gh` for the GitHub CLI transport if raw downloads are unavailable. An authenticated CLI can avoid public rate limits. Neither the analysis nor any credentials are sent to the instrument maintainers.
 - Use `--offline` after downloading the files. A partial or incorrect input is rejected. Review a corrupt local copy and restore the identified blob before resuming.
-- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part echo`, `--part envelope`, `--part voltage`, `--part circles`, `--part gaps` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
+- Use `--part stations`, `--part external`, `--part bands`, `--part power`, `--part neighbors`, `--part radar`, `--part oregon`, `--part tokyo`, `--part flash`, `--part echo`, `--part envelope`, `--part voltage`, `--part circles`, `--part gaps`, `--part ion`, `--part compare`, `--part clock`, `--part utc`, `--part shape`, `--part tones`, `--part tone-lab` or `--part hardware` to isolate a calculation. Digital RF replay reads thousands of compressed HDF5 members and is the slowest component. Downloaded files are reused.
 - The registered comparisons and the subsequent explorations are distinct. [Context](../experiments/context.py), [fringes](../experiments/fringes.py) and [placement](../experiments/design.py) are exploratory. Inspect the [negative results](results.md) alongside the positive tests.
 
 From the current GitHub checkout, the [post-release phase checks](../experiments/PHASE_CONTROL.md) are a separate experiment. They use the same two multiband days. Run `python -m experiments.phase_control evidence/phase-control.json --check` after downloading them. This analysis was added after version 0.1.0 and does not alter any of its score files.
@@ -207,7 +207,7 @@ For a complete packet replay, follow [the field instructions](field.md). With th
 
 The [radar note](../output/pdf/closure-radar-study.pdf) draws its figures from the measurement tables and scores. See the [locally recorded public revisions](../evidence/radar-readbacks.json) used before the radar file downloads. The listed cache states and clock times are local observations. Git tags verify the published content. They cannot prove who had already seen a public archive.
 
-The [seven-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The [radar comparison](../output/pdf/closure-radar-study.pdf) and the [pulse study](../output/pdf/closure-pulse-study.pdf) each have their own seven-page paper and build command. The [eight-page echo study](../output/pdf/closure-echo-study.pdf) covers the held radio and Austin results, real-voltage checks and calibration theorem. The published renders used ReportLab 4.4.10.
+The [seven-page PDF](../output/pdf/closure-research-note.pdf) can be built without the original recordings. The [source](../paper/report.py) reads the numerical summaries directly, uses the packaged Geist font and embeds links to the protocols. The [radar comparison](../output/pdf/closure-radar-study.pdf) and the [pulse study](../output/pdf/closure-pulse-study.pdf) each have their own seven-page paper and build command. The [eight-page echo study](../output/pdf/closure-echo-study.pdf) covers the held radio and Austin results, real-voltage checks and calibration theorem. The [ten-page measurement study](../output/pdf/closure-uncertainty-study.pdf) covers gain, phase, timing and recovery design. The published renders used ReportLab 4.4.10.
 
 ```sh
 python -m pip install 'reportlab==4.4.10'
@@ -215,6 +215,7 @@ python paper/report.py work/research-note.pdf
 python -m paper.transfer work/radar-study.pdf
 python -m paper.pulse work/pulse-study.pdf
 python -m paper.echo work/echo-study.pdf
+python -m paper.uncertainty work/measurement-study.pdf
 ```
 
 ## Field lab

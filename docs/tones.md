@@ -4,7 +4,7 @@
 
 [Prediction](https://github.com/nazeeh111/Closure/blob/predictions-015/experiments/COMB.md) · [Public readback](../evidence/comb-readback.json) · [All measured tones and guard frequencies](../evidence/comb-outcome.json) · [Independent recount](../evidence/comb-check.json) · [Mathematical limits](tone-limits.md)
 
-[**Open the tone lab**](https://nazeeh111.github.io/Closure/tones.html) · [Read your own I/Q file](tone-reader.md) · [Explore all 1,089 alignments](https://nazeeh111.github.io/Closure/tones.html#w2naf-timing)
+[Illustrated study](../output/pdf/closure-uncertainty-study.pdf) · [**Open the tone lab**](https://nazeeh111.github.io/Closure/tones.html) · [Read your own I/Q file](tone-reader.md) · [Explore all 1,089 alignments](https://nazeeh111.github.io/Closure/tones.html#w2naf-timing)
 
 ## Why look inside a second?
 
