@@ -1,0 +1,438 @@
+{
+  "files": {
+    "tone-b": {
+      "carrier_hz": 1004,
+      "layout": {
+        "available": 7976773,
+        "bits_per_sample": 16,
+        "channels": 1,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "audio",
+        "normalization": [
+          "identical_channels"
+        ],
+        "sample_rate": 48000,
+        "used": 7976773
+      },
+      "readings": {
+        "envelope": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 2,
+            "count": 2,
+            "count_at_one_error": 46,
+            "erasures": 1,
+            "frames": 1,
+            "labels": [
+              "2026-12-07T20:56Z",
+              "2026-12-07T22:56Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": {
+              "after_minutes": 1,
+              "different_seconds": [
+                21
+              ],
+              "minimum_seconds": [
+                21
+              ],
+              "one": 1,
+              "second": 21,
+              "through_second": 21,
+              "worst_remaining": 1,
+              "zero": 1
+            },
+            "second_best_errors": 0,
+            "status": "ambiguous"
+          },
+          "frames": [
+            {
+              "bits": "011001101010?000110000010110100",
+              "erased_seconds": [
+                21
+              ],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 57127,
+              "symbols": ".00001100M011001010M0?0000100M100000010M110000000M001000100M"
+            }
+          ],
+          "phase_ms": 127,
+          "sample_rate": 1000,
+          "samples": 166182,
+          "schema": "closure-broadcast/1",
+          "status": "ambiguous"
+        },
+        "lower": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 4,
+            "count": 4,
+            "count_at_one_error": 88,
+            "erasures": 2,
+            "frames": 1,
+            "labels": [
+              "2026-12-07T20:56Z",
+              "2026-12-07T21:56Z",
+              "2066-12-07T20:56Z",
+              "2066-12-07T21:56Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": {
+              "after_minutes": 1,
+              "different_seconds": [
+                20,
+                53
+              ],
+              "minimum_seconds": [
+                20,
+                53
+              ],
+              "one": 2,
+              "second": 20,
+              "through_second": 53,
+              "worst_remaining": 2,
+              "zero": 2
+            },
+            "second_best_errors": 0,
+            "status": "ambiguous"
+          },
+          "frames": [
+            {
+              "bits": "01100110101?00001100000101101?0",
+              "erased_seconds": [
+                20,
+                53
+              ],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 57124,
+              "symbols": ".00001100M011001010M?00000100M100000010M1100?0000M001?00?00M"
+            }
+          ],
+          "phase_ms": 124,
+          "sample_rate": 1000,
+          "samples": 166182,
+          "schema": "closure-broadcast/1",
+          "status": "ambiguous"
+        },
+        "upper": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 1,
+            "count": 1,
+            "count_at_one_error": 24,
+            "erasures": 0,
+            "frames": 1,
+            "labels": [
+              "2026-12-07T20:56Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": null,
+            "second_best_errors": 1,
+            "status": "unique"
+          },
+          "frames": [
+            {
+              "bits": "0110011010100000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 57125,
+              "symbols": ".00001100M011001010M000000100M100000010M110000000M001000?00M"
+            }
+          ],
+          "phase_ms": 125,
+          "sample_rate": 1000,
+          "samples": 166182,
+          "schema": "closure-broadcast/1",
+          "status": "unique"
+        }
+      },
+      "sha256": "bcaca2bbf7678e43f21b0568a4fc64e1c9653b82679a903c3bf3cb06e7c98573"
+    },
+    "tone-c": {
+      "carrier_hz": 1004,
+      "layout": {
+        "available": 14001989,
+        "bits_per_sample": 16,
+        "channels": 1,
+        "data_chunks": 1,
+        "format": "pcm",
+        "mode": "audio",
+        "normalization": [
+          "identical_channels"
+        ],
+        "sample_rate": 48000,
+        "used": 14001989
+      },
+      "readings": {
+        "envelope": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 1,
+            "count": 1,
+            "count_at_one_error": 1,
+            "erasures": 0,
+            "frames": 4,
+            "labels": [
+              "2026-12-07T21:17Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": null,
+            "second_best_errors": 4,
+            "status": "unique"
+          },
+          "frames": [
+            {
+              "bits": "0110111010010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 49553,
+              "symbols": ".00001100M111001000M100000100M100000010M110000???M001000100M"
+            },
+            {
+              "bits": "0110000110010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 109553,
+              "symbols": ".00001100M000101000M100000100?100000010M110000000M001000?0?M"
+            },
+            {
+              "bits": "0110100110010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 169553,
+              "symbols": ".?0001100M100101000M100000100M100000010M110000000M001000100M"
+            },
+            {
+              "bits": "0110000001010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 229553,
+              "symbols": ".00001100?000000100M100000100M100000010M110000000M001000100M"
+            }
+          ],
+          "phase_ms": 553,
+          "sample_rate": 1000,
+          "samples": 291708,
+          "schema": "closure-broadcast/1",
+          "status": "unique"
+        },
+        "lower": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 1,
+            "count": 1,
+            "count_at_one_error": 1,
+            "erasures": 0,
+            "frames": 4,
+            "labels": [
+              "2026-12-07T21:17Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": null,
+            "second_best_errors": 4,
+            "status": "unique"
+          },
+          "frames": [
+            {
+              "bits": "0110111010010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 49552,
+              "symbols": ".00001100M111001000M100000100M100000010M110000??.M001000100M"
+            },
+            {
+              "bits": "0110000110010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49
+              ],
+              "start_ms": 109552,
+              "symbols": ".00001100M000101000M100000100M100000010M110000000M001000?0??"
+            },
+            {
+              "bits": "0110100110010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 169552,
+              "symbols": ".?0001100M100101000M100000100M100000010M110000000M001000100M"
+            },
+            {
+              "bits": "0110000001010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 229552,
+              "symbols": ".00001100?000000100M100000100M100000010M110000000M00100?100M"
+            }
+          ],
+          "phase_ms": 552,
+          "sample_rate": 1000,
+          "samples": 291708,
+          "schema": "closure-broadcast/1",
+          "status": "unique"
+        },
+        "upper": {
+          "calendar": {
+            "allowed_errors": 0,
+            "best_count": 1,
+            "count": 1,
+            "count_at_one_error": 1,
+            "erasures": 2,
+            "frames": 4,
+            "labels": [
+              "2026-12-07T21:17Z"
+            ],
+            "listed": true,
+            "minimum_errors": 0,
+            "next": null,
+            "second_best_errors": 3,
+            "status": "unique"
+          },
+          "frames": [
+            {
+              "bits": "0110111010010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 49553,
+              "symbols": ".00001100M111001000M100000100M100000010M11000??0?M001000100M"
+            },
+            {
+              "bits": "01100001100100001?0?00010110100",
+              "erased_seconds": [
+                30,
+                32
+              ],
+              "markers": [
+                9,
+                19,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 109553,
+              "symbols": ".00001100M000101000M100000100??0?000010M110000000M001000???M"
+            },
+            {
+              "bits": "0110100110010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                9,
+                19,
+                29,
+                39,
+                59
+              ],
+              "start_ms": 169553,
+              "symbols": ".00001100M100101000M100000100M100000010M110000000?001000100M"
+            },
+            {
+              "bits": "0110000001010000110000010110100",
+              "erased_seconds": [],
+              "markers": [
+                19,
+                29,
+                39,
+                49,
+                59
+              ],
+              "start_ms": 229553,
+              "symbols": ".00001100?000000100M100000100M100000010M110000000M00100?100M"
+            }
+          ],
+          "phase_ms": 553,
+          "sample_rate": 1000,
+          "samples": 291708,
+          "schema": "closure-broadcast/1",
+          "status": "unique"
+        }
+      },
+      "sha256": "b9a238649af5da61b5faf062b415bb393a9a1b3caffa7299302d9cc38141b336"
+    }
+  },
+  "method_sha256": "9c44fe9469d0f48cadec750a00d381a2d2050d8cb2085f569b019a9b6857f127",
+  "schema": "closure-if-issue/1",
+  "status": "targeted translated carrier follow-up before opening the recording names"
+}

@@ -1,0 +1,20 @@
+{
+  "absent_from_tag": [
+    "clock-names.json",
+    "clock-scores.json",
+    "clock-if-scores.json",
+    "clock-if-issue.json"
+  ],
+  "commit": "e13b711a202379211461ef838ebca00bb289ed5b",
+  "fetched_sha256": {
+    "evidence/clock-if-method.json": "9c44fe9469d0f48cadec750a00d381a2d2050d8cb2085f569b019a9b6857f127"
+  },
+  "held_recordings_acquired": true,
+  "input_count": 14,
+  "scope": "GitHub tag, tree and receipt bytes verified. Public archive. Names indexed and date-masked before the experiment. The local statement about access is not independent custody.",
+  "tag": "methods-013c",
+  "tag_object": "09ab4bea02e8df5a90168d8618a93ae5ca0e739c",
+  "target_names_opened": false,
+  "tree": "3864057f06e4631599b4f150b407d26736d8ec5b",
+  "verified_utc": "2026-12-30T04:45:49.205829+00:00"
+}
