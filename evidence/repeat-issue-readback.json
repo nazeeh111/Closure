@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "repeat-scores.json"
+  ],
+  "commit": "f82cec810cb7ecad74ba779c853b277947acebdc",
+  "files": {
+    "evidence/repeat-issue.json": "2bceb95cf2683b530fd2cf63309984616d6e976d9d534f3b60a698604b6d63ce",
+    "evidence/repeat-method-readback.json": "b2c349c5b2f105600291d4719edade2bc3c128ba72dd2b630d5c0c3baeb97715",
+    "evidence/repeat-method.json": "09f608fdea1ff9efaaedceccf66d2c5892b23ab2206bd85ffd94d377bf5befb6"
+  },
+  "inputs": 6,
+  "prior_use": "Public raw files and prior calendar and prefix results already available. Pilot spectra already examined.",
+  "scope": "Downloaded annotated tag, tree and listed evidence bytes. Does not certify custody or knowledge.",
+  "tag": "predictions-014",
+  "tag_object": "99cdd0fdd9b20dfcb210541ca11e64d484019a9f",
+  "tree": "8f99536d06060c3320ee0b33ccf1f29b85a5eec8",
+  "verified_utc": "2026-12-30T10:16:05.198705+00:00"
+}
