@@ -58,9 +58,7 @@ def _read(rows):
     if not all(isinstance(r, dict) and all(type(r.get(f)) is int for f in fields) for r in rows):
         raise ValueError("supply integer band indices, millidecibels and millidegrees")
     a = sorted((r["index"], r["level_mdb"], r["phase_mdeg"]) for r in rows)
-    if len({z[0] for z in a}) != len(a) or not all(
-        0 <= k < 90 and 0 <= p < TURN for k, _, p in a
-    ):
+    if len({z[0] for z in a}) != len(a) or not all(0 <= k < 90 and 0 <= p < TURN for k, _, p in a):
         raise ValueError("use distinct indices 0–89 and phases in [0,360000)")
     return a
 

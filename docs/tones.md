@@ -4,6 +4,8 @@
 
 [Prediction](https://github.com/nazeeh111/Closure/blob/predictions-015/experiments/COMB.md) · [Public readback](../evidence/comb-readback.json) · [All measured tones and guard frequencies](../evidence/comb-outcome.json) · [Independent recount](../evidence/comb-check.json) · [Mathematical limits](tone-limits.md)
 
+[**Open the tone lab**](https://nazeeh111.github.io/Closure/tones.html) · [Read your own I/Q file](tone-reader.md) · [Explore all 1,089 alignments](https://nazeeh111.github.io/Closure/tones.html#w2naf-timing)
+
 ## Why look inside a second?
 
 The [noise experiment](shape.md) found an appreciable change between two repetitions 27 seconds apart. But even the [subdivision within one recording](band-support.md#an-important-control) was inconsistent at W2NAF. That could reflect estimation noise from using a shorter piece of random audio. A different part of the same [WWV characterization signal](https://doi.org/10.5281/zenodo.5602094) provides steady tones for comparison.

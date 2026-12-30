@@ -23,6 +23,8 @@ Run all experiment commands **from the source tree**. The installed wheel suppli
 
 [Run the tone checks](tones.md#reproduce) on three of the existing clock files with `python -m experiments.reproduce --part tones --gh`. After acquisition, use `--offline`. Two independent scripts, `python -I -S experiments/comb_check.py` and `python -I -S experiments/phasor_check.py`, use the standard library and the posted measurements. Add `--raw` to the first to also reproject 2,520 frequencies and windows.
 
+For the [automatic receiver search and alignment grid](tone-reader.md#verify-the-reader), use `python -m experiments.reproduce --part tone-lab --gh`. To verify the interactive reader after acquisition, run `node tests/tone-numerics.mjs --raw`.
+
 ## Check the repeated noise measurements
 
 Run `python -I -S experiments/shape_check.py` with no raw files to [bound the continuous delay fit](shape-method.md) independently. Run `python -m experiments.reproduce --part shape --gh` to fetch the four source WAVs from the existing clock manifest or replace `--gh` with `--offline` after acquisition. This checks both [published comparisons](shape.md#what-was-held-out) and repeats six separate masked measurements.

@@ -92,6 +92,9 @@ from . import (
     spectra,
     time_support,
     tokyo,
+    tone_lab,
+    tone_scan,
+    tone_shift,
     verify_donors,
     verify_tokyo,
     view,
@@ -309,6 +312,12 @@ def replay(args):
         print("PASS 2520 direct tone and guard projections", flush=True)
         check("phasor-study", phasor_study.study())
         check("phasor-check", phasor_check.audit())
+    if args.part in ("all", "tone-lab"):
+        for key in ("iq-b", "iq-open", "iq-a"):
+            clock_holdout.acquire(key, offline=args.offline)
+        check("tone-scan", tone_scan.scan())
+        check("tone-shift", tone_shift.study())
+        tone_lab.run(check=True)
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())
@@ -411,6 +420,7 @@ if __name__ == "__main__":
             "utc",
             "shape",
             "tones",
+            "tone-lab",
             "circles",
             "gaps",
         ],

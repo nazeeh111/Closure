@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; font-src data:; img-src data:; worker-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta
+      name="description"
+      content="Compare six WWV tones half a second apart. Test the effects of lost tones, neighboring interference and uncertain alignment. Runs offline."
+    />
+    <title>Closure · Tone lab</title>
+    <style>
+      /* FONT FACES */
+      /* STYLES */
+    </style>
+  </head>
+  <body>
+    <!-- INSTRUMENT ICONS -->
+    <a href="#workspace" class="skip">Skip to results</a>
+    <header class="appbar">
+      <button
+        id="menuToggle"
+        class="iconbtn"
+        aria-label="Choose a dataset"
+        aria-expanded="false"
+        aria-controls="rail"
+      >
+        <svg class="icon"><use href="#menu" /></svg>
+      </button>
+      <div class="brand">
+        <svg width="29" height="29" aria-hidden="true"><use href="#logo" /></svg>Closure
+      </div>
+      <div class="crumb">Observatory <span aria-hidden="true">/</span> <strong>Tone lab</strong></div>
+      <span class="push privacy"
+        ><svg class="icon"><use href="#lock" /></svg>Runs locally</span
+      >
+      <button id="save" class="ghost">
+        <svg class="icon"><use href="#down" /></svg>Save
+      </button>
+      <button id="open" class="primary">
+        <svg class="icon"><use href="#up" /></svg>Open WAV
+      </button>
+    </header>
+    <button id="shade" aria-label="Close navigation" hidden></button>
+    <aside id="rail" aria-label="Receiver recordings">
+      <div class="menu-header">
+        <span>Recordings</span
+        ><button class="iconbtn" id="railClose" aria-label="Close dataset library">
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <nav aria-label="Choose a dataset" id="datasets"></nav>
+      <div class="rule"></div>
+      <div class="rail-label">Work with your radio</div>
+      <button data-act="record">
+        <svg class="icon"><use href="#antenna" /></svg>How to record
+      </button>
+      <button data-act="guide">
+        <svg class="icon"><use href="#book" /></svg>Read the chart
+      </button>
+      <div class="rail-foot">
+        <button data-act="credits">
+          <svg class="icon"><use href="#book" /></svg>Methods &amp; credits
+        </button>
+        <div class="small footnote">Receive-only science<br />Built on QuartzLab</div>
+      </div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <div id="head">
+        <div>
+          <h1 id="title">Tone lab</h1>
+          <div id="subtitle" class="desc"></div>
+        </div>
+        <button id="tune" title="Experiment" aria-label="Experiment">
+          <svg class="icon"><use href="#book" /></svg>Experiment
+        </button>
+      </div>
+      <div class="tabs">
+        <button data-tab="change" aria-current="page">Tone changes</button>
+        <button id="timingTab" data-tab="timing">Alignment</button>
+        <button id="fitTab" data-tab="fit">Error limits</button>
+        <button data-tab="details">Data</button>
+      </div>
+      <div id="notice" aria-live="polite" hidden></div>
+      <div id="pane" aria-live="off"><p id="loading">Reading the tones…</p></div>
+      <div id="background" role="status" hidden>Measuring the recording…</div>
+      <noscript
+        >This offline tool needs JavaScript. Python users can run
+        <code>closure tones</code>.</noscript
+      >
+    </main>
+    <dialog id="modal" aria-labelledby="dialogTitle">
+      <div class="bar">
+        <h2 id="dialogTitle"></h2>
+        <button id="dismiss" class="iconbtn" aria-label="Close">
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="dialogBody"></div>
+      <div id="feedback" role="alert" hidden></div>
+    </dialog>
+    <div id="drop" hidden>Open an I/Q WAV recording</div>
+    <script id="seed" type="application/json">
+      /* EXAMPLES */
+    </script>
+    <script id="licenses" type="application/json">
+      /* LICENSES */
+    </script>
+    <script id="engine">
+      /* ENGINE */
+    </script>
+    <script>
+      /* CLIENT */
+    </script>
+  </body>
+</html>
