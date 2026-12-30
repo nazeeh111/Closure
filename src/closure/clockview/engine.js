@@ -3,8 +3,8 @@
 const ClosureClock = (() => {
   "use strict";
   const slots = [
-    4, 5, 6, 7, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, 25, 26, 30, 31, 32, 33, 35, 36, 37, 38, 40,
-    41, 51, 52, 53, 54,
+    4, 5, 6, 7, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, 25, 26, 30, 31, 32, 33, 35, 36, 37, 38,
+    40, 41, 51, 52, 53, 54,
   ];
   const markers = [9, 19, 29, 39, 49, 59];
   const reserved = [8, 14, 18, 24, 27, 28, 34, 42, 43, 44, 45, 46, 47, 48];
@@ -180,6 +180,246 @@ const ClosureClock = (() => {
 
   // For each starting second, compute the last needed symbol. This version
   // uses a sliding burst maximum over the distinguishing times of each pair.
+  // Sparse recording. The search works with received second slots, never
+  // with compressed sample indices. A five-second fade keeps its wall time.
+  const ascending = (a, b) => a - b;
+  const order = (a, b) => {
+    if (a.length !== b.length) return a.length - b.length;
+    for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i];
+    return 0;
+  };
+  const union = (rows) => [...new Set(rows.flat())].sort(ascending);
+  function pairOptions(v, start, d, fade) {
+    const pos = v.findIndex((s) => s >= start);
+    if (pos < 0 || pos + d > v.length) return [];
+    if (!fade) return [v.slice(pos, pos + d)];
+    const out = [];
+    for (let k = d + 1; k <= Math.min(2 * d, v.length - pos); k++) {
+      const keep = [];
+      const r = k - d;
+      for (let i = pos; i < v.length && keep.length < k; i++) {
+        if (keep.length < r || v[i] - keep[keep.length - r] >= fade) keep.push(v[i]);
+      }
+      if (keep.length === k && (!out.length || keep.at(-1) < out.at(-1).at(-1))) out.push(keep);
+    }
+    return out;
+  }
+  const limitReached = new Error("Component budget exhausted");
+  function component(rows, d, fade, budget) {
+    if (rows.length === 1) return (start) => pairOptions(rows[0], start, d, fade);
+    const v = union(rows);
+    if (v.length > 30) throw limitReached;
+    const index = new Map(v.map((s, i) => [s, 1 << i]));
+    const masks = new Set();
+    for (const row of rows) {
+      for (const cut of fade ? row : [0]) {
+        let mask = 0;
+        for (const s of row) if (s < cut || s >= cut + fade) mask |= index.get(s);
+        masks.add(mask);
+      }
+    }
+    const rules = [];
+    for (const m of [...masks].sort((a, b) => bitcount(a) - bitcount(b) || a - b)) {
+      if (!rules.some((r) => (r & m) === r)) rules.push(m);
+    }
+    const score = (b) => rules.reduce((n, m) => n + Number(!!(b & m)), 0);
+    const priority = [...index.values()].sort((a, b) => score(b) - score(a));
+    const saved = new Map();
+    function cover(allowed) {
+      if (saved.has(allowed)) return saved.get(allowed);
+      let best = 0,
+        size = bitcount(allowed) + 1;
+      function branch(taken, free) {
+        if (--budget.left < 0) throw limitReached;
+        const count = bitcount(taken);
+        if (count >= size) return;
+        let forced = 0,
+          tight = 0,
+          packed = 0,
+          lower = 0,
+          slack = v.length + 1;
+        for (const m of rules) {
+          const need = d - bitcount(m & taken);
+          if (need <= 0) continue;
+          const mask = m & free,
+            spare = bitcount(mask) - need;
+          if (spare < 0) return;
+          if (!spare) forced |= mask;
+          if (spare < slack) {
+            slack = spare;
+            tight = mask;
+          }
+          if (!(packed & mask)) {
+            packed |= mask;
+            lower += need;
+            if (count + lower >= size) return;
+          }
+        }
+        if (!tight) {
+          best = taken;
+          size = count;
+        } else if (forced) branch(taken | forced, free ^ forced);
+        else {
+          const bit = priority.find((b) => b & tight);
+          branch(taken | bit, free ^ bit);
+          if (count + lower < size) branch(taken, free ^ bit);
+        }
+      }
+      branch(0, allowed);
+      saved.set(allowed, best);
+      return best;
+    }
+    return (start) => {
+      const left = v.findIndex((s) => s >= start);
+      const out = [];
+      if (left < 0) return out;
+      let end = v.length;
+      while (left < end) {
+        const mask = cover((1 << end) - (1 << left));
+        if (!mask) break;
+        const chosen = v.filter((s) => index.get(s) & mask);
+        if (out.at(-1)?.length === chosen.length) out.pop();
+        out.push(chosen);
+        end = 31 - Math.clz32(mask);
+      }
+      return out;
+    };
+  }
+  function shorten(selected, groups, d, fade) {
+    const keep = new Set(selected);
+    for (const slot of [...selected].reverse()) {
+      keep.delete(slot);
+      for (const g of groups) {
+        if (!g.includes(slot)) continue;
+        const seq = g.filter((s) => keep.has(s));
+        let lost = 0,
+          left = 0;
+        for (let i = 0; i < seq.length; i++) {
+          while (left <= i && seq[i] - seq[left] >= fade) left++;
+          lost = Math.max(lost, i - left + 1);
+        }
+        if (seq.length - lost < d) {
+          keep.add(slot);
+          break;
+        }
+      }
+    }
+    return [...keep].sort(ascending);
+  }
+  function recordingChoices(groups, d, fade) {
+    groups.sort(order);
+    const used = new Set(),
+      packing = [];
+    let parts = [];
+    groups.forEach((v, i) => {
+      if (v.every((s) => !used.has(s))) {
+        packing.push(i);
+        v.forEach((s) => used.add(s));
+      }
+      const joint = new Set(v),
+        merge = [v],
+        keep = [];
+      for (const r of parts) {
+        if (r.some((row) => row.some((s) => joint.has(s)))) {
+          merge.push(...r);
+          for (const s of r.flat()) joint.add(s);
+        } else keep.push(r);
+      }
+      parts = [...keep, merge];
+    });
+    const starts = union(groups);
+    const costs = new Map(),
+      schedules = new Map();
+    function sweep(functions, exact) {
+      for (const start of starts) {
+        const lists = functions.map((f) => f(start));
+        if (lists.some((r) => !r.length)) break;
+        const first = Math.max(...lists.map((r) => r.at(-1).at(-1)));
+        const ends = union(lists.map((r) => r.map((v) => v.at(-1)).filter((s) => s >= first)));
+        for (const end of ends) {
+          const chosen = lists.map((row) => row.find((v) => v.at(-1) <= end));
+          let v = union(chosen);
+          if (!exact) {
+            const low = Math.max(
+              packing.reduce((total, i) => total + chosen[i].length, 0),
+              ...chosen.map((r) => r.length),
+            );
+            const span = end + 1 - start;
+            costs.set(span, Math.min(costs.get(span) ?? Infinity, low));
+            if (v.length > low && v.length <= 128) v = shorten(v, groups, d, fade);
+          }
+          const span = v.at(-1) - v[0] + 1;
+          if (!schedules.has(span) || order(v, schedules.get(span)) < 0) schedules.set(span, v);
+        }
+      }
+    }
+    let method = "components";
+    try {
+      const budget = { left: 30000 };
+      sweep(
+        parts.map((p) => component(p, d, fade, budget)),
+        true,
+      );
+      for (const [s, v] of schedules) costs.set(s, v.length);
+    } catch (err) {
+      if (err !== limitReached) throw err;
+      method = "packing";
+      schedules.clear();
+      sweep(
+        groups.map((v) => (start) => pairOptions(v, start, d, fade)),
+        false,
+      );
+    }
+    const bounds = [],
+      plans = [];
+    for (const span of [...new Set([...costs.keys(), ...schedules.keys()])].sort(ascending)) {
+      if (costs.has(span) && (!bounds.length || costs.get(span) < bounds.at(-1)[1]))
+        bounds.push([span, costs.get(span)]);
+      const v = schedules.get(span);
+      if (v && (!plans.length || v.length < plans.at(-1).count))
+        plans.push({ span, count: v.length, slots: v, lower_bound: bounds.at(-1)[1] });
+    }
+    return {
+      complete:
+        plans.length === bounds.length &&
+        plans.every((p, i) => p.span === bounds[i][0] && p.count === bounds[i][1]),
+      method,
+      bounds,
+      plans,
+      support_count: groups.length,
+      disjoint_count: packing.length,
+    };
+  }
+  function signature(label, step, selected) {
+    const m = (Date.parse(label) - epoch) / 60000 + step;
+    return selected.map((s) => (code(m + Math.floor(s / 60)) >>> slots.indexOf(s % 60)) & 1).join("");
+  }
+  function readback(labels, design, index, answers) {
+    const schedule = design.sparse?.plans[index];
+    if (!schedule || !Number.isInteger(index)) fail("Choose an available recording plan.");
+    const selected = schedule.slots;
+    if (typeof answers !== "string" || answers.length !== selected.length || /[^01?]/.test(answers))
+      fail("Use exactly " + selected.length + " bits in slot order. Mark losses with ?.");
+    const gaps = selected.filter((s, i) => answers[i] === "?");
+    const missing_span = gaps.length ? gaps.at(-1) - gaps[0] + 1 : 0;
+    const matches = [];
+    for (const label of labels) {
+      const expected = signature(label, design.step_minutes, selected);
+      const disagreements = selected.filter(
+        (s, i) => answers[i] !== "?" && answers[i] !== expected[i],
+      );
+      if (disagreements.length <= design.wrong_bits) matches.push({ label, disagreements });
+    }
+    return {
+      plan: index,
+      answers,
+      slots: selected,
+      missing_span,
+      within_fade: missing_span <= design.erased_run_s,
+      matches,
+    };
+  }
+
   function plan(labels, step, minutes, fade, wrong) {
     if (
       !Array.isArray(labels) ||
@@ -217,7 +457,8 @@ const ClosureClock = (() => {
         const key = x.join(",");
         if (!sets.has(key)) sets.set(key, { i, j, x, size: x.reduce((s, v) => s + bitcount(v), 0) });
       }
-    const keep = [];
+    const keep = [],
+      groups = [];
     for (const entry of [...sets.values()].sort((a, b) => a.size - b.size)) {
       const { x, i, j } = entry;
       if (keep.some((y) => y.every((z, k) => (z & x[k]) === z))) continue;
@@ -226,6 +467,7 @@ const ClosureClock = (() => {
       x.forEach((mask, k) => {
         for (let u = mask; u; u &= u - 1) v.push(k * 60 + slots[31 - Math.clz32(u & -u)]);
       });
+      if (groups.length <= 96) groups.push(v);
       let start = 0;
       for (let lo = 0; lo <= v.length; lo++) {
         let loss = null,
@@ -260,7 +502,8 @@ const ClosureClock = (() => {
     let clip = null;
     for (let a = 0; a < n; a++) {
       const stop = frontier[a] + 1;
-      if (stop <= n && (!clip || stop - a < clip.seconds)) clip = { start: a, stop, seconds: stop - a };
+      if (stop <= n && (!clip || stop - a < clip.seconds))
+        clip = { start: a, stop, seconds: stop - a };
     }
     return {
       step_minutes: step,
@@ -269,6 +512,7 @@ const ClosureClock = (() => {
       wrong_bits: wrong,
       required_differences: required,
       clip,
+      sparse: clip && groups.length <= 96 ? recordingChoices(groups, required, fade) : null,
       example: pairs[clip ? clip.start : 0],
       last: [...frontier],
     };
@@ -498,7 +742,8 @@ const ClosureClock = (() => {
     for (let j = 0; j <= stream.length - 60; j++) {
       if (stream[j] !== ".") continue;
       const row = stream.slice(j, j + 60);
-      if ([row.slice(1, 9), row.slice(50, 59)].some((s) => s.replace(/[^01]/g, "").length < 5)) continue;
+      if ([row.slice(1, 9), row.slice(50, 59)].some((s) => s.replace(/[^01]/g, "").length < 5))
+        continue;
       const seen = markers.filter((i) => row[i] === "M");
       if (
         seen.length < 4 ||
@@ -570,7 +815,8 @@ const ClosureClock = (() => {
       });
       const a = Math.max(parts[0], parts[1]),
         b = parts[2];
-      const vote = a >= 0.1 && a >= 4 * b ? "ordinary" : b >= 0.1 && b >= 4 * a ? "hour" : "uncertain";
+      const vote =
+        a >= 0.1 && a >= 4 * b ? "ordinary" : b >= 0.1 && b >= 4 * a ? "hour" : "uncertain";
       blocks.push({ class: vote, fraction: parts.map((v) => Number(v.toFixed(7))) });
     }
     const classes = blocks.map((q) => q.class);
@@ -781,6 +1027,8 @@ const ClosureClock = (() => {
   }
   return {
     decode,
+    signature,
+    readback,
     allWords,
     crossCheck,
     fileDate,

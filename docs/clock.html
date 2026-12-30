@@ -1665,13 +1665,6 @@ pre {
   .ruler {
     margin-left: 35px;
   }
-  #tune {
-    font-size: 12px;
-    padding: 5px 7px;
-  }
-  #tune .icon {
-    display: none;
-  }
   #head {
     gap: 10px;
   }
@@ -1774,6 +1767,86 @@ pre {
   }
   #workspace .tabs button {
     padding: 6px 0;
+  }
+}
+
+.slotPlan {
+  padding: 12px 0 0;
+  border-top: 1px solid var(--border);
+  min-width: 0;
+  display: grid;
+  gap: 9px;
+}
+.strip {
+  position: relative;
+  height: 24px;
+  background: var(--raised);
+  border: 1px solid var(--border);
+}
+.strip i,
+.strip em {
+  position: absolute;
+  height: 100%;
+  top: 0;
+  min-width: 1px;
+  background: var(--chart);
+}
+.strip em {
+  background: var(--control);
+}
+#slotBits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(83px, 1fr));
+  gap: 5px;
+}
+#slotBits button {
+  font: 13px var(--mono);
+  justify-content: space-between;
+  gap: 3px;
+  min-height: 38px;
+}
+#slotBits button span {
+  font-size: 11px;
+  color: var(--muted);
+}
+#slotBits .changed {
+  border-color: var(--warn);
+  font-weight: 600;
+}
+#slotBits .absent {
+  background: var(--raised);
+  border-style: dashed;
+}
+#slotVerdict {
+  min-height: 78px;
+  display: grid;
+  align-content: center;
+  gap: 2px;
+}
+#slotVerdict p {
+  margin: 0;
+}
+#reply {
+  min-height: 50px;
+}
+@media (max-width: 760px) {
+  #workspace #head {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  #workspace #tune {
+    flex: 0 0 40px;
+    height: 40px;
+    min-width: 40px;
+    width: 40px;
+    padding: 0;
+    gap: 0;
+    font-size: 0;
+  }
+  #workspace #tune .icon {
+    display: block;
+    width: 19px;
+    height: 19px;
   }
 }
 
@@ -1881,7 +1954,7 @@ pre {
           <h1 id="title">Broadcast clock</h1>
           <div id="subtitle" class="desc"></div>
         </div>
-        <button id="tune">
+        <button id="tune" title="Signal guide" aria-label="Signal guide">
           <svg class="icon"><use href="#book" /></svg>Signal guide
         </button>
       </div>
@@ -1922,8 +1995,8 @@ pre {
 const ClosureClock = (() => {
   "use strict";
   const slots = [
-    4, 5, 6, 7, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, 25, 26, 30, 31, 32, 33, 35, 36, 37, 38, 40,
-    41, 51, 52, 53, 54,
+    4, 5, 6, 7, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, 25, 26, 30, 31, 32, 33, 35, 36, 37, 38,
+    40, 41, 51, 52, 53, 54,
   ];
   const markers = [9, 19, 29, 39, 49, 59];
   const reserved = [8, 14, 18, 24, 27, 28, 34, 42, 43, 44, 45, 46, 47, 48];
@@ -2099,6 +2172,246 @@ const ClosureClock = (() => {
 
   // For each starting second, compute the last needed symbol. This version
   // uses a sliding burst maximum over the distinguishing times of each pair.
+  // Sparse recording. The search works with received second slots, never
+  // with compressed sample indices. A five-second fade keeps its wall time.
+  const ascending = (a, b) => a - b;
+  const order = (a, b) => {
+    if (a.length !== b.length) return a.length - b.length;
+    for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i];
+    return 0;
+  };
+  const union = (rows) => [...new Set(rows.flat())].sort(ascending);
+  function pairOptions(v, start, d, fade) {
+    const pos = v.findIndex((s) => s >= start);
+    if (pos < 0 || pos + d > v.length) return [];
+    if (!fade) return [v.slice(pos, pos + d)];
+    const out = [];
+    for (let k = d + 1; k <= Math.min(2 * d, v.length - pos); k++) {
+      const keep = [];
+      const r = k - d;
+      for (let i = pos; i < v.length && keep.length < k; i++) {
+        if (keep.length < r || v[i] - keep[keep.length - r] >= fade) keep.push(v[i]);
+      }
+      if (keep.length === k && (!out.length || keep.at(-1) < out.at(-1).at(-1))) out.push(keep);
+    }
+    return out;
+  }
+  const limitReached = new Error("Component budget exhausted");
+  function component(rows, d, fade, budget) {
+    if (rows.length === 1) return (start) => pairOptions(rows[0], start, d, fade);
+    const v = union(rows);
+    if (v.length > 30) throw limitReached;
+    const index = new Map(v.map((s, i) => [s, 1 << i]));
+    const masks = new Set();
+    for (const row of rows) {
+      for (const cut of fade ? row : [0]) {
+        let mask = 0;
+        for (const s of row) if (s < cut || s >= cut + fade) mask |= index.get(s);
+        masks.add(mask);
+      }
+    }
+    const rules = [];
+    for (const m of [...masks].sort((a, b) => bitcount(a) - bitcount(b) || a - b)) {
+      if (!rules.some((r) => (r & m) === r)) rules.push(m);
+    }
+    const score = (b) => rules.reduce((n, m) => n + Number(!!(b & m)), 0);
+    const priority = [...index.values()].sort((a, b) => score(b) - score(a));
+    const saved = new Map();
+    function cover(allowed) {
+      if (saved.has(allowed)) return saved.get(allowed);
+      let best = 0,
+        size = bitcount(allowed) + 1;
+      function branch(taken, free) {
+        if (--budget.left < 0) throw limitReached;
+        const count = bitcount(taken);
+        if (count >= size) return;
+        let forced = 0,
+          tight = 0,
+          packed = 0,
+          lower = 0,
+          slack = v.length + 1;
+        for (const m of rules) {
+          const need = d - bitcount(m & taken);
+          if (need <= 0) continue;
+          const mask = m & free,
+            spare = bitcount(mask) - need;
+          if (spare < 0) return;
+          if (!spare) forced |= mask;
+          if (spare < slack) {
+            slack = spare;
+            tight = mask;
+          }
+          if (!(packed & mask)) {
+            packed |= mask;
+            lower += need;
+            if (count + lower >= size) return;
+          }
+        }
+        if (!tight) {
+          best = taken;
+          size = count;
+        } else if (forced) branch(taken | forced, free ^ forced);
+        else {
+          const bit = priority.find((b) => b & tight);
+          branch(taken | bit, free ^ bit);
+          if (count + lower < size) branch(taken, free ^ bit);
+        }
+      }
+      branch(0, allowed);
+      saved.set(allowed, best);
+      return best;
+    }
+    return (start) => {
+      const left = v.findIndex((s) => s >= start);
+      const out = [];
+      if (left < 0) return out;
+      let end = v.length;
+      while (left < end) {
+        const mask = cover((1 << end) - (1 << left));
+        if (!mask) break;
+        const chosen = v.filter((s) => index.get(s) & mask);
+        if (out.at(-1)?.length === chosen.length) out.pop();
+        out.push(chosen);
+        end = 31 - Math.clz32(mask);
+      }
+      return out;
+    };
+  }
+  function shorten(selected, groups, d, fade) {
+    const keep = new Set(selected);
+    for (const slot of [...selected].reverse()) {
+      keep.delete(slot);
+      for (const g of groups) {
+        if (!g.includes(slot)) continue;
+        const seq = g.filter((s) => keep.has(s));
+        let lost = 0,
+          left = 0;
+        for (let i = 0; i < seq.length; i++) {
+          while (left <= i && seq[i] - seq[left] >= fade) left++;
+          lost = Math.max(lost, i - left + 1);
+        }
+        if (seq.length - lost < d) {
+          keep.add(slot);
+          break;
+        }
+      }
+    }
+    return [...keep].sort(ascending);
+  }
+  function recordingChoices(groups, d, fade) {
+    groups.sort(order);
+    const used = new Set(),
+      packing = [];
+    let parts = [];
+    groups.forEach((v, i) => {
+      if (v.every((s) => !used.has(s))) {
+        packing.push(i);
+        v.forEach((s) => used.add(s));
+      }
+      const joint = new Set(v),
+        merge = [v],
+        keep = [];
+      for (const r of parts) {
+        if (r.some((row) => row.some((s) => joint.has(s)))) {
+          merge.push(...r);
+          for (const s of r.flat()) joint.add(s);
+        } else keep.push(r);
+      }
+      parts = [...keep, merge];
+    });
+    const starts = union(groups);
+    const costs = new Map(),
+      schedules = new Map();
+    function sweep(functions, exact) {
+      for (const start of starts) {
+        const lists = functions.map((f) => f(start));
+        if (lists.some((r) => !r.length)) break;
+        const first = Math.max(...lists.map((r) => r.at(-1).at(-1)));
+        const ends = union(lists.map((r) => r.map((v) => v.at(-1)).filter((s) => s >= first)));
+        for (const end of ends) {
+          const chosen = lists.map((row) => row.find((v) => v.at(-1) <= end));
+          let v = union(chosen);
+          if (!exact) {
+            const low = Math.max(
+              packing.reduce((total, i) => total + chosen[i].length, 0),
+              ...chosen.map((r) => r.length),
+            );
+            const span = end + 1 - start;
+            costs.set(span, Math.min(costs.get(span) ?? Infinity, low));
+            if (v.length > low && v.length <= 128) v = shorten(v, groups, d, fade);
+          }
+          const span = v.at(-1) - v[0] + 1;
+          if (!schedules.has(span) || order(v, schedules.get(span)) < 0) schedules.set(span, v);
+        }
+      }
+    }
+    let method = "components";
+    try {
+      const budget = { left: 30000 };
+      sweep(
+        parts.map((p) => component(p, d, fade, budget)),
+        true,
+      );
+      for (const [s, v] of schedules) costs.set(s, v.length);
+    } catch (err) {
+      if (err !== limitReached) throw err;
+      method = "packing";
+      schedules.clear();
+      sweep(
+        groups.map((v) => (start) => pairOptions(v, start, d, fade)),
+        false,
+      );
+    }
+    const bounds = [],
+      plans = [];
+    for (const span of [...new Set([...costs.keys(), ...schedules.keys()])].sort(ascending)) {
+      if (costs.has(span) && (!bounds.length || costs.get(span) < bounds.at(-1)[1]))
+        bounds.push([span, costs.get(span)]);
+      const v = schedules.get(span);
+      if (v && (!plans.length || v.length < plans.at(-1).count))
+        plans.push({ span, count: v.length, slots: v, lower_bound: bounds.at(-1)[1] });
+    }
+    return {
+      complete:
+        plans.length === bounds.length &&
+        plans.every((p, i) => p.span === bounds[i][0] && p.count === bounds[i][1]),
+      method,
+      bounds,
+      plans,
+      support_count: groups.length,
+      disjoint_count: packing.length,
+    };
+  }
+  function signature(label, step, selected) {
+    const m = (Date.parse(label) - epoch) / 60000 + step;
+    return selected.map((s) => (code(m + Math.floor(s / 60)) >>> slots.indexOf(s % 60)) & 1).join("");
+  }
+  function readback(labels, design, index, answers) {
+    const schedule = design.sparse?.plans[index];
+    if (!schedule || !Number.isInteger(index)) fail("Choose an available recording plan.");
+    const selected = schedule.slots;
+    if (typeof answers !== "string" || answers.length !== selected.length || /[^01?]/.test(answers))
+      fail("Use exactly " + selected.length + " bits in slot order. Mark losses with ?.");
+    const gaps = selected.filter((s, i) => answers[i] === "?");
+    const missing_span = gaps.length ? gaps.at(-1) - gaps[0] + 1 : 0;
+    const matches = [];
+    for (const label of labels) {
+      const expected = signature(label, design.step_minutes, selected);
+      const disagreements = selected.filter(
+        (s, i) => answers[i] !== "?" && answers[i] !== expected[i],
+      );
+      if (disagreements.length <= design.wrong_bits) matches.push({ label, disagreements });
+    }
+    return {
+      plan: index,
+      answers,
+      slots: selected,
+      missing_span,
+      within_fade: missing_span <= design.erased_run_s,
+      matches,
+    };
+  }
+
   function plan(labels, step, minutes, fade, wrong) {
     if (
       !Array.isArray(labels) ||
@@ -2136,7 +2449,8 @@ const ClosureClock = (() => {
         const key = x.join(",");
         if (!sets.has(key)) sets.set(key, { i, j, x, size: x.reduce((s, v) => s + bitcount(v), 0) });
       }
-    const keep = [];
+    const keep = [],
+      groups = [];
     for (const entry of [...sets.values()].sort((a, b) => a.size - b.size)) {
       const { x, i, j } = entry;
       if (keep.some((y) => y.every((z, k) => (z & x[k]) === z))) continue;
@@ -2145,6 +2459,7 @@ const ClosureClock = (() => {
       x.forEach((mask, k) => {
         for (let u = mask; u; u &= u - 1) v.push(k * 60 + slots[31 - Math.clz32(u & -u)]);
       });
+      if (groups.length <= 96) groups.push(v);
       let start = 0;
       for (let lo = 0; lo <= v.length; lo++) {
         let loss = null,
@@ -2179,7 +2494,8 @@ const ClosureClock = (() => {
     let clip = null;
     for (let a = 0; a < n; a++) {
       const stop = frontier[a] + 1;
-      if (stop <= n && (!clip || stop - a < clip.seconds)) clip = { start: a, stop, seconds: stop - a };
+      if (stop <= n && (!clip || stop - a < clip.seconds))
+        clip = { start: a, stop, seconds: stop - a };
     }
     return {
       step_minutes: step,
@@ -2188,6 +2504,7 @@ const ClosureClock = (() => {
       wrong_bits: wrong,
       required_differences: required,
       clip,
+      sparse: clip && groups.length <= 96 ? recordingChoices(groups, required, fade) : null,
       example: pairs[clip ? clip.start : 0],
       last: [...frontier],
     };
@@ -2417,7 +2734,8 @@ const ClosureClock = (() => {
     for (let j = 0; j <= stream.length - 60; j++) {
       if (stream[j] !== ".") continue;
       const row = stream.slice(j, j + 60);
-      if ([row.slice(1, 9), row.slice(50, 59)].some((s) => s.replace(/[^01]/g, "").length < 5)) continue;
+      if ([row.slice(1, 9), row.slice(50, 59)].some((s) => s.replace(/[^01]/g, "").length < 5))
+        continue;
       const seen = markers.filter((i) => row[i] === "M");
       if (
         seen.length < 4 ||
@@ -2489,7 +2807,8 @@ const ClosureClock = (() => {
       });
       const a = Math.max(parts[0], parts[1]),
         b = parts[2];
-      const vote = a >= 0.1 && a >= 4 * b ? "ordinary" : b >= 0.1 && b >= 4 * a ? "hour" : "uncertain";
+      const vote =
+        a >= 0.1 && a >= 4 * b ? "ordinary" : b >= 0.1 && b >= 4 * a ? "hour" : "uncertain";
       blocks.push({ class: vote, fraction: parts.map((v) => Number(v.toFixed(7))) });
     }
     const classes = blocks.map((q) => q.class);
@@ -2700,6 +3019,8 @@ const ClosureClock = (() => {
   }
   return {
     decode,
+    signature,
+    readback,
     allWords,
     crossCheck,
     fileDate,
@@ -2945,7 +3266,8 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
          list
            ? `<div class="light"><h3>Calendar bits in air order</h3>${words()
                .map(
-                 (w, k) => `<span class="small">Minute +${k}</span><span class="labelword">${w}</span>`,
+                 (w, k) =>
+                   `<span class="small">Minute +${k}</span><span class="labelword">${w}</span>`,
                )
                .join("")}
        <p class="note">A question mark leaves that bit open. Gaps between received minutes stay in the count.</p></div>`
@@ -3107,12 +3429,113 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
     return `<section class="case"><div class="heading"><h2>Shortest continuous clip</h2><span class="small">Future recording</span></div>${controls}
        <div class="box" role="status"><div class="number em">${c ? lengthText(c.seconds) : "No sufficient clip"}</div>
        <p>${c ? `Start <b>+${clock(c.start)}</b> and stop <b>+${clock(c.stop)}</b> from the next minute boundary. Every pair differs in at least ${amount(plan.required_differences, "bit")} after any allowed fade.` : "Even recording for the entire interval cannot separate all possible times."}</p></div>
-       ${timeline}${challenge}</section>
+       ${timeline}</section>
+       ${intermittent()}
+       <section class="case">${challenge}</section>
        <section class="case"><h2>If the next minute is clean</h2>
        <p>Read second <b>${a.second}</b> for the largest guaranteed reduction. A zero leaves ${amount(a.zero, "choice")} and a one leaves ${amount(a.one, "choice")}.</p>
        ${probes ? `<p>A smallest complete set of clean calendar seconds is <b>${probes}</b>.</p>` : ""}
        <div class="flow">${btn("Try the next minute", "probe", "primary")}</div></section>`;
   }
+  function intermittent() {
+    const q = plan.sparse;
+    if (!q) return "";
+    return `<section class="case">
+    <div class="heading"><h2>Keep selected seconds</h2><span class="small">${q.complete ? "Exact minimum" : "Sufficient schedules"}</span></div>
+    <p class="dim">Keep the second grid running. Save only these one-second intervals. Time starts at zero on the next minute boundary. Each schedule tolerates the same losses as the continuous clip.</p>
+    ${q.plans
+      .map(
+        (row, k) => `<div class="slotPlan">
+      <div class="captiontext"><strong>${amount(row.count, "slot")} over ${lengthText(row.span)}</strong>
+      ${btn("Test " + amount(row.count, "slot"), "verifySlots", "", `data-i="${k}"`)}</div>
+      <div class="strip" role="img" aria-label="${row.count} seconds selected in the next ${minute} minutes">
+        ${Array.from({ length: minute - 1 }, (_, j) => `<em style="left:${(100 * (j + 1)) / minute}%"></em>`).join("")}
+        ${row.slots.map((s) => `<i style="left:${(100 * s) / (60 * minute)}%;width:${100 / (60 * minute)}%"></i>`).join("")}
+      </div>
+      <p class="proof">${row.slots.join(", ")}</p>
+      ${row.lower_bound < row.count ? `<p class="note">At least ${row.lower_bound} slots are necessary at this span. A shorter list may exist.</p>` : ""}
+    </div>`,
+      )
+      .join("")}
+    <p class="note">${q.complete ? "These are all optimal combinations of storage and elapsed time. Other choices of seconds may tie." : "These plans work. The shortest list has not been established."} Acquisition and receiver startup are extra.</p>
+    </section>`;
+  }
+  let trialIndex = 0,
+    slotResult = null;
+  function trySlots(k) {
+    trialIndex = k;
+    const p = plan.sparse.plans[k];
+    popup(
+      "Check " + amount(p.count, "slot"),
+      `<p>Test a possible minute, then change a bit or mark a loss. These are simulated answers until you enter your own observations.</p>
+       <label class="field">Simulated first minute, UTC<select id="sourceMinute">${list.labels.map((t, i) => `<option value="${i}">${formatTime(t)}</option>`).join("")}</select></label>
+       <div class="flow">${btn("Clean signal", "cleanSlots")}${plan.wrong_bits || plan.erased_run_s ? btn("Apply allowed errors", "breakSlots") : ""}${btn("Clear for my readings", "ownSlots")}</div>
+       <div id="slotVerdict" class="light" role="status"></div>
+       <label class="field">Bits in time order. Use ? for a loss<textarea rows="2" id="reply" spellcheck="false" autocapitalize="off"></textarea></label>
+       <p class="note">Each button shows seconds from the next minute boundary and the answer. Select to cycle through 0, 1 and ?. Erasures must fit inside one ${plan.erased_run_s} s run. Allow ${amount(plan.wrong_bits, "wrong bit")} elsewhere.</p>
+       <div id="slotBits"></div>
+       <div class="flow">${btn("Save this check", "saveCheck", "primary")}</div>`,
+    );
+    $("sourceMinute").onchange = () => exampleSlots(false);
+    $("reply").oninput = () => measureSlots("entered");
+    exampleSlots(!!(plan.erased_run_s || plan.wrong_bits));
+  }
+  function exampleSlots(damage) {
+    const selected = plan.sparse.plans[trialIndex].slots;
+    const ref = list.labels[Number($("sourceMinute").value)];
+    const received = [...e.signature(ref, plan.step_minutes, selected)];
+    if (damage) {
+      if (plan.erased_run_s) {
+        // Put the example fade at the densest cluster of selected seconds.
+        let worst = [];
+        for (const start of selected) {
+          const gap = selected.filter((t) => t >= start && t < start + plan.erased_run_s);
+          if (gap.length > worst.length) worst = gap;
+        }
+        for (const t of worst) received[selected.indexOf(t)] = "?";
+      }
+      if (plan.wrong_bits) {
+        const i = received.findIndex((v) => v !== "?");
+        received[i] = String(1 - Number(received[i]));
+      }
+    }
+    $("reply").value = received.join("");
+    measureSlots("simulated");
+  }
+  function measureSlots(kind) {
+    slotResult = null;
+    const input = $("reply").value.replace(/\s+/g, "");
+    const view = $("slotVerdict"),
+      grid = $("slotBits");
+    grid.replaceChildren();
+    $("dialogBody").querySelector('[data-act="saveCheck"]').disabled = true;
+    let q;
+    try {
+      q = e.readback(list.labels, plan, trialIndex, input);
+    } catch (err) {
+      view.textContent = err.message;
+      return;
+    }
+    slotResult = { kind, ...q };
+    if (kind === "simulated")
+      slotResult.simulated_label = list.labels[Number($("sourceMinute").value)];
+    $("dialogBody").querySelector('[data-act="saveCheck"]').disabled = false;
+    const only = q.matches.length === 1 ? q.matches[0] : null;
+    view.innerHTML = `<b>${kind === "simulated" ? "Simulation · " : kind === "edited" ? "Edited · " : "Entered · "}${amount(q.matches.length, "compatible time")}</b>
+    ${!q.within_fade ? '<p class="warn">The marked losses exceed this plan. Its guarantee no longer applies.</p>' : ""}
+    ${only ? `<p class="proof">${formatTime(only.label)} UTC</p><p class="note">${only.disagreements.length ? "Mismatch at second " + only.disagreements.join(", ") + "." : "All retained bits agree."} ${input.split("?").length - 1} erased.</p>` : !q.matches.length ? "<p>Check the alignment, original minute and error allowance.</p>" : ""}`;
+    grid.innerHTML = q.slots
+      .map((t, i) =>
+        btn(
+          `<span>+${t}</span> ${input[i]}`,
+          "slotBit",
+          input[i] === "?" ? "absent" : only?.disagreements.includes(t) ? "changed" : "",
+          `data-i="${i}" aria-label="Second ${t}, ${input[i] === "?" ? "erased" : "bit " + input[i]}"`,
+        ),
+      )
+      .join("");
+  }
+
   function probe() {
     proof = new Map();
     popup(
@@ -3291,7 +3714,8 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
         const short = Math.abs(r.endMs) <= 2000 && Math.abs(r.startMs) > 2000;
         if (!inline || short) stamp += line("Filename time", date(entry.reference));
         if (!inline || short)
-          stamp += line("Start minus label", delta(r.startMs)) + line("End minus label", delta(r.endMs));
+          stamp +=
+            line("Start minus label", delta(r.startMs)) + line("End minus label", delta(r.endMs));
         if (short)
           stamp += `<p class="warn">The label fits the end more closely. Verify how the recorder names files.</p>`;
         if (!inline)
@@ -3351,7 +3775,9 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
         done(() => (data.failure ? reject(new Error(data.failure)) : resolve(data.report)));
       worker.onerror = () =>
         done(() =>
-          reject(new Error("Unable to finish on this device. Try a shorter WAV or the Python reader.")),
+          reject(
+            new Error("Unable to finish on this device. Try a shorter WAV or the Python reader."),
+          ),
         );
       worker.postMessage({ buf, options }, [buf]);
     });
@@ -3396,7 +3822,7 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
     }
   }
 
-  function save() {
+  function save(check) {
     const reduced = entry.frames.map(({ trace, ...rest }) => rest);
     const result = {
       schema: "closure-clock-browser/1",
@@ -3406,6 +3832,7 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
       edited: full,
       calendar: list,
       followup: plan,
+      readback: check?.kind ? check : undefined,
       source: entry.key || "local",
       status: entry.status,
       reading_status: list?.status || entry.status,
@@ -3465,6 +3892,28 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
         );
       case "open":
         return openFile();
+      case "verifySlots":
+        return trySlots(j);
+      case "ownSlots":
+        $("reply").value = "?".repeat(plan.sparse.plans[trialIndex].count);
+        measureSlots("entered");
+        $("reply").select();
+        return;
+      case "cleanSlots":
+        return exampleSlots(false);
+      case "breakSlots":
+        return exampleSlots(true);
+      case "saveCheck":
+        if (slotResult) save(slotResult);
+        return;
+      case "slotBit": {
+        const answer = [...slotResult.answers];
+        answer[j] = { 0: "1", 1: "?", "?": "0" }[answer[j]];
+        $("reply").value = answer.join("");
+        measureSlots("edited");
+        $("slotBits").children[j].focus({ preventScroll: true });
+        return;
+      }
       case "probe":
         return probe();
       case "probeBit":
@@ -3533,12 +3982,22 @@ if (typeof module !== "undefined" && module.exports) module.exports = ClosureClo
     $("drop").hidden = true;
     readFile(ev.dataTransfer.files[0]).catch(report);
   });
+  const openTrial = location.hash === "#sparse";
   load(
     Math.max(
       0,
       samples.findIndex((v) => v.key === location.hash.slice(1)),
     ),
   );
+  if (openTrial) {
+    fade = 5;
+    error = 1;
+    mode = "plan";
+    compute();
+    try {
+      history.replaceState(null, "", "#sparse");
+    } catch {}
+  }
 })();
 
     </script>

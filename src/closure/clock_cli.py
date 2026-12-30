@@ -6,7 +6,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from . import audio_code, clock_reader, time_window, timecode
+from . import audio_code, clock_reader, time_slots, timecode
 
 
 def register(commands):
@@ -45,6 +45,12 @@ def register(commands):
     p.add_argument("--minutes", type=int, default=4, help="future design horizon of 1–10 minutes")
     p.add_argument("--fade", type=int, default=0, help="one future run of lost second slots")
     p.add_argument("--wrong", type=int, default=0, help="wrong follow-up symbols outside the loss")
+    p.add_argument(
+        "--answers", help="test follow-up bits in schedule order. Use ? for each marked loss"
+    )
+    p.add_argument(
+        "--schedule", type=int, metavar="N", help="use schedule N for --answers (first is 1)"
+    )
     p.add_argument("--out", type=Path, help="new JSON with exact labels and design certificate")
 
 
@@ -59,7 +65,7 @@ def _plan(record, minutes, fade, wrong):
     calendar = record["calendar"]
     plan = None
     if calendar and 1 < calendar["count"] <= 512:
-        plan = time_window.design(
+        plan = time_slots.design(
             calendar["labels"], step=calendar["frames"], minutes=minutes, fade=fade, errors=wrong
         )
     return {"reading": record, "followup": plan, "bit_seconds": list(timecode.SECONDS)}
@@ -180,6 +186,39 @@ def describe(packet):
             f"Assume a known second grid, one marked fade of up to {plan['erased_run_s']} "
             f"slots and at most {_units(plan['wrong_bits'], 'other wrong bit')}."
         )
+        sparse = plan.get("sparse")
+        if sparse:
+            out.append(
+                "Sparse recording on the same aligned grid. Count only the seconds kept."
+                + (
+                    " All optimal span and count choices follow."
+                    if sparse["complete"]
+                    else " These choices are sufficient. Other plans may use fewer seconds."
+                )
+            )
+            for i, p in enumerate(sparse["plans"], 1):
+                out.append(
+                    f"Schedule {i} · {_units(p['count'], 'slot')} across "
+                    + _units(p["span"], "second")
+                    + f" (at least {p['lower_bound']} needed at this span)."
+                )
+                out.append(", ".join(map(str, p["slots"])))
+        if "readback" in packet:
+            result = packet["readback"]
+            if not result["within_fade"]:
+                out.append("Recorded losses exceed the specified fade. The guarantee is lost.")
+            rows = result["matches"]
+            out.append(f"Follow-up leaves {_units(len(rows), 'compatible label')}.")
+            for r in rows[:5]:
+                out.append(
+                    r["label"]
+                    + " · "
+                    + (
+                        "disagreement at " + ", ".join(map(str, r["disagreements"]))
+                        if r["disagreements"]
+                        else "no disagreements"
+                    )
+                )
     if c["count"] > 512:
         out.append("Too many labels for a clip plan. Record more complete minutes.")
     out.append("Check the framing separately. A received time label cannot isolate clock error.")
@@ -214,6 +253,17 @@ def run(args):
             "frames": [{"bits": w} for w in args.word],
         }
     result = _plan(record, args.minutes, args.fade, args.wrong)
+    if args.schedule is not None and args.answers is None:
+        raise ValueError("use --schedule with --answers")
+    if args.answers is not None:
+        if not result["followup"]:
+            raise ValueError("need an ambiguous recording with an available plan")
+        result["readback"] = time_slots.readback(
+            record["calendar"]["labels"],
+            result["followup"],
+            0 if args.schedule is None else args.schedule - 1,
+            args.answers,
+        )
     if args.out:
         body = (json.dumps(result, allow_nan=False, sort_keys=True, indent=2) + "\n").encode()
         with args.out.open("xb") as f:

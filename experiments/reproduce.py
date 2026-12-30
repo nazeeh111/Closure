@@ -76,6 +76,8 @@ from . import (
     selection,
     sensitivity,
     skycheck,
+    slot_check,
+    slot_study,
     spectra,
     time_support,
     tokyo,
@@ -280,6 +282,8 @@ def replay(args):
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())
+        check("slot-study", slot_study.study())
+        check("slot-check", slot_check.audit())
         check("clock-traces", clock_lab.traces())
         clock_lab.run(check=True)
     if args.part in ("all", "compare"):

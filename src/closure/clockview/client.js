@@ -224,7 +224,8 @@
          list
            ? `<div class="light"><h3>Calendar bits in air order</h3>${words()
                .map(
-                 (w, k) => `<span class="small">Minute +${k}</span><span class="labelword">${w}</span>`,
+                 (w, k) =>
+                   `<span class="small">Minute +${k}</span><span class="labelword">${w}</span>`,
                )
                .join("")}
        <p class="note">A question mark leaves that bit open. Gaps between received minutes stay in the count.</p></div>`
@@ -386,12 +387,113 @@
     return `<section class="case"><div class="heading"><h2>Shortest continuous clip</h2><span class="small">Future recording</span></div>${controls}
        <div class="box" role="status"><div class="number em">${c ? lengthText(c.seconds) : "No sufficient clip"}</div>
        <p>${c ? `Start <b>+${clock(c.start)}</b> and stop <b>+${clock(c.stop)}</b> from the next minute boundary. Every pair differs in at least ${amount(plan.required_differences, "bit")} after any allowed fade.` : "Even recording for the entire interval cannot separate all possible times."}</p></div>
-       ${timeline}${challenge}</section>
+       ${timeline}</section>
+       ${intermittent()}
+       <section class="case">${challenge}</section>
        <section class="case"><h2>If the next minute is clean</h2>
        <p>Read second <b>${a.second}</b> for the largest guaranteed reduction. A zero leaves ${amount(a.zero, "choice")} and a one leaves ${amount(a.one, "choice")}.</p>
        ${probes ? `<p>A smallest complete set of clean calendar seconds is <b>${probes}</b>.</p>` : ""}
        <div class="flow">${btn("Try the next minute", "probe", "primary")}</div></section>`;
   }
+  function intermittent() {
+    const q = plan.sparse;
+    if (!q) return "";
+    return `<section class="case">
+    <div class="heading"><h2>Keep selected seconds</h2><span class="small">${q.complete ? "Exact minimum" : "Sufficient schedules"}</span></div>
+    <p class="dim">Keep the second grid running. Save only these one-second intervals. Time starts at zero on the next minute boundary. Each schedule tolerates the same losses as the continuous clip.</p>
+    ${q.plans
+      .map(
+        (row, k) => `<div class="slotPlan">
+      <div class="captiontext"><strong>${amount(row.count, "slot")} over ${lengthText(row.span)}</strong>
+      ${btn("Test " + amount(row.count, "slot"), "verifySlots", "", `data-i="${k}"`)}</div>
+      <div class="strip" role="img" aria-label="${row.count} seconds selected in the next ${minute} minutes">
+        ${Array.from({ length: minute - 1 }, (_, j) => `<em style="left:${(100 * (j + 1)) / minute}%"></em>`).join("")}
+        ${row.slots.map((s) => `<i style="left:${(100 * s) / (60 * minute)}%;width:${100 / (60 * minute)}%"></i>`).join("")}
+      </div>
+      <p class="proof">${row.slots.join(", ")}</p>
+      ${row.lower_bound < row.count ? `<p class="note">At least ${row.lower_bound} slots are necessary at this span. A shorter list may exist.</p>` : ""}
+    </div>`,
+      )
+      .join("")}
+    <p class="note">${q.complete ? "These are all optimal combinations of storage and elapsed time. Other choices of seconds may tie." : "These plans work. The shortest list has not been established."} Acquisition and receiver startup are extra.</p>
+    </section>`;
+  }
+  let trialIndex = 0,
+    slotResult = null;
+  function trySlots(k) {
+    trialIndex = k;
+    const p = plan.sparse.plans[k];
+    popup(
+      "Check " + amount(p.count, "slot"),
+      `<p>Test a possible minute, then change a bit or mark a loss. These are simulated answers until you enter your own observations.</p>
+       <label class="field">Simulated first minute, UTC<select id="sourceMinute">${list.labels.map((t, i) => `<option value="${i}">${formatTime(t)}</option>`).join("")}</select></label>
+       <div class="flow">${btn("Clean signal", "cleanSlots")}${plan.wrong_bits || plan.erased_run_s ? btn("Apply allowed errors", "breakSlots") : ""}${btn("Clear for my readings", "ownSlots")}</div>
+       <div id="slotVerdict" class="light" role="status"></div>
+       <label class="field">Bits in time order. Use ? for a loss<textarea rows="2" id="reply" spellcheck="false" autocapitalize="off"></textarea></label>
+       <p class="note">Each button shows seconds from the next minute boundary and the answer. Select to cycle through 0, 1 and ?. Erasures must fit inside one ${plan.erased_run_s} s run. Allow ${amount(plan.wrong_bits, "wrong bit")} elsewhere.</p>
+       <div id="slotBits"></div>
+       <div class="flow">${btn("Save this check", "saveCheck", "primary")}</div>`,
+    );
+    $("sourceMinute").onchange = () => exampleSlots(false);
+    $("reply").oninput = () => measureSlots("entered");
+    exampleSlots(!!(plan.erased_run_s || plan.wrong_bits));
+  }
+  function exampleSlots(damage) {
+    const selected = plan.sparse.plans[trialIndex].slots;
+    const ref = list.labels[Number($("sourceMinute").value)];
+    const received = [...e.signature(ref, plan.step_minutes, selected)];
+    if (damage) {
+      if (plan.erased_run_s) {
+        // Put the example fade at the densest cluster of selected seconds.
+        let worst = [];
+        for (const start of selected) {
+          const gap = selected.filter((t) => t >= start && t < start + plan.erased_run_s);
+          if (gap.length > worst.length) worst = gap;
+        }
+        for (const t of worst) received[selected.indexOf(t)] = "?";
+      }
+      if (plan.wrong_bits) {
+        const i = received.findIndex((v) => v !== "?");
+        received[i] = String(1 - Number(received[i]));
+      }
+    }
+    $("reply").value = received.join("");
+    measureSlots("simulated");
+  }
+  function measureSlots(kind) {
+    slotResult = null;
+    const input = $("reply").value.replace(/\s+/g, "");
+    const view = $("slotVerdict"),
+      grid = $("slotBits");
+    grid.replaceChildren();
+    $("dialogBody").querySelector('[data-act="saveCheck"]').disabled = true;
+    let q;
+    try {
+      q = e.readback(list.labels, plan, trialIndex, input);
+    } catch (err) {
+      view.textContent = err.message;
+      return;
+    }
+    slotResult = { kind, ...q };
+    if (kind === "simulated")
+      slotResult.simulated_label = list.labels[Number($("sourceMinute").value)];
+    $("dialogBody").querySelector('[data-act="saveCheck"]').disabled = false;
+    const only = q.matches.length === 1 ? q.matches[0] : null;
+    view.innerHTML = `<b>${kind === "simulated" ? "Simulation · " : kind === "edited" ? "Edited · " : "Entered · "}${amount(q.matches.length, "compatible time")}</b>
+    ${!q.within_fade ? '<p class="warn">The marked losses exceed this plan. Its guarantee no longer applies.</p>' : ""}
+    ${only ? `<p class="proof">${formatTime(only.label)} UTC</p><p class="note">${only.disagreements.length ? "Mismatch at second " + only.disagreements.join(", ") + "." : "All retained bits agree."} ${input.split("?").length - 1} erased.</p>` : !q.matches.length ? "<p>Check the alignment, original minute and error allowance.</p>" : ""}`;
+    grid.innerHTML = q.slots
+      .map((t, i) =>
+        btn(
+          `<span>+${t}</span> ${input[i]}`,
+          "slotBit",
+          input[i] === "?" ? "absent" : only?.disagreements.includes(t) ? "changed" : "",
+          `data-i="${i}" aria-label="Second ${t}, ${input[i] === "?" ? "erased" : "bit " + input[i]}"`,
+        ),
+      )
+      .join("");
+  }
+
   function probe() {
     proof = new Map();
     popup(
@@ -570,7 +672,8 @@
         const short = Math.abs(r.endMs) <= 2000 && Math.abs(r.startMs) > 2000;
         if (!inline || short) stamp += line("Filename time", date(entry.reference));
         if (!inline || short)
-          stamp += line("Start minus label", delta(r.startMs)) + line("End minus label", delta(r.endMs));
+          stamp +=
+            line("Start minus label", delta(r.startMs)) + line("End minus label", delta(r.endMs));
         if (short)
           stamp += `<p class="warn">The label fits the end more closely. Verify how the recorder names files.</p>`;
         if (!inline)
@@ -630,7 +733,9 @@
         done(() => (data.failure ? reject(new Error(data.failure)) : resolve(data.report)));
       worker.onerror = () =>
         done(() =>
-          reject(new Error("Unable to finish on this device. Try a shorter WAV or the Python reader.")),
+          reject(
+            new Error("Unable to finish on this device. Try a shorter WAV or the Python reader."),
+          ),
         );
       worker.postMessage({ buf, options }, [buf]);
     });
@@ -675,7 +780,7 @@
     }
   }
 
-  function save() {
+  function save(check) {
     const reduced = entry.frames.map(({ trace, ...rest }) => rest);
     const result = {
       schema: "closure-clock-browser/1",
@@ -685,6 +790,7 @@
       edited: full,
       calendar: list,
       followup: plan,
+      readback: check?.kind ? check : undefined,
       source: entry.key || "local",
       status: entry.status,
       reading_status: list?.status || entry.status,
@@ -744,6 +850,28 @@
         );
       case "open":
         return openFile();
+      case "verifySlots":
+        return trySlots(j);
+      case "ownSlots":
+        $("reply").value = "?".repeat(plan.sparse.plans[trialIndex].count);
+        measureSlots("entered");
+        $("reply").select();
+        return;
+      case "cleanSlots":
+        return exampleSlots(false);
+      case "breakSlots":
+        return exampleSlots(true);
+      case "saveCheck":
+        if (slotResult) save(slotResult);
+        return;
+      case "slotBit": {
+        const answer = [...slotResult.answers];
+        answer[j] = { 0: "1", 1: "?", "?": "0" }[answer[j]];
+        $("reply").value = answer.join("");
+        measureSlots("edited");
+        $("slotBits").children[j].focus({ preventScroll: true });
+        return;
+      }
       case "probe":
         return probe();
       case "probeBit":
@@ -812,10 +940,20 @@
     $("drop").hidden = true;
     readFile(ev.dataTransfer.files[0]).catch(report);
   });
+  const openTrial = location.hash === "#sparse";
   load(
     Math.max(
       0,
       samples.findIndex((v) => v.key === location.hash.slice(1)),
     ),
   );
+  if (openTrial) {
+    fade = 5;
+    error = 1;
+    mode = "plan";
+    compute();
+    try {
+      history.replaceState(null, "", "#sparse");
+    } catch {}
+  }
 })();

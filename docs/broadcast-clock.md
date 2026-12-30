@@ -87,6 +87,10 @@ Why can waiting save two seconds? The candidate minutes 03 and 07 become 04 and 
 
 **A short proof for the hardest case.** Two of the possibilities differ only in the hour bit at seconds 20, 80, 140 and 200. Start after 20 and a single five-second fade can leave just two differences. Another two possibilities, 7 and 9 September at the same time, differ only at seconds 31, 91, 151 and 211. Stop before including 211 and a fade can likewise leave only two. Thus every eligible clip must include both 20 and 211. The [independent checker](../experiments/clock_check.py) verifies sufficiency on all 120 pairs and 192 fade starts, **23,040 comparisons**. The minimum remaining distance is three. The same checker tests a counterexample for every possible earlier stop on the optimality boundary. [Exact results](../evidence/clock-check.json).
 
+## Save individual seconds
+
+A receiver with a continuing second grid can [keep 16 positions over 199 seconds](time-slots.md) or 17 over 192 seconds. [Test the schedule](https://nazeeh111.github.io/Closure/clock.html#sparse) with a loss and a wrong bit. The lab shows where a conflicting reading falls. These are hypothetical next observations following the faded example.
+
 ## Reproduce
 
 ```sh

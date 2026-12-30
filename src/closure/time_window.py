@@ -31,20 +31,19 @@ def _differences(labels, step, horizon):
     codes = np.concatenate([dates[day], times[minute]], axis=2)
     codes = codes[:, :, np.argsort(DATE_BITS + TIME_BITS)].reshape(len(labels), -1)
     slots = [60 * j + s for j in range(horizon) for s in SECONDS]
+    # Pack each label once. Repeated comparisons are integer XORs.
+    words = [int.from_bytes(row.tobytes()) for row in np.packbits(codes, axis=1)]
     found = {}
     for i, j in combinations(range(len(labels)), 2):
-        key = np.packbits(codes[i] ^ codes[j]).tobytes()
-        if key not in found:
-            found[key] = i, j
+        found.setdefault(words[i] ^ words[j], (i, j))
     # A subset of distinguishing seconds is always harder to separate.
     # Drop supersets only when a small collection makes the test inexpensive.
     keep = []
-    for key in sorted(found, key=lambda k: int.from_bytes(k).bit_count()):
-        v = int.from_bytes(key)
+    for v in sorted(found, key=int.bit_count):
         if len(keep) < 100 and any((w & v) == w for w in keep):
             continue
         keep.append(v)
-        i, j = found[key]
+        i, j = found[v]
         yield [slots[k] for k in np.flatnonzero(codes[i] != codes[j])], i, j
 
 
@@ -68,7 +67,7 @@ def _before(v, pos, required, fade):
     return worst, block
 
 
-def design(labels, *, step=1, minutes=4, fade=0, errors=0):
+def design(labels, *, step=1, minutes=4, fade=0, errors=0, _visit=None):
     """Exact shortest clip, earliest tie break, with an auditable certificate.
 
     One marked run of at most fade consecutive second slots may be erased.
@@ -97,6 +96,8 @@ def design(labels, *, step=1, minutes=4, fade=0, errors=0):
     last = np.full(n, -1, dtype=np.int32)
     reason = np.zeros((n, 3), dtype=np.int32)
     for v, i, j in _differences(labels, step, minutes):
+        if _visit is not None:
+            _visit(v)
         begin = 0
         for pos in range(len(v) + 1):
             end, start = _before(v, pos, d, fade)

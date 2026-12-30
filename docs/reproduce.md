@@ -23,6 +23,8 @@ Run all experiment commands **from the source tree**. The installed wheel suppli
 
 [Run the receiver example](broadcast-clock.md#reproduce) to verify the 100 Hz symbol extraction and replay all three archived cases. The [independent calendar and clip audit](../experiments/clock_check.py) also runs offline without the original waveform.
 
+The [storage design](time-slots.md) uses the same archived symbols. Run `python -I -S experiments/slot_check.py` for an independent enumeration of the optimum plans with zero or one original error.
+
 The [timestamp holdout](clock-holdout.md#check-the-measurements-yourself) uses seven additional public WAVs. Run `python -I -S experiments/clock_audit.py` to check the published decisions independently. Use `python -m experiments.reproduce --part utc --gh` to check all samples, including rejected files. Its original acquisition protocol uses the GitHub CLI to address files by blob ID, even when other replay steps use direct download. After both clock replays, run `node tests/clock-numerics.mjs --raw --holdout` to compare the JavaScript and Python readers on the recordings. UI examples store derived measurements only.
 
 ## Recompute the comparison lab without any downloads

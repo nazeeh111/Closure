@@ -31,6 +31,7 @@ function verify(expected, labels) {
     expected.wrong_bits,
   );
   assert.deepEqual(actual.clip, expected.clip);
+  if ("sparse" in expected) assert.deepEqual(actual.sparse, expected.sparse);
   for (const [a, b, end] of expected.certificate)
     assert.ok(actual.last.slice(a, b).every((v) => v === end));
   const [i, j, fade] = actual.example;
@@ -53,7 +54,7 @@ console.log("PASS 3 published examples, minimum clean bits and all start times f
 const script = String.raw`
 import random,json,sys
 from datetime import UTC,datetime,timedelta
-from closure import timecode,time_window
+from closure import timecode,time_slots
 rng=random.Random(2938854)
 for i in range(44):
     n=rng.randrange(1,5)
@@ -72,7 +73,7 @@ for i in range(44):
 for i in range(32):
     t=datetime(2024,12,31,23,59,tzinfo=UTC)
     dates=[(t+timedelta(minutes=k)).strftime("%Y-%m-%dT%H:%MZ") for k in rng.sample(range(-7,9),rng.randint(2,8))]
-    print(json.dumps([dates,time_window.design(dates,step=rng.randrange(1,6),minutes=rng.randrange(1,6),fade=rng.randrange(31),errors=rng.randrange(2))]))
+    print(json.dumps([dates,time_slots.design(dates,step=rng.randrange(1,6),minutes=rng.randrange(1,6),fade=rng.randrange(31),errors=rng.randrange(2))]))
 `;
 function python(s) {
   const py = spawnSync(
@@ -91,6 +92,25 @@ for (const [x, y] of python(script)) {
   else verify(y, x);
 }
 console.log("PASS 44 calendar problems and 32 recording searches against Python");
+const schedules = require("../evidence/slot-study.json");
+for (const r of schedules.cases) {
+  verify(r.plan, r.labels);
+  for (const [i, schedule] of r.plan.sparse.plans.entries()) {
+    for (const t of r.labels.slice(0, 25)) {
+      const base = engine.signature(t, r.plan.step_minutes, schedule.slots);
+      const test = [...base];
+      for (let j = 0; j < test.length; j++)
+        if (schedule.slots[j] >= 30 && schedule.slots[j] < 35) test[j] = "?";
+      test[0] = String(1 - Number(test[0]));
+      const checked = engine.readback(r.labels, r.plan, i, test.join(""));
+      assert.equal(checked.within_fade, true);
+      assert.deepEqual(checked.matches, [{ label: t, disagreements: [schedule.slots[0]] }]);
+    }
+  }
+}
+console.log(
+  "PASS both optimal recording frontiers, a five-second loss and an additional flipped symbol",
+);
 if (process.argv.includes("--holdout")) {
   const parent = require("../evidence/clock-amend-issue.json").readings;
   const shifted = require("../evidence/clock-if-issue.json").files;
@@ -116,7 +136,8 @@ if (process.argv.includes("--holdout")) {
     if (q.other)
       for (const [n, v] of Object.entries(checked.sides))
         assert.deepEqual(v, shifted[name].readings[n].calendar);
-    if (q.checks?.length && parent[name]) assert.deepEqual(checked.marked, parent[name].marker.labels);
+    if (q.checks?.length && parent[name])
+      assert.deepEqual(checked.marked, parent[name].marker.labels);
     if (archive[name])
       for (const [j, r] of q.frames.entries()) {
         assert.equal(r.trace.length, 3000);
