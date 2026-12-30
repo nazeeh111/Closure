@@ -1,0 +1,21 @@
+{
+  "absent_from_tag": [
+    "clock-names.json",
+    "clock-scores.json",
+    "clock-amend-scores.json"
+  ],
+  "commit": "719fe99f03b98bfb42512820f0af98817c70afeb",
+  "fetched_sha256": {
+    "evidence/clock-amend-issue.json": "ec802a12e7794d565e910c888eacc494cc11336f457276ef739e5bf517fc87f0",
+    "evidence/clock-amend-method-readback.json": "02527e6418610bd29976fd631a0db3636c4723b5c73bd7b757c528e5c96990c7",
+    "evidence/clock-amend-method.json": "4d6ca3014df803d5638884b11aad8637d765dcf6b2bafc766eb86fa0d68fc2f0"
+  },
+  "held_recordings_acquired": true,
+  "input_count": 11,
+  "scope": "GitHub tag, tree and receipt bytes verified. Public archive. Names indexed and date-masked before the experiment. The local statement about access is not independent custody.",
+  "tag": "predictions-013b",
+  "tag_object": "fef659f27f6ce0999c641cececa5bec782014fd2",
+  "target_names_opened": false,
+  "tree": "86dfff6171ef4b8c0d20c107b64edc43b166a964",
+  "verified_utc": "2026-12-30T04:32:05.130120+00:00"
+}

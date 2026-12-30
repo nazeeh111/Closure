@@ -1,0 +1,21 @@
+{
+  "files": {
+    "experiments/CLOCK-AMENDMENT.md": "9e9b3e6fd800c4b4b571722392c7c2111001d846b65e71772d1dde0f57a7fe8a",
+    "experiments/CLOCK-IF.md": "917fe1415802ae61a4185a5e3baf31a595504ac3890cf8ee9f1b1cebdb5a26a3",
+    "experiments/CLOCK-SIDES.md": "2d939c1cbe8021810d162e468f4043f44070830b9a7ff889cb5843b45488f588",
+    "experiments/CLOCK.md": "8ef2175b64e194654c8c2fe5c73b8132f4f3a69f6279c19024fb2a8dbece3682",
+    "experiments/clock-holdout.json": "dd1174520fbacef7ffeb2b5f0c5241e3fedd421e18b7b245534c81dadeac0e4b",
+    "experiments/clock_amend.py": "592626be34f6b82260621de49551f3671a6cce7613ca03655b07d7982cc652ec",
+    "experiments/clock_followup.py": "f421acea1576e3038178443f5bb9b0d51fd3eb71e471ba6b57c073becac59922",
+    "experiments/clock_holdout.py": "dc90ebc5fc9e1dc1a12bed88ac020ff236a1a3b25c59d1bdce6204e6873786ef",
+    "experiments/clock_if.py": "2d02a01aab24d98af210d85b298833b77b2252e27f72816f836992ed5af4715f",
+    "src/closure/audio_code.py": "1185cb8900c0107964591f805034144ec2324ec5da637d0944b2b67b7a78405a",
+    "src/closure/broadcast.py": "16406918a461e0efe1b9f77edc771456ed0175d234c77b7a5e34b2aa8960ac9b",
+    "src/closure/low_if.py": "1551b6bd25c5a469643d5acc519ba56f63fa1a0fa66fdc48120e92da7a99bd88",
+    "src/closure/receiver_clock.py": "c3a278f1e7402900b67c596c30ce01de3f804258de22d13362006b34747e904f",
+    "src/closure/timecode.py": "9d3741f319350b2eaf16ead4dda3899fa2df20bcd3d13f4fa116793ebf34abe5"
+  },
+  "parent": "ec802a12e7794d565e910c888eacc494cc11336f457276ef739e5bf517fc87f0",
+  "parent_receipt": "77c2fc721ce34be8007ef9c9638ffc748bfbbe04dbf552579c9839f5a972e312",
+  "schema": "closure-if-method/1"
+}
