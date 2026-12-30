@@ -1,0 +1,70 @@
+{
+  "cases": {
+    "held": {
+      "collisions": 93302,
+      "maximum_intersection_union": {
+        "joint": [
+          25,
+          24,
+          26
+        ],
+        "level": [
+          45,
+          45,
+          45
+        ],
+        "looser": [
+          59,
+          59,
+          59
+        ],
+        "phase": [
+          35,
+          32,
+          38
+        ],
+        "rounding_guard": [
+          25,
+          24,
+          26
+        ],
+        "wide": [
+          72,
+          70,
+          74
+        ]
+      }
+    },
+    "iq-b-split": {
+      "collisions": 93302,
+      "maximum_intersection_union": {
+        "joint": [
+          24,
+          23,
+          25
+        ]
+      }
+    },
+    "iq-open-split": {
+      "collisions": 93302,
+      "maximum_intersection_union": {
+        "joint": [
+          76,
+          76,
+          76
+        ]
+      }
+    },
+    "selection": {
+      "collisions": 93302,
+      "maximum_intersection_union": {
+        "joint": [
+          21,
+          18,
+          24
+        ]
+      }
+    }
+  },
+  "schema": "closure-shape-bounds-check/1"
+}

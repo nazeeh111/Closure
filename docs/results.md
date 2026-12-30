@@ -6,6 +6,8 @@ Two clocks observing a shared signal exposed a sample-time drift of about **12 s
 
 [Two receivers at 19:08 UTC](shape.md) measured different relative spectra on two identical noise passages 27 seconds apart. Even after allowing a free delay, phase and scale, the best held similarity was 0.654146. [An independent calculation](shape-method.md) puts the minimum maximum relative correction to the product vectors at 41.5844–41.5845%. One reserved segment preferred the wrong response and neither met the prediction margin. The original band test and follow-up failed. The measurement does not identify where in the transmitting, propagation or receiving chain the change arose.
 
+At 1 dB and 5° per coefficient, [exactly two maximum band lists](band-support.md) fit that model, each retaining 25 of 76. The allowances are hypothetical. Adjacent segments within one W2NAF recording already show a comparably small fit, which limits any interpretation in terms of a change over 27 seconds.
+
 ## Can the time be read from the radio alone?
 
 In the [AC0G-B4 clock examples](broadcast-clock.md), one minute has a unique calendar reading, one leaves 16 times possible and one has no supported frame. Four clean seconds can distinguish the 16 possibilities in the next minute if alignment is retained. In a four-minute horizon a single continuous clip must be at least 192 seconds to allow a marked five-second loss and a separate wrong bit. These results concern the timestamp carried by the signal. They cannot separate a clock offset from propagation. The descriptions of all three cases were known during development.

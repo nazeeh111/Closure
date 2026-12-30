@@ -77,6 +77,8 @@ from . import (
     score,
     selection,
     sensitivity,
+    shape_bounds,
+    shape_bounds_check,
     shape_check,
     shape_cut,
     shape_study,
@@ -291,6 +293,8 @@ def replay(args):
         check("shape-scores", shape_study.replay(args.offline))
         check("shape-check", shape_check.audit())
         check("shape-cut", shape_cut.replay())
+        check("shape-bounds", shape_bounds.study())
+        check("shape-bounds-check", shape_bounds_check.audit())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())

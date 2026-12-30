@@ -25,6 +25,8 @@ An independent calculation bounded the best such match on the held signals betwe
 
 The observations admit a changing propagation response, a changing receiver filter, mixing among unresolved paths, differential transmitter response or additive interference. The data do not assign the change to a particular component. Even the two frequencies and two receiving sites are confounded in this pair. We have no independent calibration bounding the actual errors by the calculated distance.
 
+[Could a few bad bands explain the difference?](band-support.md) Under example bounds of 1 dB and 5° per measured response, a common fit retains at most 25 of 76 bands. The corresponding within-radio control retains 76 at N6GN and 24 at W2NAF.
+
 ## Two real receivers and an unsuccessful control
 
 The [NIST and HamSCI test](https://www.nist.gov/pml/time-and-frequency-division/time-services/wwvwwvh-scientific-modulation-working-group) includes the [repeated noise](https://doi.org/10.5281/zenodo.5602094). We used the [Cuong Nguyen recordings](https://github.com/hopper19/wwv-experimental-signal-timing/tree/548ed14b873db4721ab1555acc090a88db3a34a6) and [prior calendar work](clock-holdout.md) to locate the minute.
