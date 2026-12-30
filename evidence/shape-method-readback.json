@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "repeat-scores.json",
+    "shape-scores.json",
+    "shape-issue.json"
+  ],
+  "commit": "68bf43b25ce28ecb979fa6b2f47c9f73638585cb",
+  "files": {
+    "evidence/shape-method.json": "8d87f0fd892daf1659605367a99acf227d446a68c80c03d3d4c0e087e3a2120e"
+  },
+  "inputs": 11,
+  "prior_use": "Public raw files and prior calendar and prefix results already available. Both pilot halves and all selection spectra already examined.",
+  "scope": "Downloaded annotated tag, tree and listed evidence bytes. Does not certify custody or knowledge.",
+  "tag": "methods-014a",
+  "tag_object": "b89a4fa03868c2ec3ed89df49c2f05e4b71f8c07",
+  "tree": "7640766879309fe212cca75605e01d943c17e72a",
+  "verified_utc": "2026-12-30T11:35:07.921390+00:00"
+}
