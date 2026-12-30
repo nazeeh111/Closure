@@ -1,0 +1,25 @@
+{
+  "covered": {
+    "closest": [
+      40,
+      22
+    ],
+    "guard": [
+      44,
+      28
+    ],
+    "high": [
+      10,
+      1,
+      21
+    ],
+    "low": [
+      36,
+      5,
+      12
+    ]
+  },
+  "points": 18,
+  "rectangles": 219,
+  "schema": "closure-ray-check/1"
+}

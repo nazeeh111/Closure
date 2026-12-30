@@ -1,0 +1,16 @@
+{
+  "absent": [
+    "ray-outcome.json"
+  ],
+  "commit": "692a075197bc7040bbf2d5ceba69150cee993c8e",
+  "files": {
+    "evidence/ray-prediction.json": "0f23e72435aab03a3fac97caba6538e3a973312894366ff60c4692e9451dc750"
+  },
+  "inputs": 13,
+  "prior_use": "Public recordings were available and had already supplied calendar, carrier, template, noise and six-tone measurements. Transmitted reference inspected. The specified center and two edge comparisons were reserved.",
+  "scope": "Downloaded the annotated tag, tree and issued forecast. Matched the input blob IDs. This verifies ordering on GitHub, not exclusive access.",
+  "tag": "predictions-016",
+  "tag_object": "30f17b12d7c7a7d66e084308cf443acb74ac2a7f",
+  "tree": "c577889084601dee9ff36137ea980e1611b61ac8",
+  "verified_utc": "2026-12-30T22:55:45.589232+00:00"
+}

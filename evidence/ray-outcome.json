@@ -1,0 +1,943 @@
+{
+  "outcomes": [
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 120,
+        "same": 453,
+        "two": 311
+      },
+      "first": {
+        "amplitude": 9652125,
+        "guards": [
+          346448,
+          1138354,
+          559077,
+          45010,
+          232771,
+          935481
+        ],
+        "phase_mdeg": -108484
+      },
+      "khz": -5,
+      "level": 1,
+      "median_mdb": 573,
+      "observed_mdb": 453,
+      "phase_error_mdeg": 15276,
+      "predicted_mdb": 142,
+      "predicted_mdeg": 52280,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "second": {
+        "amplitude": 10168707,
+        "guards": [
+          369443,
+          507291,
+          228368,
+          1002724,
+          127636,
+          158536
+        ],
+        "phase_mdeg": -40928
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 18783,
+        "same": 19356,
+        "two": 10097
+      },
+      "first": {
+        "amplitude": 30384088,
+        "guards": [
+          702294,
+          903136,
+          422115,
+          1083514,
+          405364,
+          417962
+        ],
+        "phase_mdeg": 71231
+      },
+      "khz": 0,
+      "level": 1,
+      "median_mdb": 573,
+      "observed_mdb": 19356,
+      "phase_error_mdeg": -151662,
+      "predicted_mdb": 9259,
+      "predicted_mdeg": -14731,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "second": {
+        "amplitude": 282113420,
+        "guards": [
+          1035674,
+          165157,
+          2468203,
+          2270133,
+          354244,
+          1339382
+        ],
+        "phase_mdeg": -95162
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 688,
+        "same": 115,
+        "two": 1630
+      },
+      "first": {
+        "amplitude": 6471150,
+        "guards": [
+          270568,
+          153627,
+          616042,
+          82438,
+          464297,
+          52601
+        ],
+        "phase_mdeg": 63386
+      },
+      "khz": 5,
+      "level": 1,
+      "median_mdb": 573,
+      "observed_mdb": -115,
+      "phase_error_mdeg": -942,
+      "predicted_mdb": 1515,
+      "predicted_mdeg": -65748,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "second": {
+        "amplitude": 6386393,
+        "guards": [
+          438056,
+          134464,
+          169403,
+          115936,
+          317794,
+          45006
+        ],
+        "phase_mdeg": -3304
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 1045,
+        "same": 1586,
+        "two": 694
+      },
+      "first": {
+        "amplitude": 6916136,
+        "guards": [
+          289779,
+          325768,
+          151904,
+          682912,
+          130207,
+          722194
+        ],
+        "phase_mdeg": 16244
+      },
+      "khz": -5,
+      "level": 2,
+      "median_mdb": 541,
+      "observed_mdb": 1586,
+      "phase_error_mdeg": 79602,
+      "predicted_mdb": 892,
+      "predicted_mdeg": -35767,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "second": {
+        "amplitude": 8301894,
+        "guards": [
+          109485,
+          290998,
+          419070,
+          345997,
+          92388,
+          798463
+        ],
+        "phase_mdeg": 60079
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 758,
+        "same": 217,
+        "two": 490
+      },
+      "first": {
+        "amplitude": 320259683,
+        "guards": [
+          3698824,
+          1298125,
+          3166886,
+          3059509,
+          1531908,
+          1686372
+        ],
+        "phase_mdeg": -118126
+      },
+      "khz": 0,
+      "level": 2,
+      "median_mdb": 541,
+      "observed_mdb": -217,
+      "phase_error_mdeg": 179482,
+      "predicted_mdb": 273,
+      "predicted_mdeg": 161465,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "second": {
+        "amplitude": 312364089,
+        "guards": [
+          787906,
+          1036403,
+          2815512,
+          2144052,
+          496189,
+          198511
+        ],
+        "phase_mdeg": -137179
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 1164,
+        "same": 623,
+        "two": 162
+      },
+      "first": {
+        "amplitude": 2549090,
+        "guards": [
+          118381,
+          80048,
+          88719,
+          34455,
+          246459,
+          37249
+        ],
+        "phase_mdeg": -68441
+      },
+      "khz": 5,
+      "level": 2,
+      "median_mdb": 541,
+      "observed_mdb": -623,
+      "phase_error_mdeg": -63594,
+      "predicted_mdb": -461,
+      "predicted_mdeg": 131,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "second": {
+        "amplitude": 2372597,
+        "guards": [
+          424368,
+          168855,
+          512475,
+          68246,
+          657876,
+          13335
+        ],
+        "phase_mdeg": -131904
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 1249,
+        "same": 546,
+        "two": 1683
+      },
+      "first": {
+        "amplitude": 5207260,
+        "guards": [
+          187699,
+          808566,
+          93791,
+          214433,
+          104212,
+          574309
+        ],
+        "phase_mdeg": 169701
+      },
+      "khz": -5,
+      "level": 4,
+      "median_mdb": 703,
+      "observed_mdb": -546,
+      "phase_error_mdeg": -21916,
+      "predicted_mdb": 1137,
+      "predicted_mdeg": 50527,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "second": {
+        "amplitude": 4889965,
+        "guards": [
+          118697,
+          225553,
+          236874,
+          347151,
+          96160,
+          152542
+        ],
+        "phase_mdeg": -161688
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 312,
+        "same": 391,
+        "two": 3298
+      },
+      "first": {
+        "amplitude": 327961899,
+        "guards": [
+          2469969,
+          1987888,
+          1153988,
+          2360752,
+          2118193,
+          2428477
+        ],
+        "phase_mdeg": -149265
+      },
+      "khz": 0,
+      "level": 4,
+      "median_mdb": 703,
+      "observed_mdb": 391,
+      "phase_error_mdeg": -33345,
+      "predicted_mdb": 3689,
+      "predicted_mdeg": 3775,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "second": {
+        "amplitude": 343049320,
+        "guards": [
+          2155504,
+          1018366,
+          3147068,
+          3337284,
+          686471,
+          65953
+        ],
+        "phase_mdeg": -178835
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 142,
+      "error_mdb": {
+        "median": 636,
+        "same": 67,
+        "two": 769
+      },
+      "first": {
+        "amplitude": 1562156,
+        "guards": [
+          378908,
+          52685,
+          125603,
+          54934,
+          140327,
+          21456
+        ],
+        "phase_mdeg": -9350
+      },
+      "khz": 5,
+      "level": 4,
+      "median_mdb": 703,
+      "observed_mdb": 67,
+      "phase_error_mdeg": 15547,
+      "predicted_mdb": -702,
+      "predicted_mdeg": -97013,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "second": {
+        "amplitude": 1574319,
+        "guards": [
+          182557,
+          79294,
+          89587,
+          94942,
+          188531,
+          54014
+        ],
+        "phase_mdeg": -90816
+      },
+      "site": "target",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 232,
+        "same": 114,
+        "two": 87
+      },
+      "first": {
+        "amplitude": 10444136,
+        "guards": [
+          25277,
+          9781,
+          8514,
+          35663,
+          38181,
+          38283
+        ],
+        "phase_mdeg": 98106
+      },
+      "khz": -5,
+      "level": 1,
+      "median_mdb": 346,
+      "observed_mdb": 114,
+      "phase_error_mdeg": -96,
+      "predicted_mdb": 27,
+      "predicted_mdeg": 50803,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "second": {
+        "amplitude": 10582453,
+        "guards": [
+          18334,
+          16223,
+          5521,
+          5265,
+          2899,
+          4925
+        ],
+        "phase_mdeg": 148813
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 732,
+        "same": 1078,
+        "two": 1609
+      },
+      "first": {
+        "amplitude": 161714286,
+        "guards": [
+          440322,
+          210864,
+          253142,
+          58828,
+          535847,
+          578082
+        ],
+        "phase_mdeg": 137982
+      },
+      "khz": 0,
+      "level": 1,
+      "median_mdb": 346,
+      "observed_mdb": 1078,
+      "phase_error_mdeg": -467,
+      "predicted_mdb": -531,
+      "predicted_mdeg": 1550,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "second": {
+        "amplitude": 183079097,
+        "guards": [
+          301756,
+          277923,
+          99953,
+          111836,
+          17643,
+          38785
+        ],
+        "phase_mdeg": 139065
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 211,
+        "same": 135,
+        "two": 88
+      },
+      "first": {
+        "amplitude": 9810000,
+        "guards": [
+          27869,
+          8969,
+          2901,
+          31140,
+          31083,
+          24718
+        ],
+        "phase_mdeg": 164792
+      },
+      "khz": 5,
+      "level": 1,
+      "median_mdb": 346,
+      "observed_mdb": 135,
+      "phase_error_mdeg": -486,
+      "predicted_mdb": 47,
+      "predicted_mdeg": -48872,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "second": {
+        "amplitude": 9963489,
+        "guards": [
+          16548,
+          16179,
+          4287,
+          5243,
+          1294,
+          5703
+        ],
+        "phase_mdeg": 115434
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 31,
+        "same": 477,
+        "two": 3
+      },
+      "first": {
+        "amplitude": 7409492,
+        "guards": [
+          30160,
+          11103,
+          16998,
+          20429,
+          10695,
+          21972
+        ],
+        "phase_mdeg": 109438
+      },
+      "khz": -5,
+      "level": 2,
+      "median_mdb": 508,
+      "observed_mdb": 477,
+      "phase_error_mdeg": -22,
+      "predicted_mdb": 474,
+      "predicted_mdeg": 48538,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "second": {
+        "amplitude": 7827511,
+        "guards": [
+          20851,
+          20431,
+          1850,
+          2804,
+          8160,
+          7800
+        ],
+        "phase_mdeg": 157954
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 120,
+        "same": 628,
+        "two": 215
+      },
+      "first": {
+        "amplitude": 184345027,
+        "guards": [
+          283883,
+          686933,
+          542752,
+          445313,
+          981922,
+          363619
+        ],
+        "phase_mdeg": 139526
+      },
+      "khz": 0,
+      "level": 2,
+      "median_mdb": 508,
+      "observed_mdb": 628,
+      "phase_error_mdeg": -101,
+      "predicted_mdb": 413,
+      "predicted_mdeg": -26,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "second": {
+        "amplitude": 198171973,
+        "guards": [
+          531734,
+          514192,
+          49292,
+          75592,
+          146146,
+          162298
+        ],
+        "phase_mdeg": 139399
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 35,
+        "same": 473,
+        "two": 4
+      },
+      "first": {
+        "amplitude": 6986864,
+        "guards": [
+          49633,
+          15883,
+          21636,
+          12550,
+          26021,
+          25365
+        ],
+        "phase_mdeg": 156360
+      },
+      "khz": 5,
+      "level": 2,
+      "median_mdb": 508,
+      "observed_mdb": 473,
+      "phase_error_mdeg": -74,
+      "predicted_mdb": 477,
+      "predicted_mdeg": -48752,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "second": {
+        "amplitude": 7377965,
+        "guards": [
+          20821,
+          20226,
+          727,
+          4120,
+          7357,
+          7865
+        ],
+        "phase_mdeg": 107534
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 18,
+        "same": 441,
+        "two": 4
+      },
+      "first": {
+        "amplitude": 4020008,
+        "guards": [
+          7979,
+          39829,
+          13684,
+          18881,
+          9698,
+          18391
+        ],
+        "phase_mdeg": 126179
+      },
+      "khz": -5,
+      "level": 4,
+      "median_mdb": 459,
+      "observed_mdb": 441,
+      "phase_error_mdeg": 13,
+      "predicted_mdb": 445,
+      "predicted_mdeg": 49001,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "second": {
+        "amplitude": 4229450,
+        "guards": [
+          9172,
+          8198,
+          1302,
+          3036,
+          5626,
+          5817
+        ],
+        "phase_mdeg": 175193
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 168,
+        "same": 627,
+        "two": 211
+      },
+      "first": {
+        "amplitude": 208403142,
+        "guards": [
+          1184353,
+          615990,
+          441480,
+          570347,
+          777844,
+          726506
+        ],
+        "phase_mdeg": 139452
+      },
+      "khz": 0,
+      "level": 4,
+      "median_mdb": 459,
+      "observed_mdb": 627,
+      "phase_error_mdeg": -163,
+      "predicted_mdb": 416,
+      "predicted_mdeg": 386,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "second": {
+        "amplitude": 224012792,
+        "guards": [
+          479922,
+          429320,
+          48737,
+          71803,
+          284006,
+          276306
+        ],
+        "phase_mdeg": 139675
+      },
+      "site": "pilot",
+      "usable": true
+    },
+    {
+      "carrier_eighths": 0,
+      "error_mdb": {
+        "median": 12,
+        "same": 447,
+        "two": 0
+      },
+      "first": {
+        "amplitude": 3797125,
+        "guards": [
+          10831,
+          25564,
+          14391,
+          9425,
+          10531,
+          12381
+        ],
+        "phase_mdeg": 140619
+      },
+      "khz": 5,
+      "level": 4,
+      "median_mdb": 459,
+      "observed_mdb": 447,
+      "phase_error_mdeg": 5,
+      "predicted_mdb": 447,
+      "predicted_mdeg": -48397,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "second": {
+        "amplitude": 3997728,
+        "guards": [
+          10024,
+          6971,
+          658,
+          2524,
+          6680,
+          4934
+        ],
+        "phase_mdeg": 92227
+      },
+      "site": "pilot",
+      "usable": true
+    }
+  ],
+  "prediction": "0f23e72435aab03a3fac97caba6538e3a973312894366ff60c4692e9451dc750",
+  "primary_pass": false,
+  "schema": "closure-ray-result/1"
+}

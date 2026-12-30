@@ -57,6 +57,10 @@ At W2NAF even the best choice of five out of six first-level tones needs **23.33
 
 An apparent paradox illustrates the importance of the denominator. In multiples of the local guard, the first W2NAF fit needs 4.7111–4.7112 and the N6GN fit needs 4.5582–4.5583. The N6GN guards are extremely small relative to the tones. A small fractional change there can require many guards. Both descriptions use the same observations.
 
+## Can two copies explain it?
+
+The [next prediction](two-copies.md) allowed a direct signal and an echo with freely changing strengths. It predicted an increase of 1.78 to 5.61 times on the carrier. [The actual change](carrier.md) exceeded the upper limit.
+
 ## What could establish the cause?
 
 Keep the two carrier frequencies, the antenna and the receiver configuration separate in a future experiment. Record both frequencies simultaneously at both sites, split the same RF feed to two receivers and log an injected calibration signal in a suitable bench setup. Compare receiver outputs, a nearby control and independent propagation measurements. The current observations cannot choose between these explanations or establish a traveling ionospheric disturbance.

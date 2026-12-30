@@ -74,6 +74,9 @@ from . import (
     quality,
     radar_check,
     radars,
+    ray_check,
+    ray_observations,
+    ray_study,
     replication,
     ring_check,
     ring_views,
@@ -312,6 +315,13 @@ def replay(args):
         print("PASS 2520 direct tone and guard projections", flush=True)
         check("phasor-study", phasor_study.study())
         check("phasor-check", phasor_check.audit())
+    if args.part in ("all", "rays"):
+        for key in ("iq-b", "iq-open"):
+            clock_holdout.acquire(key, offline=args.offline)
+        check("ray-prediction", ray_study.issue())
+        check("ray-check", ray_check.audit())
+        check("ray-outcome", ray_study.scores())
+        check("ray-observation-check", ray_observations.audit(raw=True))
     if args.part in ("all", "tone-lab"):
         for key in ("iq-b", "iq-open", "iq-a"):
             clock_holdout.acquire(key, offline=args.offline)
@@ -420,6 +430,7 @@ if __name__ == "__main__":
             "utc",
             "shape",
             "tones",
+            "rays",
             "tone-lab",
             "circles",
             "gaps",

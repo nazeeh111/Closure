@@ -1,0 +1,59 @@
+{
+  "carrier_error_floor": [
+    677550977,
+    2143583223
+  ],
+  "commit": "692a075197bc7040bbf2d5ceba69150cee993c8e",
+  "primary_pass": false,
+  "ratio": [
+    70528355,
+    7596022
+  ],
+  "schema": "closure-ray-observation-check/1",
+  "scores": {
+    "pilot": {
+      "all": {
+        "scheduled": 9,
+        "sum_absolute_mdb": {
+          "median": 1559,
+          "same": 4420,
+          "two": 2221
+        },
+        "sum_absolute_phase_mdeg": 1427,
+        "usable": 9
+      },
+      "outer": {
+        "scheduled": 6,
+        "sum_absolute_mdb": {
+          "median": 539,
+          "same": 2087,
+          "two": 186
+        },
+        "sum_absolute_phase_mdeg": 696,
+        "usable": 6
+      }
+    },
+    "target": {
+      "all": {
+        "scheduled": 9,
+        "sum_absolute_mdb": {
+          "median": 24755,
+          "same": 23354,
+          "two": 19134
+        },
+        "sum_absolute_phase_mdeg": 561366,
+        "usable": 9
+      },
+      "outer": {
+        "scheduled": 6,
+        "sum_absolute_mdb": {
+          "median": 4902,
+          "same": 3390,
+          "two": 5249
+        },
+        "sum_absolute_phase_mdeg": 196877,
+        "usable": 6
+      }
+    }
+  }
+}
