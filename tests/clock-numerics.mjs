@@ -91,6 +91,64 @@ for (const [x, y] of python(script)) {
   else verify(y, x);
 }
 console.log("PASS 44 calendar problems and 32 recording searches against Python");
+if (process.argv.includes("--holdout")) {
+  const parent = require("../evidence/clock-amend-issue.json").readings;
+  const shifted = require("../evidence/clock-if-issue.json").files;
+  const files = require("../evidence/clock-names.json");
+  const archive = require("../evidence/clock-station-traces.json");
+  for (const name of ["iq-a", "iq-b", "tone-a", "tone-b", "tone-c", "iq-open"]) {
+    const f = fs.readFileSync("work/data/code-" + name + ".wav");
+    const q = engine.decode(f.buffer.slice(f.byteOffset, f.byteOffset + f.byteLength), {
+      iq: name.startsWith("iq"),
+      prefix: true,
+    });
+    const ref =
+      name === "iq-open"
+        ? require("../evidence/clock-method.json").development
+        : shifted[name]?.readings?.envelope || parent[name];
+    const cal = engine.calendar(engine.allWords(q)),
+      checked = engine.crossCheck(q, cal);
+    assert.deepEqual(
+      q.frames.map(({ trace, ...v }) => v),
+      ref.frames,
+    );
+    assert.deepEqual(cal, ref.calendar);
+    if (q.other)
+      for (const [n, v] of Object.entries(checked.sides))
+        assert.deepEqual(v, shifted[name].readings[n].calendar);
+    if (q.checks?.length && parent[name]) assert.deepEqual(checked.marked, parent[name].marker.labels);
+    if (archive[name])
+      for (const [j, r] of q.frames.entries()) {
+        assert.equal(r.trace.length, 3000);
+        for (const [s, v] of r.trace.entries()) {
+          const expect = archive[name][j][s];
+          if (v === null || expect === null) assert.equal(v, expect);
+          else assert.ok(Math.abs(v - expect) <= 1);
+        }
+      }
+    if (name === "tone-a") {
+      const t = engine.interval(
+        cal.labels[0],
+        q.frames[0].start_ms,
+        q.layout,
+        engine.fileDate(files[name]),
+      );
+      assert.equal(t.startMs, -194221);
+      assert.equal(t.endMs, 563);
+    }
+    if (name === "tone-b") {
+      assert.equal(checked.joint.robust.length, 1);
+      const t = engine.interval(
+        checked.joint.robust[0],
+        checked.joint.ms,
+        q.layout,
+        engine.fileDate(files[name]),
+      );
+      assert.equal(t.startMs, 875);
+    }
+    console.log("PASS", name, q.kind);
+  }
+}
 if (process.argv.includes("--raw")) {
   const script = String.raw`
 import io,wave,base64,json

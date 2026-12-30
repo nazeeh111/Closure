@@ -276,6 +276,7 @@ def replay(args):
         check("clock-amend-scores", clock_amend.replay())
         check("clock-if-scores", clock_if.replay())
         check("clock-audit", clock_audit.audit())
+        check("clock-station-traces", clock_lab.other_traces())
     if args.part in ("all", "clock"):
         check("clock-study", clock_study.study(offline=args.offline, gh=args.gh))
         check("clock-check", clock_check.audit())

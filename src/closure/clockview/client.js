@@ -21,6 +21,7 @@
   const amount = (n, s) => fmt(n) + " " + s + (n === 1 ? "" : "s");
   let active = 0,
     entry,
+    extra,
     mode = "overview",
     list,
     edits,
@@ -58,6 +59,7 @@
   }
   function load(i) {
     job++;
+    stopReading();
     active = i;
     entry = samples[i];
     index = wrong = fade = error = 0;
@@ -65,15 +67,7 @@
     shown = 36;
     $("notice").hidden = true;
     $("background").hidden = true;
-    original = [];
-    if (entry.status === "supported") {
-      const first = entry.frames[0].start_ms;
-      for (const r of entry.frames) {
-        const at = (r.start_ms - first) / 60000;
-        while (original.length < at) original.push("?".repeat(31));
-        original[at] = r.bits;
-      }
-    }
+    original = e.allWords(entry);
     edits = original.map((w) => [...w]);
     s = entry.key === "fade" ? 20 : (entry.frames[0]?.erased_seconds[0] ?? 10);
     if (entry.key)
@@ -93,6 +87,7 @@
   function compute() {
     const frames = words();
     list = frames.length ? e.calendar(frames, wrong) : null;
+    extra = e.crossCheck(entry, list, wrong);
     full = frames.some((v, i) => v !== original[i]);
     shown = 36;
     plan =
@@ -134,10 +129,17 @@
         ),
       )
       .join("");
-    $("title").textContent = entry.key ? "AC0G-B4 · " + entry.label : entry.label;
-    $("subtitle").textContent = entry.key
-      ? "HamSCI · September 2026 · WWV / WWVH time code"
-      : "Local input · WWV / WWVH time code";
+    $("title").textContent = entry.subtitle
+      ? entry.label + " · " + entry.note
+      : entry.key
+        ? "AC0G-B4 · " + entry.label
+        : entry.label;
+    $("cross").hidden = !entry.layout;
+    $("subtitle").textContent =
+      entry.subtitle ||
+      (entry.key
+        ? "HamSCI · September 2026 · WWV / WWVH time code"
+        : "Local input · WWV / WWVH time code");
     for (const node of document.querySelectorAll("[data-tab]")) {
       if (node.dataset.tab === mode) node.setAttribute("aria-current", "page");
       else node.removeAttribute("aria-current");
@@ -146,11 +148,13 @@
     $("trial").innerHTML = full
       ? `<span>Testing a different reading. All recorded symbols are preserved.</span>${btn("Reset", "undo", "ghost")}`
       : "";
-    const source = entry.key
-      ? "Derived from three published AC0G-B4 examples. Their descriptions were available during development. The follow-up recordings are hypothetical."
-      : "Processed on this device. The calendar calculation uses the displayed decisions. No file date or system clock enters the result.";
+    const source = entry.subtitle
+      ? "Retrospective check on a public receiver file. The first blind test scored 1 of 5. The additional processing and combined checks are exploratory."
+      : entry.key
+        ? "Derived from three published AC0G-B4 examples. Their descriptions were available during development. The follow-up recordings are hypothetical."
+        : "Processed on this device. The calendar calculation uses the displayed decisions. No file date or system clock enters the result.";
     $("pane").innerHTML =
-      `<div class="work"><div class="stack">${mode === "overview" ? signal() : mode === "readings" ? labels() : recording()}</div><div class="stack">${verdict()}${mode === "plan" ? assumptions() : preview()}</div></div>
+      `<div class="work"><div class="stack">${mode === "overview" ? signal() : mode === "readings" ? labels() : mode === "cross" ? crossView() : recording()}</div><div class="stack">${verdict()}${mode === "overview" ? crossView() : ""}${mode === "plan" ? assumptions() : preview()}</div></div>
        <p class="source">${source} ${btn("Methods &amp; credits", "guide", "plain small")}</p>`;
     if (mode === "overview") draw();
   }
@@ -420,7 +424,7 @@
       `<p>WWV and WWVH send the same time on a 100 Hz tone. An ordinary pulse starts at 30 ms and ends at 200 ms for zero, 500 ms for one or 800 ms for a position marker. The minute begins with an empty slot.</p>
     <p>Each column shows the tone in successive 20 ms bins. The darkest color begins at the minute’s 97th percentile. The detail trace scales each second separately. Receiver gain, multiple paths and fading can change pulse strength. Unstable symbols are erased.</p>
     <p>Closure checks all 52,596,000 possible first minutes in 2000–2099. The exact counts assume correct alignment, consecutive ordinary minutes and the selected number of errors. They do not identify the transmitter, measure clock drift by themselves or bound radio travel time. Avoid leap seconds.</p>
-    <p>The waveform display uses derived magnitudes. The three real examples are from Michael James Hauan and HamSCI, AC0G-B4. Their published descriptions were known before analysis. Predictions about future clips depend on the listed labels and the assumed loss model.</p>
+    <p>The waveform display uses derived magnitudes. The three AC0G-B4 examples are from Michael James Hauan and HamSCI. Their descriptions were known before analysis. Additional receiver checks use the W2NAF recording from Cuong Nguyen, the SDRUtah example from KE7KUS and Gqrx data from synandro. Their reference timestamps are now known. Predictions about future clips depend on the listed labels and the assumed loss model.</p>
     <details><summary>Sources, credits and licensing</summary><pre>${esc(notices.notice)}\n${esc(notices.font)}</pre></details>`,
     );
   }
@@ -473,33 +477,204 @@
       <label class="field">WWV or WWVH recording<input type="file" id="file" accept=".wav,audio/wav"></label>
       <label class="check"><input type="checkbox" id="iq">These two channels are complex I/Q samples</label>
       <label class="check"><input type="checkbox" id="prefix">Use the first six minutes of a longer recording</label>
+      <label class="field">Audio carrier in Hz, optional<input id="carrier" inputmode="numeric" placeholder="Auto"></label>
+      <p class="note">Auto tries a direct time code first, then an audio carrier near 1000 Hz when the direct check finds no frame. Use 0 to disable this fallback. Identical stereo channels count once.</p>
+      <p role="status" id="working" hidden></p>
       <div class="buttons">${btn("Recording tips", "record", "ghost")}${btn("Check recording", "inspect", "primary")}</div>
       <p class="note">Audio stays in memory on this device. Its name and file date do not enter the calculation.</p>`,
     );
   }
-  async function readFile(f, iq = false, prefix = false) {
+  function crossView() {
+    if (!entry.layout) return "";
+    const chk = extra;
+    const line = (k, v) => `<div class="line"><span>${k}</span><b>${v}</b></div>`;
+    const inline = mode !== "cross";
+    let head = "Recording check",
+      note = "",
+      detail = "",
+      suggestion = "";
+    let selected = list?.labels,
+      ms = entry.frames[0]?.start_ms;
+    const date = (v) => new Date(v).toISOString().replace("T", " ").replace("Z", " UTC");
+    const abbr = (t) => t.replace("T", " ").replace("Z", " UTC");
+    if (entry.other) {
+      head = "Three readings";
+      note = `A carrier near <b>${entry.carrier} Hz</b> has modulation above and below it. The main result uses its envelope.`;
+      const readings = [
+        ["Envelope", list],
+        ["Lower sideband", chk.sides.lower],
+        ["Upper sideband", chk.sides.upper],
+      ];
+      for (const [name, c] of readings) {
+        detail += line(name, c ? amount(c.count, "label") : "No frame");
+        if (!inline && c?.count && c.listed)
+          detail += `<p class="proof">${c.labels.slice(0, 8).map(abbr).join("<br>")}${c.count > 8 ? "<br>…" : ""}</p>`;
+      }
+      if (chk.joint) {
+        const q = chk.joint;
+        detail += line("Shared by all three", fmt(q.all.length));
+        selected = q.robust;
+        ms = q.ms;
+        suggestion = `If one entire reading can be wrong, <b>${amount(selected.length, "time")}</b> ${selected.length === 1 ? "remains" : "remain"}. ${selected.length === 1 ? abbr(selected[0]) : ""} The three readings share a single radio signal.`;
+        if (!inline)
+          suggestion +=
+            " This after-reveal check uses the union of pairwise intersections. It assumes the first detected boundaries agree within 50 ms after whole-minute shifts. File positions use the median aligned boundary.";
+      } else
+        suggestion =
+          "All three readings need supported, listed times on the same frame grid for a joint check.";
+    } else if (chk.marked) {
+      head = "Minute marker";
+      const votes = entry.checks.filter((r) => ["hour", "ordinary"].includes(r.class));
+      note = "At the start of an hour the tone is 1500 Hz. Other minutes use 1000 or 1200 Hz.";
+      const q = chk.marked;
+      selected = q;
+      if (!votes.length) suggestion = "No decisive marker. Keep the original possibilities.";
+      else if (q.length === 0)
+        suggestion =
+          "The marker conflicts with every calendar candidate. Check the recording and its framing.";
+      else if (q.length === 1)
+        suggestion = `With the tone check, one UTC label fits. <b>${abbr(q[0])}</b>`;
+      else suggestion = `With the tone check, ${q.length} labels fit.`;
+      for (const v of entry.checks) {
+        if (!inline || entry.checks.length === 1)
+          detail += line(
+            "Minute +" + v.minute,
+            {
+              ordinary: "Ordinary minute",
+              hour: "Top of hour",
+              uncertain: "Uncertain",
+              unavailable: "Not measured",
+            }[v.class],
+          );
+        if (!inline && v.blocks.length) {
+          const rows = v.blocks
+            .map(
+              (x, i) =>
+                `<tr><td>${100 + 200 * i}–${300 + 200 * i}</td>${x.fraction.map((g) => `<td>${(100 * g).toFixed(2)}%</td>`).join("")}</tr>`,
+            )
+            .join("");
+          detail += `<div class="table-wrap"><table class="power"><thead><tr><th>ms</th><th>1000 Hz</th><th>1200 Hz</th><th>1500 Hz</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+        }
+      }
+      if (!inline)
+        detail += `<p class="note">Each column is the fraction of tapered spectral power within 10 Hz of that tone. Two blocks must agree, with no opposing vote.</p>`;
+    }
+    let stamp = "";
+    if (selected?.length === 1) {
+      const r = e.interval(selected[0], ms, entry.layout, entry.reference ?? null);
+      const delta = (n) => (n > 0 ? "+" : "") + (n / 1000).toFixed(3) + " s";
+      if (!inline || !suggestion || entry.key === "utah")
+        stamp += line("Estimated start", date(r.start));
+      if (!inline || entry.key === "utah") stamp += line("End of samples", date(r.end));
+      if (entry.reference != null) {
+        const short = Math.abs(r.endMs) <= 2000 && Math.abs(r.startMs) > 2000;
+        if (!inline || short) stamp += line("Filename time", date(entry.reference));
+        if (!inline || short)
+          stamp += line("Start minus label", delta(r.startMs)) + line("End minus label", delta(r.endMs));
+        if (short)
+          stamp += `<p class="warn">The label fits the end more closely. Verify how the recorder names files.</p>`;
+        if (!inline)
+          stamp += `<p class="note">The comparison uses the full declared length, even if only the beginning was analyzed. The filename does not affect the estimate.</p>`;
+      }
+    } else if (!inline && selected?.length > 1) {
+      stamp += `<div class="box"><h3>Possible recording starts</h3><p class="proof">${selected
+        .slice(0, 10)
+        .map((t) => date(e.interval(t, ms, entry.layout).start))
+        .join("<br>")}${selected.length > 10 ? "<br>…" : ""}</p></div>`;
+    }
+    const general = `<section class="case"><h2>Input record</h2>
+      ${line("Sample rate", fmt(entry.layout.sample_rate) + " Hz")}
+      ${line("Duration", (entry.layout.available / entry.layout.sample_rate).toFixed(3) + " s")}
+      ${line("Samples analyzed", fmt(entry.layout.used))}
+      ${entry.layout.normalization.includes("identical_channels") ? "<p>Both recorded channels match sample for sample. Only one was used.</p>" : ""}
+      ${entry.layout.normalization.includes("length_includes_header") ? "<p>The outer length includes the header. Every channel and audio chunk fits without adding samples.</p>" : ""}
+      ${entry.layout.ignored_after_riff ? `<p>Ignored ${fmt(entry.layout.ignored_after_riff)} bytes after the declared I/Q data.</p>` : ""}
+      <p class="note">All checks are conditional on the alignment and signal model. Radio propagation and the recording clock contribute to the same delay.</p>
+      ${tab("overview", "Back to the signal")}</section>`;
+    if (!suggestion && !stamp && !detail && inline) return "";
+    return `<section class="case"><h2>${head}</h2>${note ? `<p class="dim">${note}</p>` : ""}${detail}
+       ${suggestion ? `<p>${suggestion}</p>` : ""}${stamp}
+       ${inline ? tab("cross", "Inspect recording " + icon("arrow")) : ""}</section>${inline ? "" : general}`;
+  }
+  let pending = null;
+  function stopReading() {
+    if (pending) {
+      pending.worker.terminate();
+      pending.reject(new Error("Cancelled"));
+      pending = null;
+    }
+  }
+  function decodeFile(buf, options) {
+    return new Promise((resolve, reject) => {
+      let worker, uri;
+      try {
+        const script =
+          $("engine").textContent +
+          "\nonmessage=e=>{try{postMessage({report:ClosureClock.decode(e.data.buf,e.data.options)})}catch(x){postMessage({failure:x.message})}}";
+        uri = URL.createObjectURL(new Blob([script], { type: "text/javascript" }));
+        worker = new Worker(uri);
+      } catch {
+        if (uri) URL.revokeObjectURL(uri);
+        return resolve(e.decode(buf, options));
+      }
+      URL.revokeObjectURL(uri);
+      pending = { worker, reject };
+      const done = (fn) => {
+        worker.terminate();
+        if (pending?.worker === worker) {
+          pending = null;
+          fn();
+        }
+      };
+      worker.onmessage = ({ data }) =>
+        done(() => (data.failure ? reject(new Error(data.failure)) : resolve(data.report)));
+      worker.onerror = () =>
+        done(() =>
+          reject(new Error("Unable to finish on this device. Try a shorter WAV or the Python reader.")),
+        );
+      worker.postMessage({ buf, options }, [buf]);
+    });
+  }
+  async function readFile(f, iq = false, prefix = false, carrier = null) {
     if (!f) throw new Error("Choose a WAV file first.");
     if (f.size > 128 * 1024 * 1024) throw new Error("Choose a WAV up to 128 MiB.");
+    if (carrier !== null && (!Number.isInteger(carrier) || carrier < 0))
+      throw new Error("Choose a nonnegative whole-Hz carrier.");
     const token = ++job;
+    stopReading();
     $("background").hidden = false;
+    $("notice").hidden = true;
+    const busy = $("working");
+    if (busy) {
+      busy.hidden = false;
+      busy.textContent = "Checking the signal on this device…";
+    }
     try {
       const buf = await f.arrayBuffer();
       if (token !== job) return;
-      const { samples: x, rate, truncated } = e.wav(buf, iq, prefix);
-      const r = e.inspect(x, rate);
+      const r = await decodeFile(buf, { iq, prefix, carrier });
+      if (token !== job) return;
+      const q = r.layout;
       samples.push({
         ...r,
+        reference: e.fileDate(f.name),
         label: f.name,
         note:
-          rate.toLocaleString("en-US") +
+          fmt(q.sample_rate) +
           (iq ? " Hz · I/Q" : " Hz · WAV") +
-          (truncated ? " · First 6 min" : ""),
+          (q.used < q.available ? " · First 6 min" : ""),
       });
       load(samples.length - 1);
+    } catch (err) {
+      if (token === job) throw err;
     } finally {
-      if (token === job) $("background").hidden = true;
+      if (token === job) {
+        $("background").hidden = true;
+        if (busy) busy.hidden = true;
+      }
     }
   }
+
   function save() {
     const reduced = entry.frames.map(({ trace, ...rest }) => rest);
     const result = {
@@ -512,6 +687,13 @@
       followup: plan,
       source: entry.key || "local",
       status: entry.status,
+      reading_status: list?.status || entry.status,
+      input_layout: entry.layout,
+      marker_checks: entry.checks,
+      carrier: entry.carrier,
+      other: entry.other,
+      cross_check: extra,
+      reference_ms: entry.reference,
     };
     const link = document.createElement("a");
     link.download = "closure-clock.json";
@@ -554,7 +736,12 @@
       case "read":
         return manual();
       case "inspect":
-        return readFile($("file").files[0], $("iq").checked, $("prefix").checked);
+        return readFile(
+          $("file").files[0],
+          $("iq").checked,
+          $("prefix").checked,
+          $("carrier").value.trim() === "" ? null : Number($("carrier").value),
+        );
       case "open":
         return openFile();
       case "probe":
@@ -571,6 +758,13 @@
     }
   }
   $("dismiss").onclick = close;
+  $("modal").addEventListener("close", () => {
+    if (pending) {
+      job++;
+      stopReading();
+      $("background").hidden = true;
+    }
+  });
   $("menuToggle").onclick = () => menu(true);
   $("railClose").onclick = $("shade").onclick = () => menu(false);
   $("save").onclick = save;

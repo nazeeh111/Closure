@@ -44,6 +44,14 @@ In [the targeted test](../experiments/CLOCK-IF.md), we mixed that line to zero a
 
 The first recording left two labels from the envelope and four from the lower sideband. The upper sideband alone gave a unique start, **+0.875 s** from its filename. The envelope remained the designated reading. In the later recording all three estimates gave the same first minute, with start discrepancies of +0.447, +0.448 and +0.447 s. This is one receiver signal with three related analyses. [All decisions](../evidence/clock-if-issue.json) · [All six scores](../evidence/clock-if-scores.json).
 
+## When one analysis can fail
+
+[Try the Gqrx file](https://nazeeh111.github.io/Closure/clock.html#carrier) and open **File check**. Suppose any one of the three analyses can give arbitrary calendar labels. The correct minute has to be in at least two lists. Conversely, every minute in at least two lists is possible under that model. Keep the union of all three pairwise intersections.
+
+In the earlier Gqrx example, the envelope allows 20:56 and 22:56. The lower sideband also allows 20:56, plus three other times. The upper sideband allows only 20:56. **20:56 is the only minute in two or more lists.** All three readings come from the same waveform and can share mistakes. This combination was constructed after the reveal.
+
+Before comparison we require a nonempty, fully enumerated list for each reading. Shift labels back by the nearest whole number of minutes from the earliest first detected boundary. Reject the combination if any residual exceeds 50 ms in magnitude. Estimate the boundary using the median of the three shifted positions. Tolerance of one failed calendar analysis assumes valid alignment. It gives no guarantee about absolute phase, shared clock error or demodulator delay.
+
 ## Freeze, read back, reveal
 
 Each decision below links to the public tag and the [local record of each fetched commit](../evidence/clock-audit.json). The standard-library checker verifies the recorded hashes, enumerates the feasible calendar times from the stored bits and recomputes the scores. It cannot reconstruct a private history of access or verify an external clock.

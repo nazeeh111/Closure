@@ -387,3 +387,57 @@
     flex-direction: column;
   }
 }
+.case .line b {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+.power {
+  font-size: 13px;
+  min-width: 0;
+  width: 100%;
+}
+.power td,
+.power th {
+  padding: 6px 7px;
+  text-align: right;
+}
+.power td:first-child,
+.power th:first-child {
+  text-align: left;
+}
+@media (max-width: 560px) {
+  .case .line {
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .case .line b {
+    text-align: left;
+  }
+  #workspace .tabs {
+    gap: 16px;
+  }
+  #workspace .tabs button {
+    font-size: 13px;
+  }
+  .power th,
+  .power td {
+    padding: 5px 2px;
+    font-size: 11px;
+  }
+}
+@media (max-width: 420px) {
+  #workspace .tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px 13px;
+  }
+  #workspace .tabs:has(#cross[hidden]) {
+    display: flex;
+    gap: 15px;
+  }
+  #workspace .tabs button {
+    padding: 6px 0;
+  }
+}

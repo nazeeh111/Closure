@@ -2,11 +2,11 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
+from datetime import datetime
 from pathlib import Path
 
-from . import audio_code, broadcast, time_window, timecode
+from . import audio_code, clock_reader, time_window, timecode
 
 
 def register(commands):
@@ -25,6 +25,16 @@ def register(commands):
     )
     p.add_argument(
         "--prefix", action="store_true", help="use the first six minutes of a longer WAV"
+    )
+    p.add_argument(
+        "--carrier",
+        metavar="HZ",
+        type=int,
+        help="translated audio carrier in Hz. Use 0 for direct audio only. Default also checks near 1 kHz if no direct frame.",
+    )
+    p.add_argument(
+        "--stamp",
+        help="compare to this time after decoding. Use an ISO date and explicit offset or Z",
     )
     inputs.add_argument(
         "--word",
@@ -62,6 +72,39 @@ def _units(n, noun):
 def describe(packet):
     record = packet["reading"]
     out = []
+    layout = record.get("layout")
+    if layout:
+        if layout.get("normalization"):
+            out.append(
+                "Normalized "
+                + ", ".join(v.replace("_", " ") for v in layout["normalization"])
+                + ". The file is unchanged."
+            )
+        if layout.get("ignored_after_riff"):
+            out.append(
+                f"Excluded {layout['ignored_after_riff']} bytes beyond the declared recording."
+            )
+        if layout["available"] != layout["used"]:
+            out.append("Using the first six minutes.")
+    if record.get("translated"):
+        t = record["translated"]
+        out.append(
+            f"Translated carrier {t['carrier_hz']} Hz. The envelope is the designated reading."
+        )
+        for key, reading in t["readings"].items():
+            c = reading["calendar"]
+            out.append(
+                key.capitalize()
+                + " · "
+                + (_units(c["count"], "possible label") if c else "no supported frame")
+            )
+        if record.get("joint"):
+            shared = record["joint"]["one_view_may_fail"]
+            out.append(
+                "Allowing one failed view leaves "
+                + (", ".join(shared[:5]) if shared else "no common solution")
+                + (" …" if len(shared) > 5 else "")
+            )
     if record.get("phase_ms") is not None:
         out.append(
             f"Estimated received second boundary at {record['phase_ms']} ms modulo one second."
@@ -72,7 +115,7 @@ def describe(packet):
             if record["status"] == "alignment_conflict"
             else "No supported minute frame. Check for a complete minute and a 100 Hz tone."
         )
-        return why + " No UTC label assigned."
+        return "\n".join(out + [why + " No direct UTC label assigned."])
     for r in record["frames"]:
         out.append(f"Calendar bits {r['bits']}")
     c = record["calendar"]
@@ -94,11 +137,34 @@ def describe(packet):
         probe = c["next"]
         out.append(
             f"One exact bit at second {probe['second']} of the following minute leaves "
-            f"at most {probe['worst_remaining']} labels."
+            f"at most {_units(probe['worst_remaining'], 'label')}."
         )
         if probe["minimum_seconds"]:
             selected = ", ".join(map(str, probe["minimum_seconds"]))
             out.append(f"A smallest clean set of seconds in that minute is {selected}.")
+    if record.get("marker", {}).get("checks"):
+        q = record["marker"]
+        if q["labels"] != c["labels"]:
+            out.append(
+                "Separate minute-marker result · "
+                + (", ".join(q["labels"][:5]) if q["labels"] else "conflict")
+                + (" …" if len(q["labels"]) > 5 else "")
+            )
+    info = record.get("timing", {})
+    for k, name in [
+        ("calendar", "Calendar"),
+        ("marker", "With marker"),
+        ("one_view_may_fail", "Allow one faulty analysis"),
+    ]:
+        rows = info.get(k, [])
+        if len(rows) != 1 or (k == "marker" and rows == info.get("calendar")):
+            continue
+        item = rows[0]
+        out.append(f"{name} · estimated file span {item['start']} to {item['end']}.")
+        if info["reference"]:
+            out.append(
+                f"Start minus supplied label {item['start_minus_stamp_ms'] / 1000:+.3f} s. End minus label {item['end_minus_stamp_ms'] / 1000:+.3f} s. Label used only as a check."
+            )
     plan = packet["followup"]
     if plan:
         clip = plan["clip"]
@@ -123,15 +189,22 @@ def describe(packet):
 def run(args):
     if args.out and (args.out.exists() or args.out.is_symlink()):
         raise ValueError("choose a new result file")
-    if not args.wav and (args.iq or args.prefix):
-        raise ValueError("--iq and --prefix require --wav")
+    if not args.wav and (
+        args.iq or args.prefix or args.stamp is not None or args.carrier is not None
+    ):
+        raise ValueError("sample layout and timestamp options require --wav")
     if args.wav:
         with args.wav.open("rb") as f:
             raw = f.read(audio_code.MAX_FILE + 1)
-        samples, rate, layout = audio_code.unpack(raw, iq=args.iq, prefix=args.prefix)
-        record = broadcast.inspect(samples, rate, errors=args.errors)
-        record["wav_sha256"] = hashlib.sha256(raw).hexdigest()
-        record["layout"] = layout
+        record = clock_reader.decode(
+            raw, iq=args.iq, prefix=args.prefix, carrier=args.carrier, errors=args.errors
+        )
+        stamp = (
+            datetime.fromisoformat(args.stamp)
+            if args.stamp
+            else clock_reader.label_time(args.wav.name)
+        )
+        record["timing"] = clock_reader.check_time(record, stamp=stamp)
     else:
         cal = timecode.candidates(args.word, errors=args.errors)
         record = {

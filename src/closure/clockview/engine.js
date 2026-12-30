@@ -288,9 +288,13 @@ const ClosureClock = (() => {
       buffer.byteLength > 128 * 1024 * 1024 ||
       id(0) !== "RIFF" ||
       id(8) !== "WAVE" ||
-      u32(4) + 8 > buffer.byteLength
+      (u32(4) !== buffer.byteLength &&
+        (u32(4) + 8 > buffer.byteLength || (!iq && u32(4) + 8 !== buffer.byteLength)))
     )
       fail("Choose an uncompressed WAV file up to 128 MiB.");
+    const normalization = [];
+    if (u32(4) === buffer.byteLength) normalization.push("length_includes_header");
+    const boundary = Math.min(u32(4) + 8, buffer.byteLength);
     const chunks = [];
     let bytes = 0,
       rate,
@@ -298,10 +302,11 @@ const ClosureClock = (() => {
       channels,
       stride,
       width;
-    for (let p = 12; p + 8 <= u32(4) + 8;) {
+    let p = 12;
+    for (; p + 8 <= boundary;) {
       const len = u32(p + 4),
         end = p + 8 + len;
-      if (end > u32(4) + 8) fail("A WAV chunk ends early.");
+      if (end > boundary) fail("A WAV chunk ends early.");
       if (id(p) === "fmt ") {
         if (rate || len < 16) fail("Missing or repeated audio format.");
         format = u16(p + 8);
@@ -315,7 +320,7 @@ const ClosureClock = (() => {
             fail("Unsupported extended WAV format.");
           format = u16(p + 32);
         }
-        if (channels !== (iq ? 2 : 1))
+        if (![1, 2].includes(channels) || (iq && channels !== 2))
           fail("Use mono audio or select I/Q for a known complex channel pair.");
         if (
           !(
@@ -337,6 +342,16 @@ const ClosureClock = (() => {
     }
     if (!chunks.length || bytes < 60 * rate * stride || (!prefix && bytes > 360 * rate * stride))
       fail("Use a file of 60–360 seconds, or select the first six minutes.");
+    if (p !== boundary) fail("The file ends inside a chunk.");
+    if (!iq && channels === 2) {
+      for (const [start, end] of chunks) {
+        for (let j = start; j < end; j += stride)
+          for (let z = 0; z < stride / 2; z++)
+            if (data.getUint8(j + z) !== data.getUint8(j + z + stride / 2))
+              fail("Channels differ. Select I/Q only for a known complex pair.");
+      }
+      normalization.push("identical_channels");
+    }
     const count = Math.min(bytes / stride, 360 * rate);
     const samples = new Float64Array(count);
     const read = (p) => {
@@ -355,7 +370,19 @@ const ClosureClock = (() => {
           fail("Invalid samples.");
         samples[i++] = iq ? Math.hypot(a, b) : a;
       }
-    return { samples, rate, channels, truncated: count < bytes / stride };
+    return {
+      samples,
+      rate,
+      channels,
+      truncated: count < bytes / stride,
+      layout: {
+        normalization,
+        available: bytes / stride,
+        used: count,
+        sample_rate: rate,
+        ignored_after_riff: buffer.byteLength - boundary,
+      },
+    };
   }
   function inspect(samples, rate) {
     if (
@@ -503,6 +530,270 @@ const ClosureClock = (() => {
       : "supported";
     return out;
   }
-  return { slots, calendar, inspect, plan, wav, bits, code, stamp, epoch };
+  // Additional checks are derived only from the same received audio.
+  function waveEnergy(x, k) {
+    // Goertzel's form of the single DFT-bin calculation.
+    const w = 2 * Math.cos((2 * Math.PI * k) / x.length);
+    let a = 0,
+      b = 0;
+    for (let j = 0; j < x.length; j++) {
+      const t = x[j] + w * a - b;
+      b = a;
+      a = t;
+    }
+    return Math.max(0, a * a + b * b - w * a * b);
+  }
+  function tapered(x, start, n) {
+    const y = x.slice(start, start + n);
+    const mean = y.reduce((s, b) => s + b, 0) / n;
+    for (let j = 0; j < n; j++)
+      y[j] = (y[j] - mean) * (0.5 - 0.5 * Math.cos((2 * Math.PI * j) / (n - 1)));
+    return y;
+  }
+  function markersAt(x, fs, ms) {
+    if (fs < 4000) return { class: "unavailable", blocks: [] };
+    const blocks = [];
+    for (const t of [100, 300, 500]) {
+      const i = Math.round(((t + ms) * fs) / 1000),
+        n = Math.round(((t + ms + 200) * fs) / 1000) - i;
+      const y = tapered(x, i, n);
+      const total =
+        (n * y.reduce((s, v) => s + v * v, 0) +
+          waveEnergy(y, 0) +
+          (n % 2 === 0 ? waveEnergy(y, n / 2) : 0)) /
+        2;
+      const parts = [1000, 1200, 1500].map((f) => {
+        let sum = 0;
+        for (let k = Math.floor(((f - 11) * n) / fs); k <= ((f + 11) * n) / fs; k++)
+          if (Math.abs((k * fs) / n - f) <= 10 + 1e-10) sum += waveEnergy(y, k);
+        return total ? sum / total : 0;
+      });
+      const a = Math.max(parts[0], parts[1]),
+        b = parts[2];
+      const vote = a >= 0.1 && a >= 4 * b ? "ordinary" : b >= 0.1 && b >= 4 * a ? "hour" : "uncertain";
+      blocks.push({ class: vote, fraction: parts.map((v) => Number(v.toFixed(7))) });
+    }
+    const classes = blocks.map((q) => q.class);
+    let outcome = "uncertain";
+    if (classes.filter((s) => s === "hour").length >= 2 && !classes.includes("ordinary"))
+      outcome = "hour";
+    if (classes.filter((s) => s === "ordinary").length >= 2 && !classes.includes("hour"))
+      outcome = "ordinary";
+    return { class: outcome, blocks };
+  }
+  function windowed(x, n) {
+    const out = new Float64Array(x.length),
+      edge = Math.floor(n / 2);
+    for (let k = 1; k < n - 1; k++) {
+      const w = (1 - Math.cos((2 * Math.PI * k) / (n - 1))) / (n - 1);
+      const d = k - edge;
+      for (let j = Math.max(0, -d); j < Math.min(x.length, x.length - d); j++) out[j] += w * x[j + d];
+    }
+    return out;
+  }
+  function translate(samples, rate, center = 1000) {
+    if (!Number.isInteger(center) || center < 400 || center > rate / 2 - 400 || rate < 4000)
+      fail(
+        "A translated recording needs at least 4 kHz sample rate and a carrier 400 Hz from both band edges.",
+      );
+    const amp = Array.from({ length: 101 }, () => []);
+    for (let j = 0; j < 12; j++) {
+      const frame = samples.slice(j * rate, (j + 1) * rate);
+      for (let k = 0; k < rate; k++) frame[k] *= 0.5 - 0.5 * Math.cos((2 * Math.PI * k) / (rate - 1));
+      amp.forEach((row, h) => row.push(Math.sqrt(waveEnergy(frame, center - 50 + h))));
+    }
+    const bins = amp.map(middle),
+      carrier = center - 50 + bins.indexOf(Math.max(...bins));
+    const n = Math.floor((1000 * samples.length) / rate);
+    const re = new Float64Array(n),
+      im = re.slice();
+    const cs = new Float64Array(rate),
+      sn = cs.slice();
+    for (let i = 0; i < rate; i++) {
+      const theta = (2 * Math.PI * i * carrier) / rate;
+      cs[i] = Math.cos(theta);
+      sn[i] = Math.sin(theta);
+    }
+    const mean = samples.reduce((s, v) => s + v, 0) / samples.length;
+    for (let i = 0, j = 0; i < n; i++) {
+      const end = Math.round(((i + 1) * rate) / 1000);
+      let x = 0,
+        y = 0;
+      for (; j < end; j++) {
+        const a = samples[j] - mean;
+        x += a * cs[j % rate];
+        y -= a * sn[j % rate];
+      }
+      re[i] = (x * 2000) / rate;
+      im[i] = (y * 2000) / rate;
+    }
+    const r = windowed(re, 5),
+      h = windowed(im, 5),
+      m = windowed(r, 41),
+      q = windowed(h, 41);
+    const raw = Float64Array.from(r, (a, j) => Math.hypot(a, h[j]));
+    const envelope = inspect(raw, 1000);
+    function side(sign) {
+      const a = new Float64Array(n),
+        b = a.slice();
+      for (let j = 0; j < n; j++) {
+        const w = (2 * Math.PI * (j % 10)) / 10,
+          c = Math.cos(w),
+          s = sign * Math.sin(w);
+        a[j] = r[j] * c + h[j] * s;
+        b[j] = h[j] * c - r[j] * s;
+      }
+      const u = windowed(a, 41),
+        v = windowed(b, 41),
+        trace = new Float64Array(n);
+      for (let j = 0; j < n; j++) {
+        const g = Math.hypot(m[j], q[j]);
+        if (!g) continue;
+        const w = (2 * Math.PI * (j % 10)) / 10;
+        trace[j] =
+          ((u[j] * m[j] + v[j] * q[j]) * Math.cos(w) -
+            (v[j] * m[j] - u[j] * q[j]) * sign * Math.sin(w)) /
+          g;
+      }
+      return inspect(trace, 1000);
+    }
+    const lower = side(-1),
+      upper = side(1);
+    return { carrier, envelope, lower, upper };
+  }
+  function allWords(entry) {
+    if (entry.status !== "supported") return [];
+    const first = entry.frames[0].start_ms;
+    const seq = [];
+    for (const row of entry.frames) {
+      const at = (row.start_ms - first) / 60000;
+      if (!Number.isInteger(at) || at < seq.length || at >= 60) fail("Incorrect frame order.");
+      while (seq.length < at) seq.push("?".repeat(31));
+      seq.push(row.bits);
+    }
+    return seq;
+  }
+  function emptyTraces(view) {
+    return {
+      status: view.status,
+      phase_ms: view.phase_ms,
+      frames: view.frames.map(({ trace, ...m }) => m),
+    };
+  }
+  function decode(buffer, { iq = false, prefix = false, carrier = null } = {}) {
+    if (iq && carrier) fail("Choose a complex pair or a translated audio carrier.");
+    const { samples, rate, layout } = wav(buffer, iq, prefix);
+    const direct = inspect(samples, rate);
+    if (!iq && (carrier || (direct.status === "no_frame" && rate >= 4000 && carrier === null))) {
+      const v = translate(samples, rate, carrier || 1000);
+      if (carrier || [v.envelope, v.lower, v.upper].some((x) => x.status !== "no_frame"))
+        return {
+          ...v.envelope,
+          layout,
+          kind: "translated",
+          carrier: v.carrier,
+          other: { lower: emptyTraces(v.lower), upper: emptyTraces(v.upper) },
+        };
+    }
+    const checks =
+      direct.status === "supported" && rate >= 4000
+        ? direct.frames.map((r) => ({
+            minute: (r.start_ms - direct.frames[0].start_ms) / 60000,
+            ...markersAt(samples, rate, r.start_ms),
+          }))
+        : [];
+    return { ...direct, layout, kind: iq ? "iq" : "am", checks };
+  }
+  function overlap(states) {
+    if (states.length !== 3 || states.some((x) => !x?.cal?.listed || !x.cal.count)) return null;
+    const first = Math.min(...states.map((v) => v.ms)),
+      votes = new Map(),
+      positions = [];
+    for (const state of states) {
+      const step = Math.round((state.ms - first) / 60000),
+        aligned = state.ms - 60000 * step;
+      if (Math.abs(aligned - first) > 50) return null;
+      positions.push(aligned);
+      for (const t of state.cal.labels) {
+        const label = stamp((Date.parse(t) - epoch) / 60000 - step);
+        votes.set(label, (votes.get(label) || 0) + 1);
+      }
+    }
+    return {
+      ms: middle(positions),
+      all: [...votes]
+        .filter(([key, v]) => v === 3)
+        .map((q) => q[0])
+        .sort(),
+      robust: [...votes]
+        .filter(([key, v]) => v >= 2)
+        .map((q) => q[0])
+        .sort(),
+    };
+  }
+  function crossCheck(entry, cal, errors = 0) {
+    const check = {};
+    if (entry.checks?.length && cal?.listed && cal.count) {
+      const retained = cal.labels.filter((t) =>
+        entry.checks.every((z) => {
+          const h = (Number(t.slice(14, 16)) + z.minute) % 60 === 0;
+          return z.class === "hour" ? h : z.class === "ordinary" ? !h : true;
+        }),
+      );
+      check.marked = retained;
+    }
+    if (entry.other) {
+      const states = [{ ms: entry.frames[0]?.start_ms, cal }];
+      check.sides = {};
+      for (const [name, q] of Object.entries(entry.other)) {
+        const words = allWords(q);
+        const x = words.length ? calendar(words, errors) : null;
+        states.push({ ms: q.frames[0]?.start_ms, cal: x });
+        check.sides[name] = x;
+      }
+      check.joint = overlap(states);
+    }
+    return check;
+  }
+  function fileDate(name) {
+    const hits = [
+      ...name.matchAll(
+        /(?<!\d)(20\d\d-\d\d-\d\dT\d\d[ :_]\d\d[ :_]\d\dZ)(?![a-zA-Z0-9])|gqrx_(20\d{6}_\d{6})(?=_|\.)/gi,
+      ),
+    ];
+    if (hits.length !== 1) return null;
+    const [, z, c] = hits[0];
+    const t = z
+      ? z.replaceAll(/[ _]/g, ":")
+      : c.replace(/(\d{4})(\d{2})(\d{2})_(\d{2})(\d{2})(\d{2})/, "$1-$2-$3T$4:$5:$6Z");
+    const v = Date.parse(t);
+    return Number.isFinite(v) && new Date(v).toISOString().replace(".000Z", "Z") === t ? v : null;
+  }
+  function interval(label, at, layout, reference = null) {
+    const start = Date.parse(label) - at;
+    const end = start + Math.round((1000 * layout.available) / layout.sample_rate);
+    return {
+      start: new Date(start).toISOString(),
+      end: new Date(end).toISOString(),
+      startMs: reference === null ? null : start - reference,
+      endMs: reference === null ? null : end - reference,
+    };
+  }
+  return {
+    decode,
+    allWords,
+    crossCheck,
+    fileDate,
+    interval,
+    slots,
+    calendar,
+    inspect,
+    plan,
+    wav,
+    bits,
+    code,
+    stamp,
+    epoch,
+  };
 })();
 if (typeof module !== "undefined" && module.exports) module.exports = ClosureClock;

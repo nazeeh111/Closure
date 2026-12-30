@@ -12,7 +12,7 @@ A weak signal can make a recorder look an hour wrong. In one real HamSCI minute 
 2. Four calendar symbols could not be read reliably. With the remaining 27 fixed, **16 different UTC minutes** fit. A single clean reply at second 12 of the next minute cuts that number in half. In **Next recording** choose **Try a clean follow-up**. Four specific seconds resolve every possibility.
 3. Allow a five-second fade and a wrong bit in the follow-up. With only three minutes available even continuous reception is insufficient under these assumptions. Four minutes permit a guaranteed test, with a shortest clip of **192 seconds**.
 
-The lab includes three September 2026 [AC0G-B4 examples](https://github.com/HamSCI/hf-timestd/tree/2d2f768678ba5921c2562eeb897fb264b1b4db4b/tests/fixtures/wwv_minute_code). The [upstream tests](https://github.com/HamSCI/hf-timestd/blob/2d2f768678ba5921c2562eeb897fb264b1b4db4b/tests/unit/test_wwv_minute_code.py) describe them. We knew their labels during development. The follow-up plans are conditional predictions. No future waveform is present in the examples.
+The first three examples use September 2026 [AC0G-B4 recordings](https://github.com/HamSCI/hf-timestd/tree/2d2f768678ba5921c2562eeb897fb264b1b4db4b/tests/fixtures/wwv_minute_code). The [upstream tests](https://github.com/HamSCI/hf-timestd/blob/2d2f768678ba5921c2562eeb897fb264b1b4db4b/tests/unit/test_wwv_minute_code.py) describe them. We knew their labels during development. The follow-up plans are conditional predictions. No future waveform is present in the examples.
 
 | Input | Decision with all retained bits fixed | Allow one retained bit to be wrong |
 |---|---|---|
@@ -22,9 +22,19 @@ The lab includes three September 2026 [AC0G-B4 examples](https://github.com/HamS
 
 Allowing an error in the **original** minute enlarges the set to be distinguished. Allowing an error in the **follow-up** increases the separation required between the corresponding future signals. The two switches answer different questions.
 
+## Check an unfamiliar file
+
+Choose **File check** on any of these three additional recordings. Try explaining the discrepancy before opening [the dated results](clock-holdout.md).
+
+* [W2NAF](https://nazeeh111.github.io/Closure/clock.html#minute) has two possible minutes. Check the measured power at the minute marker. The ordinary-minute tone distinguishes 19:08 from the top of the hour.
+* [SDRUtah](https://nazeeh111.github.io/Closure/clock.html#utah) has a label that is 194.221 seconds later than the decoded start. Compare that with the duration of the recording.
+* [Gqrx](https://nazeeh111.github.io/Closure/clock.html#carrier) has identical channels and a carrier translated into audio. Read the strong line and both of its sidebands separately. How many times still fit if any one analysis can fail?
+
+The interactive examples contain derived traces, symbol decisions and label checks. They do not include provider audio. All three illustrate follow-up analyses. The original blind test scored one of five.
+
 ## Bring a recording
 
-Use AM audio from WWV or WWVH with the low 100 Hz tone intact. Record about 130 seconds to give a complete minute room to fit. Use a continuous recording without automatic silence removal or speech filtering. The **Open WAV** dialog accepts mono audio. For a known complex I/Q recording select the two-channel option, which takes the magnitude. Ordinary stereo audio is a different signal. A narrow 10-sample/s Grape carrier file cannot contain the 100 Hz tone.
+Use AM audio from WWV or WWVH with the low 100 Hz tone intact. Record about 130 seconds to give a complete minute room to fit. Use a continuous recording without automatic silence removal or speech filtering. The **Open WAV** dialog accepts mono audio. For a known complex I/Q recording select the two-channel option, which takes the magnitude. Ordinary stereo audio is a different signal. If both channels are sample-for-sample duplicates, the reader can use just one. When direct AM finds no supported frame at a sample rate of at least 4 kHz, Auto also tries an audio carrier near 1 kHz. Set the audio carrier to 0 for direct AM alone or supply a positive center frequency to request that reading. Leave this field blank for I/Q. A narrow 10-sample/s Grape carrier file cannot contain the 100 Hz tone.
 
 The reader accepts uncompressed little-endian RIFF PCM at 8, 16, 24 or 32 bits, or 32/64-bit float. Use 800 to 96,000 samples/s, 60–360 s, up to 128 MiB. For longer recordings within that file limit you can select just the first six minutes. Header dates, path names, position metadata and time-tag payloads do not enter the fit. Keep the original file and its separate clock log. This check cannot certify your local clock, identify the transmitting station or determine a travel time through the ionosphere.
 
@@ -33,10 +43,16 @@ In a Python environment with Closure installed, use these commands. The last rep
 ```sh
 closure clock --wav radio.wav --out clock.json
 closure clock --wav complex.wav --iq --prefix
+closure clock --wav radio.wav --stamp 2021-08-10T15:31:22Z
+closure clock --wav translated.wav --carrier 1000
 closure clock --word '011011?0000?00000??001010010100' --minutes 4 --fade 5 --wrong 1
 ```
 
 Repeat `--word` for consecutive minutes. The first label in the output names the first supported frame. Subtract its start offset in the WAV to estimate the recording start. A positive offset means that the frame boundary occurs after the first sample. The modulo-second position is a signal feature, not an absolute calibration. RF propagation, demodulation, filters, resampling and recorder latency all enter it.
+
+The reader can compare a single explicit UTC filename (for example `2021-08-10T15_31_22Z`) or a Gqrx filename of the form `gqrx_20210810_153122_…` with both ends of the recording. The latter convention assumes UTC. The command line accepts a separate `--stamp` with an explicit time zone. The end is one sample period beyond the last sample, computed from the whole declared recording even in prefix mode. Any label is checked **after** decoding. When there is more than one possible start, do not use the closest as a blind prediction.
+
+For translated audio, **Possible times** and **Next recording** use the envelope. For AM and I/Q these use the 100 Hz calendar alone. The separate checks in **File check** can expose conflicts. They never prune the list sent to the planner. The [joint rule and its limits](clock-holdout.md#when-one-analysis-can-fail) also apply to the command-line results.
 
 ## From the samples to a calendar
 
@@ -76,7 +92,8 @@ Why can waiting save two seconds? The candidate minutes 03 and 07 become 04 and 
 ```sh
 python -I -S experiments/clock_check.py
 python -m experiments.reproduce --part clock --gh
-node tests/clock-numerics.mjs --raw
+python -m experiments.reproduce --part utc --gh
+node tests/clock-numerics.mjs --raw --holdout
 python -m experiments.clock_study --offline --wav work/clock-wavs
 ```
 

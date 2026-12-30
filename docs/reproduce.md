@@ -4,7 +4,7 @@ Use a clean checkout and an empty project-local `work/data/` for the closest rep
 
 The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the 0.3.0 replay to 216 inputs and 325,342,501 bytes. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
 
-The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for **436 inputs and 861,167,410 bytes**. Allow space for the checkout, environment and temporary files.
+The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for 436 inputs and 861,167,410 bytes. The [broadcast clock](../experiments/clock.json) and [additional receiver files](../experiments/clock-holdout.json) bring the total to **444 inputs and 1,013,620,246 bytes**. Allow space for the checkout, environment and temporary files.
 
 ## Install
 
@@ -23,7 +23,7 @@ Run all experiment commands **from the source tree**. The installed wheel suppli
 
 [Run the receiver example](broadcast-clock.md#reproduce) to verify the 100 Hz symbol extraction and replay all three archived cases. The [independent calendar and clip audit](../experiments/clock_check.py) also runs offline without the original waveform.
 
-The [timestamp holdout](clock-holdout.md#check-the-measurements-yourself) uses seven additional public WAVs. Run `python -I -S experiments/clock_audit.py` to check the published decisions independently. Use `python -m experiments.reproduce --part utc --gh` to check all samples, including rejected files. Its original acquisition protocol uses the GitHub CLI to address files by blob ID, even when other replay steps use direct download.
+The [timestamp holdout](clock-holdout.md#check-the-measurements-yourself) uses seven additional public WAVs. Run `python -I -S experiments/clock_audit.py` to check the published decisions independently. Use `python -m experiments.reproduce --part utc --gh` to check all samples, including rejected files. Its original acquisition protocol uses the GitHub CLI to address files by blob ID, even when other replay steps use direct download. After both clock replays, run `node tests/clock-numerics.mjs --raw --holdout` to compare the JavaScript and Python readers on the recordings. UI examples store derived measurements only.
 
 ## Recompute the comparison lab without any downloads
 

@@ -12,9 +12,9 @@ Closure is an open-source, receive-only high-frequency (HF) radio observatory. I
 
 [**Open the broadcast clock**](https://nazeeh111.github.io/Closure/clock.html) and inspect second 20. A fade can change the apparent hour. This real HamSCI minute fits 16 possible times. Four well-chosen, clean seconds from the next minute can separate them. Allow a five-second fade and one more wrong bit, and the shortest continuous check takes 192 seconds within a four-minute horizon. [See why 191 cannot work](docs/broadcast-clock.md#the-shortest-check-that-survives-failure).
 
-Try **Open WAV** with WWV or WWVH audio from your receiver. The lab looks for the 100 Hz time code and keeps the possible dates. Your recording stays on your device. [Recording instructions](docs/broadcast-clock.md#bring-a-recording) · [Check every possible start](experiments/clock_check.py)
+Try **Open WAV** with WWV or WWVH audio from your receiver. The lab reads the 100 Hz time code. **File check** compares the possible starts with the recording label and duration. Your recording stays on your device. [Recording instructions](docs/broadcast-clock.md#bring-a-recording) · [Check every possible start](experiments/clock_check.py)
 
-The [blind timestamp test](docs/clock-holdout.md) scored one of five. A different tone in the W2NAF recording resolved an eight-minute ambiguity. One Utah file was off by almost exactly its duration. [Listen for the three spoken minutes](docs/clock-holdout.md#check-the-measurements-yourself) to check whether its filename could mark the end.
+The [blind timestamp test](docs/clock-holdout.md) scored one of five. A different tone in the [W2NAF recording](https://nazeeh111.github.io/Closure/clock.html#minute) resolved an eight-minute ambiguity. Three readings of a [Gqrx signal](https://nazeeh111.github.io/Closure/clock.html#carrier) agree on one minute even if one can fail. One [Utah file](https://nazeeh111.github.io/Closure/clock.html#utah) was off by almost exactly its duration. [Listen for the three spoken minutes](docs/clock-holdout.md#check-the-measurements-yourself) to check whether its filename could mark the end.
 
 ## Can the missing readings change the winner?
 
