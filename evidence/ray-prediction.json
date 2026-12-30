@@ -1,0 +1,1068 @@
+{
+  "inputs": {
+    "evidence/comb-outcome.json": "7983cb9a3e521737b3fe7b1225aad867eebfa8d1e4da8751ce6256d241ed350e",
+    "evidence/comb-prediction.json": "0d30ea9e3a3378d5327509cd9ee2ebdfb03c3fee1d4e997cd232609dbd140255",
+    "experiments/RAYS.md": "b799ea9ca9bd36170d51dae3c469f55a59d108f0ef4391df455cdc9997b61aba",
+    "experiments/clock-holdout.json": "dd1174520fbacef7ffeb2b5f0c5241e3fedd421e18b7b245534c81dadeac0e4b",
+    "experiments/clock_holdout.py": "dc90ebc5fc9e1dc1a12bed88ac020ff236a1a3b25c59d1bdce6204e6873786ef",
+    "experiments/ray-candidates.json": "69535d21d0f6f265af84507285fc3b187454340b0fb15a545064588b86ad57e6",
+    "experiments/ray_study.py": "e9861dea45b3d0d1e866e404fa695d618a77bcbcb6bc3a937527a15e5cbba44d",
+    "src/closure/audio_code.py": "1185cb8900c0107964591f805034144ec2324ec5da637d0944b2b67b7a78405a",
+    "src/closure/comb.py": "74809ed4c0bc9d278a016abbdeac6f1cd50b66d3f4c41aafce2704a346d93d11",
+    "src/closure/phasor_error.py": "ff022a93cbf603c2e591a6b2debf7ddb11cdcbcc8e4fa4781f5bcc0de011a95e",
+    "src/closure/ray_model.py": "c3f4cd6b0275d5251c0ebd8d8b53fe8aa6357c27b2759746bb6eac4cbed10dbd",
+    "src/closure/ray_proof.py": "4dc4bad7f6a47dc3d2273175dff7482eec5d7711d63a2f5cb1fe7f91825bf6a9",
+    "src/closure/repeat.py": "deb14f72a63333e6ff89f519501b2ebf122ca2ff7568a5e2ee70500360e6ba65"
+  },
+  "predictions": [
+    {
+      "carrier_eighths": 142,
+      "khz": -5,
+      "level": 1,
+      "median_mdb": 573,
+      "predicted_mdb": 142,
+      "predicted_mdeg": 52280,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 0,
+      "level": 1,
+      "median_mdb": 573,
+      "predicted_mdb": 9259,
+      "predicted_mdeg": -14731,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 5,
+      "level": 1,
+      "median_mdb": 573,
+      "predicted_mdb": 1515,
+      "predicted_mdeg": -65748,
+      "rate": 20250,
+      "samples": [
+        [
+          744931,
+          748981
+        ],
+        [
+          755056,
+          759106
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": -5,
+      "level": 2,
+      "median_mdb": 541,
+      "predicted_mdb": 892,
+      "predicted_mdeg": -35767,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 0,
+      "level": 2,
+      "median_mdb": 541,
+      "predicted_mdb": 273,
+      "predicted_mdeg": 161465,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 5,
+      "level": 2,
+      "median_mdb": 541,
+      "predicted_mdb": -461,
+      "predicted_mdeg": 131,
+      "rate": 20250,
+      "samples": [
+        [
+          765181,
+          769231
+        ],
+        [
+          775306,
+          779356
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": -5,
+      "level": 4,
+      "median_mdb": 703,
+      "predicted_mdb": 1137,
+      "predicted_mdeg": 50527,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 0,
+      "level": 4,
+      "median_mdb": 703,
+      "predicted_mdb": 3689,
+      "predicted_mdeg": 3775,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 142,
+      "khz": 5,
+      "level": 4,
+      "median_mdb": 703,
+      "predicted_mdb": -702,
+      "predicted_mdeg": -97013,
+      "rate": 20250,
+      "samples": [
+        [
+          805681,
+          809731
+        ],
+        [
+          815806,
+          819856
+        ]
+      ],
+      "site": "target"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": -5,
+      "level": 1,
+      "median_mdb": 346,
+      "predicted_mdb": 27,
+      "predicted_mdeg": 50803,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 0,
+      "level": 1,
+      "median_mdb": 346,
+      "predicted_mdb": -531,
+      "predicted_mdeg": 1550,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 5,
+      "level": 1,
+      "median_mdb": 346,
+      "predicted_mdb": 47,
+      "predicted_mdeg": -48872,
+      "rate": 20249,
+      "samples": [
+        [
+          474989,
+          479039
+        ],
+        [
+          485113,
+          489163
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": -5,
+      "level": 2,
+      "median_mdb": 508,
+      "predicted_mdb": 474,
+      "predicted_mdeg": 48538,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 0,
+      "level": 2,
+      "median_mdb": 508,
+      "predicted_mdb": 413,
+      "predicted_mdeg": -26,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 5,
+      "level": 2,
+      "median_mdb": 508,
+      "predicted_mdb": 477,
+      "predicted_mdeg": -48752,
+      "rate": 20249,
+      "samples": [
+        [
+          495238,
+          499288
+        ],
+        [
+          505362,
+          509412
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": -5,
+      "level": 4,
+      "median_mdb": 459,
+      "predicted_mdb": 445,
+      "predicted_mdeg": 49001,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 0,
+      "level": 4,
+      "median_mdb": 459,
+      "predicted_mdb": 416,
+      "predicted_mdeg": 386,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "site": "pilot"
+    },
+    {
+      "carrier_eighths": 0,
+      "khz": 5,
+      "level": 4,
+      "median_mdb": 459,
+      "predicted_mdb": 447,
+      "predicted_mdeg": -48397,
+      "rate": 20249,
+      "samples": [
+        [
+          535736,
+          539786
+        ],
+        [
+          545860,
+          549910
+        ]
+      ],
+      "site": "pilot"
+    }
+  ],
+  "primary": {
+    "khz": 0,
+    "level": 1,
+    "site": "target",
+    "strict_interval": [
+      [
+        38221,
+        21500
+      ],
+      [
+        8299,
+        1480
+      ]
+    ]
+  },
+  "proofs": {
+    "closest": {
+      "conditions": [
+        "focus"
+      ],
+      "cover": [
+        [
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                [
+                  [
+                    [
+                      [
+                        0,
+                        0
+                      ],
+                      0
+                    ],
+                    0
+                  ],
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              [
+                0,
+                [
+                  0,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  [
+                    [
+                      0,
+                      [
+                        0,
+                        [
+                          1,
+                          1
+                        ]
+                      ]
+                    ],
+                    [
+                      0,
+                      [
+                        [
+                          [
+                            [
+                              1,
+                              [
+                                [
+                                  1,
+                                  [
+                                    1,
+                                    [
+                                      1,
+                                      [
+                                        [
+                                          1,
+                                          1
+                                        ],
+                                        [
+                                          [
+                                            [
+                                              1,
+                                              [
+                                                1,
+                                                1
+                                              ]
+                                            ],
+                                            1
+                                          ],
+                                          [
+                                            1,
+                                            1
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                [
+                                  1,
+                                  [
+                                    [
+                                      1,
+                                      1
+                                    ],
+                                    1
+                                  ]
+                                ]
+                              ]
+                            ],
+                            1
+                          ],
+                          1
+                        ],
+                        0
+                      ]
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                0,
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "guard": {
+      "conditions": [
+        "guard"
+      ],
+      "cover": [
+        [
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  0,
+                  [
+                    [
+                      0,
+                      [
+                        0,
+                        1
+                      ]
+                    ],
+                    0
+                  ]
+                ]
+              ],
+              [
+                0,
+                [
+                  [
+                    [
+                      [
+                        0,
+                        1
+                      ],
+                      0
+                    ],
+                    0
+                  ],
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  0
+                ],
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                [
+                  0,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  [
+                    [
+                      0,
+                      [
+                        0,
+                        [
+                          [
+                            1,
+                            [
+                              1,
+                              [
+                                1,
+                                [
+                                  1,
+                                  [
+                                    1,
+                                    [
+                                      [
+                                        1,
+                                        [
+                                          1,
+                                          [
+                                            1,
+                                            [
+                                              1,
+                                              1
+                                            ]
+                                          ]
+                                        ]
+                                      ],
+                                      1
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ],
+                          1
+                        ]
+                      ]
+                    ],
+                    [
+                      0,
+                      [
+                        [
+                          [
+                            [
+                              1,
+                              [
+                                [
+                                  1,
+                                  [
+                                    [
+                                      [
+                                        [
+                                          1,
+                                          1
+                                        ],
+                                        1
+                                      ],
+                                      1
+                                    ],
+                                    1
+                                  ]
+                                ],
+                                1
+                              ]
+                            ],
+                            1
+                          ],
+                          1
+                        ],
+                        1
+                      ]
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                0,
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  1
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    "high": {
+      "conditions": [
+        "focus",
+        "high"
+      ],
+      "cover": [
+        [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            [
+              [
+                1,
+                [
+                  [
+                    [
+                      0,
+                      [
+                        0,
+                        [
+                          [
+                            2,
+                            [
+                              2,
+                              [
+                                [
+                                  2,
+                                  [
+                                    2,
+                                    [
+                                      2,
+                                      2
+                                    ]
+                                  ]
+                                ],
+                                [
+                                  2,
+                                  [
+                                    [
+                                      2,
+                                      2
+                                    ],
+                                    2
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ],
+                          2
+                        ]
+                      ]
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            2
+          ]
+        ]
+      ]
+    },
+    "low": {
+      "conditions": [
+        "focus",
+        "low"
+      ],
+      "cover": [
+        [
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  0,
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              ],
+              [
+                0,
+                [
+                  [
+                    [
+                      [
+                        0,
+                        1
+                      ],
+                      0
+                    ],
+                    0
+                  ],
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              [
+                0,
+                [
+                  0,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                1,
+                [
+                  [
+                    2,
+                    [
+                      2,
+                      [
+                        [
+                          2,
+                          [
+                            2,
+                            [
+                              [
+                                [
+                                  2,
+                                  2
+                                ],
+                                [
+                                  [
+                                    [
+                                      2,
+                                      2
+                                    ],
+                                    2
+                                  ],
+                                  2
+                                ]
+                              ],
+                              0
+                            ]
+                          ]
+                        ],
+                        [
+                          2,
+                          2
+                        ]
+                      ]
+                    ]
+                  ],
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                0,
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "schema": "closure-ray-issue/1"
+}
