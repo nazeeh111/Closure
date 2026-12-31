@@ -4,7 +4,7 @@
 
 That shortfall led to a useful question. If a station could recover a few missing measurements, would it matter **which ones**? Here two recovery plans would each bring the predictor to 65 hits in 100 comparisons. One would pass and one would miss. The deciding difference is a single success by the control.
 
-[Prediction rules](../experiments/ARCTIC.md) · [Public decisions](https://github.com/nazeeh111/Closure/tree/predictions-018a) · [Recorded results](../evidence/arctic-outcome.json) · [Hypothetical additions](../evidence/arctic-design.json) · [Reproduce](reproduce.md#repeat-the-arctic-experiment)
+[Try both schedules](https://nazeeh111.github.io/Closure/trace.html#recover) · [Prediction rules](../experiments/ARCTIC.md) · [Public decisions](https://github.com/nazeeh111/Closure/tree/predictions-018a) · [Recorded results](../evidence/arctic-outcome.json) · [Hypothetical additions](../evidence/arctic-design.json) · [Reproduce](reproduce.md#repeat-the-arctic-experiment)
 
 ## What the station measured
 

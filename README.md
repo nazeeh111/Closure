@@ -4,15 +4,16 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
-**[Can one sweep predict the next echo?](docs/trace-results.md)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
+**[Can one sweep predict the next echo?](https://nazeeh111.github.io/Closure/trace.html)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
 
-**[Choose a frequency](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths)** · [Read the illustrated study](output/pdf/closure-uncertainty-study.pdf) · [Download Closure 0.6.0](https://github.com/nazeeh111/Closure/releases/tag/v0.6.0) · [All measurements and misses](docs/results.md)
+[**Open the Sweep lab**](https://nazeeh111.github.io/Closure/trace.html) · [Read both results](docs/trace-results.md) · [Try a new recording](docs/trace-reader.md) · [Measurements and misses](docs/results.md)
 
-In **Two copies**, choose the carrier and press **Reveal measurement**. In **Tone changes**, select **+3 kHz**. Even after removing that reading, two tones disagree by at least **4.796 dB** under the displayed error model. Choose **Alignment → Nearest reversal**. Moving the windows nine milliseconds changes the five-level verdict. The recording is real. [Check how it was scored](docs/tones.md).
+At 03:00 UTC, the vote and the frequency order of 73 signs give opposite predictions. Choose **Weight**, then **Reveal measurement**. In [Recover gaps](https://nazeeh111.github.io/Closure/trace.html#recover), compare **Cheapest** with **Swap one**. Both would give 65 hits in 100 comparisons. Only one would pass.
 
 | Start with | Open | Try |
 |---|---|---|
 | No radio | [Field lab](https://nazeeh111.github.io/Closure/lab.html) | [A 25-minute workshop](docs/workshop.md) on real signals |
+| An ionogram or Doppler signs | [Sweep lab](https://nazeeh111.github.io/Closure/trace.html#sweep) | [Predict a change before revealing the ranges](docs/trace-reader.md) |
 | A WWV or WWVH audio file | [Broadcast clock](https://nazeeh111.github.io/Closure/clock.html) | [Recover a missing timestamp](docs/broadcast-clock.md#bring-a-recording) |
 | Complex I/Q samples | [Tone lab](https://nazeeh111.github.io/Closure/tones.html) | [Find six tones automatically](docs/tone-reader.md) |
 | A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
@@ -21,6 +22,10 @@ In **Two copies**, choose the carrier and press **Reveal measurement**. In **Ton
 The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 922 pinned inputs. [Ionogram credits and terms](docs/trace-results.md#acknowledgements-and-reuse) apply separately.
 
 **Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
+
+## How few frequencies do you need?
+
+[21 readings can settle that 73-sign decision](docs/trace-panel.md) even if every other channel is lost or points the other way. Allow one known sign to be wrong and the minimum becomes 24. [Try your own partial sweep](https://nazeeh111.github.io/Closure/trace.html#sweep) to get a suggestion for the next reading and test competing completions.
 
 ## How can the same 65 hits pass or miss?
 

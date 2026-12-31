@@ -85,7 +85,7 @@ def _decode(t):
     return value
 
 
-def decode(site, manifest, sha):
+def decode(site, manifest, sha, *, numeric=False):
     """Expat event stream from one pinned file. Keep only the three measured columns."""
     spec = manifest[site]
     raw = (ROOT / "work" / "data" / Path(spec["path"]).name).read_bytes()
@@ -147,7 +147,7 @@ def decode(site, manifest, sha):
                     continue
                 hz = int(value * 1000000)
                 if d and d[i] not in (0, 99):
-                    signs[hz] = direction(d[i])
+                    signs[hz] = d[i] if numeric else direction(d[i])
                 if h and 100 <= h[i] <= 900:
                     ranges[hz] = int(h[i] * 1000000)
         need(stamp not in out, "duplicate time")

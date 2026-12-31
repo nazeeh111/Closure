@@ -19,6 +19,20 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the sweep study
+
+After downloading the [Tromsø](#repeat-the-arctic-experiment) and [XML](#repeat-the-ionogram-experiment) files, rebuild the sign proofs, field schedules, Doppler calibration bounds and [offline Sweep lab](https://nazeeh111.github.io/Closure/trace.html).
+
+```sh
+python -m experiments.reproduce --part sweeps --offline
+python -I -S experiments/sweep_check.py
+python -m experiments.trace_lab --check
+node tests/trace-numerics.mjs
+node tests/trace-interface.mjs
+```
+
+The separate Python calculation uses the original files. The Node checks need only the checkout. They recount both stations and the hypothetical schedules and exercise the controller. [Use the command line with a new recording](trace-reader.md).
+
 ## Repeat the Arctic experiment
 
 [Read the outcome and terms](arctic.md). Use `python -m experiments.reproduce --part arctic --gh` with the GitHub CLI. It checks any existing data, verifies the response against all 476 blob identifiers, then adds only missing files. Alternatively put the exact [station files](../experiments/arctic.json) in `work/data/`, preserving the basenames and case.

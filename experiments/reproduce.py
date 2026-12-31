@@ -100,6 +100,7 @@ from . import (
     slot_check,
     slot_study,
     spectra,
+    sweep_check,
     time_support,
     tokyo,
     tone_lab,
@@ -107,6 +108,8 @@ from . import (
     tone_shift,
     trace_budget_check,
     trace_check,
+    trace_lab,
+    trace_panels,
     trace_sensitivity,
     trace_study,
     verify_donors,
@@ -345,6 +348,11 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "sweeps"):
+        check("trace-panels", trace_panels.study(offline=args.offline))
+        check("sweep-check", sweep_check.audit())
+        trace_lab.run(check=True)
+        print("PASS sweep lab", flush=True)
     if args.part in ("all", "path-reader"):
         check("path-reader", path_reader.replay(args.offline))
         check("path-auto-check", path_auto_check.audit(raw=True))
@@ -460,6 +468,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "sweeps",
             "path-reader",
             "tone-lab",
             "circles",

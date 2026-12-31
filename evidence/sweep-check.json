@@ -1,0 +1,42 @@
+{
+  "schema": "closure-sweep-check/1",
+  "sites": {
+    "AL945": {
+      "available": 40905,
+      "fixed": 15354,
+      "hits": 197,
+      "invariant": 294,
+      "lower": 197,
+      "n": 294,
+      "numeric": 197,
+      "ordered": 25892,
+      "safe1": 220,
+      "shared": 197,
+      "shortest": 15469,
+      "upper": 197
+    },
+    "MHJ45": {
+      "available": 52167,
+      "fixed": 18879,
+      "hits": 241,
+      "invariant": 339,
+      "lower": 239,
+      "n": 341,
+      "numeric": 241,
+      "ordered": 30542,
+      "safe1": 287,
+      "shared": 239,
+      "shortest": 19049,
+      "upper": 241
+    },
+    "TR169": {
+      "available": 2663,
+      "fixed": 1028,
+      "hits": 58,
+      "n": 89,
+      "ordered": 2027,
+      "safe1": 46,
+      "shortest": 1780
+    }
+  }
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; font-src data:; img-src data:; worker-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta
+      name="description"
+      content="Predict the next 15-minute change in a radio echo. Explore real measurements and missing frequencies locally."
+    />
+    <title>Closure · Sweep lab</title>
+    <style>
+      /* FONT FACES */
+      /* STYLES */
+    </style>
+  </head>
+  <body>
+    <!-- INSTRUMENT ICONS -->
+    <a href="#workspace" class="skip">Skip to results</a>
+    <header class="appbar">
+      <button
+        id="menuToggle"
+        class="iconbtn"
+        aria-label="Choose a dataset"
+        aria-expanded="false"
+        aria-controls="rail"
+      >
+        <svg class="icon"><use href="#menu" /></svg>
+      </button>
+      <div class="brand">
+        <svg width="29" height="29" aria-hidden="true"><use href="#logo" /></svg>Closure
+      </div>
+      <div class="crumb">
+        Observatory <span aria-hidden="true">/</span> <strong>Sweep lab</strong>
+      </div>
+      <span class="push privacy"
+        ><svg class="icon"><use href="#lock" /></svg>Runs locally</span
+      >
+      <button id="save" class="ghost">
+        <svg class="icon"><use href="#down" /></svg>Save
+      </button>
+      <button id="open" class="primary">
+        <svg class="icon"><use href="#up" /></svg>Open CSV
+      </button>
+    </header>
+    <button id="shade" aria-label="Close navigation" hidden></button>
+    <aside id="rail" aria-label="Ionosonde stations">
+      <div class="menu-header">
+        <span>Stations</span
+        ><button class="iconbtn" id="railClose" aria-label="Close dataset library">
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <nav aria-label="Choose a dataset" id="datasets"></nav>
+      <div class="rule"></div>
+      <div class="rail-label">Field tools</div>
+      <button data-act="own">
+        <svg class="icon"><use href="#antenna" /></svg>Your sweep
+      </button>
+      <button data-act="import">
+        <svg class="icon"><use href="#file" /></svg>Paste signs
+      </button>
+      <button data-act="method">
+        <svg class="icon"><use href="#book" /></svg>Station files
+      </button>
+      <div class="rail-foot">
+        <button data-act="credits">
+          <svg class="icon"><use href="#book" /></svg>Methods &amp; credits
+        </button>
+        <div class="small footnote">Receive-only science<br />Built on QuartzLab</div>
+      </div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <div id="head">
+        <div>
+          <h1 id="title">Sweep lab</h1>
+          <div id="subtitle" class="desc"></div>
+        </div>
+        <button id="tune" title="About this experiment" aria-label="About this experiment">
+          <svg class="icon"><use href="#book" /></svg>Guide
+        </button>
+      </div>
+      <div class="tabs" role="navigation" aria-label="Investigation">
+        <button data-tab="predict">Predict</button><button data-tab="results">Results</button>
+        <button data-tab="recover" id="recoverTab">Recover gaps</button>
+        <button data-tab="sweep">Your sweep</button>
+      </div>
+      <div id="notice" aria-live="polite" hidden></div>
+      <div id="pane" aria-live="off"><p id="loading">Reading the sweeps…</p></div>
+      <div id="background" role="status" hidden>Reading the file…</div>
+      <noscript
+        >This offline tool needs JavaScript. Python users can run
+        <code>closure signs</code>.</noscript
+      >
+    </main>
+    <dialog id="modal" aria-labelledby="dialogTitle">
+      <div class="bar">
+        <h2 id="dialogTitle"></h2>
+        <button id="dismiss" class="iconbtn" aria-label="Close">
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <div id="dialogBody"></div>
+      <div id="feedback" role="alert" hidden></div>
+    </dialog>
+    <input id="file" type="file" accept=".csv,.tsv,.txt" hidden />
+    <div id="drop" hidden>Open a frequency and sign table</div>
+    <script id="seed" type="application/json">
+      /* EXAMPLES */
+    </script>
+    <script id="licenses" type="application/json">
+      /* LICENSES */
+    </script>
+    <script id="engine">
+      /* ENGINE */
+    </script>
+    <script>
+      /* CLIENT */
+    </script>
+  </body>
+</html>
