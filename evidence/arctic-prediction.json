@@ -1,0 +1,32 @@
+{
+  "bytes": 1735795,
+  "days": 5,
+  "files": 476,
+  "inputs": {
+    "experiments/ARCTIC.md": "824fc9d20e334d492e14bfb385b479271ab5fa72f70fceeb3eac6fd75eca00e3",
+    "experiments/arctic.json": "5e357aeac5abcecbbc0331e31faa5eeb48aedf1b990fe29a3718894c1dcf7310",
+    "experiments/arctic.py": "06c309a3e2c167d538ab9d3e1ad922b1aa6db901b469126a596e99b268aaf61f",
+    "experiments/arctic_inputs.py": "f056ab03bc528d3d0e390cd6158e9d47bcb6f637cd8bd4565ea277f43d3ebb36",
+    "src/closure/ionogram.py": "2d8ac4dcbbbffd898f988b35481e5c75eea6a69ee5d5f4a39799acb55a1d7b80",
+    "src/closure/sao4.py": "716762aa57d1c691e18e0e4e9de63d9101ea5f0a9b36217250c04865eb59244d",
+    "src/closure/trace_forecast.py": "c1bf2556d05ebb3649c5137c564015bcfbabbfd98f2fbb5b8729d2529530a07a",
+    "src/closure/trace_sign.py": "5d66bb686b40b9743c07f9b8cf17d54a1d2bdc75443139e7234d05bf7591c631",
+    "src/closure/trace_time.py": "414378aff6fb61903bf558c18d7aba66092197cd23402bb485e5c0bafdc03ed5"
+  },
+  "local": {
+    "accuracy_pct": 60,
+    "days": 2,
+    "margin_pp": 5,
+    "pairs": 100,
+    "per_day": 24
+  },
+  "orientation": {
+    "days": 2,
+    "margin_pp": 5,
+    "pairs": 80,
+    "per_day": 20
+  },
+  "schema": "closure-arctic-plan/1",
+  "site": "TR169",
+  "start": "2020-04-04"
+}
