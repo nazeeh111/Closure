@@ -1,0 +1,122 @@
+{
+  "local": {
+    "available": 2663,
+    "days": [
+      {
+        "hits": 15,
+        "n": 20,
+        "positive": 7,
+        "vote_half": 16
+      },
+      {
+        "hits": 19,
+        "n": 23,
+        "positive": 13,
+        "vote_half": 27
+      },
+      {
+        "hits": 10,
+        "n": 21,
+        "positive": 14,
+        "vote_half": 30
+      },
+      {
+        "hits": 11,
+        "n": 20,
+        "positive": 9,
+        "vote_half": 23
+      },
+      {
+        "hits": 3,
+        "n": 5,
+        "positive": 2,
+        "vote_half": 6
+      }
+    ],
+    "history_half": 97,
+    "issued": 141,
+    "kept": 1028,
+    "last_half": 81,
+    "one_error": {
+      "hits": 34,
+      "n": 49,
+      "positive": 27,
+      "vote_half": 55
+    },
+    "paired": {
+      "hits": 58,
+      "n": 89,
+      "positive": 45,
+      "vote_half": 102
+    },
+    "pass": false,
+    "persistence": {
+      "hits": 39,
+      "n": 60,
+      "positive": 30,
+      "previous_hits": 26,
+      "vote_half": 66
+    },
+    "scheduled": 475,
+    "shift_hits": [
+      44,
+      48,
+      40,
+      54,
+      42,
+      42
+    ],
+    "slope_only": {
+      "hits": 53,
+      "n": 82,
+      "positive": 44,
+      "vote_half": 92
+    },
+    "strongest_control_half": 102,
+    "supported": false
+  },
+  "orientation": {
+    "counts": [
+      8,
+      15,
+      14,
+      13,
+      2
+    ],
+    "forward": 35,
+    "n": 52,
+    "opposite": 23,
+    "pass": false,
+    "previous": 29,
+    "supported": false
+  },
+  "recovery": {
+    "certain": 13,
+    "essential": [
+      150,
+      408
+    ],
+    "minimum": {
+      "meets": 30,
+      "misses": 28
+    },
+    "schedules": [
+      {
+        "add": 11,
+        "eligible": 72,
+        "meets": 35
+      },
+      {
+        "add": 12,
+        "eligible": 13,
+        "meets": 0
+      },
+      {
+        "add": 13,
+        "eligible": 1,
+        "meets": 0
+      }
+    ]
+  },
+  "schema": "closure-arctic-check/1"
+}

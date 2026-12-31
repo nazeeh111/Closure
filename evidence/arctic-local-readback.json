@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "arctic-outcome.json"
+  ],
+  "commit": "f988282140463cbbba60d5d2541967be9006cd61",
+  "files": {
+    "evidence/arctic-local.json": "ab716cbc4052b8a52a53f2806c5d6163e285077d84a8e589b5576b682f4c053d",
+    "evidence/arctic-prediction.json": "46f4a60fedfbe664e55d2749a9b9eea2119c8977458b951f57100dc745b551a0",
+    "evidence/arctic-readback.json": "4ced00ed070fe6a675c29857d40545ea1cbbca2c8d702923cc112fae71258425"
+  },
+  "inputs": 9,
+  "prior_use": "Prior sites, separate format sample, public file names, sizes and IDs visible. Tromso legacy archive acquired and ordinary F2 sign and support fields processed. Ranges reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-018a",
+  "tag_object": "2cbb251bef19f0cb5141983ba9a547ef914db337",
+  "tree": "125f812233a6834766d77288c1abcffd1f78d86a",
+  "verified_utc": "2026-12-31T18:26:02.446206+00:00"
+}

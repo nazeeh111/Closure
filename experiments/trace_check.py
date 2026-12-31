@@ -39,8 +39,8 @@ def direction(v):
     return 0 if not v else (1 if v > 0 else -1)
 
 
-def utc(k):
-    return (FIRST + timedelta(minutes=15 * k)).isoformat().replace("+00:00", "Z")
+def utc(k, start=FIRST):
+    return (start + timedelta(minutes=15 * k)).isoformat().replace("+00:00", "Z")
 
 
 def signed_word(word):
@@ -179,7 +179,7 @@ def differences(g):
     return result + [None]
 
 
-def fresh(grid, deltas):
+def fresh(grid, deltas, start=FIRST):
     out = []
     for j, (time, word, _) in enumerate(grid):
         first = j % 96 == 0
@@ -189,7 +189,7 @@ def fresh(grid, deltas):
         out.append(
             {
                 "slot": j,
-                "utc": utc(j),
+                "utc": utc(j, start),
                 "read_utc": time,
                 "sign": z,
                 "support": len(word),
@@ -213,18 +213,18 @@ def subset(rows):
     }
 
 
-def local(rows):
-    need(len(rows) == 384, "local schedule length")
+def local(rows, start=FIRST, days=4):
+    need(len(rows) == 96 * days, "local schedule length")
     for i, r in enumerate(rows):
         delta = r["delta"]
-        need((r["slot"], r["utc"]) == (i, utc(i)), "slot identity")
+        need((r["slot"], r["utc"]) == (i, utc(i, start)), "slot identity")
         need(r["previous"] == (rows[i - 1]["delta"] if i % 96 else None), "history")
         need(r["truth"] == (direction(delta) if delta is not None else None), "range sign")
         need(r["paired"] == bool(delta and r["sign"] and r["sign"]["direction"]), "local gate")
         if i % 96 == 95:
             need(delta is None and r["sign"] is None, "boundary")
     use = [r for r in rows if r["paired"]]
-    daily = [[r for r in use if r["slot"] // 96 == j] for j in range(4)]
+    daily = [[r for r in use if r["slot"] // 96 == j] for j in range(days)]
     counts = subset(use)
     n = counts["n"]
     shifted = []
@@ -250,7 +250,7 @@ def local(rows):
         "kept": sum(r["sign"]["keep"] for r in use),
         "days": [subset(d) for d in daily],
         "issued": sum(bool(r["sign"] and r["sign"]["direction"]) for r in rows),
-        "scheduled": 380,
+        "scheduled": days * 95,
         "paired": counts,
         "pass": ok
         and F(counts["hits"], n) >= F(3, 5)

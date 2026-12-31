@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Does the result transfer to high latitude?
+
+[Tromsø](arctic.md) supplied only 89 of the required 100 comparisons and 52 of 80 three-scan comparisons. Both tests are inconclusive. In a separate hypothetical recovery, the smallest sufficient schedule costs 28 additional measurements. Changing one interval at a cost of two more measurements could move the predictor from below the required lead to exactly on it, with the same 65 hits in 100 comparisons.
+
 ## Did the next echo take longer to return?
 
 [Millstone Hill](trace-results.md) passed the local test at 241/341 against 204/341 for the strongest control. The rule used the signs of Doppler at known frequencies. [Any three reversals](trace-method.md#how-many-answers-have-to-change) of measured directions preserve the pass even under adverse assignments to every gap. Four can remove it. Predicting the time of a peak from Alpena failed on the same four days, with 11/31 against 15/31.

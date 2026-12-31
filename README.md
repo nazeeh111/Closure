@@ -18,9 +18,13 @@ In **Two copies**, choose the carrier and press **Reveal measurement**. In **Ton
 | A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
 | Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
 
-The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 446 pinned inputs. [Ionogram credits and terms](docs/trace-results.md#acknowledgements-and-reuse) apply separately.
+The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 922 pinned inputs. [Ionogram credits and terms](docs/trace-results.md#acknowledgements-and-reuse) apply separately.
 
 **Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
+
+## How can the same 65 hits pass or miss?
+
+[The Arctic test](docs/arctic.md) had 58 correct directions in 89 comparisons. Both registered tests lacked enough data. A separate calculation shows how two different ways of recovering the gaps could give 65 hits out of 100 and opposite verdicts. Every passing schedule in the stated model needs two particular intervals. [Check all 86 schedules](experiments/arctic_check.py).
 
 ## Find the most useful frequency to check
 

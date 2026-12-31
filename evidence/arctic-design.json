@@ -1,0 +1,1281 @@
+{
+  "all_certain": {
+    "cells": [
+      [
+        16,
+        1500000
+      ],
+      [
+        26,
+        2050000
+      ],
+      [
+        26,
+        2100000
+      ],
+      [
+        26,
+        3450000
+      ],
+      [
+        25,
+        2200000
+      ],
+      [
+        67,
+        2500000
+      ],
+      [
+        67,
+        2600000
+      ],
+      [
+        67,
+        2700000
+      ],
+      [
+        67,
+        2900000
+      ],
+      [
+        67,
+        3650000
+      ],
+      [
+        113,
+        1400000
+      ],
+      [
+        113,
+        1450000
+      ],
+      [
+        150,
+        2450000
+      ],
+      [
+        150,
+        2500000
+      ],
+      [
+        150,
+        2550000
+      ],
+      [
+        150,
+        2650000
+      ],
+      [
+        151,
+        3050000
+      ],
+      [
+        151,
+        3100000
+      ],
+      [
+        150,
+        4300000
+      ],
+      [
+        151,
+        3250000
+      ],
+      [
+        151,
+        3300000
+      ],
+      [
+        151,
+        3350000
+      ],
+      [
+        206,
+        1400000
+      ],
+      [
+        206,
+        1450000
+      ],
+      [
+        205,
+        2350000
+      ],
+      [
+        205,
+        2450000
+      ],
+      [
+        209,
+        1650000
+      ],
+      [
+        212,
+        2600000
+      ],
+      [
+        218,
+        2050000
+      ],
+      [
+        218,
+        2800000
+      ],
+      [
+        218,
+        2850000
+      ],
+      [
+        218,
+        2900000
+      ],
+      [
+        309,
+        1850000
+      ],
+      [
+        313,
+        2200000
+      ],
+      [
+        313,
+        2450000
+      ],
+      [
+        313,
+        3500000
+      ],
+      [
+        313,
+        3550000
+      ],
+      [
+        409,
+        2200000
+      ],
+      [
+        409,
+        2250000
+      ]
+    ],
+    "collateral": [
+      [
+        151,
+        9,
+        12
+      ]
+    ],
+    "cost": 39,
+    "score": {
+      "constant_half": 110,
+      "hits": 66,
+      "margin": -22,
+      "n": 102,
+      "pass": false,
+      "previous_half": 97,
+      "shifted": [
+        52,
+        52,
+        52,
+        58,
+        48,
+        48
+      ],
+      "strongest_half": 124,
+      "vote_half": 124
+    },
+    "slots": [
+      15,
+      25,
+      66,
+      112,
+      149,
+      150,
+      205,
+      208,
+      211,
+      217,
+      308,
+      312,
+      408
+    ]
+  },
+  "candidates": [
+    {
+      "both_signs_every_placement": false,
+      "cost": 1,
+      "direction": -1,
+      "inner": [
+        -25000000,
+        -20000000
+      ],
+      "isolated_available": 8,
+      "least_span_hz": 750000,
+      "matched": 15,
+      "outer": [
+        -25000000,
+        -20000000
+      ],
+      "slot": 15
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 4,
+      "direction": -1,
+      "inner": [
+        -18000000,
+        -3000000
+      ],
+      "isolated_available": 4,
+      "least_span_hz": 850000,
+      "matched": 12,
+      "outer": [
+        -18000000,
+        -3000000
+      ],
+      "slot": 25
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -254000000,
+        1296000000
+      ],
+      "isolated_available": 7,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -304000000,
+        1346000000
+      ],
+      "slot": 28
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 8,
+      "direction": 0,
+      "inner": [
+        -239000000,
+        183000000
+      ],
+      "isolated_available": 7,
+      "least_span_hz": 750000,
+      "matched": 8,
+      "outer": [
+        -279000000,
+        621000000
+      ],
+      "slot": 54
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 7,
+      "direction": 0,
+      "inner": [
+        -63000000,
+        47000000
+      ],
+      "isolated_available": 5,
+      "least_span_hz": 800000,
+      "matched": 9,
+      "outer": [
+        -63000000,
+        47000000
+      ],
+      "slot": 58
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 5,
+      "direction": 1,
+      "inner": [
+        28000000,
+        48000000
+      ],
+      "isolated_available": 8,
+      "least_span_hz": 750000,
+      "matched": 11,
+      "outer": [
+        28000000,
+        48000000
+      ],
+      "slot": 66
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -304000000,
+        1241000000
+      ],
+      "isolated_available": 31,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -359000000,
+        1296000000
+      ],
+      "slot": 74
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 2,
+      "direction": -1,
+      "inner": [
+        -33000000,
+        -8000000
+      ],
+      "isolated_available": 12,
+      "least_span_hz": 750000,
+      "matched": 14,
+      "outer": [
+        -33000000,
+        -8000000
+      ],
+      "slot": 112
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 14,
+      "direction": 0,
+      "inner": [
+        -224000000,
+        1186000000
+      ],
+      "isolated_available": 19,
+      "least_span_hz": 950000,
+      "matched": 2,
+      "outer": [
+        -359000000,
+        1371000000
+      ],
+      "slot": 139
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 4,
+      "direction": 1,
+      "inner": [
+        7000000,
+        42000000
+      ],
+      "isolated_available": 14,
+      "least_span_hz": 750000,
+      "matched": 12,
+      "outer": [
+        7000000,
+        42000000
+      ],
+      "slot": 149
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 6,
+      "direction": -1,
+      "inner": [
+        -124000000,
+        -44000000
+      ],
+      "isolated_available": 3,
+      "least_span_hz": 750000,
+      "matched": 10,
+      "outer": [
+        -124000000,
+        -44000000
+      ],
+      "slot": 150
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 4,
+      "direction": -1,
+      "inner": [
+        -73000000,
+        -48000000
+      ],
+      "isolated_available": 5,
+      "least_span_hz": 750000,
+      "matched": 12,
+      "outer": [
+        -73000000,
+        -48000000
+      ],
+      "slot": 205
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 1,
+      "direction": -1,
+      "inner": [
+        -8000000,
+        -8000000
+      ],
+      "isolated_available": 2,
+      "least_span_hz": 750000,
+      "matched": 15,
+      "outer": [
+        -8000000,
+        -8000000
+      ],
+      "slot": 208
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 1,
+      "direction": -1,
+      "inner": [
+        -16000000,
+        -16000000
+      ],
+      "isolated_available": 4,
+      "least_span_hz": 750000,
+      "matched": 15,
+      "outer": [
+        -16000000,
+        -16000000
+      ],
+      "slot": 211
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -236000000,
+        1249000000
+      ],
+      "isolated_available": 14,
+      "least_span_hz": 900000,
+      "matched": 0,
+      "outer": [
+        -351000000,
+        1364000000
+      ],
+      "slot": 213
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 4,
+      "direction": -1,
+      "inner": [
+        -16000000,
+        -6000000
+      ],
+      "isolated_available": 11,
+      "least_span_hz": 750000,
+      "matched": 12,
+      "outer": [
+        -16000000,
+        -6000000
+      ],
+      "slot": 217
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -220000000,
+        700000000
+      ],
+      "isolated_available": 33,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -900000000,
+        1380000000
+      ],
+      "slot": 225
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 14,
+      "direction": 0,
+      "inner": [
+        -175000000,
+        905000000
+      ],
+      "isolated_available": 28,
+      "least_span_hz": 750000,
+      "matched": 2,
+      "outer": [
+        -470000000,
+        1420000000
+      ],
+      "slot": 228
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 4,
+      "direction": 0,
+      "inner": [
+        -46000000,
+        14000000
+      ],
+      "isolated_available": 3,
+      "least_span_hz": 750000,
+      "matched": 12,
+      "outer": [
+        -46000000,
+        14000000
+      ],
+      "slot": 244
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -284000000,
+        1206000000
+      ],
+      "isolated_available": 28,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -394000000,
+        1316000000
+      ],
+      "slot": 272
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 3,
+      "direction": 0,
+      "inner": [
+        -2000000,
+        8000000
+      ],
+      "isolated_available": 17,
+      "least_span_hz": 750000,
+      "matched": 13,
+      "outer": [
+        -2000000,
+        8000000
+      ],
+      "slot": 303
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 1,
+      "direction": -1,
+      "inner": [
+        -30000000,
+        -30000000
+      ],
+      "isolated_available": 13,
+      "least_span_hz": 750000,
+      "matched": 15,
+      "outer": [
+        -30000000,
+        -30000000
+      ],
+      "slot": 308
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 7,
+      "direction": 0,
+      "inner": [
+        -25000000,
+        5000000
+      ],
+      "isolated_available": 14,
+      "least_span_hz": 750000,
+      "matched": 9,
+      "outer": [
+        -25000000,
+        5000000
+      ],
+      "slot": 309
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 4,
+      "direction": -1,
+      "inner": [
+        -16000000,
+        -11000000
+      ],
+      "isolated_available": 6,
+      "least_span_hz": 850000,
+      "matched": 12,
+      "outer": [
+        -16000000,
+        -11000000
+      ],
+      "slot": 312
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 10,
+      "direction": 0,
+      "inner": [
+        -180000000,
+        509000000
+      ],
+      "isolated_available": 4,
+      "least_span_hz": 750000,
+      "matched": 6,
+      "outer": [
+        -200000000,
+        1400000000
+      ],
+      "slot": 318
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 13,
+      "direction": 0,
+      "inner": [
+        -204000000,
+        555000000
+      ],
+      "isolated_available": 23,
+      "least_span_hz": 800000,
+      "matched": 3,
+      "outer": [
+        -324000000,
+        1381000000
+      ],
+      "slot": 327
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 14,
+      "direction": 0,
+      "inner": [
+        -230000000,
+        1270000000
+      ],
+      "isolated_available": 19,
+      "least_span_hz": 750000,
+      "matched": 2,
+      "outer": [
+        -295000000,
+        1365000000
+      ],
+      "slot": 334
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 9,
+      "direction": 0,
+      "inner": [
+        -208000000,
+        294000000
+      ],
+      "isolated_available": 15,
+      "least_span_hz": 800000,
+      "matched": 7,
+      "outer": [
+        -1236000000,
+        1367000000
+      ],
+      "slot": 346
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -321000000,
+        1254000000
+      ],
+      "isolated_available": 9,
+      "least_span_hz": 950000,
+      "matched": 0,
+      "outer": [
+        -346000000,
+        1279000000
+      ],
+      "slot": 348
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -332000000,
+        1243000000
+      ],
+      "isolated_available": 20,
+      "least_span_hz": 1050000,
+      "matched": 0,
+      "outer": [
+        -357000000,
+        1268000000
+      ],
+      "slot": 363
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -258000000,
+        1322000000
+      ],
+      "isolated_available": 18,
+      "least_span_hz": 850000,
+      "matched": 0,
+      "outer": [
+        -278000000,
+        1342000000
+      ],
+      "slot": 390
+    },
+    {
+      "both_signs_every_placement": false,
+      "cost": 2,
+      "direction": -1,
+      "inner": [
+        -50000000,
+        -40000000
+      ],
+      "isolated_available": 9,
+      "least_span_hz": 750000,
+      "matched": 14,
+      "outer": [
+        -50000000,
+        -40000000
+      ],
+      "slot": 408
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 1,
+      "direction": 0,
+      "inner": [
+        -4000000,
+        1000000
+      ],
+      "isolated_available": 6,
+      "least_span_hz": 750000,
+      "matched": 15,
+      "outer": [
+        -4000000,
+        1000000
+      ],
+      "slot": 410
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 10,
+      "direction": 0,
+      "inner": [
+        -190000000,
+        1145000000
+      ],
+      "isolated_available": 22,
+      "least_span_hz": 800000,
+      "matched": 6,
+      "outer": [
+        -305000000,
+        1360000000
+      ],
+      "slot": 413
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 11,
+      "direction": 0,
+      "inner": [
+        -209000000,
+        1056000000
+      ],
+      "isolated_available": 1,
+      "least_span_hz": 900000,
+      "matched": 5,
+      "outer": [
+        -254000000,
+        1361000000
+      ],
+      "slot": 418
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 9,
+      "direction": 0,
+      "inner": [
+        -174000000,
+        628000000
+      ],
+      "isolated_available": 11,
+      "least_span_hz": 750000,
+      "matched": 7,
+      "outer": [
+        -324000000,
+        1351000000
+      ],
+      "slot": 432
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 9,
+      "direction": 0,
+      "inner": [
+        -236000000,
+        1134000000
+      ],
+      "isolated_available": 22,
+      "least_span_hz": 750000,
+      "matched": 7,
+      "outer": [
+        -346000000,
+        1344000000
+      ],
+      "slot": 446
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 14,
+      "direction": 0,
+      "inner": [
+        -165000000,
+        1410000000
+      ],
+      "isolated_available": 36,
+      "least_span_hz": 850000,
+      "matched": 2,
+      "outer": [
+        -185000000,
+        1430000000
+      ],
+      "slot": 450
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -166000000,
+        1384000000
+      ],
+      "isolated_available": 81,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -216000000,
+        1434000000
+      ],
+      "slot": 455
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -156000000,
+        1434000000
+      ],
+      "isolated_available": 27,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -166000000,
+        1444000000
+      ],
+      "slot": 458
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -248000000,
+        1302000000
+      ],
+      "isolated_available": 28,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -298000000,
+        1352000000
+      ],
+      "slot": 462
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -190000000,
+        1375000000
+      ],
+      "isolated_available": 6,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -225000000,
+        1410000000
+      ],
+      "slot": 465
+    },
+    {
+      "both_signs_every_placement": true,
+      "cost": 16,
+      "direction": 0,
+      "inner": [
+        -236000000,
+        1344000000
+      ],
+      "isolated_available": 97,
+      "least_span_hz": 750000,
+      "matched": 0,
+      "outer": [
+        -256000000,
+        1364000000
+      ],
+      "slot": 467
+    }
+  ],
+  "observed": {
+    "empty_endpoint": 12,
+    "few_signs": 189,
+    "missing": 4,
+    "no_signs": 141,
+    "scored": 89,
+    "too_few_matches": 31,
+    "zero": 9
+  },
+  "plans": {
+    "meets": {
+      "cells": [
+        [
+          16,
+          1500000
+        ],
+        [
+          26,
+          2050000
+        ],
+        [
+          26,
+          2100000
+        ],
+        [
+          26,
+          3450000
+        ],
+        [
+          25,
+          2200000
+        ],
+        [
+          113,
+          1400000
+        ],
+        [
+          113,
+          1450000
+        ],
+        [
+          150,
+          2450000
+        ],
+        [
+          150,
+          2500000
+        ],
+        [
+          150,
+          2550000
+        ],
+        [
+          150,
+          2650000
+        ],
+        [
+          151,
+          3050000
+        ],
+        [
+          151,
+          3100000
+        ],
+        [
+          150,
+          4300000
+        ],
+        [
+          151,
+          3250000
+        ],
+        [
+          151,
+          3300000
+        ],
+        [
+          151,
+          3350000
+        ],
+        [
+          206,
+          1400000
+        ],
+        [
+          206,
+          1450000
+        ],
+        [
+          205,
+          2350000
+        ],
+        [
+          205,
+          2450000
+        ],
+        [
+          209,
+          1650000
+        ],
+        [
+          212,
+          2600000
+        ],
+        [
+          218,
+          2050000
+        ],
+        [
+          218,
+          2800000
+        ],
+        [
+          218,
+          2850000
+        ],
+        [
+          218,
+          2900000
+        ],
+        [
+          309,
+          1850000
+        ],
+        [
+          409,
+          2200000
+        ],
+        [
+          409,
+          2250000
+        ]
+      ],
+      "collateral": [
+        [
+          151,
+          9,
+          12
+        ]
+      ],
+      "cost": 30,
+      "score": {
+        "constant_half": 108,
+        "hits": 65,
+        "margin": 0,
+        "n": 100,
+        "pass": true,
+        "previous_half": 96,
+        "shifted": [
+          55,
+          47,
+          49,
+          57,
+          53,
+          49
+        ],
+        "strongest_half": 120,
+        "vote_half": 120
+      },
+      "slots": [
+        15,
+        25,
+        112,
+        149,
+        150,
+        205,
+        208,
+        211,
+        217,
+        308,
+        408
+      ]
+    },
+    "misses": {
+      "cells": [
+        [
+          16,
+          1500000
+        ],
+        [
+          26,
+          2050000
+        ],
+        [
+          26,
+          2100000
+        ],
+        [
+          26,
+          3450000
+        ],
+        [
+          25,
+          2200000
+        ],
+        [
+          113,
+          1400000
+        ],
+        [
+          113,
+          1450000
+        ],
+        [
+          150,
+          2450000
+        ],
+        [
+          150,
+          2500000
+        ],
+        [
+          150,
+          2550000
+        ],
+        [
+          150,
+          2650000
+        ],
+        [
+          206,
+          1400000
+        ],
+        [
+          206,
+          1450000
+        ],
+        [
+          205,
+          2350000
+        ],
+        [
+          205,
+          2450000
+        ],
+        [
+          209,
+          1650000
+        ],
+        [
+          212,
+          2600000
+        ],
+        [
+          218,
+          2050000
+        ],
+        [
+          218,
+          2800000
+        ],
+        [
+          218,
+          2850000
+        ],
+        [
+          218,
+          2900000
+        ],
+        [
+          309,
+          1850000
+        ],
+        [
+          313,
+          2200000
+        ],
+        [
+          313,
+          2450000
+        ],
+        [
+          313,
+          3500000
+        ],
+        [
+          313,
+          3550000
+        ],
+        [
+          409,
+          2200000
+        ],
+        [
+          409,
+          2250000
+        ]
+      ],
+      "collateral": [],
+      "cost": 28,
+      "score": {
+        "constant_half": 108,
+        "hits": 65,
+        "margin": -20,
+        "n": 100,
+        "pass": false,
+        "previous_half": 97,
+        "shifted": [
+          53,
+          51,
+          51,
+          57,
+          47,
+          51
+        ],
+        "strongest_half": 122,
+        "vote_half": 122
+      },
+      "slots": [
+        15,
+        25,
+        112,
+        149,
+        205,
+        208,
+        211,
+        217,
+        308,
+        312,
+        408
+      ]
+    }
+  },
+  "required_for_pass": [
+    150,
+    408
+  ],
+  "schedules": [
+    {
+      "add": 11,
+      "eligible": 72,
+      "meets": 35
+    },
+    {
+      "add": 12,
+      "eligible": 13,
+      "meets": 0
+    },
+    {
+      "add": 13,
+      "eligible": 1,
+      "meets": 0
+    }
+  ],
+  "schema": "closure-arctic-design/1"
+}

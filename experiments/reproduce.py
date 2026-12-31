@@ -7,6 +7,9 @@ import json
 import math
 
 from . import (
+    arctic,
+    arctic_check,
+    arctic_design,
     bands,
     calibration_study,
     circles,
@@ -333,6 +336,10 @@ def replay(args):
     if args.part in ("all", "paths"):
         check("path-study", path_study.study())
         check("path-check", path_check.audit())
+    if args.part in ("all", "arctic"):
+        check("arctic-outcome", arctic.score(offline=args.offline))
+        check("arctic-design", arctic_design.study(offline=True))
+        check("arctic-check", arctic_check.audit(raw=True))
     if args.part in ("all", "traces"):
         check("trace-outcome", trace_study.score(offline=args.offline))
         check("trace-check", trace_check.audit(raw=True))
@@ -451,6 +458,7 @@ if __name__ == "__main__":
             "tones",
             "rays",
             "paths",
+            "arctic",
             "traces",
             "path-reader",
             "tone-lab",
