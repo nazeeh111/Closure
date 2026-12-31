@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "trace-local.json",
+    "trace-outcome.json"
+  ],
+  "commit": "cbd00cc1bf7ce2a8a70f2c4502ffbd12c99aa11c",
+  "files": {
+    "evidence/trace-prediction.json": "825e686424f4fba92e25a8675954e152c946c4d62315f87ed2ee97dca2634d82"
+  },
+  "inputs": 6,
+  "prior_use": "Full Alpena pilot inspected, public file names, sizes and IDs visible. Millstone Hill September XML not yet acquired.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-017",
+  "tag_object": "6ffc0349bbd55d204c883ce186968eca349533a7",
+  "tree": "4405b4647a30037200ff0450773777988ee9e374",
+  "verified_utc": "2026-12-31T14:57:21.674954+00:00"
+}
