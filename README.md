@@ -20,6 +20,10 @@ The browser tools run locally and include example measurements. No login or uplo
 
 **Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
 
+## Find the most useful frequency to check
+
+[**Choose a channel and reveal the reading**](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths). Try the two outer tones and the carrier, then change the allowed error to see which missing measurement matters. With a [source install](docs/reproduce.md#install), run `closure paths --percent 9` for the published case or `closure paths receiver.wav --predict before.json` for your own I/Q recording. [Learn how to issue and verify a prediction](docs/path-reader.md).
+
 ## What would a second copy predict?
 
 [Six measured tones](docs/two-copies.md) admitted many possible gains, phases and delays. Yet under a 7.5% error allowance, **every** two-copy explanation required the carrier to grow between 1.78 and 5.61 times. Both outer tones could look unchanged. We [published the numbers](https://github.com/nazeeh111/Closure/tree/predictions-016) before measuring the three additional frequencies. The carrier grew **9.285 times**. [Check the failed prediction](docs/carrier.md) or verify its bounds with `python -I -S experiments/ray_check.py`.

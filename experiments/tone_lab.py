@@ -15,6 +15,32 @@ def load(name):
     return json.loads((data.EVIDENCE / f"{name}.json").read_bytes())
 
 
+def path_example():
+    forecast = load("ray-prediction")["primary"]["strict_interval"]
+    raw = load("ray-outcome")
+    auto = load("path-automatic")
+    values = [
+        {k: r[k] for k in ("khz", "predicted_mdb", "observed_mdb", "phase_error_mdeg")}
+        for r in raw["outcomes"]
+        if r["site"] == "target" and r["level"] == 1
+    ]
+    if len(values) != 3 or not all(x is not None for r in values for x in r.values()):
+        raise ValueError("missing frequency test")
+    a, b = auto["score"]["amplitude_ratio"]
+    lo, hi = forecast
+    return {
+        "min": lo[0] / lo[1],
+        "max": hi[0] / hi[1],
+        "channels": values,
+        "autoRatio": a / b,
+        "brackets": [
+            {k: r[k] for k in ("basis", "omit_khz", "possible", "excluded")}
+            for r in load("path-study")["cases"]
+            if len(r["omit_khz"]) <= 1
+        ],
+    }
+
+
 def samples():
     prediction = load("comb-prediction")
     shift = load("tone-shift")["records"]
@@ -37,6 +63,7 @@ def samples():
             "limits": limits,
             "shift": shift[name],
             "automatic": scan[name],
+            **({"copies": path_example()} if key == "w2naf" else {}),
         }
     yield {
         "key": "reference",

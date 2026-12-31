@@ -21,7 +21,13 @@
   const tone = (v) => signed(v / 1000, 0) + " kHz";
   const option = (v, s, now) => `<option value="${v}" ${now === v ? "selected" : ""}>${s}</option>`;
   const selected = (v) => `aria-pressed="${v}"`;
-  const paths = { change: "Tone changes", timing: "Alignment", fit: "Error limits", details: "Data" };
+  const paths = {
+    change: "Tone changes",
+    timing: "Alignment",
+    paths: "Two copies",
+    fit: "Error limits",
+    details: "Data",
+  };
   let current = 0,
     item,
     tab = "change",
@@ -38,6 +44,196 @@
   const measurement = () => (automatic ? item.automatic.measurement : item.measurement);
   const active = () => report.rows[index];
   const plane = () => !!(item.key && item.key !== "reference");
+  const channelName = (k) => (k === 0 ? "Carrier" : signed(k, 0) + " kHz");
+  let challenge = 0,
+    revealed = false,
+    basis = "relative",
+    allowance = 900,
+    chosen = 0;
+  function startChallenge() {
+    challenge = chosen = 0;
+    revealed = false;
+    basis = "relative";
+    allowance = 900;
+  }
+  function amount(n, unit = basis) {
+    return unit === "relative"
+      ? (n / 100).toFixed(2).replace(/0+$/, "").replace(/\.$/, "") + "%"
+      : (n / 10000).toFixed(4).replace(/0+$/, "").replace(/\.$/, "");
+  }
+  function pathRows() {
+    const values = item.copies.brackets.filter((row) => row.basis === basis);
+    const single = values.filter((r) => r.omit_khz.length === 1);
+    const classify = (row) =>
+      allowance <= row.excluded ? "Excluded" : allowance >= row.possible ? "Fits" : "Open";
+    return {
+      together: classify(values.find((row) => row.omit_khz.length === 0)),
+      single: single
+        .map((row) => ({ ...row, k: row.omit_khz[0], state: classify(row) }))
+        .sort((a, b) => a.k - b.k),
+    };
+  }
+  function viewChallenge() {
+    const q = item.copies;
+    const datum = q.channels.find((r) => r.khz === challenge);
+    const carrier = challenge === 0;
+    const a = 20 * Math.log10(q.min),
+      b = 20 * Math.log10(q.max);
+    const where = (v) => ((v + 5) * 100) / 30;
+    const options = q.channels
+      .map((r) =>
+        btn(channelName(r.khz), "channel", `data-i="${r.khz}" ${selected(challenge === r.khz)}`),
+      )
+      .join("");
+    const primary = carrier
+      ? `Every fit puts the amplitude between <b>${fixed(q.min, 3)}×</b> and <b>${fixed(q.max, 3)}×</b> the earlier reading.`
+      : "A valid fit allows both outer tones to stay level. The dot is one prediction. Other fits give other answers.";
+    const predicted = datum.predicted_mdb / 1000,
+      actual = datum.observed_mdb / 1000;
+    const hint = carrier ? "A rise is required" : "Equal amplitudes fit";
+    const detail = revealed
+      ? `<div class="summary">
+        <div class="small">Measured change · ${channelName(challenge)}</div>
+        <div class="loud">${signed(actual, 3)} <span>dB</span></div>
+        <p>${carrier ? "Outside the published interval. The change was " + fixed(10 ** (actual / 20)) + "×." : "The point prediction missed by " + fixed(Math.abs(actual - predicted), 3) + " dB. This channel had no registered interval test."}</p></div>`
+      : `<div class="summary"><div class="small">Two-copy prediction</div><div class="loud copyHint">${hint}</div><p>${primary}</p></div>`;
+    return `<div class="work copyWork"><div class="stack">
+      <section class="case">
+        <div class="heading"><h2>Which channel would you check?</h2><span class="small">Level 1</span></div>
+        <p>Six inner tones fit a signal and a delayed copy. Three frequencies remain. Which one has to change?</p>
+        <div class="seg candidates" role="group" aria-label="Frequency to check">${options}</div>
+        <div class="forecastPlot">
+          <div class="swatches"><span><i></i>One fit</span>${carrier ? '<span><i class="range"></i>All fits lie inside</span>' : '<span><i class="equalSample"></i>Equal amplitudes possible</span>'}${revealed ? '<span><i class="observedSample"></i>Measured</span>' : ""}</div>
+          <div class="plotFrame" role="img" aria-label="${channelName(challenge)}. Point forecast ${signed(predicted, 3)} dB. ${carrier ? "Necessary range from " + fixed(a, 3) + " to " + fixed(b, 3) + " dB." : "Zero change is possible."} ${revealed ? "Observed " + signed(actual, 3) + " dB." : "Measurement hidden."}">
+            ${[-5, 0, 5, 10, 15, 20, 25].map((v) => `<span class="copyTick ${v === 0 ? "origin" : ""}" style="left:${where(v)}%"><span>${signed(v, 0)}</span></span>`).join("")}
+            ${carrier ? `<i class="rangeMark" style="left:${where(a)}%;width:${where(b) - where(a)}%"></i>` : `<i class="equalSample" style="left:${where(0)}%"></i>`}
+            <i class="pointMark" style="left:${where(predicted)}%"></i>
+            ${revealed ? `<i class="observedSample" style="left:${where(actual)}%"></i>` : ""}
+          </div>
+          <div class="note centered">Amplitude change in dB</div>
+        </div>
+        ${line("One fitted prediction", signed(predicted, 3) + " dB")}
+        ${carrier ? line("Required range", fixed(a, 3) + " to " + fixed(b, 3) + " dB") : line("Could it stay level?", "Yes")}
+        <p class="note">The forecast allowed 7.5% complex error in each reading and any fixed filter. This is a model assumption. The receiver was not independently calibrated.</p>
+      </section>
+      ${revealed ? omissions() : ""}
+      </div><div class="stack">
+      <section class="case">
+        <h2>${revealed ? "What happened?" : "Your check"}</h2>
+        <div role="status">${detail}</div>
+        ${btn(revealed ? "Hide measurements" : "Reveal measurement", "reveal", 'id="revealPath"', revealed ? "" : "primary")}
+        ${
+          revealed
+            ? `<p>${carrier ? "The carrier rose much more than two copies allowed." : "Compare the carrier. Its required rise made it the strongest check."}</p>
+          ${carrier ? btn("Test single omissions", "inspectLoss") : btn("Show carrier", "channel", 'data-i="0"')}`
+            : ""
+        }
+        <p class="note">Practice on W2NAF, 15 November 2021. These are the original windows. The answers are included offline.</p>
+      </section>
+      ${
+        revealed
+          ? conclusion()
+          : `<section class="case"><h2>Why this works</h2>
+          <p>A delayed copy can strengthen one tone and weaken another. Its delay ties the changes together. Compare each tone with itself to remove a fixed receiver response.</p>
+          <p class="note">Select a frequency to compare possible predictions, then reveal the readings. A different source on the carrier could break the model.</p>
+        </section>`
+      }
+      </div></div>`;
+  }
+  function omissions() {
+    const { single } = pathRows(),
+      active = single.find((r) => r.k === chosen);
+    const isPercent = basis === "relative",
+      max = isPercent ? 1800 : 20000;
+    const state = (row) =>
+      row.state === "Fits" ? "admit" : row.state === "Open" ? "maybe" : "reject";
+    const caption = isPercent ? "Relative error" : "Guard multiples";
+
+    const bound = (r) => amount(r.excluded) + "–" + amount(r.possible);
+    return `<section class="case" id="lossCase" tabindex="-1">
+      <div class="heading"><h2>Remove one frequency</h2>
+      <div class="seg">${btn("Percent", "unit", 'data-i="0" ' + selected(isPercent))}${btn("Guards", "unit", 'data-i="1" ' + selected(!isPercent))}</div></div>
+      <p>Each row leaves out a different frequency. The mark shows how much error the remaining eight need. A fit is possible if the full mark lies to the left of the line.</p>
+      <div class="rangeControl">
+        <div id="budgetLabel">${line(caption, amount(allowance))}</div>
+        <input id="pathLimit" type="range" aria-label="${caption}" min="0" max="${max}" step="1" value="${allowance}" aria-valuetext="${amount(allowance)}">
+        <div class="flow">${(isPercent ? [750, 900, 1000, 1626] : [9500, 10000, 12000, 18725]).map((n) => btn(amount(n), "budget", `data-i="${n}" ${selected(n === allowance)}`)).join("")}</div>
+      </div>
+      <div id="lossSummary" role="status">${outcome()}</div>
+      <div id="lossChart" class="lossChart" style="--cut:${(100 * allowance) / max}%">
+        <div class="lossHeader"><span>Omit</span><span class="lossTicks">${[0, max / 2, max].map((x) => `<span>${amount(x)}</span>`).join("")}</span><span>Pair</span></div>
+        ${single
+          .map((row) =>
+            btn(
+              `<span>${channelName(row.k)}</span>
+          <span class="threshold"><i style="left:${(100 * row.excluded) / max}%;width:max(4px,${(100 * (row.possible - row.excluded)) / max}%)"></i></span>
+          <strong>${row.state}</strong>`,
+              "omit",
+              `data-i="${row.k}" ${selected(row.k === chosen)} aria-label="Omit ${channelName(row.k)}, ${bound(row)}, ${row.state}"`,
+              "lossRow " + state(row),
+            ),
+          )
+          .join("")}
+      </div>
+      <div class="note">${line("Omit " + channelName(chosen), bound(active))}</div>
+      <p class="note">The lower end is excluded. The upper end is attainable. Open means the checked bounds leave the decision unresolved. Select a row for its limits.</p>
+    </section>`;
+  }
+  function outcome() {
+    const { together, single } = pathRows();
+    const ok = single.filter((r) => r.state === "Fits").map((r) => channelName(r.k));
+    const remaining = single.filter((r) => r.state === "Open").length;
+    let answer =
+      together === "Fits"
+        ? "All nine fit"
+        : ok.length > 1
+          ? "Several omissions work"
+          : remaining
+            ? "Some cases remain open"
+            : ok.length === 1
+              ? "Only one omission works"
+              : "No single omission works";
+    return `<div class="summary"><b>${answer}</b><span>${together === "Fits" ? "Both copies can explain all the readings." : ok.length ? "Fits after omitting one · " + ok.join(", ") : remaining ? remaining + " unresolved" : "The two-copy model still misses."}</span></div>`;
+  }
+  function conclusion() {
+    return `<section class="case"><h2>Two explanations</h2>
+       <p>At 9% error, two copies can explain every frequency except the center. A second transmitter could add a signal there.</p>
+       <p>Three copies can fit all nine at 4.09%. A changing receiver response could also imitate a path. These measurements cannot count reflections in the sky.</p></section>
+       <section class="case"><h2>Move the windows</h2>
+       <p>Automatic alignment moved the first window by 472 frames and the carrier offset by +0.125 Hz. The carrier rose ${fixed(item.copies.autoRatio)}×. The automatic forecast also missed.</p>
+       <p class="note">At 9% error the carrier remains the only useful omission. At one guard no single omission works with the automatic settings.</p>
+       ${btn("Inspect the timing grid", "timing")}
+       <p class="note">For your own I/Q recording, run <code>closure paths radio.wav --percent 9</code>.</p></section>`;
+  }
+
+  function refreshBudget(n) {
+    allowance = n;
+    $("pathLimit").setAttribute("aria-valuetext", amount(n));
+    $("budgetLabel").innerHTML = line(
+      basis === "relative" ? "Relative error" : "Guard multiples",
+      amount(n),
+    );
+    $("lossSummary").innerHTML = outcome();
+    $("lossChart").style.setProperty(
+      "--cut",
+      (100 * n) / (basis === "relative" ? 1800 : 20000) + "%",
+    );
+    const { single } = pathRows();
+    for (const r of single) {
+      const b = document.querySelector(`[data-act="omit"][data-i="${r.k}"]`);
+      if (!b) continue;
+      b.querySelector("strong").textContent = r.state;
+      b.className =
+        "lossRow " + (r.state === "Fits" ? "admit" : r.state === "Open" ? "maybe" : "reject");
+      b.setAttribute(
+        "aria-label",
+        `Omit ${channelName(r.k)}, ${amount(r.excluded)}–${amount(r.possible)}, ${r.state}`,
+      );
+    }
+    for (const b of document.querySelectorAll('[data-act="budget"]'))
+      b.setAttribute("aria-pressed", String(Number(b.dataset.i) === n));
+  }
+
   function popup(title, body) {
     $("dialogTitle").textContent = title;
     $("dialogBody").innerHTML = body;
@@ -68,6 +264,7 @@
     stop();
     current = i;
     item = entries[i];
+    startChallenge();
     guard = 1;
     skip = null;
     automatic = false;
@@ -106,6 +303,9 @@
     $("subtitle").textContent =
       item.subtitle || "Local I/Q recording · " + fs.toLocaleString("en-US") + " samples/s";
     $("timingTab").hidden = !item.shift;
+    $("pathsTab").hidden = !item.copies;
+    if (tab === "paths" && !item.copies) tab = "change";
+    if (tab === "paths") $("title").textContent = "W2NAF · Test a second copy";
     $("fitTab").hidden = !item.limits;
     if (!view) tab = "change";
     for (const n of document.querySelectorAll("[data-tab]")) {
@@ -141,16 +341,21 @@
     const body =
       tab === "change"
         ? change()
-        : tab === "timing"
-          ? alignment()
-          : tab === "fit"
-            ? limits()
-            : details();
-    const context = !item.key
-      ? "Exploratory measurement on this device. The time, station and signal identity have not been verified."
-      : item.key === "reference"
-        ? "The original test signal has no propagation path."
-        : "The registered gain prediction missed. The phase prediction passed. A change at the receiver can also come from hardware or interference.";
+        : tab === "paths"
+          ? viewChallenge()
+          : tab === "timing"
+            ? alignment()
+            : tab === "fit"
+              ? limits()
+              : details();
+    const context =
+      tab === "paths"
+        ? "Register 016 · A second signal or the receiver itself can imitate a reflected path."
+        : !item.key
+          ? "Exploratory measurement on this device. The time, station and signal identity have not been verified."
+          : item.key === "reference"
+            ? "The original test signal has no propagation path."
+            : "The registered gain prediction missed. The phase prediction passed. A change at the receiver can also come from hardware or interference.";
     $("pane").innerHTML =
       body +
       `<div class="source note">${context} ${btn("Methods & credits", "credits", "", "ghost")}</div>`;
@@ -564,6 +769,25 @@
         ],
       };
     if (tab === "fit") value.after_reveal_limits = item.limits;
+    if (tab === "paths") {
+      value.registered = false;
+      value.path_exercise = {
+        level: 1,
+        selected_khz: challenge,
+        revealed,
+        forecast_interval: [item.copies.min, item.copies.max],
+        ...(revealed
+          ? {
+              measurements: item.copies.channels,
+              brackets: item.copies.brackets,
+              basis,
+              allowance_in_ten_thousandths: allowance,
+              omission_results: pathRows(),
+            }
+          : {}),
+        note: "Practice on the original windows, independent of settings in Tone changes.",
+      };
+    }
     const link = document.createElement("a");
     link.download = "closure-tones.json";
     link.href = URL.createObjectURL(
@@ -587,6 +811,28 @@
     const i = Number(b.dataset.i);
     $("feedback").hidden = true;
     switch (b.dataset.act) {
+      case "channel":
+        challenge = i;
+        break;
+      case "reveal":
+        revealed = !revealed;
+        render();
+        $("revealPath")?.focus({ preventScroll: true });
+        return;
+      case "omit":
+        chosen = i;
+        break;
+      case "unit":
+        basis = i ? "guard" : "relative";
+        allowance = i ? 10000 : 900;
+        break;
+      case "budget":
+        allowance = i;
+        break;
+      case "inspectLoss":
+        $("lossCase").focus({ preventScroll: true });
+        $("lossCase").scrollIntoView({ block: "start" });
+        return;
       case "load":
         return load(i);
       case "level":
@@ -646,12 +892,16 @@
         .querySelector(`[data-act="${b.dataset.act}"][data-i="${i}"]`)
         ?.focus({ preventScroll: true });
   });
+  document.addEventListener("input", (ev) => {
+    if (ev.target.id === "pathLimit") refreshBudget(Number(ev.target.value));
+  });
   document.addEventListener("change", (ev) => {
     const x = ev.target;
     if (x.id === "guard") guard = +x.value;
     else if (x.id === "skip") skip = x.value === "all" ? null : +x.value;
     else if (x.id === "auto") automatic = x.value === "1";
     else if (x.id === "metric") metric = +x.value;
+    else if (x.id === "pathLimit") allowance = Number(x.value);
     else return;
     render();
     $(x.id)?.focus({ preventScroll: true });

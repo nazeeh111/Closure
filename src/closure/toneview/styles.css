@@ -496,3 +496,247 @@
     --right: 39px;
   }
 }
+
+.copyWork p {
+  line-height: 1.5;
+}
+.copyHint {
+  font-size: 23px;
+}
+.candidates {
+  width: 100%;
+}
+.candidates button {
+  min-height: 40px;
+}
+.copyWork .summary p {
+  margin: 0;
+}
+.forecastPlot {
+  padding: 7px 0;
+}
+.copyWork .swatches {
+  font-size: 13px;
+}
+.plotFrame {
+  position: relative;
+  height: 112px;
+  margin: 17px 17px 30px 13px;
+  background: var(--raised);
+  border-block: 1px solid var(--border);
+}
+.copyTick {
+  position: absolute;
+  inset-block: 0;
+  border-left: 1px solid var(--control);
+}
+.copyTick.origin {
+  border-color: var(--muted);
+}
+.copyTick span {
+  position: absolute;
+  top: calc(100% + 5px);
+  font: 12px var(--mono);
+  transform: translateX(-50%);
+  color: var(--muted);
+}
+.centered {
+  text-align: center;
+}
+.plotFrame i {
+  position: absolute;
+  display: block;
+  top: 50%;
+}
+.rangeMark {
+  height: 14px;
+  border-radius: 3px;
+  background: var(--chart);
+  transform: translateY(-50%);
+}
+.pointMark,
+.plotFrame .equalSample,
+.plotFrame .observedSample {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.pointMark {
+  background: var(--ink);
+  outline: 2px solid white;
+}
+.plotFrame .equalSample,
+.swatches .equalSample {
+  background: white;
+  border: 2px solid var(--chart);
+}
+.plotFrame .equalSample {
+  top: 28%;
+}
+.plotFrame .observedSample,
+.swatches .observedSample {
+  border-radius: 2px;
+  background: var(--warn);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.swatches .observedSample {
+  transform: rotate(45deg);
+}
+.plotFrame .observedSample {
+  top: 75%;
+}
+.lossHeader,
+.lossRow {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr) 70px;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  padding: 0 8px;
+  text-align: left;
+}
+.lossHeader {
+  font-size: 12px;
+  color: var(--muted);
+  padding-bottom: 8px;
+}
+.lossTicks {
+  display: flex;
+  justify-content: space-between;
+}
+.lossRow {
+  font-size: 13px;
+  min-height: 38px;
+  border: none;
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.lossRow:hover,
+.lossRow[aria-pressed="true"] {
+  background: var(--raised);
+}
+.lossRow strong,
+.lossHeader > :last-child {
+  text-align: right;
+  font-weight: 500;
+}
+.lossRow.admit {
+  color: var(--accent);
+}
+.lossRow.maybe {
+  color: var(--warn);
+}
+.lossRow.reject strong {
+  color: var(--muted);
+}
+.threshold {
+  position: relative;
+  height: 38px;
+}
+.threshold:before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--cut);
+  background: rgba(0, 121, 132, 0.09);
+}
+.threshold:after {
+  content: "";
+  position: absolute;
+  left: var(--cut);
+  inset-block: 0;
+  border-left: 2px solid var(--ink);
+}
+.threshold i {
+  position: absolute;
+  height: 14px;
+  top: 12px;
+  border-radius: 3px;
+  background: currentColor;
+}
+.admit .threshold i {
+  background: var(--chart);
+}
+.reject .threshold i {
+  background: var(--muted);
+}
+.rangeControl {
+  display: grid;
+  gap: 6px;
+}
+.rangeControl input {
+  width: 100%;
+  min-height: 28px;
+  accent-color: var(--accent);
+}
+.rangeControl .flow {
+  display: flex;
+  gap: 5px;
+}
+.rangeControl button {
+  font-size: 13px;
+  padding: 6px;
+}
+.rangeControl button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--raised);
+}
+#lossCase {
+  scroll-margin-top: calc(var(--top) + 15px);
+}
+#lossCase:focus {
+  outline: none;
+}
+@media (max-width: 620px) {
+  .copyWork .line {
+    font-size: 13px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .lossHeader,
+  .lossRow {
+    padding: 0 3px;
+    grid-template-columns: 54px minmax(0, 1fr) 58px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .copyWork .seg button {
+    font-size: 13px;
+    min-height: 40px;
+  }
+  .rangeControl button {
+    font-size: 12px;
+    padding: 4px;
+  }
+  .lossRow {
+    min-height: 44px;
+  }
+  .threshold {
+    height: 44px;
+  }
+  .threshold i {
+    top: 15px;
+  }
+  #workspace .tabs {
+    flex-wrap: wrap;
+    row-gap: 1px;
+  }
+  .copyWork > .stack {
+    display: contents;
+  }
+  .copyWork > .stack:first-child > .case:first-child {
+    order: 0;
+  }
+  .copyWork > .stack:nth-child(2) > .case:first-child {
+    order: 1;
+  }
+  .copyWork #lossCase {
+    order: 2;
+  }
+  .copyWork > .stack:nth-child(2) > .case:not(:first-child) {
+    order: 3;
+  }
+}

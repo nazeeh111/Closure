@@ -55,7 +55,7 @@ function element(id) {
 }
 element("seed").textContent = scripts[0];
 element("licenses").textContent = scripts[1];
-const pages = ["change", "timing", "fit", "details"].map((tab) => ({
+const pages = ["change", "paths", "timing", "fit", "details"].map((tab) => ({
   ...element(tab),
   dataset: { tab },
 }));
@@ -124,6 +124,35 @@ assert.match(display(), /0\.240/);
 press({ act: "load", i: "2" });
 assert.match(display(), /One overall gain can fit/);
 assert.equal(element("timingTab").hidden, true);
+press({ act: "load", i: "0" });
+press({ tab: "paths" });
+assert.match(display(), /1\.778×/);
+assert.match(display(), /5\.607×/);
+assert.doesNotMatch(display(), /19\.356/);
+press({ act: "channel", i: "-5" });
+assert.match(display(), /Equal amplitudes fit/);
+press({ act: "reveal" });
+assert.match(display(), /0\.453/);
+press({ act: "channel", i: "0" });
+assert.match(display(), /19\.356/);
+assert.match(display(), /9\.285×/);
+assert.match(display(), /Only one omission works/);
+assert.match(display(), /13\.566×/);
+press({ act: "budget", i: "750" });
+assert.match(display(), /No single omission works/);
+press({ act: "budget", i: "1000" });
+assert.match(display(), /Several omissions work/);
+press({ act: "unit", i: "1" });
+assert.match(display(), /Only one omission works/);
+press({ act: "omit", i: "2" });
+assert.match(display(), /1\.1943–1\.1944/);
+element("save").onclick();
+const outcome = JSON.parse(await saved.text()).path_exercise;
+assert.equal(outcome.measurements.length, 3);
+assert.equal(outcome.basis, "guard");
+assert.equal(outcome.omission_results.single.find((r) => r.k === 0).state, "Fits");
+press({ act: "load", i: "1" });
+assert.equal(element("pathsTab").hidden, true);
 press({ act: "load", i: "0" });
 press({ tab: "details" });
 assert.match(display(), /744931 to 748981/);

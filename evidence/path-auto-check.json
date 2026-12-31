@@ -1,0 +1,13 @@
+{
+  "automatic_carrier_miss": true,
+  "center_bounds": 2,
+  "comparisons": 20,
+  "possible_single_omissions": {
+    "guard": [],
+    "relative": [
+      0
+    ]
+  },
+  "rectangles": 447,
+  "schema": "closure-path-auto-check/1"
+}

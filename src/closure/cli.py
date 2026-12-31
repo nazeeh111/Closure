@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import __version__, clock_cli, compare_cli, tone_cli
+from . import __version__, clock_cli, compare_cli, path_cli, tone_cli
 from .demo import example, simulate
 from .inputs import drf_frames, sigmf_frames, stream_frames, utc
 from .link import parse, server, submit
@@ -125,6 +125,7 @@ def parser():
     compare_cli.register(cmds)
     clock_cli.register(cmds)
     tone_cli.register(cmds)
+    path_cli.register(cmds)
     demo = cmds.add_parser(
         "demo", help="make and solve a local synthetic campaign in a new directory"
     )
@@ -393,6 +394,8 @@ def demo(out):
 
 
 def run(args):
+    if args.cmd == "paths":
+        return path_cli.run(args)
     if args.cmd == "tones":
         return tone_cli.run(args)
     if args.cmd == "clock":

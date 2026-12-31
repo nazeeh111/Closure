@@ -1,0 +1,23 @@
+{
+  "automatic_9_percent": {
+    "n6gn": "joint",
+    "w2naf": "unique"
+  },
+  "schema": "closure-path-reader/1",
+  "simulated_channels": {
+    "7": 32,
+    "8": 32,
+    "9": 32
+  },
+  "strongest_automatic": {
+    "guard": "none",
+    "ratio": [
+      288783299,
+      21287849
+    ],
+    "selected_khz": 0,
+    "status": "miss"
+  },
+  "third_file": "no_sequence",
+  "usable_example_tones": 18
+}

@@ -19,6 +19,10 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Use the field reader on unknown recordings
+
+Run `python -m experiments.reproduce --part path-reader --gh` or select `--offline` with the previously acquired files. This checks the [automatic placements and saved decisions](path-reader.md#try-the-original-and-automatic-windows), including the rejected recording and all 96 simulated channel sets. The [independent calculation](../experiments/path_auto_check.py) also runs without the raw inputs if you omit `--raw`.
+
 ## Try removing every tone in turn
 
 [Which measurement breaks the model?](path-count.md) The analysis after register 016 uses only the published tone pairs. Run `python -m experiments.reproduce --part paths --offline` to regenerate all 22 certificates and check them independently, or `python -I -S experiments/path_check.py` for the second calculation alone.

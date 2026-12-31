@@ -6,6 +6,8 @@
 
 This is an analysis **after** the [forecast](https://github.com/nazeeh111/Closure/tree/predictions-016) was scored. It cannot turn the original miss into a hit. The result identifies where to check the receiver. It cannot prove a faulty channel.
 
+[**Try each omission in the browser**](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths) · [**Test your own recording**](path-reader.md)
+
 ## One second, two explanations
 
 At 19:08 UTC on 15 November 2021, an amateur receiver recorded the 10 MHz WWV test. Its first tone level gave nine complex readings in each of two windows, half a second apart. The carrier grew more than ninefold while a neighboring tone fell. We compared the two windows at each frequency. Every measurement cleared the threefold signal quality gate.

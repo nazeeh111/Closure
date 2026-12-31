@@ -21,6 +21,10 @@ Use a software-defined receiver set to an HF carrier used by WWV or WWVH. The [N
 
 Open **Open WAV**, choose your recording and press **Measure**. Dropping an I/Q file on the page also runs automatic search. Use 12–96 kHz, 10–600 s and at most 128 MiB. Automatic search needs at least 12 s and benefits from a full minute of context. PCM at 8, 16, 24 and 32 bits, and 32 or 64-bit floating samples are accepted. Keep large files on the command line if a phone has limited memory.
 
+## Test an echo explanation
+
+In [Two copies](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths), choose a frequency, reveal the measurement and try removing a frequency. For an unfamiliar recording, use [`closure paths`](path-reader.md) to check all usable frequencies or issue a forecast before measuring the selected channel.
+
 ## Run locally
 
 ```sh

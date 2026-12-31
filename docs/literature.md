@@ -10,6 +10,12 @@ A time-standard carrier reaches the antenna through ground, reflected and someti
 
 The Chum work is a preprint. Its [linked replication archive](https://doi.org/10.34810/DATA3961) is described as derived Doppler series, scaled ionograms and HF interferometry. Closure has not validated its two-voltage calibration against those measurements. A mathematical plus or minus port needs measured antenna axes, the propagation direction, local magnetic field and leakage checks before a physical mode assignment. A shift between two port signals is a more limited claim than a height difference.
 
+## A test across separated frequencies
+
+The [NIST description](https://www.nist.gov/pml/time-and-frequency-division/time-services/wwvwwvh-scientific-modulation-working-group) and [HamSCI recording instructions](https://hamsci.org/wwv) give the broadcast schedule. The [archived waveform](https://doi.org/10.5281/zenodo.5602094) defines the four audio frequencies in the tone train. The [2026 HamSCI non-refereed workshop contribution](https://www.hamsci.org/publications/2026/study-of-hf-channel-conditions-using-wwv-wwvh-test-modulation-signals) describes a year of channel measurements with the scientific modulation. The [N6GN archive](https://doi.org/10.5281/zenodo.5715673) describes a line-of-sight recording. The two radio frequencies and receiving sites in our comparison are different.
+
+[Recent work on disjoint frequency bands](https://arxiv.org/abs/2602.18086) studies the dependence of two-path delay estimation on gap geometry and the limits of local error analysis in a Wi-Fi setting. It does not test this HF measurement. [Closure's calculation](two-copies.md) asks which additional tone must change under a deterministic error budget after eliminating a fixed frequency response and allowing all delay aliases. The [miss](carrier.md) and [dependence on alignment](path-reader.md) make field calibration especially important.
+
 ## Can extra lines identify extra paths?
 
 [The HamSCI eclipse sounder experiment](https://doi.org/10.3389/fspas.2026.1723511) already compared chirp beats and autocorrelation, considered alternative paths and used Austin ionosonde heights. [Earlier work on the recordings](https://hamsci.org/publications/2024/analysis-of-the-hamsci-solar-eclipse-high-frequency-time-difference-of-arrival) describes the envelope and matched-filter approach. Our [comparison](echo-results.md) fixes a prediction on the first noise burst before measuring the later sweeps, and checks how much evidence the data supply for more complicated explanations.
