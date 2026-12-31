@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "arctic-local.json",
+    "arctic-outcome.json"
+  ],
+  "commit": "660c74b5d6b61231adb2d8ea80157a5888499485",
+  "files": {
+    "evidence/arctic-prediction.json": "46f4a60fedfbe664e55d2749a9b9eea2119c8977458b951f57100dc745b551a0"
+  },
+  "inputs": 9,
+  "prior_use": "Prior sites, separate format sample, public file names, sizes and IDs visible. Tromso SAO measurements not yet acquired.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-018",
+  "tag_object": "cd43f245c4dbb156b56f8cf8e77563b8ad104bd4",
+  "tree": "e72612ca43a4c5ee12e094b957344aa7743fbe4e",
+  "verified_utc": "2026-12-31T18:20:38.485890+00:00"
+}
