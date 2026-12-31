@@ -459,6 +459,102 @@ def spectral_matches():
                 )
 
 
+def carrier_test():
+    """Preserve all 18 pre-issued choices and both projections at each additional line."""
+    yield (
+        "receiver",
+        "level",
+        "offset_khz",
+        "first_frame",
+        "second_frame",
+        "frame_count",
+        "rate_hz",
+        "baseband_hz",
+        "issued_change_mdb",
+        "issued_phase_mdeg",
+        "median_change_mdb",
+        "usable",
+        "first_nano",
+        "second_nano",
+        "first_guard_nano",
+        "second_guard_nano",
+        "observed_change_mdb",
+        "phase_error_mdeg",
+        "pair_absolute_error_mdb",
+        "unchanged_absolute_error_mdb",
+        "median_absolute_error_mdb",
+        "primary",
+        "primary_pass",
+    )
+    record = load("ray-outcome")
+    for row in record["outcomes"]:
+        site = "W2NAF" if row["site"] == "target" else "N6GN"
+        primary = (site, row["level"], row["khz"]) == ("W2NAF", 1, 0)
+        a, b = row["samples"]
+        x, y = row["first"], row["second"]
+        err = row.get("error_mdb", {})
+        yield (
+            site,
+            row["level"],
+            row["khz"],
+            a[0],
+            b[0],
+            a[1] - a[0],
+            row["rate"],
+            row["carrier_eighths"] / 8,
+            row["predicted_mdb"],
+            row["predicted_mdeg"],
+            row["median_mdb"],
+            int(row["usable"]),
+            x["amplitude"],
+            y["amplitude"],
+            max(x["guards"]),
+            max(y["guards"]),
+            row.get("observed_mdb"),
+            row.get("phase_error_mdeg"),
+            err.get("two"),
+            err.get("same"),
+            err.get("median"),
+            int(primary),
+            int(record["primary_pass"]) if primary else None,
+        )
+
+
+def omitted_tones():
+    """Separate error scales and retain the unresolved part of each interval."""
+    yield (
+        "receiver",
+        "level",
+        "error_scale",
+        "omitted_count",
+        "omit_first_khz",
+        "omit_second_khz",
+        "excluded_through",
+        "fits_by",
+        "units",
+        "comparison_allowance",
+        "comparison_result",
+    )
+    for row in load("path-study")["cases"]:
+        omitted = row["omit_khz"]
+        a, b = row["excluded"], row["possible"]
+        relative = row["basis"] == "relative"
+        t = 900 if relative else 10000
+        unit = 100 if relative else 10000
+        yield (
+            "W2NAF",
+            1,
+            row["basis"],
+            len(omitted),
+            *(omitted + [None] * (2 - len(omitted))),
+            a / unit,
+            b / unit,
+            "percent" if relative else "guards",
+            t / unit,
+            "excluded" if t <= a else "fits" if t >= b else "open",
+        )
+
+
 def tables():
     for function in (
         timing,
@@ -474,6 +570,8 @@ def tables():
         tone_results,
         tone_alignment,
         tone_error,
+        carrier_test,
+        omitted_tones,
         band_support,
         spectral_matches,
     ):

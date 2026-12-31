@@ -20,7 +20,23 @@ def test_tables_with_real_counts(tmp_path):
         def get(key):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
-        assert sum(name.endswith(".csv") for name in z.namelist()) == 29
+        assert sum(name.endswith(".csv") for name in z.namelist()) == 31
+        attempts = get("carrier-test")
+        assert len(attempts) == 18
+        (center,) = [r for r in attempts if r["primary"] == "1"]
+        assert (center["receiver"], center["offset_khz"], center["primary_pass"]) == (
+            "W2NAF",
+            "0",
+            "0",
+        )
+        assert center["observed_change_mdb"] == "19356"
+        assert all(not r["primary_pass"] for r in attempts if r["primary"] == "0")
+        bounds = get("omitted-tones")
+        assert len(bounds) == 22
+        for unit in ("percent", "guards"):
+            rows = [r for r in bounds if r["units"] == unit]
+            assert len(rows) == 11
+            assert [r["omit_first_khz"] for r in rows if r["comparison_result"] == "fits"] == ["0"]
         assert len(get("clock-schedules")) == 139
         assert len(get("clock-replays")) == 6
         assert len(get("spectral-matches")) == 8

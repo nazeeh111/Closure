@@ -4,9 +4,9 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
-**[Try the tone lab](https://nazeeh111.github.io/Closure/tones.html)** · [Read the illustrated study](output/pdf/closure-uncertainty-study.pdf) · [Download Closure 0.5.0](https://github.com/nazeeh111/Closure/releases/tag/v0.5.0) · [All measurements and misses](docs/results.md)
+**[Choose a frequency](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths)** · [Read the illustrated study](output/pdf/closure-uncertainty-study.pdf) · [Download Closure 0.6.0](https://github.com/nazeeh111/Closure/releases/tag/v0.6.0) · [All measurements and misses](docs/results.md)
 
-In the tone lab, select **+3 kHz**. Even after removing that reading, two tones disagree by at least **4.796 dB** under the displayed error model. Choose **Alignment → Nearest reversal**. Moving the windows nine milliseconds changes the five-level verdict. The recording is real. [Check how it was scored](docs/tones.md).
+In **Two copies**, choose the carrier and press **Reveal measurement**. In **Tone changes**, select **+3 kHz**. Even after removing that reading, two tones disagree by at least **4.796 dB** under the displayed error model. Choose **Alignment → Nearest reversal**. Moving the windows nine milliseconds changes the five-level verdict. The recording is real. [Check how it was scored](docs/tones.md).
 
 | Start with | Open | Try |
 |---|---|---|

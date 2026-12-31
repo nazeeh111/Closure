@@ -1,5 +1,14 @@
 # Release history
 
+## 0.6.0
+
+[**Choose the next frequency**](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths) or run `closure paths --percent 9`. The reader measures a local complex WAV, looks for a fit to two delayed copies, and tests each supported omission. [Save a prediction, check the proof and reveal one frequency](docs/path-reader.md) with an input digest.
+
+* [Register 016](docs/carrier.md) missed. The W2NAF carrier grew 9.285 times. The two-copy interval predicted about 1.78 to 5.61 times under a 7.5% measurement allowance. All 18 held changes were measured. The [proof](docs/two-copies.md) covers the full delay and clock domain.
+* [Which frequency matters?](docs/path-count.md) At 9% only dropping the center permits a two-copy fit to the other eight frequencies. A third copy fits all nine at 4.09%. Both models allow an unknown fixed filter. Neither identifies physical paths.
+* [Automatic alignment](docs/path-reader.md#try-the-original-and-automatic-windows) also chose the center and missed the rise. The 9% result survived. The single-guard decision changed. Python’s standard library checks the published forecasts, omission bounds and automatic comparisons independently.
+* Two new spreadsheet tables bring the total to 31. The eight offline instruments, five illustrated studies, source archive and wheel remain available. The 444 original inputs are unchanged. The field exercise is new. The earlier arrival forecasts still trail their baseline.
+
 ## 0.5.0
 
 [Compare six tones](https://nazeeh111.github.io/Closure/tones.html), [recover a recording time](https://nazeeh111.github.io/Closure/clock.html) or [challenge a forecast](https://nazeeh111.github.io/Closure/compare.html). All three accept local data. The [ten-page study](output/pdf/closure-uncertainty-study.pdf) explains the measurements, proof checks and remaining field questions.

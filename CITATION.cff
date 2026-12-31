@@ -4,7 +4,7 @@ message: Please cite the version used, the upstream measurements and the instrum
 type: software
 authors:
   - name: Closure contributors
-version: 0.5.0
+version: 0.6.0
 license: GPL-3.0-or-later
 repository-code: https://github.com/nazeeh111/Closure
 url: https://nazeeh111.github.io/Closure/
