@@ -1,0 +1,18 @@
+{
+  "AL945": {
+    "blob": "c095fda72db44b4eacc5628b1a2ca9eec8feef46",
+    "bytes": 33457290,
+    "path": "rt_mstid_2025/obs/AL945_20250902(245)_SAO.XML",
+    "phase": "development",
+    "ref": "96f3e4d3f0a9cade8e8a2245a079534a51ac5cf2",
+    "repo": "shibaji7/LWS_AGW_TID_Analysis"
+  },
+  "MHJ45": {
+    "blob": "12705c5e47a84f5ff0f757b83bad8b41f3461e01",
+    "bytes": 18261604,
+    "path": "rt_mstid_2025/obs/MHJ45_20250902(245)_SAO.XML",
+    "phase": "reserved",
+    "ref": "96f3e4d3f0a9cade8e8a2245a079534a51ac5cf2",
+    "repo": "shibaji7/LWS_AGW_TID_Analysis"
+  }
+}
