@@ -1,0 +1,99 @@
+{
+  "local": {
+    "available": 52167,
+    "days": [
+      {
+        "hits": 66,
+        "n": 82,
+        "positive": 40,
+        "vote_half": 108
+      },
+      {
+        "hits": 46,
+        "n": 77,
+        "positive": 34,
+        "vote_half": 84
+      },
+      {
+        "hits": 68,
+        "n": 90,
+        "positive": 42,
+        "vote_half": 110
+      },
+      {
+        "hits": 61,
+        "n": 92,
+        "positive": 40,
+        "vote_half": 106
+      }
+    ],
+    "history_half": 389,
+    "issued": 363,
+    "kept": 18879,
+    "last_half": 389,
+    "one_error": {
+      "hits": 211,
+      "n": 288,
+      "positive": 137,
+      "vote_half": 326
+    },
+    "paired": {
+      "hits": 241,
+      "n": 341,
+      "positive": 156,
+      "vote_half": 408
+    },
+    "pass": true,
+    "persistence": {
+      "hits": 223,
+      "n": 318,
+      "positive": 147,
+      "previous_hits": 183,
+      "vote_half": 376
+    },
+    "scheduled": 380,
+    "shift_hits": [
+      181,
+      163,
+      157,
+      161,
+      173,
+      175
+    ],
+    "slope_only": {
+      "hits": 232,
+      "n": 329,
+      "positive": 151,
+      "vote_half": 390
+    },
+    "strongest_control_half": 408,
+    "supported": true
+  },
+  "remote": {
+    "fixed_bins": [
+      6,
+      10,
+      15
+    ],
+    "hits": 11,
+    "issued": 34,
+    "minimum_guard_s": 900,
+    "paired": 31,
+    "paired_by_day": [
+      8,
+      3,
+      10,
+      10
+    ],
+    "pass": false,
+    "same_panel": {
+      "one_hour": 10,
+      "paired": 28,
+      "zero": 7
+    },
+    "scheduled": 48,
+    "supported": true,
+    "timing_and_sign": 5
+  },
+  "schema": "closure-trace-audit/1"
+}

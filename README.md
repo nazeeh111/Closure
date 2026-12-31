@@ -4,6 +4,8 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
+**[Can one sweep predict the next echo?](docs/trace-results.md)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
+
 **[Choose a frequency](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths)** · [Read the illustrated study](output/pdf/closure-uncertainty-study.pdf) · [Download Closure 0.6.0](https://github.com/nazeeh111/Closure/releases/tag/v0.6.0) · [All measurements and misses](docs/results.md)
 
 In **Two copies**, choose the carrier and press **Reveal measurement**. In **Tone changes**, select **+3 kHz**. Even after removing that reading, two tones disagree by at least **4.796 dB** under the displayed error model. Choose **Alignment → Nearest reversal**. Moving the windows nine milliseconds changes the five-level verdict. The recording is real. [Check how it was scored](docs/tones.md).
@@ -16,7 +18,7 @@ In **Two copies**, choose the carrier and press **Reveal measurement**. In **Ton
 | A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
 | Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
 
-The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 444 pinned inputs.
+The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 446 pinned inputs. [Ionogram credits and terms](docs/trace-results.md#acknowledgements-and-reuse) apply separately.
 
 **Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
 

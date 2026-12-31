@@ -1,0 +1,26 @@
+{
+  "calendars_by_day": [
+    256,
+    128,
+    16,
+    8
+  ],
+  "failure_witness": [
+    37,
+    42,
+    50,
+    65
+  ],
+  "four_changes": [
+    363,
+    244,
+    454
+  ],
+  "guaranteed_reversals": 3,
+  "history_minimum": [
+    217,
+    1097
+  ],
+  "minimum_twentieths_at_three_changes": 37,
+  "schema": "closure-trace-budget-check/1"
+}

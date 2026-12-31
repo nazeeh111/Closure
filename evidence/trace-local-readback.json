@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "trace-outcome.json"
+  ],
+  "commit": "aa47fc235585c3fc0de7479c3ca5b1e085c45242",
+  "files": {
+    "evidence/trace-local.json": "a8f425071de85da4db8931562361f9ac575931f0433f905893d2fd8feda99038",
+    "evidence/trace-prediction.json": "825e686424f4fba92e25a8675954e152c946c4d62315f87ed2ee97dca2634d82",
+    "evidence/trace-readback.json": "cfc4e53616638cf3d281a94d5c7ff098cbc75a8de02883b5fd9472d6c6076789"
+  },
+  "inputs": 6,
+  "prior_use": "Full Alpena pilot inspected, public file names, sizes and IDs visible. Millstone Hill XML acquired and F2 sign and support fields processed. Ranges reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-017a",
+  "tag_object": "189ce23008973e660c2cd78acae1a76f023bdd48",
+  "tree": "2f1af6e96a2645d2b36c007644c0efcd1580756f",
+  "verified_utc": "2026-12-31T15:08:39.742684+00:00"
+}

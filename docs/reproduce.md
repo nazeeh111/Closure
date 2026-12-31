@@ -4,7 +4,7 @@ Use a clean checkout and an empty project-local `work/data/` for the closest rep
 
 The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the 0.3.0 replay to 216 inputs and 325,342,501 bytes. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
 
-The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for 436 inputs and 861,167,410 bytes. The [broadcast clock](../experiments/clock.json) and [additional receiver files](../experiments/clock-holdout.json) bring the total to **444 inputs and 1,013,620,246 bytes**. Allow space for the checkout, environment and temporary files.
+The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for 436 inputs and 861,167,410 bytes. The [broadcast clock](../experiments/clock.json) and [additional receiver files](../experiments/clock-holdout.json) bring version 0.6.0 to 444 inputs and 1,013,620,246 bytes. The [ionogram pair](../experiments/trace.json) adds 51,718,894 bytes for **446 inputs and 1,065,339,140 bytes** on the current branch. Allow space for the checkout, environment and temporary files.
 
 ## Install
 
@@ -18,6 +18,24 @@ python -m pytest -q
 ```
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
+
+## Repeat the ionogram experiment
+
+[Read the results, provenance and data terms](trace-results.md). Run both score checks from a checkout, even without NumPy, an account or the provider files.
+
+```sh
+python -I -S experiments/trace_check.py
+python -I -S experiments/trace_budget_check.py
+```
+
+For an end-to-end replay, run `python -m experiments.reproduce --part traces --gh` with the GitHub CLI. This step uses `gh api` to obtain both pinned XML files if missing. Alternatively place the two [exact files](../experiments/trace.json) under their original basenames in `work/data/` and run the following commands.
+
+```sh
+python -m experiments.reproduce --part traces --offline
+python -I -S experiments/trace_check.py --raw
+```
+
+The first command checks the registered source hashes, receipts, both prediction lists, both results, a separate XML calculation and the sensitivity analysis. The second runs that separate reader directly using Python's standard library. These are checks of the same data by different algorithms. They do not supply an independent observing campaign.
 
 ## Use the field reader on unknown recordings
 

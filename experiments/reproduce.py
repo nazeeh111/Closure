@@ -102,6 +102,10 @@ from . import (
     tone_lab,
     tone_scan,
     tone_shift,
+    trace_budget_check,
+    trace_check,
+    trace_sensitivity,
+    trace_study,
     verify_donors,
     verify_tokyo,
     view,
@@ -329,6 +333,11 @@ def replay(args):
     if args.part in ("all", "paths"):
         check("path-study", path_study.study())
         check("path-check", path_check.audit())
+    if args.part in ("all", "traces"):
+        check("trace-outcome", trace_study.score(offline=args.offline))
+        check("trace-check", trace_check.audit(raw=True))
+        check("trace-sensitivity", trace_sensitivity.study())
+        check("trace-budget-check", trace_budget_check.audit())
     if args.part in ("all", "path-reader"):
         check("path-reader", path_reader.replay(args.offline))
         check("path-auto-check", path_auto_check.audit(raw=True))
@@ -442,6 +451,7 @@ if __name__ == "__main__":
             "tones",
             "rays",
             "paths",
+            "traces",
             "path-reader",
             "tone-lab",
             "circles",
