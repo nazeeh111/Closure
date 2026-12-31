@@ -1,0 +1,21 @@
+{
+  "brackets": 22,
+  "intervals": {
+    "guard": {
+      "alternative_by": 11944,
+      "none_through": 9542,
+      "only_center_from": 9543,
+      "only_center_through": 11943
+    },
+    "relative": {
+      "alternative_by": 919,
+      "none_through": 801,
+      "only_center_from": 802,
+      "only_center_through": 918
+    }
+  },
+  "pilot_examples": 3,
+  "rectangles": 833,
+  "schema": "closure-paths-check/1",
+  "triple_fits": 2
+}

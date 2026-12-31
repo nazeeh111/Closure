@@ -16,7 +16,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 Q = 10**9
-M = 14
 K = (-4, -3, -2, 2, 3, 4)
 
 
@@ -180,8 +179,9 @@ def interpolation(n, square):
     return result
 
 
-def evaluate(rows, c):
+def evaluate(rows, c, span=4):
     """Return p, q and sampled positivity polynomials using the block entries."""
+    degree = 4 * span - 2
     p = [0] * 3
     q = [0] * 3
     parts = []
@@ -204,12 +204,12 @@ def evaluate(rows, c):
         )
 
     first, second = [], []
-    for t in range(2 * M + 1):
+    for t in range(2 * degree + 1):
         f = 1 + t * t
         re = [0] * 3
         im = [0] * 3
         for k, r, s, d in parts:
-            h = f ** (4 - abs(k))
+            h = f ** (span - abs(k))
             u, v = times((r, s), power((1, t if k >= 0 else -t), 2 * abs(k)))
             for j, value in enumerate(d):
                 re[j] += u * h * value
@@ -218,8 +218,9 @@ def evaluate(rows, c):
         r, s = times((re[0], im[0]), (re[2], im[2]))
         a, b = times((re[1], im[1]), (re[1], im[1]))
         det = (r - a) ** 2 + (s - b) ** 2
-        first.append((2 * dp * dq * f**8 - tr) * f ** (M - 8))
-        v, rem = divmod(dp * dq * f**16 - tr * f**8 + det, f ** (16 - M))
+        scale = f ** (2 * span)
+        first.append((2 * dp * dq * scale - tr) * f ** (degree - 2 * span))
+        v, rem = divmod(dp * dq * scale**2 - tr * scale + det, f ** (4 * span - degree))
         require(rem == 0, "unexpected harmonic degree")
         second.append(v)
     return dp, dq, first, second
@@ -229,11 +230,13 @@ def dot(x, y):
     return sum(i * j for i, j in zip(x, y, strict=True))
 
 
-def control(rows):
-    p, q, a, b = zip(*(evaluate(rows, c) for c in range(M + 1)), strict=True)
-    u = interpolation(M, True)
-    v = interpolation(M * 2, False)
-    out = [[[dot(row, z)] * (M * 2 + 1) for row in u] for z in (p, q)]
+def control(rows, span=4):
+    require(span in (4, 5) and all(abs(k) <= span for k in rows), "frequency extent")
+    degree = 4 * span - 2
+    p, q, a, b = zip(*(evaluate(rows, c, span) for c in range(degree + 1)), strict=True)
+    u = interpolation(degree, True)
+    v = interpolation(degree * 2, False)
+    out = [[[dot(row, z)] * (degree * 2 + 1) for row in u] for z in (p, q)]
     for table in a, b:
         temp = [[dot(vec, line) for line in v] for vec in table]
         columns = list(zip(*temp, strict=True))
@@ -241,10 +244,17 @@ def control(rows):
     return out
 
 
+@lru_cache(None)
+def triangle(n):
+    return [[math.comb(m, j) << (n - m) for j in range(m + 1)] for m in range(n + 1)]
+
+
 def half(row):
     """Direct endpoint formulas for a single Bernstein chain."""
     n = len(row) - 1
-    return [sum(math.comb(m, j) * row[j] for j in range(m + 1)) << (n - m) for m in range(n + 1)]
+    if all(x == row[0] for x in row):
+        return [row[0] << n] * len(row)
+    return [sum(a * x for a, x in zip(v, row[: len(v)], strict=True)) for v in triangle(n)]
 
 
 def bisect(table, depth, side):
@@ -262,7 +272,7 @@ def leaves(tree, index, nets, depth=0):
     require(type(tree) is list and len(tree) == 2 and depth < 50, "binary cover")
     n = 0
     for side, child in enumerate(tree):
-        if type(child) is int and child != index:
+        if index not in indices(child):
             continue
         n += leaves(child, index, [bisect(t, depth, side) for t in nets], depth + 1)
     return n

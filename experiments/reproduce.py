@@ -61,6 +61,8 @@ from . import (
     optimal_calibration,
     oregon,
     pair_rules,
+    path_check,
+    path_study,
     pcm_pair,
     phase_certificate,
     phase_design,
@@ -322,6 +324,9 @@ def replay(args):
         check("ray-check", ray_check.audit())
         check("ray-outcome", ray_study.scores())
         check("ray-observation-check", ray_observations.audit(raw=True))
+    if args.part in ("all", "paths"):
+        check("path-study", path_study.study())
+        check("path-check", path_check.audit())
     if args.part in ("all", "tone-lab"):
         for key in ("iq-b", "iq-open", "iq-a"):
             clock_holdout.acquire(key, offline=args.offline)
@@ -431,6 +436,7 @@ if __name__ == "__main__":
             "shape",
             "tones",
             "rays",
+            "paths",
             "tone-lab",
             "circles",
             "gaps",

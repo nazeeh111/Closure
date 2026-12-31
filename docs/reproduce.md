@@ -19,6 +19,10 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Try removing every tone in turn
+
+[Which measurement breaks the model?](path-count.md) The analysis after register 016 uses only the published tone pairs. Run `python -m experiments.reproduce --part paths --offline` to regenerate all 22 certificates and check them independently, or `python -I -S experiments/path_check.py` for the second calculation alone.
+
 ## Predict a carrier from six tones
 
 [Register 016](carrier.md#reproduce-the-checks) uses two of the original WAVs. Run `python -m experiments.reproduce --part rays --gh` or use `--offline` once they are local. Check the [prediction as issued](https://github.com/nazeeh111/Closure/tree/predictions-016) with `python -I -S experiments/ray_check.py`. The independent [recount](../experiments/ray_observations.py) reads all 252 reserved projections with `--raw`.

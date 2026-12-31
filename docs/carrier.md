@@ -42,6 +42,10 @@ Use all three levels for which all six input tones were eligible at both receive
 
 The single largest miss also drives the apparent W2NAF average advantage. Remove the first carrier *after* the reveal and the two-copy mean error is 1.130 dB against 0.500 dB for unchanged. Repeated measurements from one transmission are dependent. These small descriptive comparisons cannot estimate performance on future storms.
 
+## Which measurement matters most?
+
+[Omitting each of nine channels in turn](path-count.md) gives a narrower result. There is a range of error allowances for which the only single-frequency repair is to remove the center. A competing explanation fits all nine without removing anything.
+
 ## What would distinguish the causes?
 
 A second transmitter can contribute to the carrier without contributing to the same test tones. Three changing paths, a changing receiver response or a bad interference allowance can also break the model. The 10 and 15 MHz recordings differ in both site and frequency. A match at one cannot calibrate the other. An independent field test needs simultaneous reception of the same frequencies, a split input to two receivers, a timing reference and a measured response to a known source.

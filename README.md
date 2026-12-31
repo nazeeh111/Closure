@@ -24,6 +24,8 @@ The browser tools run locally and include example measurements. No login or uplo
 
 [Six measured tones](docs/two-copies.md) admitted many possible gains, phases and delays. Yet under a 7.5% error allowance, **every** two-copy explanation required the carrier to grow between 1.78 and 5.61 times. Both outer tones could look unchanged. We [published the numbers](https://github.com/nazeeh111/Closure/tree/predictions-016) before measuring the three additional frequencies. The carrier grew **9.285 times**. [Check the failed prediction](docs/carrier.md) or verify its bounds with `python -I -S experiments/ray_check.py`.
 
+[**Which measurement breaks the model?**](docs/path-count.md) Allow 7.5% error. No single omission repairs the two-copy explanation. At 9%, only removing the carrier works. At 10%, a second choice appears. A third copy can fit all nine readings at 4.09%. Neither result identifies a physical path.
+
 ## Six steady tones, half a second apart
 
 [**Open the tone lab**](https://nazeeh111.github.io/Closure/tones.html). Leave out a tone, change the interference allowance or try your own I/Q WAV. In [Alignment](https://nazeeh111.github.io/Closure/tones.html#w2naf-timing), move the windows by nine milliseconds to see a test verdict reverse. [Record and analyze a signal](docs/tone-reader.md).

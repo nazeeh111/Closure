@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Is one frequency enough to explain the miss?
+
+[After the carrier reveal](path-count.md), **only omitting the center** lets two copies explain the other eight channels of the strongest W2NAF level at every relative error allowance from 8.02% through 9.18%. No single omission works at 7.5%. At 10%, removing +2 kHz also works. At one local guard, only the center works. A separate three-copy construction fits all nine at 4.09%. Check the center on an independent signal chain and compare transmitter contributions before claiming a physical path count.
+
 ## What if there are two delayed copies?
 
 [Register 016](carrier.md) predicted a carrier rise of 1.78 to 5.61 times at W2NAF on the first level. The measured rise was **9.285 times**. The prediction failed. The [proof](two-copies.md) covers every delay and clock offset of the specified two-copy model at 7.5% complex error. Both unmeasured outer tones could have stayed level under the same assumptions. Neither alternative transmitter contributions nor changes in the hardware are ruled out. All 18 held changes concern additional frequencies in previously used recordings.
