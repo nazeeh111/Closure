@@ -1,0 +1,337 @@
+{
+  "archive": "f6ef9eb05ab16159de4b30e08725544add1d04538b7d1d3b8a893239acf92891",
+  "development": {
+    "matched_history": {
+      "criteria": {
+        "five_days": true,
+        "two_points": true
+      },
+      "decision": "pass"
+    },
+    "schema": "closure-burst-results/1",
+    "tests": {
+      "history": {
+        "all": {
+          "fallback": {
+            "fresh_peers": 8,
+            "static_peers": 222
+          },
+          "hits": {
+            "fresh": 1230,
+            "last": 1195,
+            "newest": 1230,
+            "raw": 313,
+            "static": 862
+          },
+          "matched": {
+            "frozen": 793,
+            "n": 1041,
+            "updated": 993
+          },
+          "n": 1304
+        },
+        "criteria": {
+          "over_last": true,
+          "over_raw": true,
+          "over_static": true,
+          "within_one": true
+        },
+        "day": {
+          "3": {
+            "fallback": {
+              "fresh_peers": 1,
+              "static_peers": 9
+            },
+            "hits": {
+              "fresh": 247,
+              "last": 242,
+              "newest": 248,
+              "raw": 83,
+              "static": 224
+            },
+            "matched": {
+              "frozen": 220,
+              "n": 250,
+              "updated": 237
+            },
+            "n": 263
+          },
+          "4": {
+            "fallback": {
+              "fresh_peers": 2,
+              "static_peers": 38
+            },
+            "hits": {
+              "fresh": 271,
+              "last": 272,
+              "newest": 271,
+              "raw": 71,
+              "static": 230
+            },
+            "matched": {
+              "frozen": 224,
+              "n": 246,
+              "updated": 235
+            },
+            "n": 289
+          },
+          "5": {
+            "fallback": {
+              "fresh_peers": 1,
+              "static_peers": 49
+            },
+            "hits": {
+              "fresh": 288,
+              "last": 273,
+              "newest": 287,
+              "raw": 64,
+              "static": 175
+            },
+            "matched": {
+              "frozen": 154,
+              "n": 248,
+              "updated": 238
+            },
+            "n": 303
+          },
+          "6": {
+            "fallback": {
+              "fresh_peers": 1,
+              "static_peers": 78
+            },
+            "hits": {
+              "fresh": 244,
+              "last": 234,
+              "newest": 245,
+              "raw": 53,
+              "static": 135
+            },
+            "matched": {
+              "frozen": 113,
+              "n": 169,
+              "updated": 159
+            },
+            "n": 260
+          },
+          "7": {
+            "fallback": {
+              "fresh_peers": 3,
+              "static_peers": 48
+            },
+            "hits": {
+              "fresh": 180,
+              "last": 174,
+              "newest": 179,
+              "raw": 42,
+              "static": 98
+            },
+            "matched": {
+              "frozen": 82,
+              "n": 128,
+              "updated": 124
+            },
+            "n": 189
+          }
+        },
+        "decision": "pass"
+      },
+      "loop": {
+        "all": {
+          "contained": 836,
+          "contradictions": 2,
+          "fallback": {
+            "fresh_peers": 2,
+            "static_peers": 113
+          },
+          "hits": {
+            "fresh": 816,
+            "last": 813,
+            "loop": 823,
+            "newest": 812,
+            "raw": 225,
+            "static": 651
+          },
+          "matched": {
+            "frozen": 611,
+            "n": 725,
+            "updated": 702
+          },
+          "n": 840,
+          "widths": {
+            "2": 13,
+            "3": 220,
+            "4": 605
+          }
+        },
+        "criteria": {
+          "interval": true,
+          "over_raw": true,
+          "over_static": true,
+          "within_one": true
+        },
+        "day": {
+          "3": {
+            "contained": 200,
+            "contradictions": 1,
+            "fallback": {
+              "fresh_peers": 1,
+              "static_peers": 2
+            },
+            "hits": {
+              "fresh": 192,
+              "last": 193,
+              "loop": 196,
+              "newest": 190,
+              "raw": 62,
+              "static": 189
+            },
+            "matched": {
+              "frozen": 187,
+              "n": 200,
+              "updated": 190
+            },
+            "n": 202,
+            "widths": {
+              "2": 6,
+              "3": 63,
+              "4": 132
+            }
+          },
+          "4": {
+            "contained": 211,
+            "contradictions": 1,
+            "fallback": {
+              "fresh_peers": 1,
+              "static_peers": 26
+            },
+            "hits": {
+              "fresh": 210,
+              "last": 206,
+              "loop": 206,
+              "newest": 209,
+              "raw": 63,
+              "static": 186
+            },
+            "matched": {
+              "frozen": 179,
+              "n": 187,
+              "updated": 185
+            },
+            "n": 213,
+            "widths": {
+              "2": 5,
+              "3": 63,
+              "4": 144
+            }
+          },
+          "5": {
+            "contained": 161,
+            "contradictions": 0,
+            "fallback": {
+              "fresh_peers": 0,
+              "static_peers": 23
+            },
+            "hits": {
+              "fresh": 158,
+              "last": 158,
+              "loop": 159,
+              "newest": 158,
+              "raw": 27,
+              "static": 106
+            },
+            "matched": {
+              "frozen": 92,
+              "n": 138,
+              "updated": 136
+            },
+            "n": 161,
+            "widths": {
+              "2": 1,
+              "3": 33,
+              "4": 127
+            }
+          },
+          "6": {
+            "contained": 175,
+            "contradictions": 0,
+            "fallback": {
+              "fresh_peers": 0,
+              "static_peers": 36
+            },
+            "hits": {
+              "fresh": 168,
+              "last": 171,
+              "loop": 173,
+              "newest": 167,
+              "raw": 50,
+              "static": 117
+            },
+            "matched": {
+              "frozen": 106,
+              "n": 138,
+              "updated": 130
+            },
+            "n": 175,
+            "widths": {
+              "2": 1,
+              "3": 50,
+              "4": 124
+            }
+          },
+          "7": {
+            "contained": 89,
+            "contradictions": 0,
+            "fallback": {
+              "fresh_peers": 0,
+              "static_peers": 26
+            },
+            "hits": {
+              "fresh": 88,
+              "last": 85,
+              "loop": 89,
+              "newest": 88,
+              "raw": 23,
+              "static": 53
+            },
+            "matched": {
+              "frozen": 47,
+              "n": 62,
+              "updated": 61
+            },
+            "n": 89,
+            "widths": {
+              "3": 11,
+              "4": 78
+            }
+          }
+        },
+        "decision": "pass"
+      }
+    }
+  },
+  "inputs": {
+    "experiments/BURST.md": "062eeee7105c3bc6bc4884649afafc12eb6d51cca14b8faab81c76c82b3b43fd",
+    "experiments/burst.json": "b6dcc1f49ec0156cfa696e9f87546a106509a1f920151dccf390550ea2d66548",
+    "experiments/burst_study.py": "1502cf8224ae85c33b2a9bad4a88ccaea38c35981a2e9bae717c7f133275baa5",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/field_archive.py": "1651dfc5e1068de992c6e9289c12005b9fda6650ef369fefd371f3e298624d0b",
+    "src/closure/burst.py": "1744b86a44de2deec3d5f3bc4b2ecd147c793a02aed536179f36fc7765870e8f",
+    "src/closure/mesh.py": "9c2ed23c3ee0b05c2a53317a9514e7d82c547cd1aea68e24b31828cf459accc6"
+  },
+  "month": "2023-02",
+  "reserve": "other bands, 16 February, signal-to-noise and drift fields",
+  "schema": "closure-burst-study/1",
+  "slots": "14 MHz, code 1",
+  "targets": [
+    "loop",
+    "history"
+  ],
+  "test_days": [
+    8,
+    15
+  ],
+  "training_days": [
+    1,
+    7
+  ]
+}
