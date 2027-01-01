@@ -1,0 +1,41 @@
+{
+  "next": {
+    "best_twice": 88,
+    "edits": 31,
+    "n": 73,
+    "slack_at_one_fewer": {
+      "-12": 24,
+      "-4": 6,
+      "-8": 14,
+      "12": 30,
+      "4": 0,
+      "8": 18,
+      "accuracy": 6,
+      "inverse_volume": 0,
+      "longer": 2,
+      "shorter": 22,
+      "volume": 24
+    },
+    "twice_hits": 94
+  },
+  "same": {
+    "best_twice": 105,
+    "edits": 1266,
+    "n": 76,
+    "slack_at_one_fewer": {
+      "-12": 34,
+      "-4": 0,
+      "-8": 18,
+      "12": 32,
+      "4": 14,
+      "8": 30,
+      "accuracy": 9,
+      "inverse_volume": 4,
+      "longer": 0,
+      "shorter": 36,
+      "volume": 26
+    },
+    "twice_hits": 119
+  },
+  "schema": "closure-spot-budget-check/1"
+}

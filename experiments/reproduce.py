@@ -100,6 +100,10 @@ from . import (
     slot_check,
     slot_study,
     spectra,
+    spot_budget_check,
+    spot_check,
+    spot_sensitivity,
+    spot_study,
     sweep_check,
     time_support,
     tokyo,
@@ -348,6 +352,11 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "spots"):
+        check("spot-outcome", spot_study.score(offline=args.offline))
+        check("spot-check", spot_check.audit(raw=True))
+        check("spot-sensitivity", spot_sensitivity.study(offline=True))
+        check("spot-budget-check", spot_budget_check.audit())
     if args.part in ("all", "sweeps"):
         check("trace-panels", trace_panels.study(offline=args.offline))
         check("sweep-check", sweep_check.audit())
@@ -468,6 +477,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "spots",
             "sweeps",
             "path-reader",
             "tone-lab",

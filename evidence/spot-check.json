@@ -1,0 +1,35 @@
+{
+  "next": {
+    "best_twice": 85,
+    "n": 73,
+    "pass": true,
+    "points_twice": 97,
+    "recount": {
+      "clock": 106,
+      "hit": 39,
+      "miss": 15,
+      "recent": 99,
+      "tie": 19
+    }
+  },
+  "radar": {
+    "paired": 8,
+    "pass": true,
+    "supported": true,
+    "twice_hits": 14
+  },
+  "same": {
+    "best_twice": 93,
+    "n": 76,
+    "pass": true,
+    "points_twice": 145,
+    "recount": {
+      "clock": 117,
+      "hit": 69,
+      "recent": 127,
+      "tie": 7
+    }
+  },
+  "schema": "closure-spot-audit/1",
+  "turns": 0
+}

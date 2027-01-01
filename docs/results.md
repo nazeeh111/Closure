@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Do separated path lengths move in the same direction?
+
+[Three held HamSCI maps](path-maps.md) gave 69 agreements, seven ties and no opposing half-hour changes. The next-quarter prediction passed its registered controls and lost to a clock rule tried afterward. A matched radar comparison scored 7/8, with overlapping dates and hours. The protected four-leg sequence failed on every date. [The exact minimum number of report reassignments](path-edits.md) separates a shared measurement from a fragile extrapolation.
+
 ## Does the result transfer to high latitude?
 
 [Tromsø](arctic.md) supplied only 89 of the required 100 comparisons and 52 of 80 three-scan comparisons. Both tests are inconclusive. In a separate hypothetical recovery, the smallest sufficient schedule costs 28 additional measurements. Changing one interval at a cost of two more measurements could move the predictor from below the required lead to exactly on it, with the same 65 hits in 100 comparisons.

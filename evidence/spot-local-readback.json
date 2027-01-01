@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "spot-outcome.json"
+  ],
+  "commit": "b217dcc619efcf128aa5065781fb97b53c657a83",
+  "files": {
+    "evidence/spot-local.json": "1a884737831581fa0a2d2d43556ba3e1f749bc9152f19a514f31c39820763ecf",
+    "evidence/spot-prediction.json": "6cc6ce53632746dee1725bf7e1dd5385e2eb0b1d42601bb6a1af7d2d29eb72fc",
+    "evidence/spot-readback.json": "f5ea6494350d9222ecf8c6f9a031cf71edf466c40362537f32c2d20685cfab12"
+  },
+  "inputs": 5,
+  "prior_use": "2016 development matrix, radar windows, 2021 names, sizes and IDs visible. 2021 matrices acquired and even panel converted. Odd panel reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-019a",
+  "tag_object": "9f6fc880f9e27c1930556ea33cdc326e347bbb64",
+  "tree": "2211911054f390d5feab86154096d423846adcf1",
+  "verified_utc": "2027-01-01T02:19:50.947706+00:00"
+}
