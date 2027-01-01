@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "transfer-issued.json",
+    "transfer-outcome.json"
+  ],
+  "commit": "1914e5d8c9045315c11c3517a139cdfe5b02f1cb",
+  "files": {
+    "evidence/transfer-prediction.json": "33dc86a0addd32d144037f33450911c78acdb985721e971f93bf9c822917d425"
+  },
+  "inputs": 6,
+  "prior_use": "Archive, schema, day counts and 1\u20137 February development. 8\u201315 February 14 MHz and register 021 known. No other held frequency values.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-022",
+  "tag_object": "3fec047411c6163b103e9ddd6a07cf331609edad",
+  "tree": "a86d8dd9f372b892d276b6974e4f8c07f2e0a8bc",
+  "verified_utc": "2027-01-01T09:04:48.356158+00:00"
+}
