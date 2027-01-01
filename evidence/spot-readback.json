@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "spot-local.json",
+    "spot-outcome.json"
+  ],
+  "commit": "1a25894ce79c990554bf8747ad2290fbcd01475f",
+  "files": {
+    "evidence/spot-prediction.json": "6cc6ce53632746dee1725bf7e1dd5385e2eb0b1d42601bb6a1af7d2d29eb72fc"
+  },
+  "inputs": 5,
+  "prior_use": "2016 development matrix, radar windows, 2021 names, sizes and IDs visible. 2021 HamSCI matrices not acquired.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-019",
+  "tag_object": "9ebc6e268728c8a0c8bc8819a273c3b5ff2dd987",
+  "tree": "4fc32c6138674d103648097910d13011515be506",
+  "verified_utc": "2027-01-01T02:09:43.009220+00:00"
+}
