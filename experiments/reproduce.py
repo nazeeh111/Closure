@@ -91,6 +91,10 @@ from . import (
     ring_views,
     sample_check,
     score,
+    season,
+    season_check,
+    season_design,
+    season_policy,
     selection,
     sensitivity,
     shape_bounds,
@@ -354,6 +358,11 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "season"):
+        check("season-outcome", season.score(offline=args.offline))
+        check("season-check", season_check.audit(raw=True))
+        check("season-design", season_design.study())
+        check("season-policy", season_policy.independent())
     if args.part in ("all", "profiles"):
         compare(
             json.loads(profile_study.PACK.read_bytes()),
@@ -487,6 +496,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "season",
             "profiles",
             "spots",
             "sweeps",

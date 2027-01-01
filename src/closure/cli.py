@@ -11,7 +11,16 @@ from pathlib import Path
 
 import numpy as np
 
-from . import __version__, clock_cli, compare_cli, mix_cli, path_cli, tone_cli, trace_cli
+from . import (
+    __version__,
+    clock_cli,
+    compare_cli,
+    mix_cli,
+    path_cli,
+    recover_cli,
+    tone_cli,
+    trace_cli,
+)
 from .demo import example, simulate
 from .inputs import drf_frames, sigmf_frames, stream_frames, utc
 from .link import parse, server, submit
@@ -127,6 +136,7 @@ def parser():
     tone_cli.register(cmds)
     path_cli.register(cmds)
     mix_cli.register(cmds)
+    recover_cli.register(cmds)
     trace_cli.register(cmds)
     demo = cmds.add_parser(
         "demo", help="make and solve a local synthetic campaign in a new directory"
@@ -396,6 +406,8 @@ def demo(out):
 
 
 def run(args):
+    if args.cmd == "recover":
+        return recover_cli.run(args)
     if args.cmd == "mix":
         return mix_cli.run(args)
     if args.cmd in ("ionogram", "signs"):

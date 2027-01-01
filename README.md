@@ -4,6 +4,8 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
+**[Which missing day would settle the result?](docs/season.md)** In four winters, radar activity chose the larger radio-path oscillation 113 times out of 195. Choosing the day with *less* radar coverage did better, with 116. Try `closure recover` to see which missing records could still change a fully recovered schedule.
+
 **[Which one count could rule out a simple explanation?](docs/mixtures.md)** On 11 January, the short-path share recovered while the middle-distance share grew. At a 2% allowance, two fixed reporting profiles would permit at most 5,405 middle-distance reports. There were **6,341**. Near or far counts alone would have left that explanation open. [Repeat the calculation](docs/mixtures.md#try-the-measurement) or [check the proof](docs/mixture-method.md).
 
 **[All 69 measured changes with a direction agreed](docs/path-maps.md)** across interleaved groups of 20 m amateur radio paths. Seven other comparisons tied. The next-quarter rule passed its registered controls, but a clock rule tried after the reveal beat it. The [strict sequence test](docs/path-maps.md#why-the-alternating-sequence-failed) failed on all three days. [See why 31 reports can change one result and 1,266 another](docs/path-edits.md).

@@ -1,0 +1,8 @@
+{
+  "both": "15117889/1048576",
+  "expected": "15117889/1048576",
+  "half_point_cases": 28917,
+  "only_disagreement": "15117889/1048576",
+  "only_second": "16083841/1048576",
+  "schema": "closure-season-policy/1"
+}

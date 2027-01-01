@@ -1,0 +1,1756 @@
+{
+  "all": {
+    "criteria": {
+      "55_percent": true,
+      "coverage": false,
+      "three_points": true
+    },
+    "joint": [
+      [
+        -1,
+        -1,
+        -1,
+        22
+      ],
+      [
+        -1,
+        -1,
+        1,
+        19
+      ],
+      [
+        -1,
+        1,
+        -1,
+        34
+      ],
+      [
+        -1,
+        1,
+        1,
+        19
+      ],
+      [
+        1,
+        -1,
+        -1,
+        20
+      ],
+      [
+        1,
+        -1,
+        1,
+        39
+      ],
+      [
+        1,
+        1,
+        -1,
+        24
+      ],
+      [
+        1,
+        1,
+        1,
+        18
+      ]
+    ],
+    "n": 195,
+    "points": {
+      "coverage": 79.0,
+      "earlier": 100.0,
+      "later": 95.0,
+      "radar": 113.0,
+      "reverse_coverage": 116.0
+    }
+  },
+  "archive": "4f0d9401d22e16e44518cf3c4719fa0890bb03a9706b68126efbce4d6356bdf3",
+  "decision": "fail",
+  "forecast": "b94892930d1e44012d6260a4b2fefd7051077c254a8a51ccc4cab0a32f455aa7",
+  "measured": [
+    {
+      "coverage": -1,
+      "index": 0,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 1,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 2,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 3,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 4,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 5,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 6,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 7,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 8,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 9,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 10,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 11,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 12,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 13,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 14,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 15,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 17,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 18,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 19,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 21,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 22,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 23,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 24,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 25,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 26,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 27,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 28,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 29,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 30,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 31,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 32,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 33,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 34,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 35,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 36,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 37,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 38,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 39,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 40,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 41,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 42,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 43,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 44,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 45,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 46,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 48,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 49,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 50,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 51,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 52,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 53,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 54,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 55,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 56,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 57,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 58,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 59,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 60,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": -1,
+      "index": 61,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 62,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 63,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 64,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2018
+    },
+    {
+      "coverage": 1,
+      "index": 65,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 66,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 67,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 68,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 69,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 70,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 71,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 72,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 73,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 74,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 75,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 76,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 77,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 78,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 79,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 80,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 81,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 82,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 83,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 84,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 85,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 86,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 87,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 88,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 89,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 90,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 91,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 92,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 93,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 94,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 95,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 96,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 97,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 98,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 99,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 100,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 101,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 102,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 103,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 104,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 105,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 106,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 107,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 108,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 109,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 110,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 111,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 112,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 113,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 114,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 115,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 121,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 122,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 123,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 124,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 125,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 126,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 127,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 128,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 129,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 130,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 131,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 132,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 133,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 134,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 135,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 136,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 137,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 138,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 139,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 140,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2019
+    },
+    {
+      "coverage": -1,
+      "index": 141,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2019
+    },
+    {
+      "coverage": 1,
+      "index": 142,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 143,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 144,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 145,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 146,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 147,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 148,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 149,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 150,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 151,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 152,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 153,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 154,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 155,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 156,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 157,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 158,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 159,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 160,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 161,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 162,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 163,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 164,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 165,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 166,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 167,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 168,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 169,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 170,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 171,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 172,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 173,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 174,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 175,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 176,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 177,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 178,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 179,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 180,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 181,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 182,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 184,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 185,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 186,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 187,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 192,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 193,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2020
+    },
+    {
+      "coverage": -1,
+      "index": 194,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2020
+    },
+    {
+      "coverage": 1,
+      "index": 195,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": 1,
+      "index": 196,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2021
+    },
+    {
+      "coverage": 1,
+      "index": 197,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2021
+    },
+    {
+      "coverage": 1,
+      "index": 199,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 200,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 201,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 202,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 203,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 204,
+      "observed": -1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": 1,
+      "index": 205,
+      "observed": -1,
+      "radar": -1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 206,
+      "observed": 1,
+      "radar": 1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 207,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2021
+    },
+    {
+      "coverage": -1,
+      "index": 208,
+      "observed": 1,
+      "radar": -1,
+      "winter": 2021
+    }
+  ],
+  "missing_days": [
+    "2019-01-11",
+    "2019-01-15",
+    "2019-02-25",
+    "2020-02-19",
+    "2020-02-20",
+    "2020-02-21",
+    "2020-02-22",
+    "2020-02-23",
+    "2021-01-29",
+    "2021-02-03",
+    "2021-02-04",
+    "2021-02-05",
+    "2021-02-06",
+    "2021-11-20",
+    "2022-02-28",
+    "2022-03-01",
+    "2022-03-02",
+    "2022-03-03",
+    "2022-03-04",
+    "2022-03-05",
+    "2022-03-06",
+    "2022-03-14",
+    "2022-03-15",
+    "2022-03-16",
+    "2022-03-17",
+    "2022-03-18",
+    "2022-03-19",
+    "2022-03-20",
+    "2022-03-21",
+    "2022-03-30",
+    "2022-03-31",
+    "2022-04-02",
+    "2022-04-03",
+    "2022-04-04",
+    "2022-04-13",
+    "2022-04-14",
+    "2022-04-16",
+    "2022-04-17"
+  ],
+  "missing_indices": [
+    16,
+    20,
+    47,
+    116,
+    117,
+    118,
+    119,
+    120,
+    183,
+    188,
+    189,
+    190,
+    191,
+    198,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220
+  ],
+  "schema": "closure-season-score/1",
+  "winter": {
+    "2018": {
+      "criteria": {
+        "55_percent": false,
+        "coverage": false,
+        "three_points": false
+      },
+      "joint": [
+        [
+          -1,
+          -1,
+          -1,
+          9
+        ],
+        [
+          -1,
+          -1,
+          1,
+          4
+        ],
+        [
+          -1,
+          1,
+          -1,
+          5
+        ],
+        [
+          -1,
+          1,
+          1,
+          11
+        ],
+        [
+          1,
+          -1,
+          -1,
+          6
+        ],
+        [
+          1,
+          -1,
+          1,
+          12
+        ],
+        [
+          1,
+          1,
+          -1,
+          8
+        ],
+        [
+          1,
+          1,
+          1,
+          7
+        ]
+      ],
+      "n": 62,
+      "points": {
+        "coverage": 33.0,
+        "earlier": 28.0,
+        "later": 34.0,
+        "radar": 33.0,
+        "reverse_coverage": 29.0
+      }
+    },
+    "2019": {
+      "criteria": {
+        "55_percent": true,
+        "coverage": false,
+        "three_points": false
+      },
+      "joint": [
+        [
+          -1,
+          -1,
+          -1,
+          6
+        ],
+        [
+          -1,
+          -1,
+          1,
+          9
+        ],
+        [
+          -1,
+          1,
+          -1,
+          16
+        ],
+        [
+          -1,
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          -1,
+          -1,
+          8
+        ],
+        [
+          1,
+          -1,
+          1,
+          15
+        ],
+        [
+          1,
+          1,
+          -1,
+          9
+        ],
+        [
+          1,
+          1,
+          1,
+          4
+        ]
+      ],
+      "n": 72,
+      "points": {
+        "coverage": 23.0,
+        "earlier": 39.0,
+        "later": 33.0,
+        "radar": 41.0,
+        "reverse_coverage": 49.0
+      }
+    },
+    "2020": {
+      "criteria": {
+        "55_percent": true,
+        "coverage": true,
+        "three_points": true
+      },
+      "joint": [
+        [
+          -1,
+          -1,
+          -1,
+          7
+        ],
+        [
+          -1,
+          -1,
+          1,
+          4
+        ],
+        [
+          -1,
+          1,
+          -1,
+          10
+        ],
+        [
+          -1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          -1,
+          -1,
+          5
+        ],
+        [
+          1,
+          -1,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          -1,
+          6
+        ],
+        [
+          1,
+          1,
+          1,
+          6
+        ]
+      ],
+      "n": 48,
+      "points": {
+        "coverage": 21.0,
+        "earlier": 28.0,
+        "later": 20.0,
+        "radar": 30.0,
+        "reverse_coverage": 27.0
+      }
+    },
+    "2021": {
+      "criteria": {
+        "55_percent": true,
+        "coverage": false,
+        "three_points": true
+      },
+      "joint": [
+        [
+          -1,
+          -1,
+          1,
+          2
+        ],
+        [
+          -1,
+          1,
+          -1,
+          3
+        ],
+        [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          5
+        ],
+        [
+          1,
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "n": 13,
+      "points": {
+        "coverage": 2.0,
+        "earlier": 5.0,
+        "later": 8.0,
+        "radar": 9.0,
+        "reverse_coverage": 11.0
+      }
+    }
+  }
+}

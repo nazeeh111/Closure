@@ -1,0 +1,16 @@
+{
+  "absent": [
+    "season-outcome.json"
+  ],
+  "commit": "9c439c886cdd3af6e37ef96efdd4db3d55835195",
+  "files": {
+    "evidence/season-prediction.json": "b94892930d1e44012d6260a4b2fefd7051077c254a8a51ccc4cab0a32f455aa7"
+  },
+  "inputs": 7,
+  "prior_use": "File and date inventory, 2016 and 2017 development fit values and radar features available. Reserved 2018 and later selected fits.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-020",
+  "tag_object": "9686b3353b3f98277173b7e6a33cdef315a4e61f",
+  "tree": "2fe68b2ba2d9b0217c1a3cebf7b0c6f7f51a0952",
+  "verified_utc": "2027-01-01T07:00:49.764412+00:00"
+}

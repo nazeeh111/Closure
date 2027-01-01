@@ -19,6 +19,19 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the four-winter test
+
+[Register 020](../experiments/SEASON.md) uses 16 earlier SuperDARN files and one [additional archive](../experiments/season.json) of fits. To rerun from GitHub, use `python -m experiments.reproduce --part season --gh`. With the inputs present under `work/data` use the following commands.
+
+```sh
+python -m experiments.reproduce --part season --offline
+python -I -S experiments/season_check.py --raw
+python -I -S experiments/season_policy.py
+closure recover
+```
+
+For a check without raw files omit `--raw`. The first standard-library verifier recomputes the scores and the least recovery costs. The second checks the decision reduction and the best expected cost under a fair binary planning model. [Interpretation and examples](season.md)
+
 ## Repeat the stationary profile study
 
 [Results and scope](mixtures.md) · [Exact mathematical checks](mixture-method.md) · [Original data credits](path-maps.md#credit-and-prior-work)
