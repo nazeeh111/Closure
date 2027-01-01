@@ -1,0 +1,3294 @@
+{
+  "archive": "f6ef9eb05ab16159de4b30e08725544add1d04538b7d1d3b8a893239acf92891",
+  "available": 2860,
+  "inputs": {
+    "evidence/transfer-issued.json": "0f470709ff3b571fd564603a7e8eb4559f857ee95f27cdc140f8bbaefd60bf65",
+    "evidence/transfer-outcome.json": "c9e18475aa6aeb870fcb72a273575689b215a9bb598be2cf6862ca6d97330c8e",
+    "evidence/transfer-prediction.json": "33dc86a0addd32d144037f33450911c78acdb985721e971f93bf9c822917d425",
+    "evidence/transfer-proof.json": "4ff47f4ec8dc248713dda07b53c951518d5bbb0c847c1a82fedc67b269e66ddd",
+    "experiments/BRIDGE.md": "168c90a3081ddfe7a3c7a7d2b2079dcd9572ca91ed67762ef38265e35c89eed4",
+    "experiments/TRANSFER.md": "839a189ee17668cc5310f819a899e519ac24ed9f6a9feb5ef5012ca65f0d6bf4",
+    "experiments/bridge.py": "d5fc2b7d716ea5e535d09e133e495ec74920b1c8ea17e6ec9f87133fb4b7527c",
+    "experiments/burst.json": "b6dcc1f49ec0156cfa696e9f87546a106509a1f920151dccf390550ea2d66548",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/field_archive.py": "1651dfc5e1068de992c6e9289c12005b9fda6650ef369fefd371f3e298624d0b",
+    "experiments/transfer_study.py": "effe6f20835b8ceceb00f050cbf31ddc706c2c6b6319aecf990ea330e62e2d93",
+    "src/closure/frequency_law.py": "7c622d7d011062c34d057ab7c5c5ff899b8bd683f398ebcf658bbdeaa73cace6",
+    "src/closure/mesh.py": "9c2ed23c3ee0b05c2a53317a9514e7d82c547cd1aea68e24b31828cf459accc6",
+    "src/closure/mesh_cli.py": "2035a7cb79a92ad24ad57dbe4950e2b60958abfbf48529139a1f0aba1e22f013",
+    "src/closure/meshview/transfer.csv": "46de1212d539b802b88af1d10cc27648f0c23b0decb866f0e76b910e1e7ab4e7",
+    "src/closure/mixture.py": "9097e705765a2a9d1677fab95553fda90c579e494d8483892a61edfbc76a1935",
+    "src/closure/recheck.py": "a24cb5946a59c24d861ee692a57248c9edd8b91b0296a4a683c513bbe3dad6a1",
+    "src/closure/repair.py": "7ffc6b8b0509473d018f6ff9471cae1a1980fe41d42631bb7c1b15980e8d14e2",
+    "src/closure/trace_field.py": "bd0840652354c02c83064a6dc77cd7f707e7a8f994596806f6a5cbd5865fdbfe"
+  },
+  "rows": [
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R04",
+        "R06"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "choices": 4,
+        "controls": {
+          "fixed": [
+            -1,
+            2
+          ],
+          "scaled": [
+            -1,
+            2
+          ],
+          "zero": [
+            -2,
+            1
+          ]
+        },
+        "shared": 4
+      }
+    },
+    {
+      "age": 18,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R04",
+        "R08"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            1
+          ],
+          [
+            -4,
+            1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -4,
+            1
+          ],
+          "scaled": [
+            -3,
+            2
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 18,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -4,
+      "nodes": [
+        "R06",
+        "R08"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            1
+          ],
+          [
+            -4,
+            1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -5,
+            0
+          ],
+          "scaled": [
+            -4,
+            1
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -12,
+      "nodes": [
+        "R06",
+        "R14"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            -1
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            -2
+          ],
+          [
+            -6,
+            -1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -9,
+            -4
+          ],
+          "scaled": [
+            -7,
+            -2
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 12,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -10,
+      "nodes": [
+        "R01",
+        "R07"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            0
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            0
+          ],
+          [
+            -4,
+            0
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            -7,
+            -3
+          ],
+          "scaled": [
+            -6,
+            -2
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R06",
+        "R07"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "choices": 4,
+        "controls": {
+          "fixed": [
+            -1,
+            2
+          ],
+          "scaled": [
+            -1,
+            2
+          ],
+          "zero": [
+            -2,
+            1
+          ]
+        },
+        "shared": 4
+      }
+    },
+    {
+      "age": 10,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R04",
+        "R07"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            -1,
+            3
+          ],
+          "scaled": [
+            -1,
+            3
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 44,
+      "band": 7,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -8,
+      "nodes": [
+        "R01",
+        "R03"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            1
+          ],
+          [
+            -6,
+            1
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -8,
+            -1
+          ],
+          "scaled": [
+            -5,
+            2
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": -8,
+      "nodes": [
+        "R01",
+        "R17"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -8,
+            0
+          ]
+        ],
+        "bands": [
+          [
+            -8,
+            0
+          ],
+          [
+            -8,
+            0
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -8,
+            0
+          ],
+          "scaled": [
+            -7,
+            1
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 6,
+      "nodes": [
+        "R06",
+        "R17"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            5
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            4
+          ],
+          [
+            -2,
+            5
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -1,
+            6
+          ],
+          "scaled": [
+            -1,
+            6
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 4,
+      "nodes": [
+        "R07",
+        "R17"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            3
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            1
+          ],
+          [
+            -4,
+            3
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -2,
+            5
+          ],
+          "scaled": [
+            -2,
+            5
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 20,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 4,
+      "nodes": [
+        "R04",
+        "R17"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            3
+          ],
+          [
+            -4,
+            4
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -2,
+            6
+          ],
+          "scaled": [
+            -3,
+            5
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 10,
+      "band": 10,
+      "day": 8,
+      "diagnostic": false,
+      "donor_twice": 14,
+      "nodes": [
+        "R01",
+        "R12"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            2,
+            6
+          ]
+        ],
+        "bands": [
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            5,
+            9
+          ],
+          "scaled": [
+            3,
+            7
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 6,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R04",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            7
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            7
+          ],
+          [
+            -1,
+            7
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -5,
+            3
+          ],
+          "scaled": [
+            -5,
+            3
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 4,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R06",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            7
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -3,
+            3
+          ],
+          "scaled": [
+            -3,
+            3
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 28,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -3,
+            5
+          ],
+          "scaled": [
+            -3,
+            5
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 18,
+      "band": 7,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": -12,
+      "nodes": [
+        "R01",
+        "R28"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -7,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            1
+          ],
+          [
+            -7,
+            1
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -10,
+            -2
+          ],
+          "scaled": [
+            -7,
+            1
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 18,
+      "band": 7,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R06",
+        "R28"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            4
+          ],
+          [
+            -2,
+            4
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -3,
+            3
+          ],
+          "scaled": [
+            -3,
+            3
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 14,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R07",
+        "R08"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            -1
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            -1
+          ],
+          [
+            -6,
+            -1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -4,
+            1
+          ],
+          "scaled": [
+            -3,
+            2
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 4,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R07",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            6
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -2,
+            4
+          ],
+          "scaled": [
+            -2,
+            4
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 14,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R17"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            5
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            4
+          ],
+          [
+            -4,
+            5
+          ]
+        ],
+        "choices": 10,
+        "controls": {
+          "fixed": [
+            -4,
+            5
+          ],
+          "scaled": [
+            -4,
+            5
+          ],
+          "zero": [
+            -5,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 4,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R17",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            10
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            10
+          ],
+          [
+            -1,
+            10
+          ]
+        ],
+        "choices": 12,
+        "controls": {
+          "fixed": [
+            -6,
+            5
+          ],
+          "scaled": [
+            -6,
+            5
+          ],
+          "zero": [
+            -6,
+            5
+          ]
+        },
+        "shared": 10
+      }
+    },
+    {
+      "age": 46,
+      "band": 10,
+      "day": 9,
+      "diagnostic": false,
+      "donor_twice": -10,
+      "nodes": [
+        "R01",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            4
+          ],
+          [
+            -3,
+            4
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -9,
+            -2
+          ],
+          "scaled": [
+            -7,
+            0
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 24,
+      "band": 10,
+      "day": 11,
+      "diagnostic": false,
+      "donor_twice": 26,
+      "nodes": [
+        "R07",
+        "R12"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            5,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            11,
+            15
+          ],
+          "scaled": [
+            7,
+            11
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 4
+      }
+    },
+    {
+      "age": 2,
+      "band": 21,
+      "day": 11,
+      "diagnostic": false,
+      "donor_twice": -6,
+      "nodes": [
+        "R01",
+        "R23"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -10,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -9,
+            2
+          ],
+          [
+            -10,
+            2
+          ]
+        ],
+        "choices": 13,
+        "controls": {
+          "fixed": [
+            -9,
+            3
+          ],
+          "scaled": [
+            -10,
+            2
+          ],
+          "zero": [
+            -6,
+            6
+          ]
+        },
+        "shared": 12
+      }
+    },
+    {
+      "age": 2,
+      "band": 21,
+      "day": 11,
+      "diagnostic": false,
+      "donor_twice": 4,
+      "nodes": [
+        "R06",
+        "R23"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            -1,
+            9
+          ],
+          [
+            -3,
+            9
+          ]
+        ],
+        "choices": 13,
+        "controls": {
+          "fixed": [
+            -4,
+            8
+          ],
+          "scaled": [
+            -3,
+            9
+          ],
+          "zero": [
+            -6,
+            6
+          ]
+        },
+        "shared": 11
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": -12,
+      "nodes": [
+        "R01",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -10,
+            -4
+          ]
+        ],
+        "bands": [
+          [
+            -10,
+            -5
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -9,
+            -3
+          ],
+          "scaled": [
+            -11,
+            -5
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R06",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            2
+          ],
+          [
+            -2,
+            2
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            -2,
+            2
+          ],
+          "scaled": [
+            -2,
+            2
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 2,
+      "band": 21,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": -4,
+      "nodes": [
+        "R01",
+        "R26"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -9,
+            3
+          ]
+        ],
+        "bands": [
+          [
+            -9,
+            2
+          ],
+          [
+            -9,
+            3
+          ]
+        ],
+        "choices": 13,
+        "controls": {
+          "fixed": [
+            -8,
+            4
+          ],
+          "scaled": [
+            -9,
+            3
+          ],
+          "zero": [
+            -6,
+            6
+          ]
+        },
+        "shared": 12
+      }
+    },
+    {
+      "age": 2,
+      "band": 21,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 8,
+      "nodes": [
+        "R06",
+        "R26"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            10
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            10
+          ],
+          [
+            0,
+            10
+          ]
+        ],
+        "choices": 11,
+        "controls": {
+          "fixed": [
+            -1,
+            9
+          ],
+          "scaled": [
+            1,
+            11
+          ],
+          "zero": [
+            -5,
+            5
+          ]
+        },
+        "shared": 10
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R04",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -1,
+            4
+          ],
+          [
+            -1,
+            4
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -2,
+            3
+          ],
+          "scaled": [
+            -1,
+            4
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            4
+          ],
+          [
+            -2,
+            4
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -2,
+            4
+          ],
+          "scaled": [
+            -2,
+            4
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 22,
+      "band": 21,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": -6,
+      "nodes": [
+        "R01",
+        "R31"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -9,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -9,
+            1
+          ],
+          [
+            -9,
+            1
+          ]
+        ],
+        "choices": 11,
+        "controls": {
+          "fixed": [
+            -8,
+            2
+          ],
+          "scaled": [
+            -9,
+            1
+          ],
+          "zero": [
+            -5,
+            5
+          ]
+        },
+        "shared": 11
+      }
+    },
+    {
+      "age": 22,
+      "band": 21,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 6,
+      "nodes": [
+        "R06",
+        "R31"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -1,
+            7
+          ],
+          "scaled": [
+            0,
+            8
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 18,
+      "band": 10,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R07",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            -1
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            -1
+          ],
+          [
+            -4,
+            -1
+          ]
+        ],
+        "choices": 4,
+        "controls": {
+          "fixed": [
+            -2,
+            1
+          ],
+          "scaled": [
+            -2,
+            1
+          ],
+          "zero": [
+            -2,
+            1
+          ]
+        },
+        "shared": 4
+      }
+    },
+    {
+      "age": 6,
+      "band": 10,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R17",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            3
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            3
+          ],
+          [
+            -4,
+            3
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -5,
+            2
+          ],
+          "scaled": [
+            -4,
+            3
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 28,
+      "band": 21,
+      "day": 12,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R21",
+        "R23"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -7,
+            5
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            5
+          ],
+          [
+            -7,
+            5
+          ]
+        ],
+        "choices": 13,
+        "controls": {
+          "fixed": [
+            -6,
+            6
+          ],
+          "scaled": [
+            -6,
+            6
+          ],
+          "zero": [
+            -6,
+            6
+          ]
+        },
+        "shared": 11
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 12,
+      "diagnostic": true,
+      "donor_twice": -12,
+      "nodes": [
+        "R01",
+        "R25"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -10,
+            -2
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            -2
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -10,
+            -2
+          ],
+          "scaled": [
+            -8,
+            0
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 3
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 12,
+      "diagnostic": true,
+      "donor_twice": -12,
+      "nodes": [
+        "R01",
+        "R25"
+      ],
+      "primary": false,
+      "projection": {
+        "answers": [
+          [
+            -10,
+            -2
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            -2
+          ],
+          [
+            -10,
+            -4
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -10,
+            -2
+          ],
+          "scaled": [
+            -8,
+            0
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 3
+      }
+    },
+    {
+      "age": 18,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -10,
+      "nodes": [
+        "R01",
+        "R27"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            -1
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            -1
+          ],
+          [
+            -6,
+            -1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -8,
+            -3
+          ],
+          "scaled": [
+            -6,
+            -1
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 10,
+      "band": 21,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R06",
+        "R10"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            4
+          ],
+          [
+            -4,
+            4
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -3,
+            5
+          ],
+          "scaled": [
+            -3,
+            5
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 2,
+      "band": 21,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R10",
+        "R23"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -8,
+            5
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            5
+          ],
+          [
+            -8,
+            5
+          ]
+        ],
+        "choices": 14,
+        "controls": {
+          "fixed": [
+            -8,
+            5
+          ],
+          "scaled": [
+            -8,
+            5
+          ],
+          "zero": [
+            -7,
+            6
+          ]
+        },
+        "shared": 12
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R21",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            8
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            8
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -4,
+            3
+          ],
+          "scaled": [
+            -4,
+            3
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 16,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 8,
+      "nodes": [
+        "R14",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            4
+          ],
+          [
+            -1,
+            4
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            1,
+            6
+          ],
+          "scaled": [
+            0,
+            5
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 6,
+      "band": 7,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R04",
+        "R28"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            4
+          ],
+          [
+            -3,
+            4
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -3,
+            4
+          ],
+          "scaled": [
+            -3,
+            4
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 44,
+      "band": 7,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R28"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            7
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            7
+          ],
+          [
+            -3,
+            7
+          ]
+        ],
+        "choices": 11,
+        "controls": {
+          "fixed": [
+            -4,
+            6
+          ],
+          "scaled": [
+            -5,
+            5
+          ],
+          "zero": [
+            -5,
+            5
+          ]
+        },
+        "shared": 11
+      }
+    },
+    {
+      "age": 14,
+      "band": 7,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R21",
+        "R28"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            4
+          ],
+          [
+            -2,
+            4
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -2,
+            4
+          ],
+          "scaled": [
+            -3,
+            3
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -10,
+      "nodes": [
+        "R01",
+        "R19"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            2
+          ],
+          [
+            -6,
+            2
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -9,
+            -1
+          ],
+          "scaled": [
+            -8,
+            0
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 2,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R19",
+        "R21"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            0
+          ]
+        ],
+        "bands": [
+          [
+            -6,
+            0
+          ],
+          [
+            -6,
+            0
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -4,
+            2
+          ],
+          "scaled": [
+            -4,
+            2
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 22,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -14,
+      "nodes": [
+        "R01",
+        "R10"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -8,
+            -2
+          ]
+        ],
+        "bands": [
+          [
+            -7,
+            -2
+          ],
+          [
+            -8,
+            -2
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -10,
+            -4
+          ],
+          "scaled": [
+            -8,
+            -2
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 22,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R04",
+        "R10"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            1
+          ],
+          [
+            -3,
+            2
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -4,
+            1
+          ],
+          "scaled": [
+            -3,
+            2
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 22,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": -4,
+      "nodes": [
+        "R07",
+        "R10"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -6,
+            0
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            -1
+          ],
+          [
+            -6,
+            0
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -5,
+            1
+          ],
+          "scaled": [
+            -4,
+            2
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 36,
+      "band": 10,
+      "day": 13,
+      "diagnostic": false,
+      "donor_twice": 14,
+      "nodes": [
+        "R12",
+        "R16"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            5,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            5,
+            9
+          ],
+          "scaled": [
+            3,
+            7
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 3
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": -12,
+      "nodes": [
+        "R01",
+        "R11"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -7,
+            -2
+          ]
+        ],
+        "bands": [
+          [
+            -7,
+            -2
+          ],
+          [
+            -7,
+            -2
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -9,
+            -4
+          ],
+          "scaled": [
+            -10,
+            -5
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R04",
+        "R11"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            2,
+            7
+          ]
+        ],
+        "bands": [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -2,
+            3
+          ],
+          "scaled": [
+            -1,
+            4
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 4,
+      "nodes": [
+        "R04",
+        "R31"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            7
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -2,
+            5
+          ],
+          "scaled": [
+            -1,
+            6
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R08",
+        "R11"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            6
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            5
+          ],
+          [
+            -1,
+            6
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -4,
+            3
+          ],
+          "scaled": [
+            -4,
+            3
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 6
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R31"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            5
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            5
+          ],
+          [
+            -3,
+            5
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            -3,
+            5
+          ],
+          "scaled": [
+            -3,
+            5
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 2,
+      "band": 18,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R11",
+        "R31"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -5,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            1
+          ],
+          [
+            -5,
+            1
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -2,
+            4
+          ],
+          "scaled": [
+            -2,
+            4
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 7
+      }
+    },
+    {
+      "age": 32,
+      "band": 21,
+      "day": 14,
+      "diagnostic": false,
+      "donor_twice": 18,
+      "nodes": [
+        "R21",
+        "R35"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -2,
+            6
+          ]
+        ],
+        "bands": [
+          [
+            -2,
+            6
+          ],
+          [
+            -2,
+            6
+          ]
+        ],
+        "choices": 9,
+        "controls": {
+          "fixed": [
+            5,
+            13
+          ],
+          "scaled": [
+            9,
+            17
+          ],
+          "zero": [
+            -4,
+            4
+          ]
+        },
+        "shared": 9
+      }
+    },
+    {
+      "age": 4,
+      "band": 21,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": 8,
+      "nodes": [
+        "R04",
+        "R26"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            1,
+            11
+          ]
+        ],
+        "bands": [
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "choices": 11,
+        "controls": {
+          "fixed": [
+            -1,
+            9
+          ],
+          "scaled": [
+            1,
+            11
+          ],
+          "zero": [
+            -5,
+            5
+          ]
+        },
+        "shared": 11
+      }
+    },
+    {
+      "age": 4,
+      "band": 21,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": 6,
+      "nodes": [
+        "R08",
+        "R26"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            10
+          ]
+        ],
+        "bands": [
+          [
+            -3,
+            10
+          ],
+          [
+            -4,
+            10
+          ]
+        ],
+        "choices": 15,
+        "controls": {
+          "fixed": [
+            -4,
+            10
+          ],
+          "scaled": [
+            -3,
+            11
+          ],
+          "zero": [
+            -7,
+            7
+          ]
+        },
+        "shared": 14
+      }
+    },
+    {
+      "age": 2,
+      "band": 24,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": -11,
+      "nodes": [
+        "R06",
+        "R35"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -31,
+            -22
+          ]
+        ],
+        "bands": [
+          [
+            -31,
+            -22
+          ],
+          [
+            -31,
+            -22
+          ]
+        ],
+        "choices": 10,
+        "controls": {
+          "fixed": [
+            -10,
+            -1
+          ],
+          "scaled": [
+            -14,
+            -5
+          ],
+          "zero": [
+            -5,
+            4
+          ]
+        },
+        "shared": 10
+      }
+    },
+    {
+      "age": 16,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": 4,
+      "nodes": [
+        "R14",
+        "R33"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            9
+          ]
+        ],
+        "bands": [
+          [
+            2,
+            9
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "choices": 10,
+        "controls": {
+          "fixed": [
+            -3,
+            6
+          ],
+          "scaled": [
+            -3,
+            6
+          ],
+          "zero": [
+            -5,
+            4
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 8,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": 0,
+      "nodes": [
+        "R04",
+        "R14"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -1,
+            3
+          ]
+        ],
+        "bands": [
+          [
+            -1,
+            2
+          ],
+          [
+            -1,
+            3
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            -2,
+            2
+          ],
+          "scaled": [
+            -2,
+            2
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 4
+      }
+    },
+    {
+      "age": 8,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": -2,
+      "nodes": [
+        "R07",
+        "R14"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -4,
+            1
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            0
+          ],
+          [
+            -4,
+            1
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -4,
+            1
+          ],
+          "scaled": [
+            -3,
+            2
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 26,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": 2,
+      "nodes": [
+        "R08",
+        "R14"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            6
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -2,
+            4
+          ],
+          "scaled": [
+            -2,
+            4
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 20,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": -12,
+      "nodes": [
+        "R04",
+        "R35"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            0,
+            4
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "choices": 5,
+        "controls": {
+          "fixed": [
+            -8,
+            -4
+          ],
+          "scaled": [
+            -6,
+            -2
+          ],
+          "zero": [
+            -2,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 4,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": -18,
+      "nodes": [
+        "R07",
+        "R35"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -5,
+            0
+          ]
+        ],
+        "bands": [
+          [
+            -4,
+            0
+          ],
+          [
+            -5,
+            0
+          ]
+        ],
+        "choices": 6,
+        "controls": {
+          "fixed": [
+            -12,
+            -7
+          ],
+          "scaled": [
+            -9,
+            -4
+          ],
+          "zero": [
+            -3,
+            2
+          ]
+        },
+        "shared": 5
+      }
+    },
+    {
+      "age": 16,
+      "band": 10,
+      "day": 15,
+      "diagnostic": false,
+      "donor_twice": -10,
+      "nodes": [
+        "R33",
+        "R35"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -5,
+            2
+          ]
+        ],
+        "bands": [
+          [
+            -5,
+            2
+          ],
+          [
+            -5,
+            2
+          ]
+        ],
+        "choices": 8,
+        "controls": {
+          "fixed": [
+            -9,
+            -2
+          ],
+          "scaled": [
+            -7,
+            0
+          ],
+          "zero": [
+            -4,
+            3
+          ]
+        },
+        "shared": 8
+      }
+    },
+    {
+      "age": 32,
+      "band": 10,
+      "day": 15,
+      "diagnostic": true,
+      "donor_twice": 4,
+      "nodes": [
+        "R21",
+        "R25"
+      ],
+      "primary": true,
+      "projection": {
+        "answers": [
+          [
+            -3,
+            3
+          ]
+        ],
+        "bands": [
+          [
+            0,
+            3
+          ],
+          [
+            -3,
+            1
+          ]
+        ],
+        "choices": 7,
+        "controls": {
+          "fixed": [
+            -1,
+            5
+          ],
+          "scaled": [
+            -2,
+            4
+          ],
+          "zero": [
+            -3,
+            3
+          ]
+        },
+        "shared": 2
+      }
+    }
+  ],
+  "schema": "closure-bridge-forecast/1"
+}
