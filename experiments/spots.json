@@ -1,0 +1,30 @@
+{
+  "files": {
+    "2016-01-11": {
+      "blob": "15e4537e6e56b868cd140582797f57d752df8325",
+      "bytes": 863403,
+      "path": "data_files/spots_2016-01-11_T0_B20_RBN_WSPR_PSK__NA.csv",
+      "phase": "development"
+    },
+    "2021-01-11": {
+      "blob": "c7fcd2e24f83da53dca3e4c2dd805b0b6b03bfa1",
+      "bytes": 920128,
+      "path": "data_files/spots_2021-01-11_T0_B20_RBN_WSPR_PSK__NA.csv",
+      "phase": "held"
+    },
+    "2021-11-03": {
+      "blob": "e052d73cffdeaed8693405c6a936eee0a48c4512",
+      "bytes": 900212,
+      "path": "data_files/spots_2021-11-03_T0_B20_RBN_WSPR_PSK__NA.csv",
+      "phase": "held"
+    },
+    "2021-12-09": {
+      "blob": "01518dfc4b07a34427acf7be375e348d60927fd7",
+      "bytes": 914926,
+      "path": "data_files/spots_2021-12-09_T0_B20_RBN_WSPR_PSK__NA.csv",
+      "phase": "held"
+    }
+  },
+  "ref": "11e5d6b2db7a877220cd4d6483934e59db0745fa",
+  "repo": "HamSCI/spot_curve_analysis"
+}
