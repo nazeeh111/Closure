@@ -19,6 +19,18 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the cross-band comparison
+
+[Register 022](../experiments/TRANSFER.md) reuses the WSPR file with separate held fields. The default `closure mesh` example is the [derived 75-pair table](../src/closure/meshview/transfer.csv). From the source tree, run `python -I -S experiments/repair_check.py` without the original archive to check all 2,851 deletion sets and 595 follow-up choices. With [the WSPR archive](#repeat-the-wspr-test) in place run the following commands.
+
+```sh
+python -m experiments.reproduce --part transfer --offline
+python -I -S experiments/transfer_check.py
+closure mesh
+```
+
+For a clean download, substitute `--gh` for `--offline`. See the [results](transfer.md) and [solver](mesh-method.md).
+
 ## Repeat the WSPR test
 
 [Register 021](../experiments/BURST.md) adds a [14,541,134-byte WSPR file](../experiments/burst.json). The held source contains public station labels. Keep a local copy under `work/data`. The checked-in reports omit those identifiers. Run `python -m experiments.reproduce --part bursts --gh` to acquire, verify and replay both stages. For an existing copy use these commands.

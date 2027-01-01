@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "transfer-outcome.json"
+  ],
+  "commit": "4d4bb61aa2fa63be4b7949fd695317bf8c530468",
+  "files": {
+    "evidence/transfer-issued.json": "0f470709ff3b571fd564603a7e8eb4559f857ee95f27cdc140f8bbaefd60bf65",
+    "evidence/transfer-prediction.json": "33dc86a0addd32d144037f33450911c78acdb985721e971f93bf9c822917d425",
+    "evidence/transfer-readback.json": "0cb893fb2839116954e3d10dad7ba0af3c0f4061f0fdbfb6c5a0645bc6ebef61"
+  },
+  "inputs": 6,
+  "prior_use": "Numerical competing predictions issued from 14 MHz values and other-band availability. New target frequencies reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-022a",
+  "tag_object": "4d8f5bc7604bc8bbe4649fdf32cdc26787201717",
+  "tree": "04a1a2710956d49578b71a7c77512d9290254aed",
+  "verified_utc": "2027-01-01T09:10:25.089498+00:00"
+}

@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Does a pair offset transfer to a new frequency?
+
+The [cross-band comparison](transfer.md) passed. At the first selected observation of each pair, 50 of 75 matched scaling, five a fixed difference, one zero and 19 none of these. In an analysis after scoring, just 17 of 595 direct receiver checks could distinguish the two smallest sets of omissions compatible with a shared offset model.
+
 ## Can an uncalibrated network recover a missing frequency?
 
 The [WSPR comparison](bursts.md) issued 2,572 forecasts before converting the target readings. Both past-calibration tests passed. On matched peers, refreshing the correction added 407 hits within 1 Hz. The simultaneous point estimates got 686 of 698 right. Only 689 of 698 readings fit the rounding model, below the required 692.

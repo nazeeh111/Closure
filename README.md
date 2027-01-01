@@ -4,6 +4,8 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
+**[When 80 Hz becomes 40 Hz](docs/transfer.md)** Two radios disagreed on one band. We predicted how much the difference would change on another. Scaling won on 50 of 75 distinct pairs. Fitting the entire network exposed a [five-comparison contradiction](docs/mesh-method.md). Run `closure mesh` to see both minimum repairs and the measurement that distinguishes them.
+
 **[One radio is missing. What frequency did it report?](docs/bursts.md)** On 1,676 held WSPR readings, updating relative calibration got **1,628** within 1 Hz. A fixed correction got 1,221 with the same peers. The gain appeared on all eight test days. A separate [simultaneous interval test](docs/bursts.md#the-simultaneous-interval-test-failed) missed its coverage target.
 
 **[Which missing day would settle the result?](docs/season.md)** In four winters, radar activity chose the larger radio-path oscillation 113 times out of 195. Choosing the day with *less* radar coverage did better, with 116. Try `closure recover` to see which missing records could still change a fully recovered schedule.

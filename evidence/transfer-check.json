@@ -1,0 +1,12 @@
+{
+  "decision": "pass",
+  "issued": 1117,
+  "least_margin": 32,
+  "pairs": 75,
+  "receivers": 35,
+  "schema": "closure-transfer-audit/1",
+  "weakest": [
+    36,
+    59
+  ]
+}

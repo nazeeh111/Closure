@@ -89,6 +89,7 @@ from . import (
     ray_check,
     ray_observations,
     ray_study,
+    repair_check,
     replication,
     ring_check,
     ring_views,
@@ -125,6 +126,9 @@ from . import (
     trace_panels,
     trace_sensitivity,
     trace_study,
+    transfer_check,
+    transfer_proof,
+    transfer_study,
     verify_donors,
     verify_tokyo,
     view,
@@ -361,6 +365,12 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "transfer"):
+        check("transfer-prediction", transfer_study.plan(offline=args.offline))
+        check("transfer-outcome", transfer_study.score(offline=args.offline))
+        check("transfer-check", transfer_check.audit())
+        check("transfer-proof", transfer_proof.study())
+        check("repair-check", repair_check.audit())
     if args.part in ("all", "bursts"):
         check("burst-prediction", burst_study.plan(offline=args.offline))
         check("burst-outcome", burst_study.score(offline=args.offline))
@@ -504,6 +514,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "transfer",
             "bursts",
             "season",
             "profiles",
