@@ -1,0 +1,15 @@
+{
+  "matched_wins": 8,
+  "reports": 2572,
+  "results": {
+    "history": [
+      1874,
+      "pass"
+    ],
+    "loop": [
+      698,
+      "fail"
+    ]
+  },
+  "schema": "closure-burst-check/1"
+}

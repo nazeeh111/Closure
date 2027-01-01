@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Can an uncalibrated network recover a missing frequency?
+
+The [WSPR comparison](bursts.md) issued 2,572 forecasts before converting the target readings. Both past-calibration tests passed. On matched peers, refreshing the correction added 407 hits within 1 Hz. The simultaneous point estimates got 686 of 698 right. Only 689 of 698 readings fit the rounding model, below the required 692.
+
 ## Did radar activity predict larger radio-path oscillations?
 
 The [four-winter comparison](season.md) failed. Of 221 issued pairs, 195 had both amateur fits. Radar activity scored 113 against 116 for the inverse coverage control. [Two remaining conditions](season-method.md) decide every hypothetical completion of the 26 missing pairs.

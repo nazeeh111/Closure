@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "burst-outcome.json"
+  ],
+  "commit": "8625a461e58e9d32e8a2119b8330d16bb3933a21",
+  "files": {
+    "evidence/burst-issued.json": "8bebd83a6cfa509a5b71863ed384c8966d9052d10678567ceb1249157ed27a31",
+    "evidence/burst-prediction.json": "ee3ab9039023979f647c007fdbb5709f3009d69c720f556b7db931d29258d24b",
+    "evidence/burst-readback.json": "b7633ec50e780be25b120032bed50a81fe1d6025325634b1e7ec05ec391e4981"
+  },
+  "inputs": 7,
+  "prior_use": "Masked forecasts issued from other 14 MHz links, UTC and topology. Target frequencies still reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-021a",
+  "tag_object": "e6b5319ff6b7a6213e227528b8b421e187321b26",
+  "tree": "34870ef0327fce1b04832be14afbedb06c0cf35f",
+  "verified_utc": "2027-01-01T08:08:23.276061+00:00"
+}

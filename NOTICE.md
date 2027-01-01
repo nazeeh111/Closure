@@ -92,3 +92,7 @@ The offline comparison lab includes unmodified IBM Plex Sans and IBM Plex Mono b
 ## Amateur path maps and fitted oscillations
 
 We thank William Engelke, AB4EJ, HamSCI, the Reverse Beacon Network, WSPRNet, PSKReporter and the contributing operators. The [four source maps](experiments/spots.json) remain in [HamSCI's example repository](https://github.com/HamSCI/spot_curve_analysis/tree/11e5d6b2db7a877220cd4d6483934e59db0745fa). Closure supplies grouped counts and derived comparisons. The four-winter signs use [Diego Sanchez's fitted-amplitude archive](https://github.com/kd2rlm/lstid_hamSpots_driverSearch/tree/c84a641dacca55094806ad2b367f4b8eee4d4cd0), © 2024 Diego Sanchez, [MIT license](https://github.com/kd2rlm/lstid_hamSpots_driverSearch/blob/c84a641dacca55094806ad2b367f4b8eee4d4cd0/LICENSE). Original fit files remain upstream. We acknowledge the [SuperDARN contributors](#radar-data) for the paired measurements. Eligibility, sign reductions and additional tests are Closure's.
+
+## WSPR spots
+
+Credit the operators, WSPRNet and [jnthek's WSPR analysis archive](https://github.com/jnthek/wspr-analysis/tree/69b326a5506dcff0c462e75aba1689b249e5be7c) for [the source file](experiments/burst.json). Original reports remain upstream. Closure's masked predictions and aggregated evaluations omit callsigns and station positions. See [WSPR Live](https://wspr.live/) for context on unverified volunteer reports.

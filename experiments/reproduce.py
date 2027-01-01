@@ -11,6 +11,9 @@ from . import (
     arctic_check,
     arctic_design,
     bands,
+    burst_check,
+    burst_explain,
+    burst_study,
     calibration_study,
     circles,
     clip_lab,
@@ -358,6 +361,11 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "bursts"):
+        check("burst-prediction", burst_study.plan(offline=args.offline))
+        check("burst-outcome", burst_study.score(offline=args.offline))
+        check("burst-check", burst_check.audit())
+        check("burst-details", burst_explain.study())
     if args.part in ("all", "season"):
         check("season-outcome", season.score(offline=args.offline))
         check("season-check", season_check.audit(raw=True))
@@ -496,6 +504,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "bursts",
             "season",
             "profiles",
             "spots",

@@ -19,6 +19,17 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the WSPR test
+
+[Register 021](../experiments/BURST.md) adds a [14,541,134-byte WSPR file](../experiments/burst.json). The held source contains public station labels. Keep a local copy under `work/data`. The checked-in reports omit those identifiers. Run `python -m experiments.reproduce --part bursts --gh` to acquire, verify and replay both stages. For an existing copy use these commands.
+
+```sh
+python -m experiments.reproduce --part bursts --offline
+python -I -S experiments/burst_check.py
+```
+
+The second command rebuilds all predictions with a separate standard-library program. It eliminates receiver terms first, using transmitter differences and a different shortest-path algorithm. The runner also verifies the [analysis of failed slots](bursts.md#what-the-nine-exceptions-tell-us). If SciPy is available, `python -m experiments.mesh_lp` checks adaptive measurement selection against a two-copy linear program on 40 small generated graphs.
+
 ## Repeat the four-winter test
 
 [Register 020](../experiments/SEASON.md) uses 16 earlier SuperDARN files and one [additional archive](../experiments/season.json) of fits. To rerun from GitHub, use `python -m experiments.reproduce --part season --gh`. With the inputs present under `work/data` use the following commands.
