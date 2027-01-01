@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "burst-issued.json",
+    "burst-outcome.json"
+  ],
+  "commit": "90a009403efff33c3093957e78f2356d2f670a7b",
+  "files": {
+    "evidence/burst-prediction.json": "ee3ab9039023979f647c007fdbb5709f3009d69c720f556b7db931d29258d24b"
+  },
+  "inputs": 7,
+  "prior_use": "Archive, schema, day counts and 1\u20137 February development. From 8 February all fields beyond time reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-021",
+  "tag_object": "0ab8f42e7bba92a44c50d0865ce70ca2f647bf81",
+  "tree": "d680f805f9eb99f001ed9e53c4c92bea5f3fdea4",
+  "verified_utc": "2027-01-01T08:04:28.516911+00:00"
+}
