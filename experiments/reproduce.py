@@ -77,6 +77,8 @@ from . import (
     polarimeter,
     power,
     powerpair,
+    profile_check,
+    profile_study,
     pulses,
     quality,
     radar_check,
@@ -352,6 +354,14 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "profiles"):
+        compare(
+            json.loads(profile_study.PACK.read_bytes()),
+            profile_study.tables(offline=args.offline),
+            "profiles",
+        )
+        check("profile-study", profile_study.study())
+        check("profile-check", profile_check.audit(raw=True))
     if args.part in ("all", "spots"):
         check("spot-outcome", spot_study.score(offline=args.offline))
         check("spot-check", spot_check.audit(raw=True))
@@ -477,6 +487,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "profiles",
             "spots",
             "sweeps",
             "path-reader",

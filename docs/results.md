@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Could a changing mixture of reporters explain the contraction?
+
+[January's middle-distance count](mixtures.md) lies beyond the entire range for two stationary profiles at a 2% allowance. Even with three fixed profiles, at least one quarter would need a 3.25% correction in one path group and 3.40% in the other at the four-band resolution. The [lower certificates and fitting models](mixture-method.md) agree. This excludes a narrow mathematical model of the recorded fractions. More varied traffic and propagation remain possible.
+
 ## Do separated path lengths move in the same direction?
 
 [Three held HamSCI maps](path-maps.md) gave 69 agreements, seven ties and no opposing half-hour changes. The next-quarter prediction passed its registered controls and lost to a clock rule tried afterward. A matched radar comparison scored 7/8, with overlapping dates and hours. The protected four-leg sequence failed on every date. [The exact minimum number of report reassignments](path-edits.md) separates a shared measurement from a fragile extrapolation.

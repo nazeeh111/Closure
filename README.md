@@ -4,6 +4,8 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
+**[Which one count could rule out a simple explanation?](docs/mixtures.md)** On 11 January, the short-path share recovered while the middle-distance share grew. At a 2% allowance, two fixed reporting profiles would permit at most 5,405 middle-distance reports. There were **6,341**. Near or far counts alone would have left that explanation open. [Repeat the calculation](docs/mixtures.md#try-the-measurement) or [check the proof](docs/mixture-method.md).
+
 **[All 69 measured changes with a direction agreed](docs/path-maps.md)** across interleaved groups of 20 m amateur radio paths. Seven other comparisons tied. The next-quarter rule passed its registered controls, but a clock rule tried after the reveal beat it. The [strict sequence test](docs/path-maps.md#why-the-alternating-sequence-failed) failed on all three days. [See why 31 reports can change one result and 1,266 another](docs/path-edits.md).
 
 **[Can one sweep predict the next echo?](https://nazeeh111.github.io/Closure/trace.html)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
@@ -18,6 +20,7 @@ At 03:00 UTC, the vote and the frequency order of 73 signs give opposite predict
 | An ionogram or Doppler signs | [Sweep lab](https://nazeeh111.github.io/Closure/trace.html#sweep) | [Predict a change before revealing the ranges](docs/trace-reader.md) |
 | A WWV or WWVH audio file | [Broadcast clock](https://nazeeh111.github.io/Closure/clock.html) | [Recover a missing timestamp](docs/broadcast-clock.md#bring-a-recording) |
 | Complex I/Q samples | [Tone lab](https://nazeeh111.github.io/Closure/tones.html) | [Find six tones automatically](docs/tone-reader.md) |
+| A table of distance counts | [Profile test](docs/mixtures.md) | `closure mix --losses` or [choose a count to request](docs/mixture-method.md#planning-a-single-count) |
 | A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
 | Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
 

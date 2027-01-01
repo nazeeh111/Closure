@@ -19,6 +19,20 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the stationary profile study
+
+[Results and scope](mixtures.md) · [Exact mathematical checks](mixture-method.md) · [Original data credits](path-maps.md#credit-and-prior-work)
+
+Run `python -I -S experiments/profile_check.py` for a standard-library verification of all 18 lower bounds and attaining fits from the archived coarse counts. It also checks the whole-quarter omission limits and possible next readings. For verification against the original three HamSCI matrices use the following commands after [acquiring the maps](#repeat-the-hamsci-path-test).
+
+```sh
+python -I -S experiments/profile_check.py --raw
+python -m experiments.reproduce --part profiles --offline
+closure mix --bands 4 --percent 2
+```
+
+These comparisons were designed after register 019. The observations and band choices are exploratory.
+
 ## Repeat the HamSCI path test
 
 [Read the four results and credits](path-maps.md). The current branch after 0.7.0 includes this test. Use `python -m experiments.reproduce --part spots --gh` with GitHub CLI. It checks the [four matrices](../experiments/spots.json) and the 20 previously pinned [radar files](../experiments/external.json). To rerun from local copies under `work/data/` use the following commands.

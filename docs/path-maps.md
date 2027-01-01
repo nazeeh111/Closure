@@ -74,6 +74,8 @@ Even A failed to guarantee two steps on every leg. A negative bound permits a ch
 
 [How many reports would have to move?](path-edits.md) A total of **31** held-bin reassignments can erase the registered next-quarter pass. The corresponding minimum for the simultaneous result is **1,266**. These are sharp limits for the archived counts and the specified perturbation model. They are not estimates of the frequency of errors in the archive.
 
+[Could a change in reporting alone explain the result?](mixtures.md) A later study tested arbitrary mixtures of two, three and four fixed path profiles.
+
 ## Credit and prior work
 
 Thanks to William Engelke, AB4EJ, HamSCI, Reverse Beacon Network, WSPRNet, PSKReporter and the participating operators. The [HamSCI example](https://github.com/HamSCI/spot_curve_analysis/tree/11e5d6b2db7a877220cd4d6483934e59db0745fa) includes [upstream analysis software](https://github.com/HamSCI/spot_curve_analysis/blob/11e5d6b2db7a877220cd4d6483934e59db0745fa/curve_edge_autoplot_V7.py). Original counts remain upstream. Data providers retain their terms. We thank Nathaniel Frissell and the [SuperDARN data contributors](https://github.com/w2naf-academia/superdarn-mstid-index-na-2010-2022/tree/43ed1b644284d5ce48ec359b79d3d61e4c173724).

@@ -6,7 +6,9 @@
 
 [Read the illustrated study](../output/pdf/closure-sweep-study.pdf) · [Open the sweep](https://nazeeh111.github.io/Closure/trace.html) · [Bring a recording](trace-reader.md) · [Original plan](../experiments/TRACES.md) · [Physics and proofs](trace-method.md) · [Every decision](../evidence/trace-outcome.json) · [Reproduce](reproduce.md#repeat-the-ionogram-experiment)
 
-[Test the same rule at Tromsø](arctic.md). Both Arctic comparisons fell short of their required sample sizes.\n\n## Two questions, two public records
+[Test the same rule at Tromsø](arctic.md). Both Arctic comparisons fell short of their required sample sizes.
+
+## Two questions, two public records
 
 An ionosonde sweeps a radio signal across frequencies. From returning echoes it reports a group range, the distance light would travel in half the measured delay. We followed the ordinary polarization trace assigned to the F2 layer, near the top of the ionosphere's main electron density peak. The measured path can lengthen even if no layer moves bodily upward.
 
