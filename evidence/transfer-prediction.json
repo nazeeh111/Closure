@@ -1,0 +1,220 @@
+{
+  "archive": "f6ef9eb05ab16159de4b30e08725544add1d04538b7d1d3b8a893239acf92891",
+  "development": {
+    "bursts": 2294,
+    "receivers": 22,
+    "scores": {
+      "all": {
+        "bands": {
+          "10": {
+            "fixed": 5,
+            "n": 158,
+            "outside": 27,
+            "scaled": 125,
+            "zero": 1
+          },
+          "18": {
+            "fixed": 0,
+            "n": 11,
+            "outside": 2,
+            "scaled": 9,
+            "zero": 0
+          },
+          "21": {
+            "fixed": 0,
+            "n": 22,
+            "outside": 1,
+            "scaled": 17,
+            "zero": 4
+          },
+          "24": {
+            "fixed": 0,
+            "n": 1,
+            "outside": 0,
+            "scaled": 1,
+            "zero": 0
+          },
+          "28": {
+            "fixed": 1,
+            "n": 56,
+            "outside": 28,
+            "scaled": 16,
+            "zero": 11
+          },
+          "3": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "50": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "7": {
+            "fixed": 0,
+            "n": 175,
+            "outside": 26,
+            "scaled": 149,
+            "zero": 0
+          }
+        },
+        "counts": {
+          "fixed": 6,
+          "n": 423,
+          "outside": 84,
+          "scaled": 317,
+          "zero": 16
+        }
+      },
+      "daily": {
+        "bands": {
+          "10": {
+            "fixed": 0,
+            "n": 35,
+            "outside": 6,
+            "scaled": 28,
+            "zero": 1
+          },
+          "18": {
+            "fixed": 0,
+            "n": 8,
+            "outside": 2,
+            "scaled": 6,
+            "zero": 0
+          },
+          "21": {
+            "fixed": 0,
+            "n": 7,
+            "outside": 0,
+            "scaled": 6,
+            "zero": 1
+          },
+          "24": {
+            "fixed": 0,
+            "n": 1,
+            "outside": 0,
+            "scaled": 1,
+            "zero": 0
+          },
+          "28": {
+            "fixed": 0,
+            "n": 7,
+            "outside": 2,
+            "scaled": 2,
+            "zero": 3
+          },
+          "3": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "50": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "7": {
+            "fixed": 0,
+            "n": 29,
+            "outside": 8,
+            "scaled": 21,
+            "zero": 0
+          }
+        },
+        "counts": {
+          "fixed": 0,
+          "n": 87,
+          "outside": 18,
+          "scaled": 64,
+          "zero": 5
+        }
+      },
+      "primary": {
+        "bands": {
+          "10": {
+            "fixed": 0,
+            "n": 16,
+            "outside": 2,
+            "scaled": 14,
+            "zero": 0
+          },
+          "18": {
+            "fixed": 0,
+            "n": 2,
+            "outside": 1,
+            "scaled": 1,
+            "zero": 0
+          },
+          "21": {
+            "fixed": 0,
+            "n": 3,
+            "outside": 0,
+            "scaled": 2,
+            "zero": 1
+          },
+          "24": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "28": {
+            "fixed": 0,
+            "n": 3,
+            "outside": 0,
+            "scaled": 1,
+            "zero": 2
+          },
+          "3": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "50": {
+            "fixed": 0,
+            "n": 0,
+            "outside": 0,
+            "scaled": 0,
+            "zero": 0
+          },
+          "7": {
+            "fixed": 0,
+            "n": 12,
+            "outside": 4,
+            "scaled": 8,
+            "zero": 0
+          }
+        },
+        "counts": {
+          "fixed": 0,
+          "n": 36,
+          "outside": 7,
+          "scaled": 26,
+          "zero": 3
+        }
+      }
+    }
+  },
+  "held": "8\u201315 February 2023, non-14 target differences only",
+  "inputs": {
+    "experiments/TRANSFER.md": "839a189ee17668cc5310f819a899e519ac24ed9f6a9feb5ef5012ca65f0d6bf4",
+    "experiments/burst.json": "b6dcc1f49ec0156cfa696e9f87546a106509a1f920151dccf390550ea2d66548",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/field_archive.py": "1651dfc5e1068de992c6e9289c12005b9fda6650ef369fefd371f3e298624d0b",
+    "experiments/transfer_study.py": "effe6f20835b8ceceb00f050cbf31ddc706c2c6b6319aecf990ea330e62e2d93",
+    "src/closure/frequency_law.py": "7c622d7d011062c34d057ab7c5c5ff899b8bd683f398ebcf658bbdeaa73cace6"
+  },
+  "schema": "closure-transfer-plan/1"
+}
