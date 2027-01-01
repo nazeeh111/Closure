@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "closure-ionosphere"
-version = "0.6.0"
+version = "0.7.0"
 description = "Coordinated receive-only HF Doppler experiments with explicit observability tests"
 requires-python = ">=3.11"
 readme = "README.md"
@@ -31,7 +31,7 @@ allow-direct-references = true
 packages = ["src/closure"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "paper", "output/pdf/closure-research-note.pdf", "output/pdf/closure-radar-study.pdf", "output/pdf/closure-pulse-study.pdf", "output/pdf/closure-echo-study.pdf", "output/pdf/closure-uncertainty-study.pdf", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md", "requirements-replay.txt"]
+include = ["src", "paper", "output/pdf/closure-research-note.pdf", "output/pdf/closure-radar-study.pdf", "output/pdf/closure-pulse-study.pdf", "output/pdf/closure-echo-study.pdf", "output/pdf/closure-uncertainty-study.pdf", "output/pdf/closure-sweep-study.pdf", "tests", "experiments", "docs", "evidence", "examples", "LICENSE", "NOTICE.md", "README.md", "CITATION.cff", "CONTRIBUTING.md", "CHANGELOG.md", "requirements-replay.txt"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src", "."]

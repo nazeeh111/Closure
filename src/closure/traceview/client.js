@@ -256,7 +256,6 @@
     const c = arctic.rows,
       q = Sweep.recover(c, recovery.choices, selected);
     return `<div class="layout"><section class="labbox fixlist"><div class="rowhead"><h2>Choose intervals to restore</h2><b>${q.more} of 13</b></div>
- <div class="pick">${button("Cheapest", "preset", 'data-i="cheapest" ' + on(choice === "cheapest"))}${button("Swap one", "preset", 'data-i="swap" ' + on(choice === "swap"))}${button("All 13", "preset", 'data-i="all" ' + on(choice === "all"))}${button("None", "preset", 'data-i="none" ' + on(choice === "none"))}</div>
  <div class="recrows"><div class="recrow sub"><span></span><span>Start UTC</span><span>Need</span><span>Order</span><span>Vote</span></div>
  ${recovery.choices
    .map((item) => {
@@ -266,15 +265,17 @@
    })
    .join(
      "",
-   )}</div><p class="subtle">These intervals have a guaranteed direction if 16 matches can be obtained. Need counts extra range readings.</p>
+   )}</div><p class="subtle">These intervals have a guaranteed direction if 16 matches can be obtained. The Need column counts extra range readings.</p>
  </section>
- <section class="labbox outcome"><div class="rowhead"><h2>Conditional result</h2><span class="utc">+${q.cost} readings</span></div>
+ <section class="labbox outcome" aria-live="polite"><div class="rowhead"><h2>Conditional result</h2><span class="utc">+${q.cost} readings</span></div>
  <div class="leadword">${verdict(q)}</div>${metrics(q)}
+ <div class="pick">${button("Cheapest", "preset", 'data-i="cheapest" ' + on(choice === "cheapest"))}${button("Swap one", "preset", 'data-i="swap" ' + on(choice === "swap"))}${button("All 13", "preset", 'data-i="all" ' + on(choice === "all"))}${button("None", "preset", 'data-i="none" ' + on(choice === "none"))}</div>
+
  <p class="subtle">Current hypothetical counts per day</p>
  <div class="daycounts">${q.days.map((v, i) => `<div class="${v.n >= 24 ? "enough" : ""}"><span>${i + 4} Apr</span><b>${v.n}</b></div>`).join("")}</div>
  <p>Require 100 observations, 24 on each of two days, 60% correct and a five percentage point lead.</p>
  <div class="callout"><b>Try Cheapest, then Swap one.</b><span>Swap 7 April at 06:00 for 5 April at 13:30. Both give a hit. Only one also gives the vote a hit.</span></div>
- <p class="subtle">35 of 86 eligible schedules would pass. All 35 need 5 April at 13:30 and 8 April at 06:00. Choosing later can change the verdict.</p>
+ <p class="subtle">35 of 86 eligible schedules would pass. All 35 need 5 April at 13:30 and 8 April at 06:00. Choosing after the fact can change the verdict.</p>
  ${button("Check the assumptions", "whyrecover")}</section></div>`;
   }
   function personal() {

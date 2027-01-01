@@ -6,7 +6,7 @@ Closure turns recordings from amateur receivers into a shared observatory. It me
 
 **[Can one sweep predict the next echo?](https://nazeeh111.github.io/Closure/trace.html)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
 
-[**Open the Sweep lab**](https://nazeeh111.github.io/Closure/trace.html) · [Read both results](docs/trace-results.md) · [Try a new recording](docs/trace-reader.md) · [Measurements and misses](docs/results.md)
+[**Open the Sweep lab**](https://nazeeh111.github.io/Closure/trace.html) · [Eight-page study](output/pdf/closure-sweep-study.pdf) · [Try a new recording](docs/trace-reader.md) · [Download 0.7.0](https://github.com/nazeeh111/Closure/releases/tag/v0.7.0) · [Results](docs/results.md)
 
 At 03:00 UTC, the vote and the frequency order of 73 signs give opposite predictions. Choose **Weight**, then **Reveal measurement**. In [Recover gaps](https://nazeeh111.github.io/Closure/trace.html#recover), compare **Cheapest** with **Swap one**. Both would give 65 hits in 100 comparisons. Only one would pass.
 

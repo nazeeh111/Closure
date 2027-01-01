@@ -4,7 +4,7 @@
 
 **The forecast from 1,000 km away failed.** Using the timing of a large change at Alpena to predict when a large change would arrive at Millstone Hill gave 11 hits. Always choosing the final interval gave 15.
 
-[Open the sweep](https://nazeeh111.github.io/Closure/trace.html) · [Bring a recording](trace-reader.md) · [Original plan](../experiments/TRACES.md) · [Physics and proofs](trace-method.md) · [Every decision](../evidence/trace-outcome.json) · [Reproduce](reproduce.md#repeat-the-ionogram-experiment)
+[Read the illustrated study](../output/pdf/closure-sweep-study.pdf) · [Open the sweep](https://nazeeh111.github.io/Closure/trace.html) · [Bring a recording](trace-reader.md) · [Original plan](../experiments/TRACES.md) · [Physics and proofs](trace-method.md) · [Every decision](../evidence/trace-outcome.json) · [Reproduce](reproduce.md#repeat-the-ionogram-experiment)
 
 [Test the same rule at Tromsø](arctic.md). Both Arctic comparisons fell short of their required sample sizes.\n\n## Two questions, two public records
 

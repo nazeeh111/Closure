@@ -555,6 +555,169 @@ def omitted_tones():
         )
 
 
+def _sweeps():
+    for name, code in (("trace", "MHJ45"), ("arctic", "TR169")):
+        yield name, code, [r for r in load(name + "-local")["decisions"] if r["slot"] % 96 != 95]
+
+
+def sweep_issued():
+    """Only predictions and original ingredients. Keep all abstentions."""
+    yield (
+        "station",
+        "slot",
+        "utc",
+        "read_utc",
+        "signs",
+        "issued",
+        "direction",
+        "vote",
+        "slope",
+        "min_flips",
+        "keep_if_support_known",
+        "keep_one_error",
+    )
+    for _, station, rows in _sweeps():
+        for r in rows:
+            q = r["sign"] or {}
+            yield (
+                station,
+                r["slot"],
+                r["utc"],
+                r["read_utc"],
+                r["support"],
+                int(bool(q.get("direction"))),
+                q.get("direction"),
+                q.get("vote"),
+                q.get("slope"),
+                q.get("changes"),
+                q.get("keep"),
+                q.get("keep_one_error"),
+            )
+
+
+def _km(v):
+    return None if v is None else f"{v / 2e6:.7f}".rstrip("0").rstrip(".")
+
+
+def sweep_observed():
+    yield (
+        "station",
+        "slot",
+        "utc",
+        "delta_km",
+        "previous_km",
+        "paired",
+        "hit",
+        "vote_points",
+        "minimum_proof",
+        "fixed_order_reads",
+        "min_losses",
+        "min_mixed_faults",
+        "positions_queried",
+        "numeric_direction",
+        "calibration_invariant",
+    )
+    panels = load("trace-panels")["sites"]
+    for name, station, rows in _sweeps():
+        actual = load(name + "-outcome")["local"]["rows"]
+        for q, info in zip(rows, panels[station]["rows"], strict=True):
+            j = q["slot"]
+            if info["slot"] != j:
+                raise ValueError("sweep order")
+            r = actual[j]
+            used = r["paired"]
+            sign = r["sign"]
+            yield (
+                station,
+                j,
+                q["utc"],
+                _km(r["delta"]),
+                _km(r["previous"]),
+                int(used),
+                int(r["truth"] == sign["direction"]) if used else None,
+                (1 + r["truth"] * sign["vote"]) / 2 if used else None,
+                info.get("shortest"),
+                info.get("ordered"),
+                info.get("loss"),
+                info.get("mixed"),
+                info.get("queries"),
+                info.get("numeric"),
+                int(info["invariant"] is not None) if "invariant" in info else None,
+            )
+
+
+def sweep_arrivals():
+    yield (
+        "block_utc",
+        "source",
+        "target",
+        "source_last_start_utc",
+        "predicted_index",
+        "predicted_utc",
+        "predicted_direction",
+        "observed_index",
+        "observed_direction",
+        "paired",
+        "timing_hit",
+        "timing_and_sign_hit",
+        "inner_gap_seconds",
+    )
+    for r in load("trace-outcome")["remote"]["rows"]:
+        hit = r["choice"] == r["peak"]
+        yield (
+            r["block"],
+            "AL945",
+            "MHJ45",
+            r["last_read"],
+            r["choice"],
+            r["target_start"],
+            r["direction"],
+            r["peak"],
+            r["peak_direction"],
+            int(r["paired"]),
+            int(hit) if r["paired"] else None,
+            int(hit and r["peak_direction"] == r["direction"]) if r["paired"] else None,
+            r["guard_s"],
+        )
+
+
+def sweep_recovery():
+    yield (
+        "station",
+        "slot",
+        "utc",
+        "hypothetical_only",
+        "matched",
+        "add_to_16",
+        "lowest_km",
+        "highest_km",
+        "guaranteed_direction",
+        "both_possible_every_placement",
+        "in_cheapest",
+        "in_swap",
+        "required_for_pass",
+    )
+    q = load("arctic-design")
+    slots = load("arctic-local")["decisions"]
+    for r in q["candidates"]:
+        j = r["slot"]
+        yield (
+            "TR169",
+            j,
+            slots[j]["utc"],
+            1,
+            r["matched"],
+            r["cost"],
+            _km(r["outer"][0]),
+            _km(r["outer"][1]),
+            r["direction"] or None,
+            int(r["both_signs_every_placement"]),
+            int(j in q["plans"]["misses"]["slots"]),
+            int(j in q["plans"]["meets"]["slots"]),
+            int(j in q["required_for_pass"]),
+        )
+
+
 def tables():
     for function in (
         timing,
@@ -574,6 +737,10 @@ def tables():
         omitted_tones,
         band_support,
         spectral_matches,
+        sweep_issued,
+        sweep_observed,
+        sweep_arrivals,
+        sweep_recovery,
     ):
         buf = io.StringIO(newline="")
         csv.writer(buf, lineterminator="\n").writerows(function())

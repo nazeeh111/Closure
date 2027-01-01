@@ -31,7 +31,7 @@ node tests/trace-numerics.mjs
 node tests/trace-interface.mjs
 ```
 
-The separate Python calculation uses the original files. The Node checks need only the checkout. They recount both stations and the hypothetical schedules and exercise the controller. [Use the command line with a new recording](trace-reader.md).
+Rebuild the [eight-page report](../output/pdf/closure-sweep-study.pdf) using the research dependencies and `python -m paper.sweep work/sweep-study.pdf`. Choose a fresh output name. The separate Python calculation uses the original files. The Node checks need only the checkout. They recount both stations and the hypothetical schedules and exercise the controller. [Use the command line with a new recording](trace-reader.md).
 
 ## Repeat the Arctic experiment
 

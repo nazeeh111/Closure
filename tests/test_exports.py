@@ -20,7 +20,26 @@ def test_tables_with_real_counts(tmp_path):
         def get(key):
             return list(csv.DictReader(z.read(key + ".csv").decode().splitlines()))
 
-        assert sum(name.endswith(".csv") for name in z.namelist()) == 31
+        assert sum(name.endswith(".csv") for name in z.namelist()) == 35
+        signs = get("sweep-issued")
+        observations = get("sweep-observed")
+        assert len(signs) == len(observations) == 855
+        assert all(
+            (a["station"], a["utc"]) == (b["station"], b["utc"]) and "delta_km" not in a
+            for a, b in zip(signs, observations, strict=True)
+        )
+        for site, n, h, v in (("MHJ45", 341, 241, 204), ("TR169", 89, 58, 51)):
+            valid = [r for r in observations if r["station"] == site and r["paired"] == "1"]
+            assert len(valid) == n and sum(int(r["hit"]) for r in valid) == h
+            assert sum(float(r["vote_points"]) for r in valid) == v
+        assert observations[107]["delta_km"] == "-10"
+        arrival = get("sweep-arrivals")
+        assert len(arrival) == 48 and sum(int(r["timing_hit"] or 0) for r in arrival) == 11
+        assert sum(int(r["timing_and_sign_hit"] or 0) for r in arrival) == 5
+        recovery = get("sweep-recovery")
+        assert len(recovery) == 43 and sum(bool(r["guaranteed_direction"]) for r in recovery) == 13
+        assert [r["slot"] for r in recovery if r["required_for_pass"] == "1"] == ["150", "408"]
+        assert all(r["hypothetical_only"] == "1" for r in recovery)
         attempts = get("carrier-test")
         assert len(attempts) == 18
         (center,) = [r for r in attempts if r["primary"] == "1"]

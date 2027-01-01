@@ -1,6 +1,6 @@
 # What the receivers resolved
 
-[Ten-page illustrated study](../output/pdf/closure-uncertainty-study.pdf) · [Try the measurements](https://nazeeh111.github.io/Closure/tones.html) · [Check the 31 tables](tables.md)
+[Read the sweep study](../output/pdf/closure-sweep-study.pdf) · [Receiver study](../output/pdf/closure-uncertainty-study.pdf) · [Try the measurements](https://nazeeh111.github.io/Closure/tones.html) · [Check the 35 tables](tables.md)
 
 The withheld-station timing comparison failed, with 28 of 81 alerts within five minutes against 31 for the fixed midpoint. The results below address more limited measurement questions. None establishes a reliable disturbance warning.
 

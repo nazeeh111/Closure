@@ -1,5 +1,14 @@
 # Release history
 
+## 0.7.0
+
+[**Predict the next echo**](https://nazeeh111.github.io/Closure/trace.html) and [inspect the two recovery plans](https://nazeeh111.github.io/Closure/trace.html#recover).
+
+* [Register 017](docs/trace-results.md) passed locally at Millstone Hill with 241/341 correct against 204/341 for the strongest control. The remote timing test failed at 11/31 against 15/31.
+* [Register 018](docs/arctic.md) had insufficient support in Tromsø for both predictions. An exact comparison of 86 hypothetical recovery plans shows how changing one interval can change the pass decision even when the primary score stays fixed.
+* [Field tools](docs/trace-reader.md) read station CSVs, SAO-4 files and SAO.XML. Run `closure ionogram` to issue and score, or `closure signs` to inspect a partial sweep and find the next frequency. The [coverage proof](docs/trace-panel.md) covers unread and missing signs.
+* An [eight-page illustrated study](output/pdf/closure-sweep-study.pdf), nine offline HTML tools, six PDFs, 35 spreadsheet tables, source and wheel accompany the release. [Reproduce](docs/reproduce.md) from 922 pinned inputs. Raw measurements stay with their providers.
+
 ## 0.6.0
 
 [**Choose the next frequency**](https://nazeeh111.github.io/Closure/tones.html#w2naf-paths) or run `closure paths --percent 9`. The reader measures a local complex WAV, looks for a fit to two delayed copies, and tests each supported omission. [Save a prediction, check the proof and reveal one frequency](docs/path-reader.md) with an input digest.

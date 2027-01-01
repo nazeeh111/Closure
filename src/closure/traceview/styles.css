@@ -327,7 +327,7 @@
   color: var(--muted);
 }
 .pick {
-  gap: 6px;
+  gap: 5px;
 }
 .pick [aria-pressed="true"] {
   color: white;
@@ -578,5 +578,15 @@
 @media (prefers-reduced-motion: reduce) {
   button {
     transition: none;
+  }
+}
+
+.pick button {
+  font-size: 13px;
+  padding: 6px 9px;
+}
+@media (max-width: 1190px) {
+  .pick button {
+    padding: 6px 7px;
   }
 }
