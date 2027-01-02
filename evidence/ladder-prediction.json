@@ -1,0 +1,100 @@
+{
+  "dates": "see provider inventory",
+  "development": {
+    "early": "e713fe3bab29a8dc864ebafe2e1037d9b02dfd65c1adab373475734d1a3ae38b",
+    "summary": {
+      "cases_within_10_km": {
+        "double": 364,
+        "negative": 13,
+        "reverse": 135,
+        "single": 215,
+        "triple": 161,
+        "zero": 86
+      },
+      "measured": 527,
+      "requested": 1245,
+      "scheduled": 32,
+      "scored_frequencies": 514,
+      "scored_scans": 21,
+      "tests": {
+        "abs8": {
+          "against": {
+            "negative": {
+              "losses": 0,
+              "ties": 0,
+              "wins": 21
+            },
+            "reverse": {
+              "losses": 0,
+              "ties": 1,
+              "wins": 20
+            },
+            "single": {
+              "losses": 2,
+              "ties": 0,
+              "wins": 19
+            },
+            "triple": {
+              "losses": 1,
+              "ties": 0,
+              "wins": 20
+            },
+            "zero": {
+              "losses": 1,
+              "ties": 0,
+              "wins": 20
+            }
+          },
+          "median_twice": {
+            "double": 50000,
+            "negative": 800000,
+            "reverse": 340000,
+            "single": 195000,
+            "triple": 240000,
+            "zero": 380000
+          },
+          "status": "insufficient"
+        },
+        "width4": {
+          "against": {
+            "single": {
+              "losses": 4,
+              "ties": 0,
+              "wins": 17
+            },
+            "triple": {
+              "losses": 1,
+              "ties": 2,
+              "wins": 18
+            },
+            "zero": {
+              "losses": 2,
+              "ties": 0,
+              "wins": 19
+            }
+          },
+          "median_twice": {
+            "double": 60000,
+            "single": 130000,
+            "triple": 140000,
+            "zero": 220000
+          },
+          "status": "insufficient"
+        }
+      }
+    }
+  },
+  "held": [
+    32,
+    132
+  ],
+  "inputs": {
+    "experiments/LADDER.md": "7ffbfb316b5e0565ad618d071e9baa0b9c00ed09cb76d402012fc86ee9cb9ea0",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/field_archive.py": "1651dfc5e1068de992c6e9289c12005b9fda6650ef369fefd371f3e298624d0b",
+    "experiments/ladder.json": "c19348e578acf0e2e467b4abf0dc04dc9f30b4f7cd64ac0c4664ef3c5dc2eb8f",
+    "experiments/ladder.py": "16c65d16ee4a30637325adc64f5cba980092b3aba3d1cfcac0a6206728b6a2ab",
+    "src/closure/return_gap.py": "9c3edbcf59478d22c7c39d7a96068fcf12c4d7a6de7a59c340866afa0877400c"
+  },
+  "schema": "closure-ladder-plan/1"
+}
