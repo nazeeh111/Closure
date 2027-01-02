@@ -4,7 +4,7 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
-**[One radio reading chose between two repairs](docs/bridge.md)**. A held −1 Hz difference separated the models. The network still lost to a simpler rule on 70 new links. With 146 comparisons, there are more than 62 million smallest sets of suspect reports. See [how one more measurement could exclude over half](docs/bridge.md#the-best-next-observation-depends-on-what-matters).
+**[One radio reading chose between two repairs](docs/bridge.md)**. The held difference of −1 Hz separated two explanations at the exact error boundary. On 70 new links the calibration lost to simple scaling. An audit found that [reusing one report can change every proposed repair](docs/shared-errors.md).
 
 **[When 80 Hz becomes 40 Hz](docs/transfer.md)** Two radios disagreed on one band. We predicted how much the difference would change on another. Scaling won on 50 of 75 distinct pairs. Fitting the entire network exposed a [five-comparison contradiction](docs/mesh-method.md). Run `closure mesh` to see both minimum repairs and the measurement that distinguishes them.
 

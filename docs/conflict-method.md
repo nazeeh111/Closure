@@ -2,6 +2,8 @@
 
 [Worked radio example](bridge.md) · [Two-frequency equations](mesh-method.md) · [Solver](../src/closure/conflicts.py) · [Independent validator](../experiments/fault_check.py)
 
+[See the correction for shared report errors](shared-errors.md). The following argument applies to the original, relaxed graph.
+
 ## A small collection of contradictions can certify a huge result
 
 Let $G_e$ be all the source IDs used by comparison $e$. A set of omitted sources $S$ discards precisely those comparisons for which $S\cap G_e$ is nonempty. One can choose IDs representing comparisons, receivers or individual reports. Choose one convention for the whole calculation. Trusted constraints have no removable IDs.

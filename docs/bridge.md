@@ -4,6 +4,10 @@
 
 [Predictions before reveal](https://github.com/nazeeh111/Closure/tree/predictions-023) · [Selection protocol](../experiments/BRIDGE.md) · [Results](../evidence/bridge-outcome.json) · [Use your own data](#try-the-instrument) · [Check all repairs](reproduce.md#repeat-the-calibration-follow-up)
 
+## Why a reused report matters
+
+**Important limitation.** The registered forecast and the first omission analysis gave each comparison separate choices of error. Reports shared between comparisons can then carry incompatible errors. If each real report has only one error, [two short contradictions](shared-errors.md) exclude all 18 minimum comparison repairs and all 62,324,736 minimum report sets found below. Their counts and proposed exclusions apply only to the more permissive calculation. Do not use those numbers as a field diagnosis.
+
 ## Three chances to tell them apart
 
 We had counted 17 receiver pairs where a precise bench check could separate the repairs. Repeating the instrument settings in a controlled experiment was impossible with the archive. We searched instead for untouched transmissions on which those pairs reported. We knew who heard whom and the recent 14 MHz measurements. We excluded every transmission whose other-band frequency we had already used. Three suitable transmissions remained, all on 10 MHz. Their possible replies overlap.
@@ -14,7 +18,7 @@ We had counted 17 receiver pairs where a precise bench check could separate the 
 | R25 minus R01, another transmission | 12 Feb | −6 to −2 | −10 to −4 | −6 |
 | R25 minus R21 | 15 Feb | 0 to 3 | −3 to 1 | **−1** |
 
-The first two answers fit either explanation. The third was outside A. We verified that **one common set of offsets** fits all three new answers and the original comparisons retained under B. The registered discrimination test passed. The [public issue](https://github.com/nazeeh111/Closure/commit/4341de0c052a6df92b8d162e6ae58ae891491827) and the [readback](../evidence/bridge-readback.json) preceded conversion of the new target frequencies. This was a retrospective software holdout of fields in a public CSV. There was no independent custodian.
+The first two answers fit either explanation. They came from distinct reports but impose the same numerical constraint. All three checks use R25. Even the third answer was inside every matched-width control. The third was outside A. We verified that **one common set of offsets** fits all three new answers and the original comparisons retained under B. The registered discrimination test passed. The [public issue](https://github.com/nazeeh111/Closure/commit/4341de0c052a6df92b8d162e6ae58ae891491827) and the [readback](../evidence/bridge-readback.json) preceded conversion of the new target frequencies. This was a retrospective software holdout of fields in a public CSV. There was no independent custodian.
 
 ### A small change in tolerance matters
 
@@ -31,7 +35,9 @@ For every eligible receiver pair absent from the original table, we issued a set
 | Use the union of both network repairs | 60 |
 | Keep the 14 MHz difference fixed | 59 |
 
-The network cleared the 80% coverage threshold but failed the comparison against the simpler controls. Two of these 70 predictions were also diagnostic. The combined test therefore adds **71 unique comparisons**, giving 146 total. The expanded network needs a uniform allowance of 2.299308 Hz if all comparisons must fit. Even after the best choice of three omissions it needs 0.674114 Hz. This rules out carrying the original two omissions over to the entire network at 0.5 Hz.
+The predictions allowed 4 to 15 integer replies with a median of 7.5. Scaling and the network both hit 57 times. Scaling alone hit six times, the network alone three and neither four. The network cleared the 80% coverage threshold but failed the comparison against the simpler controls. Two of these 70 predictions were also diagnostic. The combined test therefore adds **71 unique comparisons**, giving 146 total. The expanded network needs a uniform allowance of 2.299308 Hz if all comparisons must fit. Even after the best choice of three omissions it needs 0.674114 Hz. This rules out carrying the original two omissions over to the entire network at 0.5 Hz.
+
+The 71 questions use just 42 new bursts at 42 times and five transmitter labels. One transmitter supplies 42 of the comparisons. Every target precedes at least one calibration observation in the earlier study. Some held 021 values became donors for these later experiments. No study here provides an independent future replication. Receiver aliases reduce exposure in the report. Readers with the public archive can link them back to their sources.
 
 ## How much ambiguity is left?
 
@@ -45,7 +51,7 @@ After reveal we repeated the analysis on all 146 comparisons. The unit of remova
 
 The first archive study left only two minimum repairs. The expanded comparison analysis requires dropping 936 in all 18, but only six drop 33. No single *report* occurs in all 62,324,736 minimum sets. A necessary omission under one convention cannot automatically be called a bad measurement, much less a broken receiver.
 
-The report count grows quickly because several reports can enter exactly the same comparisons. Of 524 contributing reports, 471 occur once, 41 twice, nine three times and three four times. The [independent reader](../experiments/bridge_check.py) reconstructed those connections from the original archive. The calculations ask which existing comparisons can be trusted simultaneously. We do not replace removed reports by new medians or claim that the true errors must be sparse.
+This count is conditional on the independent treatment of errors at each appearance. The report count grows quickly because several reports can enter exactly the same comparisons. Of 524 contributing reports, 471 occur once, 41 twice, nine three times and three four times. The [independent reader](../experiments/bridge_check.py) reconstructed those connections from the original archive. The calculations ask which existing comparisons can be trusted simultaneously. We do not replace removed reports by new medians or claim that the true errors must be sparse.
 
 ## The best next observation depends on what matters
 

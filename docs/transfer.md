@@ -33,6 +33,8 @@ Each unordered receiver pair contributes **one** primary result, at its first se
 
 These answer sets have different widths. Scaling has a narrower window than fixed offsets when transferring downward, and a wider window upward. We make no claim that a random pair would have the same probability of agreement. Many receivers share a path, time, radio or software. No inference about a specific operator or component is justified.
 
+There is an important limit on the combined interpretation. The following comparison-level model relaxes equality of reused report errors. [Requiring one error per report](shared-errors.md) tightens both initial repairs to exactly half a hertz. A strict error below 0.5 Hz rejects both. Our closed interval is a permissive error envelope. It does not simulate a specific decoder's rounding convention.
+
 ## What breaks when we put the network together?
 
 The following analysis was designed **after** the prediction reveal. It tests a more permissive explanation. Allow an unknown fixed offset for each of the 35 receiver labels. Also give *each comparison* its own arbitrary frequency-proportional error, shared only between its two observations. Do these freedoms explain every primary report at the nominal half-hertz allowance?
