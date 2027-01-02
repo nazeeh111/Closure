@@ -11,6 +11,10 @@ from . import (
     arctic_check,
     arctic_design,
     bands,
+    bridge,
+    bridge_check,
+    bridge_details,
+    bridge_faults,
     burst_check,
     burst_explain,
     burst_study,
@@ -48,6 +52,7 @@ from . import (
     envelope_check,
     envelope_study,
     external,
+    fault_check,
     fieldcheck,
     flash_check,
     flash_order,
@@ -365,6 +370,12 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "bridge"):
+        check("bridge-outcome", bridge.score(offline=args.offline))
+        check("bridge-limits", bridge_details.study())
+        check("bridge-faults", bridge_faults.study(offline=True))
+        check("bridge-check", bridge_check.audit(raw=True))
+        check("bridge-fault-check", fault_check.audit())
     if args.part in ("all", "transfer"):
         check("transfer-prediction", transfer_study.plan(offline=args.offline))
         check("transfer-outcome", transfer_study.score(offline=args.offline))
@@ -514,6 +525,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "bridge",
             "transfer",
             "bursts",
             "season",

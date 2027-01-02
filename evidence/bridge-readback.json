@@ -1,0 +1,16 @@
+{
+  "absent": [
+    "bridge-outcome.json"
+  ],
+  "commit": "4341de0c052a6df92b8d162e6ae58ae891491827",
+  "files": {
+    "evidence/bridge-prediction.json": "5369a3fcbde3f797f26fe88c3c1cbe7136605e53d29a77a30d29b67a90cb8176"
+  },
+  "inputs": 19,
+  "prior_use": "WSPR archive, registers 021 and 022, later participation and candidate replies visible. Frequencies of all new target bursts reserved.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-023",
+  "tag_object": "7247800ad4021115bd2c50ea663140564f9374a3",
+  "tree": "8ab20d9b720f716629c7cacb19e421d9a71d7ba0",
+  "verified_utc": "2027-01-01T23:36:42.593876+00:00"
+}

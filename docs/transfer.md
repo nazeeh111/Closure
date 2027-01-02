@@ -54,6 +54,8 @@ All values above are rounded for display. The [standalone verifier](../experimen
 
 A direct check means measuring the *constant term* in a two-frequency calibration. One ordinary off-air observation does not supply that term. Use a common frequency reference at multiple known frequencies, estimate the frequency-proportional term separately, and account for uncertainty on the fixed difference. Conditions must match the campaign. A bench measurement today cannot certify historical radio settings. A new observation can reject both repairs.
 
+[See the three new observations](bridge.md). The last one discriminated between the two repairs, but neither could explain the wider network.
+
 ## Try a different reading
 
 Install from [source](reproduce.md#install). The default example uses the [75 derived differences](../src/closure/meshview/transfer.csv). The three `--check` commands below are **hypothetical** trusted bench measurements in hertz. They each start with the same observations.

@@ -19,6 +19,19 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the calibration follow-up
+
+[Register 023](../experiments/BRIDGE.md) makes a separate prediction from the earlier network using new targets in the same WSPR file. To verify the [expanded network](bridge.md) without any third-party packages or original reports, run the first two programs below. With the [source archive](#repeat-the-wspr-test) present, add the third for the independent check of report reuse and the fourth for a full replay. For a fresh download use `--gh` in place of `--offline`.
+
+```sh
+python -I -S experiments/bridge_check.py
+python -I -S experiments/fault_check.py
+python -I -S experiments/bridge_check.py --raw
+python -m experiments.reproduce --part bridge --offline
+```
+
+The exact all-pairs design check can take several minutes. The field commands `closure mesh` and `closure faults` work without the archive.
+
 ## Repeat the cross-band comparison
 
 [Register 022](../experiments/TRANSFER.md) reuses the WSPR file with separate held fields. The default `closure mesh` example is the [derived 75-pair table](../src/closure/meshview/transfer.csv). From the source tree, run `python -I -S experiments/repair_check.py` without the original archive to check all 2,851 deletion sets and 595 follow-up choices. With [the WSPR archive](#repeat-the-wspr-test) in place run the following commands.

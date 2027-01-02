@@ -1,0 +1,17 @@
+{
+  "complete": 71,
+  "diagnostic": 3,
+  "expanded": 146,
+  "original": 75,
+  "schema": "closure-bridge-check/1",
+  "scores": {
+    "fixed": 59,
+    "network": 60,
+    "scaled": 63,
+    "zero": 61
+  },
+  "survival": [
+    false,
+    true
+  ]
+}

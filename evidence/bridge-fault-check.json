@@ -1,0 +1,33 @@
+{
+  "schema": "closure-fault-check/1",
+  "sets": {
+    "comparison": {
+      "choices": 18,
+      "distinct_retained_tables": 18,
+      "minimum": 10,
+      "necessary": [
+        "e701",
+        "e936",
+        "q27",
+        "q54",
+        "q60",
+        "q63"
+      ]
+    },
+    "receiver": {
+      "choices": 4,
+      "distinct_retained_tables": 4,
+      "minimum": 4,
+      "necessary": [
+        "R01",
+        "R16"
+      ]
+    },
+    "report": {
+      "choices": 62324736,
+      "distinct_retained_tables": 548,
+      "minimum": 10,
+      "necessary": []
+    }
+  }
+}

@@ -1,0 +1,901 @@
+{
+  "criteria": {
+    "80_percent": true,
+    "over_others": false
+  },
+  "decision": "fail",
+  "diagnostic_decision": "pass",
+  "diagnostics": [
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -6,
+      "row": 38,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -6,
+      "row": 39,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        false,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 71,
+      "scaled": true,
+      "zero": true
+    }
+  ],
+  "n": 70,
+  "prediction": "5369a3fcbde3f797f26fe88c3c1cbe7136605e53d29a77a30d29b67a90cb8176",
+  "primary": [
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 1,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 2,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 3,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -4,
+      "row": 4,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": -2,
+      "row": 5,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 6,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 7,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -3,
+      "row": 8,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 9,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 10,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 11,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 12,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": 7,
+      "row": 13,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 14,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": 0,
+      "row": 15,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": 0,
+      "row": 16,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -3,
+      "row": 17,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 18,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 19,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 20,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 21,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 22,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": 0,
+      "row": 23,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": false,
+      "network": false,
+      "reply": 10,
+      "row": 24,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -6,
+      "row": 25,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 26,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": -3,
+      "row": 27,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 28,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 29,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 6,
+      "row": 30,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 31,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 32,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -6,
+      "row": 33,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 34,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 35,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 36,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 37,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -6,
+      "row": 38,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -3,
+      "row": 40,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 41,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 42,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 43,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 44,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 45,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 46,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 47,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": 0,
+      "row": 48,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 49,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": -3,
+      "row": 50,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 51,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 52,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 5,
+      "row": 53,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": -3,
+      "row": 54,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": 1,
+      "row": 55,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 3,
+      "row": 56,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 57,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 1,
+      "row": 58,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": true,
+      "network": false,
+      "reply": 2,
+      "row": 59,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": false,
+      "network": false,
+      "reply": -11,
+      "row": 60,
+      "scaled": false,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 6,
+      "row": 61,
+      "scaled": true,
+      "zero": false
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 5,
+      "row": 62,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": false,
+      "network": false,
+      "reply": 1,
+      "row": 63,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 2,
+      "row": 64,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 65,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -2,
+      "row": 66,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": 0,
+      "row": 67,
+      "scaled": true,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        false
+      ],
+      "fixed": false,
+      "network": false,
+      "reply": -1,
+      "row": 68,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": -2,
+      "row": 69,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        true,
+        true
+      ],
+      "fixed": false,
+      "network": true,
+      "reply": 1,
+      "row": 70,
+      "scaled": false,
+      "zero": true
+    },
+    {
+      "branches": [
+        false,
+        true
+      ],
+      "fixed": true,
+      "network": true,
+      "reply": -1,
+      "row": 71,
+      "scaled": true,
+      "zero": true
+    }
+  ],
+  "schema": "closure-bridge-score/1",
+  "scores": {
+    "fixed": 59,
+    "network": 60,
+    "scaled": 63,
+    "zero": 61
+  },
+  "survive": [
+    false,
+    true
+  ]
+}
