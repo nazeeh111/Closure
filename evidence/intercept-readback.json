@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "intercept-issued.json",
+    "intercept-outcome.json"
+  ],
+  "commit": "810a322424d7064ec242e46407e1dea6653f9c42",
+  "files": {
+    "evidence/intercept-prediction.json": "d9e58edc95e056b2c3e2406ab1a5324787d2a0d65bc4e83b6f47fdaa1b0bfd49"
+  },
+  "inputs": 9,
+  "prior_use": "Archive cached and first two windows used for register 024. Further returns in files 32\u2013132 have not been studied. All fields of 00\u201331 available in development.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-025",
+  "tag_object": "d54ca714c0edb29649293b3bf3080a02d7fbca03",
+  "tree": "3373694d083e371340f99fb9f4950fccc6cfc10d",
+  "verified_utc": "2027-01-02T01:53:14.528245+00:00"
+}
