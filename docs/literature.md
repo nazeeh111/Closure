@@ -1,6 +1,6 @@
 # What the measurements need to rule out
 
-A research map for Closure, checked 29 December 2026. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
+A research map for Closure, updated 2 January 2027. The papers and archives below motivate choices in the instrument. They are separate from the results of [Closure’s own tests](results.md).
 
 ## A Doppler peak does not identify a moving layer
 
@@ -9,6 +9,14 @@ A time-standard carrier reaches the antenna through ground, reflected and someti
 [Chum and Podolská (2018)](https://doi.org/10.1029/2018GL079695) use multiple heights to study three-dimensional propagation. In [Chum et al., posted 24 December 2026](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7596/), the authors separate the ordinary and extraordinary components by polarization. Their example on 5 June 2026 reports a 1,660 s lag between systems in Czechia and Spain. Multiplying their 8.9° latitude difference by about 111.2 km per degree and dividing by the delay gives roughly 596 m/s **if the wave travels south**. One delay constrains the projection of horizontal slowness on one baseline. It cannot fix both horizontal components. A second nonparallel baseline or another direction measurement is valuable. This example is a calculation from the authors’ published numbers, not a reanalysis of their recordings.
 
 The Chum work is a preprint. Its [linked replication archive](https://doi.org/10.34810/DATA3961) is described as derived Doppler series, scaled ionograms and HF interferometry. Closure has not validated its two-voltage calibration against those measurements. A mathematical plus or minus port needs measured antenna axes, the propagation direction, local magnetic field and leakage checks before a physical mode assignment. A shift between two port signals is a more limited claim than a height difference.
+
+## What an echo separation can test
+
+Multiple reflections and the splitting of ionospheric returns have long been observed. The [ionogram interpretation manual](https://data.ngdc.noaa.gov/instruments/remote-sensing/active/profilers-sounders/ionosonde/documentation/UAG_23A_indexed.pdf) describes the complications in reading the traces. The [Learmonth case](https://www.annalsofgeophysics.eu/index.php/annals/article/view/4457) shows how an antenna problem can corrupt polarization tags and affect automated scaling.
+
+[Joint O/X inversion](https://doi.org/10.3389/fspas.2025.1510602) uses the complementary information in the ordinary and extraordinary modes to reconstruct an electron density profile. [PyRayHF](https://doi.org/10.1029/2026RS008702) compares forward operators and the approximation of converting oblique soundings to vertical ones. These are important steps once a trace can be assigned to a path. The [new continuous Doppler work](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7596/) also shows why testing a polarization difference could matter for tracking a disturbance.
+
+Our [register 024](ladder.md) addresses an earlier decision. Can the separation between two channel labels on neighboring frequencies predict the same signed difference at a longer delay? Forming a difference removes a delay common to both channels of a gate. Differencing across frequencies removes a constant channel disparity. Allowing a varying disparity restores some competing explanations. The [full response sets](echo-order.md) combine classical partial orders, [violations of a Lipschitz bound](https://madhavjha.com/files/lipschitz-FOCS2011.pdf) and [extension from incomplete observations](https://arxiv.org/abs/1505.00290) to quantify that trade. A successful prediction still needs path and calibration checks before any physical interpretation.
 
 ## A test across separated frequencies
 

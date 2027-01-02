@@ -1,0 +1,6 @@
+{
+  "curves": 10,
+  "scans": 64,
+  "schema": "closure-set-check/1",
+  "thresholds": 20
+}

@@ -4,7 +4,7 @@ Use a clean checkout and an empty project-local `work/data/` for the closest rep
 
 The subsequent [timing study](neighbors.md) adds six station files for 119 in total. The current runner includes that study. See its [separate commands](neighbors.md#repeat-or-contradict-it) and [manifest](../experiments/neighbors.json). The [ten-winter radar study](radars.md) adds [40 files](../experiments/radar_windows.json), and [Oregon](oregon.md) adds [20](../experiments/oregon.json), for a subtotal of 179 input files. [Tokyo](tokyo.md) adds [20 amplitude and frequency files](../experiments/tokyo.json). The 0.2.0 replay uses 199 inputs and 262,771,042 bytes. The [radio and satellite test](flash.md) adds [17 files](../experiments/flash.json), bringing the 0.3.0 replay to 216 inputs and 325,342,501 bytes. See the [timestamp amendment](../experiments/ORDER.md) for the first scoring failure and the two treatments of node 15. The map geometry is separately reproducible from four source layers.
 
-The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for 436 inputs and 861,167,410 bytes. The [broadcast clock](../experiments/clock.json) and [additional receiver files](../experiments/clock-holdout.json) bring version 0.6.0 to 444 inputs and 1,013,620,246 bytes. The [ionogram pair](../experiments/trace.json) adds 51,718,894 bytes for 446 inputs and 1,065,339,140 bytes. The [Tromsø manifest](../experiments/arctic.json) adds 476 legacy files and 1,735,795 bytes. Version 0.7.0 uses 922 inputs and 1,067,074,935 bytes. The [HamSCI maps](../experiments/spots.json) add 3,598,669 bytes for **926 inputs and 1,070,673,604 bytes** on the current branch. Allow space for the checkout, environment and temporary files.
+The [eclipse study](echo-results.md) adds [162 files](../experiments/echo.json) with 533,477,205 bytes. The 0.4.0 replay consumes 378 inputs and 858,819,706 bytes. The [Scranton experiment](ion-results.md) adds [58 files](../experiments/ion.json) totaling 2,347,704 bytes for 436 inputs and 861,167,410 bytes. The [broadcast clock](../experiments/clock.json) and [additional receiver files](../experiments/clock-holdout.json) bring version 0.6.0 to 444 inputs and 1,013,620,246 bytes. The [ionogram pair](../experiments/trace.json) adds 51,718,894 bytes for 446 inputs and 1,065,339,140 bytes. The [Tromsø manifest](../experiments/arctic.json) adds 476 legacy files and 1,735,795 bytes. Version 0.7.0 uses 922 inputs and 1,067,074,935 bytes. The [HamSCI maps](../experiments/spots.json) add 3,598,669 bytes for 926 inputs and 1,070,673,604 bytes. The [winter](../experiments/season.json) and [WSPR](../experiments/burst.json) files add 2,422,652 and 14,541,134 bytes respectively. The [polarization gap test](../experiments/ladder.json) adds 133 files and 40,079,006 bytes, bringing the current branch to **1,061 inputs and 1,127,716,396 bytes**. Allow space for the checkout, environment and temporary files.
 
 ## Install
 
@@ -18,6 +18,19 @@ python -m pytest -q
 ```
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
+
+## Repeat the polarization gap test
+
+Read the [data credits and terms](../experiments/LADDER-CREDITS.md) for noncommercial research first. [Register 024](../experiments/LADDER.md) uses 133 original NPZ files from [LabeledIonoTracks](https://github.com/berng/LabeledIonoTracks/tree/ea0707bdbd4920710b852e56c815af7786c7c99b). Keep the files under `work/data/` with the original basenames. To acquire and verify them with GitHub CLI run `python -m experiments.reproduce --part ladder --gh`. With the files present, use these commands.
+
+```sh
+python -m experiments.reproduce --part ladder --offline
+python -I -S experiments/ladder_check.py
+python -I -S experiments/echo_set_check.py
+closure ladder
+```
+
+The first command regenerates the two registered decisions and the later sensitivity analysis. The next two use the Python standard library to decode the NPZ members directly, reissue the commitments and check the continuous sets by a different algorithm. Allow several minutes for the exact sweeps. The last command runs a [field exercise](ladder.md#try-a-measurement) without the archive.
 
 ## Repeat the calibration follow-up
 

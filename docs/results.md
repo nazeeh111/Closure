@@ -6,9 +6,13 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## How far apart will the two later echoes be?
+
+On 64 scoreable held files, [doubling the signed separation](ladder.md) between two polarization labels beat copying on 51, including ties as nonwins. Both registered tests passed. Only 1,156 of 2,751 issued targets reached scoring. With 10 km of allowed error, a channel bias that can vary by [6.25 km per MHz](echo-order.md) makes copying compatible with half the files too. This sensitivity analysis followed the reveal.
+
 ## Could we test the two remaining explanations?
 
-The [targeted calibration check](bridge.md) passed. The third observation rejected A and left B. Against simple scaling on 70 unseen links the network lost 60 to 63. After including all 71 new comparisons, neither original repair works. [Exact enumeration](conflict-method.md) leaves 548 distinct possible tables when dropping the fewest individual reports.
+The [targeted calibration check](bridge.md) passed. The third observation rejected A and left B. Against simple scaling on 70 unseen links the network lost 60 to 63. After including all 71 new comparisons, neither original repair works. The [first enumeration](conflict-method.md) allowed a report to change its error each time it was used. [Two contradictions](shared-errors.md) rule out all 548 tables produced by its smallest report repairs when that error is shared.
 
 ## Does a pair offset transfer to a new frequency?
 

@@ -16,6 +16,7 @@ from . import (
     clock_cli,
     compare_cli,
     fault_cli,
+    ladder_cli,
     mesh_cli,
     mix_cli,
     path_cli,
@@ -137,6 +138,7 @@ def parser():
     clock_cli.register(cmds)
     tone_cli.register(cmds)
     path_cli.register(cmds)
+    ladder_cli.register(cmds)
     fault_cli.register(cmds)
     mesh_cli.register(cmds)
     mix_cli.register(cmds)
@@ -412,6 +414,8 @@ def demo(out):
 def run(args):
     if args.cmd == "recover":
         return recover_cli.run(args)
+    if args.cmd == "ladder":
+        return ladder_cli.run(args)
     if args.cmd == "faults":
         return fault_cli.run(args)
     if args.cmd == "mesh":

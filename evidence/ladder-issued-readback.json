@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "ladder-outcome.json"
+  ],
+  "commit": "5e28b5400bbb403c943127da22094b572a095a94",
+  "files": {
+    "evidence/ladder-issued.json": "d92b71be6b1a296eab53b982e56c34acba601c25047c04bc05f2d6ae0cfcd482",
+    "evidence/ladder-prediction.json": "8043f05264bb26c623918845dd02b313ac23117b9d505d76eb91cef36e76c7c1",
+    "evidence/ladder-readback.json": "e2ab88784f480db91bb9b5d2502ab1993beaa3c88246deda9d41c7ddb8e86232"
+  },
+  "inputs": 6,
+  "prior_use": "File acquisition and decompression, early gate values and paired support known. Late rows masked. Labels, directions and Doppler unused.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-024a",
+  "tag_object": "8a9f667f5ba20aad713a341cc8f9765fd34274d8",
+  "tree": "ddfaf18e7f0c7ba4b82b391c303ce54a41a64101",
+  "verified_utc": "2027-01-02T00:18:37.489841+00:00"
+}

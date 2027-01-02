@@ -1,0 +1,2576 @@
+{
+  "commitment": "d92b71be6b1a296eab53b982e56c34acba601c25047c04bc05f2d6ae0cfcd482",
+  "files": [
+    {
+      "id": 32,
+      "matched": 52,
+      "score": {
+        "double": {
+          "abs8": 1320000,
+          "hits": 11,
+          "width4": 1035000
+        },
+        "negative": {
+          "abs8": 795000,
+          "hits": 0,
+          "width4": 980000
+        },
+        "reverse": {
+          "abs8": 935000,
+          "hits": 1,
+          "width4": 1180000
+        },
+        "single": {
+          "abs8": 830000,
+          "hits": 4,
+          "width4": 975000
+        },
+        "triple": {
+          "abs8": 1810000,
+          "hits": 1,
+          "width4": 1130000
+        },
+        "zero": {
+          "abs8": 950000,
+          "hits": 4,
+          "width4": 945000
+        }
+      }
+    },
+    {
+      "id": 33,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 570000,
+          "hits": 1,
+          "width4": 345000
+        },
+        "negative": {
+          "abs8": 180000,
+          "hits": 3,
+          "width4": 115000
+        },
+        "reverse": {
+          "abs8": 440000,
+          "hits": 1,
+          "width4": 380000
+        },
+        "single": {
+          "abs8": 340000,
+          "hits": 2,
+          "width4": 300000
+        },
+        "triple": {
+          "abs8": 800000,
+          "hits": 1,
+          "width4": 370000
+        },
+        "zero": {
+          "abs8": 220000,
+          "hits": 2,
+          "width4": 225000
+        }
+      }
+    },
+    {
+      "id": 34,
+      "matched": 37,
+      "score": {
+        "double": {
+          "abs8": 160000,
+          "hits": 12,
+          "width4": 380000
+        },
+        "negative": {
+          "abs8": 620000,
+          "hits": 1,
+          "width4": 550000
+        },
+        "reverse": {
+          "abs8": 420000,
+          "hits": 2,
+          "width4": 470000
+        },
+        "single": {
+          "abs8": 220000,
+          "hits": 15,
+          "width4": 410000
+        },
+        "triple": {
+          "abs8": 230000,
+          "hits": 2,
+          "width4": 430000
+        },
+        "zero": {
+          "abs8": 380000,
+          "hits": 4,
+          "width4": 410000
+        }
+      }
+    },
+    {
+      "id": 35,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 245000,
+          "hits": 0,
+          "width4": 270000
+        },
+        "negative": {
+          "abs8": 755000,
+          "hits": 1,
+          "width4": 390000
+        },
+        "reverse": {
+          "abs8": 325000,
+          "hits": 1,
+          "width4": 375000
+        },
+        "single": {
+          "abs8": 282500,
+          "hits": 4,
+          "width4": 222500
+        },
+        "triple": {
+          "abs8": 302500,
+          "hits": 3,
+          "width4": 420000
+        },
+        "zero": {
+          "abs8": 410000,
+          "hits": 7,
+          "width4": 240000
+        }
+      }
+    },
+    {
+      "id": 36,
+      "matched": 17,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 16,
+          "width4": 30000
+        },
+        "negative": {
+          "abs8": 370000,
+          "hits": 0,
+          "width4": 135000
+        },
+        "reverse": {
+          "abs8": 130000,
+          "hits": 5,
+          "width4": 170000
+        },
+        "single": {
+          "abs8": 90000,
+          "hits": 5,
+          "width4": 17500
+        },
+        "triple": {
+          "abs8": 105000,
+          "hits": 7,
+          "width4": 72500
+        },
+        "zero": {
+          "abs8": 180000,
+          "hits": 0,
+          "width4": 55000
+        }
+      }
+    },
+    {
+      "id": 37,
+      "matched": 6,
+      "score": {
+        "double": {
+          "abs8": 5000,
+          "hits": 5,
+          "width4": 15000
+        },
+        "negative": {
+          "abs8": 200000,
+          "hits": 0,
+          "width4": 35000
+        },
+        "reverse": {
+          "abs8": 30000,
+          "hits": 4,
+          "width4": 75000
+        },
+        "single": {
+          "abs8": 52500,
+          "hits": 5,
+          "width4": 10000
+        },
+        "triple": {
+          "abs8": 47500,
+          "hits": 5,
+          "width4": 25000
+        },
+        "zero": {
+          "abs8": 90000,
+          "hits": 3,
+          "width4": 15000
+        }
+      }
+    },
+    {
+      "id": 38,
+      "matched": 4,
+      "score": null
+    },
+    {
+      "id": 39,
+      "matched": 4,
+      "score": null
+    },
+    {
+      "id": 40,
+      "matched": 12,
+      "score": {
+        "double": {
+          "abs8": 65000,
+          "hits": 8,
+          "width4": 35000
+        },
+        "negative": {
+          "abs8": 420000,
+          "hits": 0,
+          "width4": 150000
+        },
+        "reverse": {
+          "abs8": 170000,
+          "hits": 4,
+          "width4": 205000
+        },
+        "single": {
+          "abs8": 137500,
+          "hits": 0,
+          "width4": 65000
+        },
+        "triple": {
+          "abs8": 40000,
+          "hits": 8,
+          "width4": 57500
+        },
+        "zero": {
+          "abs8": 220000,
+          "hits": 0,
+          "width4": 85000
+        }
+      }
+    },
+    {
+      "id": 41,
+      "matched": 16,
+      "score": {
+        "double": {
+          "abs8": 135000,
+          "hits": 8,
+          "width4": 525000
+        },
+        "negative": {
+          "abs8": 560000,
+          "hits": 0,
+          "width4": 585000
+        },
+        "reverse": {
+          "abs8": 225000,
+          "hits": 5,
+          "width4": 600000
+        },
+        "single": {
+          "abs8": 145000,
+          "hits": 3,
+          "width4": 565000
+        },
+        "triple": {
+          "abs8": 305000,
+          "hits": 2,
+          "width4": 510000
+        },
+        "zero": {
+          "abs8": 280000,
+          "hits": 2,
+          "width4": 535000
+        }
+      }
+    },
+    {
+      "id": 42,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 43,
+      "matched": 55,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 51,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 360000,
+          "hits": 1,
+          "width4": 355000
+        },
+        "reverse": {
+          "abs8": 350000,
+          "hits": 9,
+          "width4": 395000
+        },
+        "single": {
+          "abs8": 80000,
+          "hits": 28,
+          "width4": 102500
+        },
+        "triple": {
+          "abs8": 100000,
+          "hits": 19,
+          "width4": 95000
+        },
+        "zero": {
+          "abs8": 170000,
+          "hits": 8,
+          "width4": 185000
+        }
+      }
+    },
+    {
+      "id": 44,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 45,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 18,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 290000,
+          "hits": 0,
+          "width4": 150000
+        },
+        "reverse": {
+          "abs8": 150000,
+          "hits": 5,
+          "width4": 165000
+        },
+        "single": {
+          "abs8": 82500,
+          "hits": 9,
+          "width4": 32500
+        },
+        "triple": {
+          "abs8": 65000,
+          "hits": 11,
+          "width4": 40000
+        },
+        "zero": {
+          "abs8": 155000,
+          "hits": 1,
+          "width4": 70000
+        }
+      }
+    },
+    {
+      "id": 46,
+      "matched": 32,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 32,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 390000,
+          "hits": 0,
+          "width4": 285000
+        },
+        "reverse": {
+          "abs8": 240000,
+          "hits": 5,
+          "width4": 300000
+        },
+        "single": {
+          "abs8": 95000,
+          "hits": 15,
+          "width4": 75000
+        },
+        "triple": {
+          "abs8": 90000,
+          "hits": 15,
+          "width4": 67500
+        },
+        "zero": {
+          "abs8": 180000,
+          "hits": 4,
+          "width4": 145000
+        }
+      }
+    },
+    {
+      "id": 47,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 48,
+      "matched": 3,
+      "score": null
+    },
+    {
+      "id": 49,
+      "matched": 33,
+      "score": {
+        "double": {
+          "abs8": 620000,
+          "hits": 12,
+          "width4": 345000
+        },
+        "negative": {
+          "abs8": 1160000,
+          "hits": 0,
+          "width4": 270000
+        },
+        "reverse": {
+          "abs8": 460000,
+          "hits": 0,
+          "width4": 305000
+        },
+        "single": {
+          "abs8": 685000,
+          "hits": 0,
+          "width4": 327500
+        },
+        "triple": {
+          "abs8": 400000,
+          "hits": 2,
+          "width4": 397500
+        },
+        "zero": {
+          "abs8": 750000,
+          "hits": 0,
+          "width4": 320000
+        }
+      }
+    },
+    {
+      "id": 50,
+      "matched": 40,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 34,
+          "width4": 15000
+        },
+        "negative": {
+          "abs8": 330000,
+          "hits": 0,
+          "width4": 140000
+        },
+        "reverse": {
+          "abs8": 115000,
+          "hits": 18,
+          "width4": 150000
+        },
+        "single": {
+          "abs8": 70000,
+          "hits": 24,
+          "width4": 27500
+        },
+        "triple": {
+          "abs8": 122500,
+          "hits": 14,
+          "width4": 52500
+        },
+        "zero": {
+          "abs8": 150000,
+          "hits": 1,
+          "width4": 65000
+        }
+      }
+    },
+    {
+      "id": 51,
+      "matched": 5,
+      "score": null
+    },
+    {
+      "id": 52,
+      "matched": 45,
+      "score": {
+        "double": {
+          "abs8": 60000,
+          "hits": 37,
+          "width4": 55000
+        },
+        "negative": {
+          "abs8": 550000,
+          "hits": 0,
+          "width4": 370000
+        },
+        "reverse": {
+          "abs8": 300000,
+          "hits": 7,
+          "width4": 440000
+        },
+        "single": {
+          "abs8": 85000,
+          "hits": 21,
+          "width4": 102500
+        },
+        "triple": {
+          "abs8": 220000,
+          "hits": 3,
+          "width4": 80000
+        },
+        "zero": {
+          "abs8": 230000,
+          "hits": 5,
+          "width4": 195000
+        }
+      }
+    },
+    {
+      "id": 53,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 54,
+      "matched": 8,
+      "score": {
+        "double": {
+          "abs8": 105000,
+          "hits": 3,
+          "width4": 75000
+        },
+        "negative": {
+          "abs8": 440000,
+          "hits": 0,
+          "width4": 125000
+        },
+        "reverse": {
+          "abs8": 145000,
+          "hits": 3,
+          "width4": 120000
+        },
+        "single": {
+          "abs8": 175000,
+          "hits": 0,
+          "width4": 75000
+        },
+        "triple": {
+          "abs8": 60000,
+          "hits": 5,
+          "width4": 80000
+        },
+        "zero": {
+          "abs8": 265000,
+          "hits": 1,
+          "width4": 75000
+        }
+      }
+    },
+    {
+      "id": 55,
+      "matched": 13,
+      "score": {
+        "double": {
+          "abs8": 210000,
+          "hits": 2,
+          "width4": 385000
+        },
+        "negative": {
+          "abs8": 550000,
+          "hits": 0,
+          "width4": 230000
+        },
+        "reverse": {
+          "abs8": 150000,
+          "hits": 3,
+          "width4": 265000
+        },
+        "single": {
+          "abs8": 215000,
+          "hits": 4,
+          "width4": 312500
+        },
+        "triple": {
+          "abs8": 270000,
+          "hits": 2,
+          "width4": 455000
+        },
+        "zero": {
+          "abs8": 270000,
+          "hits": 4,
+          "width4": 240000
+        }
+      }
+    },
+    {
+      "id": 56,
+      "matched": 31,
+      "score": {
+        "double": {
+          "abs8": 10000,
+          "hits": 28,
+          "width4": 10000
+        },
+        "negative": {
+          "abs8": 320000,
+          "hits": 0,
+          "width4": 210000
+        },
+        "reverse": {
+          "abs8": 100000,
+          "hits": 14,
+          "width4": 255000
+        },
+        "single": {
+          "abs8": 80000,
+          "hits": 17,
+          "width4": 60000
+        },
+        "triple": {
+          "abs8": 70000,
+          "hits": 20,
+          "width4": 70000
+        },
+        "zero": {
+          "abs8": 160000,
+          "hits": 0,
+          "width4": 135000
+        }
+      }
+    },
+    {
+      "id": 57,
+      "matched": 2,
+      "score": null
+    },
+    {
+      "id": 58,
+      "matched": 7,
+      "score": {
+        "double": {
+          "abs8": 1080000,
+          "hits": 0,
+          "width4": 640000
+        },
+        "negative": {
+          "abs8": 1400000,
+          "hits": 0,
+          "width4": 1570000
+        },
+        "reverse": {
+          "abs8": 1560000,
+          "hits": 0,
+          "width4": 1910000
+        },
+        "single": {
+          "abs8": 890000,
+          "hits": 0,
+          "width4": 960000
+        },
+        "triple": {
+          "abs8": 1290000,
+          "hits": 0,
+          "width4": 350000
+        },
+        "zero": {
+          "abs8": 1060000,
+          "hits": 0,
+          "width4": 1280000
+        }
+      }
+    },
+    {
+      "id": 59,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 60,
+      "matched": 48,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 45,
+          "width4": 30000
+        },
+        "negative": {
+          "abs8": 450000,
+          "hits": 0,
+          "width4": 465000
+        },
+        "reverse": {
+          "abs8": 325000,
+          "hits": 4,
+          "width4": 460000
+        },
+        "single": {
+          "abs8": 120000,
+          "hits": 16,
+          "width4": 112500
+        },
+        "triple": {
+          "abs8": 120000,
+          "hits": 16,
+          "width4": 125000
+        },
+        "zero": {
+          "abs8": 225000,
+          "hits": 3,
+          "width4": 235000
+        }
+      }
+    },
+    {
+      "id": 61,
+      "matched": 26,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 20,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 365000,
+          "hits": 0,
+          "width4": 185000
+        },
+        "reverse": {
+          "abs8": 155000,
+          "hits": 7,
+          "width4": 270000
+        },
+        "single": {
+          "abs8": 72500,
+          "hits": 19,
+          "width4": 32500
+        },
+        "triple": {
+          "abs8": 105000,
+          "hits": 11,
+          "width4": 75000
+        },
+        "zero": {
+          "abs8": 175000,
+          "hits": 7,
+          "width4": 85000
+        }
+      }
+    },
+    {
+      "id": 62,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 63,
+      "matched": 3,
+      "score": null
+    },
+    {
+      "id": 64,
+      "matched": 16,
+      "score": {
+        "double": {
+          "abs8": 90000,
+          "hits": 8,
+          "width4": 90000
+        },
+        "negative": {
+          "abs8": 700000,
+          "hits": 0,
+          "width4": 390000
+        },
+        "reverse": {
+          "abs8": 330000,
+          "hits": 2,
+          "width4": 420000
+        },
+        "single": {
+          "abs8": 125000,
+          "hits": 3,
+          "width4": 95000
+        },
+        "triple": {
+          "abs8": 235000,
+          "hits": 2,
+          "width4": 175000
+        },
+        "zero": {
+          "abs8": 340000,
+          "hits": 1,
+          "width4": 220000
+        }
+      }
+    },
+    {
+      "id": 65,
+      "matched": 14,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 10,
+          "width4": 55000
+        },
+        "negative": {
+          "abs8": 220000,
+          "hits": 0,
+          "width4": 50000
+        },
+        "reverse": {
+          "abs8": 115000,
+          "hits": 6,
+          "width4": 130000
+        },
+        "single": {
+          "abs8": 67500,
+          "hits": 11,
+          "width4": 40000
+        },
+        "triple": {
+          "abs8": 62500,
+          "hits": 7,
+          "width4": 100000
+        },
+        "zero": {
+          "abs8": 110000,
+          "hits": 4,
+          "width4": 35000
+        }
+      }
+    },
+    {
+      "id": 66,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 67,
+      "matched": 2,
+      "score": null
+    },
+    {
+      "id": 68,
+      "matched": 34,
+      "score": {
+        "double": {
+          "abs8": 10000,
+          "hits": 31,
+          "width4": 15000
+        },
+        "negative": {
+          "abs8": 435000,
+          "hits": 0,
+          "width4": 560000
+        },
+        "reverse": {
+          "abs8": 535000,
+          "hits": 4,
+          "width4": 710000
+        },
+        "single": {
+          "abs8": 112500,
+          "hits": 12,
+          "width4": 150000
+        },
+        "triple": {
+          "abs8": 95000,
+          "hits": 12,
+          "width4": 125000
+        },
+        "zero": {
+          "abs8": 220000,
+          "hits": 1,
+          "width4": 285000
+        }
+      }
+    },
+    {
+      "id": 69,
+      "matched": 20,
+      "score": {
+        "double": {
+          "abs8": 670000,
+          "hits": 7,
+          "width4": 955000
+        },
+        "negative": {
+          "abs8": 790000,
+          "hits": 0,
+          "width4": 1230000
+        },
+        "reverse": {
+          "abs8": 815000,
+          "hits": 1,
+          "width4": 1280000
+        },
+        "single": {
+          "abs8": 340000,
+          "hits": 4,
+          "width4": 955000
+        },
+        "triple": {
+          "abs8": 632500,
+          "hits": 5,
+          "width4": 957500
+        },
+        "zero": {
+          "abs8": 305000,
+          "hits": 3,
+          "width4": 1010000
+        }
+      }
+    },
+    {
+      "id": 70,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 71,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 8,
+          "width4": 45000
+        },
+        "negative": {
+          "abs8": 590000,
+          "hits": 0,
+          "width4": 290000
+        },
+        "reverse": {
+          "abs8": 250000,
+          "hits": 1,
+          "width4": 280000
+        },
+        "single": {
+          "abs8": 140000,
+          "hits": 4,
+          "width4": 92500
+        },
+        "triple": {
+          "abs8": 170000,
+          "hits": 1,
+          "width4": 75000
+        },
+        "zero": {
+          "abs8": 290000,
+          "hits": 1,
+          "width4": 170000
+        }
+      }
+    },
+    {
+      "id": 72,
+      "matched": 17,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 16,
+          "width4": 35000
+        },
+        "negative": {
+          "abs8": 1000000,
+          "hits": 0,
+          "width4": 455000
+        },
+        "reverse": {
+          "abs8": 400000,
+          "hits": 1,
+          "width4": 510000
+        },
+        "single": {
+          "abs8": 220000,
+          "hits": 1,
+          "width4": 102500
+        },
+        "triple": {
+          "abs8": 280000,
+          "hits": 1,
+          "width4": 112500
+        },
+        "zero": {
+          "abs8": 480000,
+          "hits": 0,
+          "width4": 225000
+        }
+      }
+    },
+    {
+      "id": 73,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 74,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 260000,
+          "hits": 2,
+          "width4": 565000
+        },
+        "negative": {
+          "abs8": 560000,
+          "hits": 0,
+          "width4": 395000
+        },
+        "reverse": {
+          "abs8": 250000,
+          "hits": 0,
+          "width4": 310000
+        },
+        "single": {
+          "abs8": 245000,
+          "hits": 0,
+          "width4": 357500
+        },
+        "triple": {
+          "abs8": 415000,
+          "hits": 0,
+          "width4": 775000
+        },
+        "zero": {
+          "abs8": 50000,
+          "hits": 5,
+          "width4": 215000
+        }
+      }
+    },
+    {
+      "id": 75,
+      "matched": 8,
+      "score": {
+        "double": {
+          "abs8": 230000,
+          "hits": 4,
+          "width4": 435000
+        },
+        "negative": {
+          "abs8": 680000,
+          "hits": 0,
+          "width4": 450000
+        },
+        "reverse": {
+          "abs8": 365000,
+          "hits": 1,
+          "width4": 340000
+        },
+        "single": {
+          "abs8": 342500,
+          "hits": 0,
+          "width4": 427500
+        },
+        "triple": {
+          "abs8": 212500,
+          "hits": 2,
+          "width4": 465000
+        },
+        "zero": {
+          "abs8": 455000,
+          "hits": 0,
+          "width4": 435000
+        }
+      }
+    },
+    {
+      "id": 76,
+      "matched": 2,
+      "score": null
+    },
+    {
+      "id": 77,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 120000,
+          "hits": 7,
+          "width4": 200000
+        },
+        "negative": {
+          "abs8": 1075000,
+          "hits": 1,
+          "width4": 1135000
+        },
+        "reverse": {
+          "abs8": 675000,
+          "hits": 2,
+          "width4": 940000
+        },
+        "single": {
+          "abs8": 350000,
+          "hits": 1,
+          "width4": 362500
+        },
+        "triple": {
+          "abs8": 347500,
+          "hits": 0,
+          "width4": 62500
+        },
+        "zero": {
+          "abs8": 515000,
+          "hits": 0,
+          "width4": 600000
+        }
+      }
+    },
+    {
+      "id": 78,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 185000,
+          "hits": 0,
+          "width4": 230000
+        },
+        "negative": {
+          "abs8": 265000,
+          "hits": 1,
+          "width4": 195000
+        },
+        "reverse": {
+          "abs8": 280000,
+          "hits": 1,
+          "width4": 200000
+        },
+        "single": {
+          "abs8": 252500,
+          "hits": 3,
+          "width4": 210000
+        },
+        "triple": {
+          "abs8": 192500,
+          "hits": 1,
+          "width4": 240000
+        },
+        "zero": {
+          "abs8": 265000,
+          "hits": 3,
+          "width4": 170000
+        }
+      }
+    },
+    {
+      "id": 79,
+      "matched": 11,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 9,
+          "width4": 15000
+        },
+        "negative": {
+          "abs8": 1180000,
+          "hits": 0,
+          "width4": 550000
+        },
+        "reverse": {
+          "abs8": 520000,
+          "hits": 1,
+          "width4": 540000
+        },
+        "single": {
+          "abs8": 310000,
+          "hits": 0,
+          "width4": 137500
+        },
+        "triple": {
+          "abs8": 270000,
+          "hits": 0,
+          "width4": 87500
+        },
+        "zero": {
+          "abs8": 600000,
+          "hits": 0,
+          "width4": 275000
+        }
+      }
+    },
+    {
+      "id": 80,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 7,
+          "width4": 35000
+        },
+        "negative": {
+          "abs8": 355000,
+          "hits": 0,
+          "width4": 195000
+        },
+        "reverse": {
+          "abs8": 135000,
+          "hits": 3,
+          "width4": 200000
+        },
+        "single": {
+          "abs8": 100000,
+          "hits": 3,
+          "width4": 32500
+        },
+        "triple": {
+          "abs8": 142500,
+          "hits": 3,
+          "width4": 92500
+        },
+        "zero": {
+          "abs8": 185000,
+          "hits": 2,
+          "width4": 105000
+        }
+      }
+    },
+    {
+      "id": 81,
+      "matched": 17,
+      "score": {
+        "double": {
+          "abs8": 10000,
+          "hits": 15,
+          "width4": 10000
+        },
+        "negative": {
+          "abs8": 260000,
+          "hits": 0,
+          "width4": 90000
+        },
+        "reverse": {
+          "abs8": 60000,
+          "hits": 11,
+          "width4": 85000
+        },
+        "single": {
+          "abs8": 60000,
+          "hits": 11,
+          "width4": 32500
+        },
+        "triple": {
+          "abs8": 60000,
+          "hits": 13,
+          "width4": 20000
+        },
+        "zero": {
+          "abs8": 130000,
+          "hits": 6,
+          "width4": 55000
+        }
+      }
+    },
+    {
+      "id": 82,
+      "matched": 16,
+      "score": {
+        "double": {
+          "abs8": 65000,
+          "hits": 10,
+          "width4": 1145000
+        },
+        "negative": {
+          "abs8": 535000,
+          "hits": 0,
+          "width4": 1110000
+        },
+        "reverse": {
+          "abs8": 220000,
+          "hits": 3,
+          "width4": 1205000
+        },
+        "single": {
+          "abs8": 152500,
+          "hits": 0,
+          "width4": 1110000
+        },
+        "triple": {
+          "abs8": 107500,
+          "hits": 7,
+          "width4": 1215000
+        },
+        "zero": {
+          "abs8": 275000,
+          "hits": 0,
+          "width4": 1110000
+        }
+      }
+    },
+    {
+      "id": 83,
+      "matched": 21,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 18,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 640000,
+          "hits": 0,
+          "width4": 445000
+        },
+        "reverse": {
+          "abs8": 430000,
+          "hits": 3,
+          "width4": 550000
+        },
+        "single": {
+          "abs8": 160000,
+          "hits": 4,
+          "width4": 95000
+        },
+        "triple": {
+          "abs8": 150000,
+          "hits": 7,
+          "width4": 92500
+        },
+        "zero": {
+          "abs8": 320000,
+          "hits": 1,
+          "width4": 215000
+        }
+      }
+    },
+    {
+      "id": 84,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 85,
+      "matched": 8,
+      "score": {
+        "double": {
+          "abs8": 860000,
+          "hits": 1,
+          "width4": 940000
+        },
+        "negative": {
+          "abs8": 790000,
+          "hits": 0,
+          "width4": 1085000
+        },
+        "reverse": {
+          "abs8": 760000,
+          "hits": 0,
+          "width4": 1150000
+        },
+        "single": {
+          "abs8": 935000,
+          "hits": 0,
+          "width4": 960000
+        },
+        "triple": {
+          "abs8": 785000,
+          "hits": 0,
+          "width4": 880000
+        },
+        "zero": {
+          "abs8": 855000,
+          "hits": 0,
+          "width4": 1010000
+        }
+      }
+    },
+    {
+      "id": 86,
+      "matched": 23,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 19,
+          "width4": 30000
+        },
+        "negative": {
+          "abs8": 650000,
+          "hits": 0,
+          "width4": 355000
+        },
+        "reverse": {
+          "abs8": 260000,
+          "hits": 5,
+          "width4": 395000
+        },
+        "single": {
+          "abs8": 155000,
+          "hits": 2,
+          "width4": 102500
+        },
+        "triple": {
+          "abs8": 175000,
+          "hits": 4,
+          "width4": 82500
+        },
+        "zero": {
+          "abs8": 330000,
+          "hits": 0,
+          "width4": 180000
+        }
+      }
+    },
+    {
+      "id": 87,
+      "matched": 14,
+      "score": {
+        "double": {
+          "abs8": 45000,
+          "hits": 12,
+          "width4": 45000
+        },
+        "negative": {
+          "abs8": 310000,
+          "hits": 0,
+          "width4": 115000
+        },
+        "reverse": {
+          "abs8": 110000,
+          "hits": 6,
+          "width4": 160000
+        },
+        "single": {
+          "abs8": 97500,
+          "hits": 4,
+          "width4": 70000
+        },
+        "triple": {
+          "abs8": 52500,
+          "hits": 9,
+          "width4": 40000
+        },
+        "zero": {
+          "abs8": 165000,
+          "hits": 1,
+          "width4": 85000
+        }
+      }
+    },
+    {
+      "id": 88,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 10000,
+          "hits": 16,
+          "width4": 20000
+        },
+        "negative": {
+          "abs8": 755000,
+          "hits": 0,
+          "width4": 295000
+        },
+        "reverse": {
+          "abs8": 220000,
+          "hits": 3,
+          "width4": 305000
+        },
+        "single": {
+          "abs8": 205000,
+          "hits": 2,
+          "width4": 70000
+        },
+        "triple": {
+          "abs8": 185000,
+          "hits": 0,
+          "width4": 77500
+        },
+        "zero": {
+          "abs8": 390000,
+          "hits": 0,
+          "width4": 155000
+        }
+      }
+    },
+    {
+      "id": 89,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 90,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 91,
+      "matched": 11,
+      "score": {
+        "double": {
+          "abs8": 320000,
+          "hits": 2,
+          "width4": 410000
+        },
+        "negative": {
+          "abs8": 560000,
+          "hits": 1,
+          "width4": 490000
+        },
+        "reverse": {
+          "abs8": 480000,
+          "hits": 1,
+          "width4": 470000
+        },
+        "single": {
+          "abs8": 260000,
+          "hits": 2,
+          "width4": 420000
+        },
+        "triple": {
+          "abs8": 420000,
+          "hits": 1,
+          "width4": 405000
+        },
+        "zero": {
+          "abs8": 420000,
+          "hits": 0,
+          "width4": 430000
+        }
+      }
+    },
+    {
+      "id": 92,
+      "matched": 15,
+      "score": {
+        "double": {
+          "abs8": 160000,
+          "hits": 4,
+          "width4": 120000
+        },
+        "negative": {
+          "abs8": 780000,
+          "hits": 0,
+          "width4": 530000
+        },
+        "reverse": {
+          "abs8": 630000,
+          "hits": 1,
+          "width4": 535000
+        },
+        "single": {
+          "abs8": 355000,
+          "hits": 1,
+          "width4": 207500
+        },
+        "triple": {
+          "abs8": 35000,
+          "hits": 11,
+          "width4": 52500
+        },
+        "zero": {
+          "abs8": 470000,
+          "hits": 0,
+          "width4": 330000
+        }
+      }
+    },
+    {
+      "id": 93,
+      "matched": 21,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 20,
+          "width4": 20000
+        },
+        "negative": {
+          "abs8": 520000,
+          "hits": 0,
+          "width4": 360000
+        },
+        "reverse": {
+          "abs8": 340000,
+          "hits": 3,
+          "width4": 420000
+        },
+        "single": {
+          "abs8": 120000,
+          "hits": 6,
+          "width4": 75000
+        },
+        "triple": {
+          "abs8": 170000,
+          "hits": 8,
+          "width4": 120000
+        },
+        "zero": {
+          "abs8": 240000,
+          "hits": 1,
+          "width4": 170000
+        }
+      }
+    },
+    {
+      "id": 94,
+      "matched": 4,
+      "score": null
+    },
+    {
+      "id": 95,
+      "matched": 3,
+      "score": null
+    },
+    {
+      "id": 96,
+      "matched": 5,
+      "score": null
+    },
+    {
+      "id": 97,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 160000,
+          "hits": 1,
+          "width4": 70000
+        },
+        "negative": {
+          "abs8": 740000,
+          "hits": 0,
+          "width4": 590000
+        },
+        "reverse": {
+          "abs8": 580000,
+          "hits": 1,
+          "width4": 670000
+        },
+        "single": {
+          "abs8": 140000,
+          "hits": 3,
+          "width4": 200000
+        },
+        "triple": {
+          "abs8": 340000,
+          "hits": 0,
+          "width4": 125000
+        },
+        "zero": {
+          "abs8": 300000,
+          "hits": 2,
+          "width4": 330000
+        }
+      }
+    },
+    {
+      "id": 98,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 99,
+      "matched": 4,
+      "score": null
+    },
+    {
+      "id": 100,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 101,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 140000,
+          "hits": 3,
+          "width4": 225000
+        },
+        "negative": {
+          "abs8": 1460000,
+          "hits": 0,
+          "width4": 550000
+        },
+        "reverse": {
+          "abs8": 450000,
+          "hits": 0,
+          "width4": 540000
+        },
+        "single": {
+          "abs8": 560000,
+          "hits": 0,
+          "width4": 327500
+        },
+        "triple": {
+          "abs8": 205000,
+          "hits": 1,
+          "width4": 172500
+        },
+        "zero": {
+          "abs8": 800000,
+          "hits": 0,
+          "width4": 435000
+        }
+      }
+    },
+    {
+      "id": 102,
+      "matched": 1,
+      "score": null
+    },
+    {
+      "id": 103,
+      "matched": 12,
+      "score": {
+        "double": {
+          "abs8": 10000,
+          "hits": 10,
+          "width4": 20000
+        },
+        "negative": {
+          "abs8": 465000,
+          "hits": 0,
+          "width4": 430000
+        },
+        "reverse": {
+          "abs8": 350000,
+          "hits": 3,
+          "width4": 470000
+        },
+        "single": {
+          "abs8": 120000,
+          "hits": 3,
+          "width4": 100000
+        },
+        "triple": {
+          "abs8": 110000,
+          "hits": 2,
+          "width4": 75000
+        },
+        "zero": {
+          "abs8": 235000,
+          "hits": 1,
+          "width4": 210000
+        }
+      }
+    },
+    {
+      "id": 104,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 55000,
+          "hits": 7,
+          "width4": 45000
+        },
+        "negative": {
+          "abs8": 955000,
+          "hits": 0,
+          "width4": 410000
+        },
+        "reverse": {
+          "abs8": 420000,
+          "hits": 1,
+          "width4": 480000
+        },
+        "single": {
+          "abs8": 220000,
+          "hits": 2,
+          "width4": 130000
+        },
+        "triple": {
+          "abs8": 232500,
+          "hits": 2,
+          "width4": 110000
+        },
+        "zero": {
+          "abs8": 455000,
+          "hits": 0,
+          "width4": 225000
+        }
+      }
+    },
+    {
+      "id": 105,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 120000,
+          "hits": 6,
+          "width4": 670000
+        },
+        "negative": {
+          "abs8": 180000,
+          "hits": 4,
+          "width4": 420000
+        },
+        "reverse": {
+          "abs8": 180000,
+          "hits": 7,
+          "width4": 530000
+        },
+        "single": {
+          "abs8": 60000,
+          "hits": 10,
+          "width4": 570000
+        },
+        "triple": {
+          "abs8": 180000,
+          "hits": 3,
+          "width4": 775000
+        },
+        "zero": {
+          "abs8": 70000,
+          "hits": 10,
+          "width4": 510000
+        }
+      }
+    },
+    {
+      "id": 106,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 107,
+      "matched": 3,
+      "score": null
+    },
+    {
+      "id": 108,
+      "matched": 31,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 29,
+          "width4": 35000
+        },
+        "negative": {
+          "abs8": 200000,
+          "hits": 0,
+          "width4": 250000
+        },
+        "reverse": {
+          "abs8": 260000,
+          "hits": 1,
+          "width4": 290000
+        },
+        "single": {
+          "abs8": 50000,
+          "hits": 28,
+          "width4": 62500
+        },
+        "triple": {
+          "abs8": 55000,
+          "hits": 21,
+          "width4": 90000
+        },
+        "zero": {
+          "abs8": 110000,
+          "hits": 8,
+          "width4": 125000
+        }
+      }
+    },
+    {
+      "id": 109,
+      "matched": 7,
+      "score": {
+        "double": {
+          "abs8": 40000,
+          "hits": 4,
+          "width4": 285000
+        },
+        "negative": {
+          "abs8": 620000,
+          "hits": 0,
+          "width4": 290000
+        },
+        "reverse": {
+          "abs8": 180000,
+          "hits": 3,
+          "width4": 195000
+        },
+        "single": {
+          "abs8": 180000,
+          "hits": 3,
+          "width4": 245000
+        },
+        "triple": {
+          "abs8": 260000,
+          "hits": 3,
+          "width4": 372500
+        },
+        "zero": {
+          "abs8": 130000,
+          "hits": 2,
+          "width4": 200000
+        }
+      }
+    },
+    {
+      "id": 110,
+      "matched": 11,
+      "score": {
+        "double": {
+          "abs8": 200000,
+          "hits": 4,
+          "width4": 205000
+        },
+        "negative": {
+          "abs8": 1040000,
+          "hits": 1,
+          "width4": 645000
+        },
+        "reverse": {
+          "abs8": 200000,
+          "hits": 1,
+          "width4": 205000
+        },
+        "single": {
+          "abs8": 140000,
+          "hits": 4,
+          "width4": 220000
+        },
+        "triple": {
+          "abs8": 260000,
+          "hits": 1,
+          "width4": 475000
+        },
+        "zero": {
+          "abs8": 130000,
+          "hits": 4,
+          "width4": 340000
+        }
+      }
+    },
+    {
+      "id": 111,
+      "matched": 14,
+      "score": {
+        "double": {
+          "abs8": 265000,
+          "hits": 1,
+          "width4": 115000
+        },
+        "negative": {
+          "abs8": 770000,
+          "hits": 0,
+          "width4": 365000
+        },
+        "reverse": {
+          "abs8": 500000,
+          "hits": 1,
+          "width4": 420000
+        },
+        "single": {
+          "abs8": 30000,
+          "hits": 10,
+          "width4": 45000
+        },
+        "triple": {
+          "abs8": 500000,
+          "hits": 0,
+          "width4": 192500
+        },
+        "zero": {
+          "abs8": 280000,
+          "hits": 1,
+          "width4": 145000
+        }
+      }
+    },
+    {
+      "id": 112,
+      "matched": 14,
+      "score": {
+        "double": {
+          "abs8": 235000,
+          "hits": 4,
+          "width4": 390000
+        },
+        "negative": {
+          "abs8": 605000,
+          "hits": 1,
+          "width4": 755000
+        },
+        "reverse": {
+          "abs8": 595000,
+          "hits": 1,
+          "width4": 755000
+        },
+        "single": {
+          "abs8": 340000,
+          "hits": 2,
+          "width4": 272500
+        },
+        "triple": {
+          "abs8": 235000,
+          "hits": 1,
+          "width4": 575000
+        },
+        "zero": {
+          "abs8": 450000,
+          "hits": 1,
+          "width4": 375000
+        }
+      }
+    },
+    {
+      "id": 113,
+      "matched": 5,
+      "score": null
+    },
+    {
+      "id": 114,
+      "matched": 12,
+      "score": {
+        "double": {
+          "abs8": 465000,
+          "hits": 0,
+          "width4": 1125000
+        },
+        "negative": {
+          "abs8": 1530000,
+          "hits": 0,
+          "width4": 1025000
+        },
+        "reverse": {
+          "abs8": 985000,
+          "hits": 1,
+          "width4": 995000
+        },
+        "single": {
+          "abs8": 895000,
+          "hits": 0,
+          "width4": 1035000
+        },
+        "triple": {
+          "abs8": 95000,
+          "hits": 6,
+          "width4": 1190000
+        },
+        "zero": {
+          "abs8": 1185000,
+          "hits": 0,
+          "width4": 970000
+        }
+      }
+    },
+    {
+      "id": 115,
+      "matched": 5,
+      "score": null
+    },
+    {
+      "id": 116,
+      "matched": 16,
+      "score": {
+        "double": {
+          "abs8": 95000,
+          "hits": 8,
+          "width4": 180000
+        },
+        "negative": {
+          "abs8": 915000,
+          "hits": 0,
+          "width4": 580000
+        },
+        "reverse": {
+          "abs8": 525000,
+          "hits": 2,
+          "width4": 625000
+        },
+        "single": {
+          "abs8": 210000,
+          "hits": 1,
+          "width4": 112500
+        },
+        "triple": {
+          "abs8": 300000,
+          "hits": 0,
+          "width4": 347500
+        },
+        "zero": {
+          "abs8": 545000,
+          "hits": 0,
+          "width4": 285000
+        }
+      }
+    },
+    {
+      "id": 117,
+      "matched": 3,
+      "score": null
+    },
+    {
+      "id": 118,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 15000,
+          "hits": 8,
+          "width4": 20000
+        },
+        "negative": {
+          "abs8": 575000,
+          "hits": 0,
+          "width4": 195000
+        },
+        "reverse": {
+          "abs8": 155000,
+          "hits": 3,
+          "width4": 180000
+        },
+        "single": {
+          "abs8": 142500,
+          "hits": 1,
+          "width4": 37500
+        },
+        "triple": {
+          "abs8": 162500,
+          "hits": 2,
+          "width4": 57500
+        },
+        "zero": {
+          "abs8": 280000,
+          "hits": 0,
+          "width4": 90000
+        }
+      }
+    },
+    {
+      "id": 119,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 120,
+      "matched": 0,
+      "score": null
+    },
+    {
+      "id": 121,
+      "matched": 14,
+      "score": {
+        "double": {
+          "abs8": 635000,
+          "hits": 2,
+          "width4": 720000
+        },
+        "negative": {
+          "abs8": 1285000,
+          "hits": 0,
+          "width4": 560000
+        },
+        "reverse": {
+          "abs8": 550000,
+          "hits": 1,
+          "width4": 690000
+        },
+        "single": {
+          "abs8": 447500,
+          "hits": 2,
+          "width4": 510000
+        },
+        "triple": {
+          "abs8": 875000,
+          "hits": 2,
+          "width4": 792500
+        },
+        "zero": {
+          "abs8": 665000,
+          "hits": 1,
+          "width4": 455000
+        }
+      }
+    },
+    {
+      "id": 122,
+      "matched": 9,
+      "score": {
+        "double": {
+          "abs8": 40000,
+          "hits": 7,
+          "width4": 40000
+        },
+        "negative": {
+          "abs8": 520000,
+          "hits": 0,
+          "width4": 250000
+        },
+        "reverse": {
+          "abs8": 200000,
+          "hits": 2,
+          "width4": 360000
+        },
+        "single": {
+          "abs8": 100000,
+          "hits": 2,
+          "width4": 85000
+        },
+        "triple": {
+          "abs8": 190000,
+          "hits": 0,
+          "width4": 40000
+        },
+        "zero": {
+          "abs8": 240000,
+          "hits": 0,
+          "width4": 150000
+        }
+      }
+    },
+    {
+      "id": 123,
+      "matched": 2,
+      "score": null
+    },
+    {
+      "id": 124,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 35000,
+          "hits": 7,
+          "width4": 30000
+        },
+        "negative": {
+          "abs8": 660000,
+          "hits": 0,
+          "width4": 325000
+        },
+        "reverse": {
+          "abs8": 340000,
+          "hits": 2,
+          "width4": 375000
+        },
+        "single": {
+          "abs8": 177500,
+          "hits": 0,
+          "width4": 77500
+        },
+        "triple": {
+          "abs8": 132500,
+          "hits": 4,
+          "width4": 87500
+        },
+        "zero": {
+          "abs8": 335000,
+          "hits": 0,
+          "width4": 160000
+        }
+      }
+    },
+    {
+      "id": 125,
+      "matched": 18,
+      "score": {
+        "double": {
+          "abs8": 30000,
+          "hits": 13,
+          "width4": 45000
+        },
+        "negative": {
+          "abs8": 490000,
+          "hits": 0,
+          "width4": 790000
+        },
+        "reverse": {
+          "abs8": 605000,
+          "hits": 2,
+          "width4": 830000
+        },
+        "single": {
+          "abs8": 182500,
+          "hits": 5,
+          "width4": 185000
+        },
+        "triple": {
+          "abs8": 170000,
+          "hits": 6,
+          "width4": 210000
+        },
+        "zero": {
+          "abs8": 340000,
+          "hits": 1,
+          "width4": 405000
+        }
+      }
+    },
+    {
+      "id": 126,
+      "matched": 17,
+      "score": {
+        "double": {
+          "abs8": 20000,
+          "hits": 16,
+          "width4": 25000
+        },
+        "negative": {
+          "abs8": 370000,
+          "hits": 0,
+          "width4": 125000
+        },
+        "reverse": {
+          "abs8": 100000,
+          "hits": 8,
+          "width4": 130000
+        },
+        "single": {
+          "abs8": 105000,
+          "hits": 6,
+          "width4": 32500
+        },
+        "triple": {
+          "abs8": 60000,
+          "hits": 12,
+          "width4": 25000
+        },
+        "zero": {
+          "abs8": 190000,
+          "hits": 0,
+          "width4": 65000
+        }
+      }
+    },
+    {
+      "id": 127,
+      "matched": 7,
+      "score": {
+        "double": {
+          "abs8": 120000,
+          "hits": 1,
+          "width4": 120000
+        },
+        "negative": {
+          "abs8": 120000,
+          "hits": 3,
+          "width4": 140000
+        },
+        "reverse": {
+          "abs8": 120000,
+          "hits": 1,
+          "width4": 70000
+        },
+        "single": {
+          "abs8": 70000,
+          "hits": 4,
+          "width4": 85000
+        },
+        "triple": {
+          "abs8": 180000,
+          "hits": 0,
+          "width4": 120000
+        },
+        "zero": {
+          "abs8": 20000,
+          "hits": 5,
+          "width4": 20000
+        }
+      }
+    },
+    {
+      "id": 128,
+      "matched": 4,
+      "score": null
+    },
+    {
+      "id": 129,
+      "matched": 1,
+      "score": null
+    },
+    {
+      "id": 130,
+      "matched": 23,
+      "score": {
+        "double": {
+          "abs8": 830000,
+          "hits": 0,
+          "width4": 785000
+        },
+        "negative": {
+          "abs8": 610000,
+          "hits": 3,
+          "width4": 735000
+        },
+        "reverse": {
+          "abs8": 750000,
+          "hits": 1,
+          "width4": 735000
+        },
+        "single": {
+          "abs8": 430000,
+          "hits": 1,
+          "width4": 655000
+        },
+        "triple": {
+          "abs8": 1225000,
+          "hits": 0,
+          "width4": 912500
+        },
+        "zero": {
+          "abs8": 310000,
+          "hits": 7,
+          "width4": 560000
+        }
+      }
+    },
+    {
+      "id": 131,
+      "matched": 12,
+      "score": {
+        "double": {
+          "abs8": 5000,
+          "hits": 12,
+          "width4": 5000
+        },
+        "negative": {
+          "abs8": 170000,
+          "hits": 0,
+          "width4": 175000
+        },
+        "reverse": {
+          "abs8": 170000,
+          "hits": 2,
+          "width4": 175000
+        },
+        "single": {
+          "abs8": 47500,
+          "hits": 12,
+          "width4": 45000
+        },
+        "triple": {
+          "abs8": 42500,
+          "hits": 12,
+          "width4": 40000
+        },
+        "zero": {
+          "abs8": 90000,
+          "hits": 5,
+          "width4": 90000
+        }
+      }
+    },
+    {
+      "id": 132,
+      "matched": 10,
+      "score": {
+        "double": {
+          "abs8": 80000,
+          "hits": 5,
+          "width4": 100000
+        },
+        "negative": {
+          "abs8": 1190000,
+          "hits": 0,
+          "width4": 660000
+        },
+        "reverse": {
+          "abs8": 580000,
+          "hits": 0,
+          "width4": 690000
+        },
+        "single": {
+          "abs8": 390000,
+          "hits": 0,
+          "width4": 180000
+        },
+        "triple": {
+          "abs8": 560000,
+          "hits": 0,
+          "width4": 230000
+        },
+        "zero": {
+          "abs8": 750000,
+          "hits": 0,
+          "width4": 340000
+        }
+      }
+    }
+  ],
+  "schema": "closure-ladder-score/1",
+  "totals": {
+    "cases_within_10_km": {
+      "double": 717,
+      "negative": 21,
+      "reverse": 201,
+      "single": 364,
+      "triple": 319,
+      "zero": 133
+    },
+    "measured": 1221,
+    "requested": 2751,
+    "scheduled": 101,
+    "scored_frequencies": 1156,
+    "scored_scans": 64,
+    "tests": {
+      "abs8": {
+        "against": {
+          "negative": {
+            "losses": 4,
+            "ties": 1,
+            "wins": 59
+          },
+          "reverse": {
+            "losses": 8,
+            "ties": 2,
+            "wins": 54
+          },
+          "single": {
+            "losses": 13,
+            "ties": 0,
+            "wins": 51
+          },
+          "triple": {
+            "losses": 8,
+            "ties": 1,
+            "wins": 55
+          },
+          "zero": {
+            "losses": 10,
+            "ties": 0,
+            "wins": 54
+          }
+        },
+        "median_twice": {
+          "double": 125000,
+          "negative": 1120000,
+          "reverse": 650000,
+          "single": 307500,
+          "triple": 365000,
+          "zero": 555000
+        },
+        "status": "pass"
+      },
+      "width4": {
+        "against": {
+          "single": {
+            "losses": 22,
+            "ties": 2,
+            "wins": 40
+          },
+          "triple": {
+            "losses": 8,
+            "ties": 3,
+            "wins": 53
+          },
+          "zero": {
+            "losses": 16,
+            "ties": 3,
+            "wins": 45
+          }
+        },
+        "median_twice": {
+          "double": 125000,
+          "single": 225000,
+          "triple": 240000,
+          "zero": 435000
+        },
+        "status": "pass"
+      }
+    }
+  }
+}

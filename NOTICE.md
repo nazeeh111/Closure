@@ -96,3 +96,7 @@ We thank William Engelke, AB4EJ, HamSCI, the Reverse Beacon Network, WSPRNet, PS
 ## WSPR spots
 
 Credit the operators, WSPRNet and [jnthek's WSPR analysis archive](https://github.com/jnthek/wspr-analysis/tree/69b326a5506dcff0c462e75aba1689b249e5be7c) for [the source file](experiments/burst.json). Original reports remain upstream. Closure's masked predictions and aggregated evaluations omit callsigns and station positions. See [WSPR Live](https://wspr.live/) for context on unverified volunteer reports.
+
+## Paired Digisonde returns
+
+The [LabeledIonoTracks collection](https://github.com/berng/LabeledIonoTracks/tree/ea0707bdbd4920710b852e56c815af7786c7c99b) was prepared by O. I. Berngardt and S. N. Ponomarchuk. Credit the Lowell GIRO Data Center, Reinisch and Galkin [2011](https://doi.org/10.5047/eps.2011.03.001) and the contributing observatories. See [full acknowledgments](experiments/LADDER-CREDITS.md), [data rules](https://giro.uml.edu/didbase/RulesOfTheRoad.html) and the [file manifest](experiments/ladder.json). The original GIRO data and modifications to them retain CC BY-NC-SA 4.0 terms. The original files are not included. The software license covers the Closure code.

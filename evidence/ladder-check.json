@@ -1,0 +1,11 @@
+{
+  "decisions": {
+    "abs8": "pass",
+    "width4": "pass"
+  },
+  "eligible": 64,
+  "matched": 1221,
+  "requested": 2751,
+  "schema": "closure-ladder-audit/1",
+  "scored": 1156
+}

@@ -4,6 +4,27 @@
 
 Closure turns recordings from amateur receivers into a shared observatory. It measures clock drift, tests competing explanations for a changing signal and identifies the next observation that could separate them. It builds on [QuartzLab](https://github.com/nazeeh111/QuartzLab) and uses public HamSCI recordings.
 
+**[Will two later echoes be twice as far apart?](docs/ladder.md)** On 64 held ionogram files, doubling the signed gap between two polarization channels cut the typical error from 19.2 to **7.8 km**. Only 1,156 of 2,751 requests had enough data to score. Both [registered tests](experiments/LADDER.md) passed. Allow enough channel drift and a [competing explanation returns](docs/echo-order.md).
+
+[**Open the Sweep lab**](https://nazeeh111.github.io/Closure/trace.html) · [Try an echo measurement](docs/ladder.md#try-a-measurement) · [Download 0.7.0](https://github.com/nazeeh111/Closure/releases/tag/v0.7.0) · [Results](docs/results.md) · [Research map](docs/literature.md)
+
+| Start with | Open | Try |
+|---|---|---|
+| No radio | [Field lab](https://nazeeh111.github.io/Closure/lab.html) | [A 25-minute workshop](docs/workshop.md) on real signals |
+| An ionogram or Doppler signs | [Sweep lab](https://nazeeh111.github.io/Closure/trace.html#sweep) | [Predict a change before revealing the ranges](docs/trace-reader.md) |
+| Two polarization channels | [Signed gap test](docs/ladder.md) | With a [source install](docs/reproduce.md#install), try `closure ladder` to find a separating frequency |
+| A WWV or WWVH audio file | [Broadcast clock](https://nazeeh111.github.io/Closure/clock.html) | [Recover a missing timestamp](docs/broadcast-clock.md#bring-a-recording) |
+| Complex I/Q samples | [Tone lab](https://nazeeh111.github.io/Closure/tones.html) | [Find six tones automatically](docs/tone-reader.md) |
+| A table of distance counts | [Profile test](docs/mixtures.md) | `closure mix --losses` or [choose a count to request](docs/mixture-method.md#planning-a-single-count) |
+| A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
+| Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
+
+The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 1,061 pinned inputs on the current branch. The [XML](docs/trace-results.md#acknowledgements-and-reuse) and [Digisonde](experiments/LADDER-CREDITS.md) data have separate terms.
+
+**Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
+
+## Results you can challenge
+
 **[One radio reading chose between two repairs](docs/bridge.md)**. The held difference of −1 Hz separated two explanations at the exact error boundary. On 70 new links the calibration lost to simple scaling. An audit found that [reusing one report can change every proposed repair](docs/shared-errors.md).
 
 **[When 80 Hz becomes 40 Hz](docs/transfer.md)** Two radios disagreed on one band. We predicted how much the difference would change on another. Scaling won on 50 of 75 distinct pairs. Fitting the entire network exposed a [five-comparison contradiction](docs/mesh-method.md). Run `closure mesh` to see both minimum repairs and the measurement that distinguishes them.
@@ -18,25 +39,11 @@ Closure turns recordings from amateur receivers into a shared observatory. It me
 
 **[Can one sweep predict the next echo?](https://nazeeh111.github.io/Closure/trace.html)** At Millstone Hill, Doppler signs and their frequencies predicted whether the next echo would take longer or less time to return in **241 of 341 cases**. The strongest control scored 204. The separate arrival prediction from Alpena failed, with 11 hits against 15 for a fixed time. [See both public predictions](experiments/TRACES.md) and [the four changes that could erase the pass](docs/trace-method.md#how-many-answers-have-to-change).
 
-[**Open the Sweep lab**](https://nazeeh111.github.io/Closure/trace.html) · [Eight-page study](output/pdf/closure-sweep-study.pdf) · [Try a new recording](docs/trace-reader.md) · [Download 0.7.0](https://github.com/nazeeh111/Closure/releases/tag/v0.7.0) · [Results](docs/results.md)
+## How few frequencies do you need?
+
+[Open the Sweep lab](https://nazeeh111.github.io/Closure/trace.html) · [Eight-page study](output/pdf/closure-sweep-study.pdf) · [Try a new recording](docs/trace-reader.md)
 
 At 03:00 UTC, the vote and the frequency order of 73 signs give opposite predictions. Choose **Weight**, then **Reveal measurement**. In [Recover gaps](https://nazeeh111.github.io/Closure/trace.html#recover), compare **Cheapest** with **Swap one**. Both would give 65 hits in 100 comparisons. Only one would pass.
-
-| Start with | Open | Try |
-|---|---|---|
-| No radio | [Field lab](https://nazeeh111.github.io/Closure/lab.html) | [A 25-minute workshop](docs/workshop.md) on real signals |
-| An ionogram or Doppler signs | [Sweep lab](https://nazeeh111.github.io/Closure/trace.html#sweep) | [Predict a change before revealing the ranges](docs/trace-reader.md) |
-| A WWV or WWVH audio file | [Broadcast clock](https://nazeeh111.github.io/Closure/clock.html) | [Recover a missing timestamp](docs/broadcast-clock.md#bring-a-recording) |
-| Complex I/Q samples | [Tone lab](https://nazeeh111.github.io/Closure/tones.html) | [Find six tones automatically](docs/tone-reader.md) |
-| A table of distance counts | [Profile test](docs/mixtures.md) | `closure mix --losses` or [choose a count to request](docs/mixture-method.md#planning-a-single-count) |
-| A spreadsheet with missing observations | [Comparison lab](https://nazeeh111.github.io/Closure/compare.html) | [Find which readings could reverse a result](docs/compare.md) |
-| Two or more receiving sites | [Simulated array](https://nazeeh111.github.io/Closure/array.html) | [Plan an observation](docs/field.md) and [test a forecast](experiments/REPLICATION.md) |
-
-The browser tools run locally and include example measurements. No login or upload is required. [Install the command-line tools](#run-a-five-station-experiment) for reproducible field work. The [source guide](docs/reproduce.md) covers 926 pinned inputs on the current branch. [Ionogram credits and terms](docs/trace-results.md#acknowledgements-and-reuse) apply separately.
-
-**Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
-
-## How few frequencies do you need?
 
 [21 readings can settle that 73-sign decision](docs/trace-panel.md) even if every other channel is lost or points the other way. Allow one known sign to be wrong and the minimum becomes 24. [Try your own partial sweep](https://nazeeh111.github.io/Closure/trace.html#sweep) to get a suggestion for the next reading and test competing completions.
 

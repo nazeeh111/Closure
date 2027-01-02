@@ -45,9 +45,11 @@ from . import (
     data,
     design,
     dispersion,
+    echo_consensus,
     echo_cut,
     echo_duration,
     echo_export,
+    echo_set_check,
     echo_verify,
     envelope_check,
     envelope_study,
@@ -63,6 +65,8 @@ from . import (
     ion,
     ion_audit,
     ion_contrast,
+    ladder,
+    ladder_check,
     launch_check,
     launch_sensitivity,
     launches,
@@ -370,6 +374,12 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "ladder"):
+        check("ladder-prediction", ladder.plan(offline=args.offline))
+        check("ladder-outcome", ladder.score(offline=args.offline))
+        check("ladder-check", ladder_check.audit())
+        check("ladder-sets", echo_consensus.study())
+        check("ladder-set-check", echo_set_check.audit())
     if args.part in ("all", "bridge"):
         check("bridge-outcome", bridge.score(offline=args.offline))
         check("bridge-limits", bridge_details.study())
@@ -525,6 +535,7 @@ if __name__ == "__main__":
             "paths",
             "arctic",
             "traces",
+            "ladder",
             "bridge",
             "transfer",
             "bursts",
