@@ -1,0 +1,297 @@
+{
+  "development": {
+    "first": {
+      "files": 11,
+      "measured": 412,
+      "models": {
+        "finite_difference": {
+          "error32": 120000,
+          "gain32": 0,
+          "losses": 5,
+          "ties": 3,
+          "wins": 3,
+          "within5": 261
+        },
+        "first": {
+          "error32": 240000,
+          "gain32": 0,
+          "losses": 0,
+          "ties": 11,
+          "wins": 0,
+          "within5": 185
+        },
+        "fixed_first": {
+          "error32": 160000,
+          "gain32": 40000,
+          "losses": 3,
+          "ties": 1,
+          "wins": 7,
+          "within5": 203
+        },
+        "fixed_middle": {
+          "error32": 120000,
+          "gain32": -20000,
+          "losses": 7,
+          "ties": 2,
+          "wins": 2,
+          "within5": 270
+        },
+        "middle": {
+          "error32": 140000,
+          "gain32": -40000,
+          "losses": 7,
+          "ties": 1,
+          "wins": 3,
+          "within5": 246
+        },
+        "raw_first": {
+          "error32": 280000,
+          "gain32": 160000,
+          "losses": 3,
+          "ties": 0,
+          "wins": 8,
+          "within5": 150
+        },
+        "raw_middle": {
+          "error32": 100000,
+          "gain32": -20000,
+          "losses": 8,
+          "ties": 0,
+          "wins": 3,
+          "within5": 272
+        },
+        "reverse_first": {
+          "error32": 520000,
+          "gain32": 400000,
+          "losses": 1,
+          "ties": 1,
+          "wins": 9,
+          "within5": 50
+        },
+        "reverse_middle": {
+          "error32": 120000,
+          "gain32": -10000,
+          "losses": 6,
+          "ties": 0,
+          "wins": 5,
+          "within5": 260
+        },
+        "shrink_first": {
+          "error32": 160000,
+          "gain32": 40000,
+          "losses": 3,
+          "ties": 1,
+          "wins": 7,
+          "within5": 213
+        }
+      },
+      "requested": 1074,
+      "scored": 404,
+      "status": "insufficient"
+    },
+    "middle": {
+      "files": 11,
+      "measured": 412,
+      "models": {
+        "finite_difference": {
+          "error32": 120000,
+          "gain32": 10000,
+          "losses": 4,
+          "ties": 1,
+          "wins": 6,
+          "within5": 261
+        },
+        "first": {
+          "error32": 240000,
+          "gain32": 40000,
+          "losses": 3,
+          "ties": 1,
+          "wins": 7,
+          "within5": 185
+        },
+        "fixed_first": {
+          "error32": 160000,
+          "gain32": 60000,
+          "losses": 1,
+          "ties": 0,
+          "wins": 10,
+          "within5": 203
+        },
+        "fixed_middle": {
+          "error32": 120000,
+          "gain32": -10000,
+          "losses": 6,
+          "ties": 1,
+          "wins": 4,
+          "within5": 270
+        },
+        "middle": {
+          "error32": 140000,
+          "gain32": 0,
+          "losses": 0,
+          "ties": 11,
+          "wins": 0,
+          "within5": 246
+        },
+        "raw_first": {
+          "error32": 280000,
+          "gain32": 170000,
+          "losses": 2,
+          "ties": 0,
+          "wins": 9,
+          "within5": 150
+        },
+        "raw_middle": {
+          "error32": 100000,
+          "gain32": -10000,
+          "losses": 6,
+          "ties": 0,
+          "wins": 5,
+          "within5": 272
+        },
+        "reverse_first": {
+          "error32": 520000,
+          "gain32": 380000,
+          "losses": 0,
+          "ties": 0,
+          "wins": 11,
+          "within5": 50
+        },
+        "reverse_middle": {
+          "error32": 120000,
+          "gain32": 50000,
+          "losses": 5,
+          "ties": 0,
+          "wins": 6,
+          "within5": 260
+        },
+        "shrink_first": {
+          "error32": 160000,
+          "gain32": 60000,
+          "losses": 1,
+          "ties": 0,
+          "wins": 10,
+          "within5": 213
+        }
+      },
+      "requested": 1074,
+      "scored": 404,
+      "status": "insufficient"
+    },
+    "outside": {
+      "files": 9,
+      "measured": 244,
+      "models": {
+        "first": {
+          "error32": 1760000,
+          "gain32": 0,
+          "losses": 0,
+          "ties": 9,
+          "wins": 0,
+          "within5": 22
+        },
+        "fixed_first": {
+          "error32": 1760000,
+          "gain32": -80000,
+          "losses": 5,
+          "ties": 1,
+          "wins": 3,
+          "within5": 23
+        },
+        "raw_first": {
+          "error32": 1920000,
+          "gain32": -80000,
+          "losses": 5,
+          "ties": 0,
+          "wins": 4,
+          "within5": 16
+        },
+        "reverse_first": {
+          "error32": 2000000,
+          "gain32": 20000,
+          "losses": 3,
+          "ties": 1,
+          "wins": 5,
+          "within5": 9
+        },
+        "shrink_first": {
+          "error32": 1800000,
+          "gain32": -80000,
+          "losses": 5,
+          "ties": 0,
+          "wins": 4,
+          "within5": 22
+        }
+      },
+      "requested": 1372,
+      "scored": 228,
+      "status": "descriptive"
+    },
+    "unchecked": {
+      "files": 13,
+      "measured": 656,
+      "models": {
+        "first": {
+          "error32": 400000,
+          "gain32": 0,
+          "losses": 0,
+          "ties": 13,
+          "wins": 0,
+          "within5": 212
+        },
+        "fixed_first": {
+          "error32": 560000,
+          "gain32": 40000,
+          "losses": 4,
+          "ties": 1,
+          "wins": 8,
+          "within5": 230
+        },
+        "raw_first": {
+          "error32": 400000,
+          "gain32": 120000,
+          "losses": 4,
+          "ties": 1,
+          "wins": 8,
+          "within5": 167
+        },
+        "reverse_first": {
+          "error32": 800000,
+          "gain32": 160000,
+          "losses": 2,
+          "ties": 1,
+          "wins": 10,
+          "within5": 59
+        },
+        "shrink_first": {
+          "error32": 260000,
+          "gain32": 40000,
+          "losses": 5,
+          "ties": 1,
+          "wins": 7,
+          "within5": 240
+        }
+      },
+      "requested": 2446,
+      "scored": 646,
+      "status": "descriptive"
+    }
+  },
+  "development_sha256": "ce8c0c43d7e6c380efefceeacbb05ac434c7cdf5feb3b0674500d215a09d2649",
+  "held": [
+    32,
+    132
+  ],
+  "inputs": {
+    "experiments/INTERCEPT.md": "b98e8ed034cf7e3b122ff9a675b9c3c216d0c3f641c387a511e8c02f32722180",
+    "experiments/LADDER.md": "7ffbfb316b5e0565ad618d071e9baa0b9c00ed09cb76d402012fc86ee9cb9ea0",
+    "experiments/data.py": "632ac5201973283f97e1ca933f6348a7a3cf53761e86d7db316690b0ac403296",
+    "experiments/field_archive.py": "1651dfc5e1068de992c6e9289c12005b9fda6650ef369fefd371f3e298624d0b",
+    "experiments/intercept.py": "6c26620b1dfba653ef6496fc06382fdc646c0f137ecb0e7799625c5b7fccc222",
+    "experiments/ladder.json": "c19348e578acf0e2e467b4abf0dc04dc9f30b4f7cd64ac0c4664ef3c5dc2eb8f",
+    "experiments/ladder.py": "16c65d16ee4a30637325adc64f5cba980092b3aba3d1cfcac0a6206728b6a2ab",
+    "src/closure/intercept.py": "fe85a40e4fec8ae02f63ed6beb6e41c908b08c181383534744374bb6360beae6",
+    "src/closure/return_gap.py": "9c3edbcf59478d22c7c39d7a96068fcf12c4d7a6de7a59c340866afa0877400c"
+  },
+  "schema": "closure-intercept-plan/1"
+}
