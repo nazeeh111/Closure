@@ -1,0 +1,17 @@
+{
+  "absent": [
+    "ladder-issued.json",
+    "ladder-outcome.json"
+  ],
+  "commit": "20b2c57f7af021f0c9d22ab272ea39ba11d71239",
+  "files": {
+    "evidence/ladder-prediction.json": "8043f05264bb26c623918845dd02b313ac23117b9d505d76eb91cef36e76c7c1"
+  },
+  "inputs": 6,
+  "prior_use": "Archive source inventory, code and scans 00\u201331 known. Files 32\u2013132 not yet acquired.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-024",
+  "tag_object": "3c742d099d5d13df0fbcb670fe29bc224020ec69",
+  "tree": "72c618346121aa890890472b2094aedcf028736a",
+  "verified_utc": "2027-01-02T00:16:07.305271+00:00"
+}
