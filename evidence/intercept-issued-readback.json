@@ -1,0 +1,18 @@
+{
+  "absent": [
+    "intercept-outcome.json"
+  ],
+  "commit": "59a211c4d801a3992ec132abce2fb9603b913074",
+  "files": {
+    "evidence/intercept-issued.json": "31d07f9cfd7ac0886904d6dda0cb4ac9f8ff9a77b77c074285292afe7f9f3171",
+    "evidence/intercept-prediction.json": "d9e58edc95e056b2c3e2406ab1a5324787d2a0d65bc4e83b6f47fdaa1b0bfd49",
+    "evidence/intercept-readback.json": "c8596c165736d38979df0c4237e07d12a21fe5a526b3b6cab08096b1e3676a2f"
+  },
+  "inputs": 9,
+  "prior_use": "Archive cached. Predictions use 180\u2013890 km. Further gate masked. No direction, manual or Doppler values used.",
+  "scope": "Checked tag, tree, input IDs and downloaded prediction bytes. No independent custodian.",
+  "tag": "predictions-025a",
+  "tag_object": "15311e2207177b72153011ccaed2b472764e953d",
+  "tree": "33f109000382829e12593820e15fdaabedcb550b",
+  "verified_utc": "2027-01-02T01:54:41.794528+00:00"
+}

@@ -19,6 +19,17 @@ python -m pytest -q
 
 Run all experiment commands **from the source tree**. The installed wheel supplies the field tools. The source distribution adds experiments, documentation, tests and evidence. On Windows use `.venv\Scripts\activate` or the equivalent for your shell. The reference analysis used CPython 3.12, NumPy 2.3.5, h5py 3.16.0 and the [QuartzLab 0.1.0 release](https://github.com/nazeeh111/QuartzLab/releases/tag/v0.1.0). Use the versions in [requirements-replay.txt](../requirements-replay.txt) if numerical differences occur. The core requires neither a radio driver nor a network account.
 
+## Repeat the third gate test
+
+[Register 025](../experiments/INTERCEPT.md) uses the same files as the [polarization gap test](#repeat-the-polarization-gap-test). With those original files present, run the commands below. To acquire missing files with GitHub CLI substitute `--gh` for `--offline`. The second command verifies every forecast against the commitments and rebuilds all file scores using only the Python standard library.
+
+```sh
+python -m experiments.reproduce --part intercept --offline
+python -I -S experiments/intercept_check.py
+```
+
+Read [both decisions and the selection check](intercept.md) before using a range correction.
+
 ## Repeat the polarization gap test
 
 Read the [data credits and terms](../experiments/LADDER-CREDITS.md) for noncommercial research first. [Register 024](../experiments/LADDER.md) uses 133 original NPZ files from [LabeledIonoTracks](https://github.com/berng/LabeledIonoTracks/tree/ea0707bdbd4920710b852e56c815af7786c7c99b). Keep the files under `work/data/` with the original basenames. To acquire and verify them with GitHub CLI run `python -m experiments.reproduce --part ladder --gh`. With the files present, use these commands.

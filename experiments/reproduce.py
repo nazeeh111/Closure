@@ -62,6 +62,8 @@ from . import (
     fringes,
     gain_exact,
     hardware,
+    intercept,
+    intercept_check,
     ion,
     ion_audit,
     ion_contrast,
@@ -374,6 +376,10 @@ def replay(args):
         check("trace-check", trace_check.audit(raw=True))
         check("trace-sensitivity", trace_sensitivity.study())
         check("trace-budget-check", trace_budget_check.audit())
+    if args.part in ("all", "intercept"):
+        check("intercept-prediction", intercept.plan(offline=args.offline))
+        check("intercept-outcome", intercept.reveal(offline=args.offline))
+        check("intercept-check", intercept_check.audit())
     if args.part in ("all", "ladder"):
         check("ladder-prediction", ladder.plan(offline=args.offline))
         check("ladder-outcome", ladder.score(offline=args.offline))
@@ -536,6 +542,7 @@ if __name__ == "__main__":
             "arctic",
             "traces",
             "ladder",
+            "intercept",
             "bridge",
             "transfer",
             "bursts",

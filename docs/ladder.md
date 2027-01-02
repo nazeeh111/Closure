@@ -103,6 +103,10 @@ For a detection list use exactly `frequency_mhz,range_km,polarization,amplitude`
 
 **Which observation should we make?** The program compares all feasible replies for two chosen multipliers at every offered frequency. It recommends the largest guaranteed gap between their reply sets. It declines to issue a separating prediction if the sets overlap or touch at every candidate. It cannot tell whether the echo will be detectable. A response outside both sets should prompt an inspection of the measurement assumptions.
 
+## A further window
+
+[We then predicted the absolute ranges in a higher window](intercept.md). Neither of two rules for transferring a correction met its registered criteria. A successful gap prediction can coexist with an unreliable absolute delay estimate.
+
 ## What the apparatus still needs
 
 A later gate can contain other layers, oblique returns, a mixture of echo orders or instrumental artifacts. A polarization label can be wrong. The measurement does not by itself identify ordinary and extraordinary waves, the number of reflections or a changing electron density profile. The clearest next tests would measure the receive paths with a common injected signal, reverse the channel connections, and compare the same returns at a further delay with direction or Doppler held out. See [the literature](literature.md#what-an-echo-separation-can-test) and [field calibration](polarization.md).

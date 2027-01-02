@@ -1,0 +1,9 @@
+{
+  "decisions": {
+    "first": "fail",
+    "middle": "fail"
+  },
+  "files": 26,
+  "schema": "closure-intercept-check/1",
+  "scored": 969
+}

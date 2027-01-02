@@ -6,6 +6,10 @@ The withheld-station timing comparison failed, with 28 of 81 alerts within five 
 
 Two clocks observing a shared signal exposed a sample-time drift of about **12 seconds per day**. A frequency offset alone could have been mistaken for propagation. The independent timing signature was visible in the fading envelope, including minutes when the carrier divided into several peaks. This is evidence for a relative receiver correction. The held-station tests do **not** support a reliable disturbance warning.
 
+## Can one correction predict a third return from two different gates?
+
+[Both transfer tests failed](intercept.md). On 969 cases in 26 files the first correction beat tripling on 20 files, but beat the fixed alternative on only 14. The middle correction beat the fixed alternative on nine. Each comparison needed at least 15 strict wins. Typical error of the first correction reached 55 km outside the middle check.
+
 ## How far apart will the two later echoes be?
 
 On 64 scoreable held files, [doubling the signed separation](ladder.md) between two polarization labels beat copying on 51, including ties as nonwins. Both registered tests passed. Only 1,156 of 2,751 issued targets reached scoring. With 10 km of allowed error, a channel bias that can vary by [6.25 km per MHz](echo-order.md) makes copying compatible with half the files too. This sensitivity analysis followed the reveal.

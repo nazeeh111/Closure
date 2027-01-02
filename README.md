@@ -23,6 +23,10 @@ The browser tools run locally and include example measurements. No login or uplo
 
 **Research status.** The station arrival forecasts timed 28 of 81 alerts within five minutes. A fixed midpoint timed 31 on those same alerts. The measurements do not establish a new traveling ionospheric disturbance or a reliable warning service. [Inspect the forecasts](https://nazeeh111.github.io/Closure/) and [repeat the comparisons](docs/results.md#where-forecasts-failed).
 
+## When does the range correction fail?
+
+In a [third range window](docs/intercept.md), a correction learned from other frequencies and the opposite channel beat tripling the first return in 20 of 26 files. Against the fixed alternative it won 14, one short. The second registered test failed too. [Check the forecasts](https://github.com/nazeeh111/Closure/tree/predictions-025a) and [repeat the tests](docs/reproduce.md#repeat-the-third-gate-test).
+
 ## Results you can challenge
 
 **[One radio reading chose between two repairs](docs/bridge.md)**. The held difference of −1 Hz separated two explanations at the exact error boundary. On 70 new links the calibration lost to simple scaling. An audit found that [reusing one report can change every proposed repair](docs/shared-errors.md).
